@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:IB;src:url(../fonts/Inter-Black.otf)}
+@font-face{font-family:IE;src:url(../fonts/Inter-ExtraBold.otf)}
+@font-face{font-family:IBo;src:url(../fonts/Inter-Bold.otf)}
+@font-face{font-family:MO;src:url(../fonts/DejaVuSansMono-Bold.ttf)}
+html,body{margin:0;width:1080px;height:1920px;background:#000;overflow:hidden}
+canvas{position:absolute;left:0;top:0}
+.ov{position:absolute;left:0;top:0;width:1080px;height:1920px;pointer-events:none}
+#port{display:none}
+#drops{opacity:0}
+#fog{opacity:0;background:radial-gradient(circle at 540px 860px,rgba(160,172,178,.9) 0,rgba(150,162,168,.7) 330px,rgba(140,150,155,0) 470px)}
+#red{opacity:0;background:radial-gradient(ellipse at 540px 1720px,rgba(255,25,10,.6) 0,rgba(150,0,0,.28) 650px,rgba(0,0,0,0) 1150px);mix-blend-mode:screen}
+#black{background:#000;opacity:0}
+#flash{background:#fff;opacity:0}
+.sh{text-shadow:0 0 3px #000,0 3px 0 #000,0 -3px 0 #000,3px 0 0 #000,-3px 0 0 #000,2px 2px 0 #000,-2px 2px 0 #000,2px -2px 0 #000,-2px -2px 0 #000,0 6px 20px rgba(0,0,0,.9)}
+#rec{position:absolute;left:62px;top:150px;font:30px MO;color:#e8eef0;letter-spacing:2px;opacity:.9}
+#rec i{display:inline-block;width:20px;height:20px;border-radius:50%;background:#ff2b1c;margin-right:12px;vertical-align:-1px}
+#tc{position:absolute;right:62px;top:150px;font:30px MO;color:#e8eef0;letter-spacing:2px;opacity:.9}
+#brand{position:absolute;left:0;width:1080px;top:205px;text-align:center;font:24px IBo;letter-spacing:9px;color:rgba(232,238,240,.55)}
+#data{position:absolute;left:62px;top:258px;font:26px/40px MO;color:rgba(232,238,240,.85);letter-spacing:1px}
+#data .crit{color:#ff3b2e}
+#frame{position:absolute;left:40px;top:120px;width:1000px;height:1680px;pointer-events:none}
+#frame b{position:absolute;width:60px;height:60px;border-color:rgba(232,238,240,.55);border-style:solid;border-width:0}
+#chap{position:absolute;left:0;width:1080px;top:760px;text-align:center;font:92px MO;color:#f2f5f6;opacity:0;letter-spacing:4px}
+#chap small{display:block;font:30px MO;letter-spacing:10px;color:rgba(232,238,240,.7);margin-bottom:14px}
+#cap{position:absolute;left:0;width:1080px;top:1225px;text-align:center;font:76px IB;line-height:90px;padding:0 80px;box-sizing:border-box;color:#f4f6f7}
+#cap span{display:inline-block;margin:0 9px}
+#end{position:absolute;left:0;width:1080px;top:620px;text-align:center;opacity:0}
+#end .a{font:82px IB;color:#f4f6f7;line-height:96px}
+#end .b{margin-top:26px;font:34px MO;letter-spacing:6px;color:rgba(232,238,240,.85)}
+</style>
+<script type="importmap">{"imports":{"three":"../node_modules/three/build/three.module.js","three/addons/":"../node_modules/three/examples/jsm/"}}</script>
+</head><body>
+<svg id="port" class="ov" viewBox="0 0 1080 1920">
+ <defs>
+  <mask id="hole"><rect width="1080" height="1920" fill="#fff"/><circle cx="540" cy="860" r="455" fill="#000"/></mask>
+  <radialGradient id="metal" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#1b1f22"/><stop offset="1" stop-color="#030405"/></radialGradient>
+  <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5d6469"/><stop offset=".45" stop-color="#191d20"/><stop offset="1" stop-color="#3b4246"/></linearGradient>
+  <filter id="rough"><feTurbulence baseFrequency=".9" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 .18 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
+ </defs>
+ <rect width="1080" height="1920" fill="url(#metal)" mask="url(#hole)"/>
+ <rect width="1080" height="1920" fill="#888" mask="url(#hole)" filter="url(#rough)" opacity=".5"/>
+ <circle cx="540" cy="860" r="485" fill="none" stroke="url(#rim)" stroke-width="60"/>
+ <circle cx="540" cy="860" r="455" fill="none" stroke="#000" stroke-width="8" opacity=".8"/>
+ <g id="bolts" fill="#4a5155" stroke="#050606" stroke-width="4"></g>
+ <path d="M 220 1500 L 860 1500 L 920 1800 L 160 1800 Z" fill="#0b0d0f" stroke="#1d2226" stroke-width="5"/>
+ <circle id="lamp" cx="540" cy="1580" r="34" fill="#2a0806"/>
+ <g fill="#1a2024"><circle cx="330" cy="1620" r="40"/><circle cx="750" cy="1620" r="40"/><rect x="420" y="1680" width="240" height="40" rx="6"/></g>
+ <g id="needles" stroke="#c9a14a" stroke-width="5"><line id="n1" x1="330" y1="1620" x2="330" y2="1590"/><line id="n2" x1="750" y1="1620" x2="750" y2="1590"/></g>
+</svg>
+<canvas id="drops" class="ov" width="1080" height="1920"></canvas>
+<div id="fog" class="ov"></div>
+<div id="red" class="ov"></div>
+<div id="frame"><b style="left:0;top:0;border-left-width:4px;border-top-width:4px"></b><b style="right:0;top:0;border-right-width:4px;border-top-width:4px"></b><b style="left:0;bottom:0;border-left-width:4px;border-bottom-width:4px"></b><b style="right:0;bottom:0;border-right-width:4px;border-bottom-width:4px"></b></div>
+<div id="rec" class="sh"><i></i><span>REC  CAM-01 EXT</span></div>
+<div id="tc" class="sh"></div>
+<div id="brand" class="sh">WOULD YOU SURVIVE?</div>
+<div id="data" class="sh"></div>
+<div id="chap" class="sh"></div>
+<div id="cap" class="sh"></div>
+<div id="end" class="sh"><div class="a">WOULD YOU HAVE<br>SURVIVED?</div><div class="b">COMMENT  YES / NO</div></div>
+<div id="flash" class="ov"></div>
+<div id="black" class="ov"></div>
+<script type="module" src="mariana3.js"></script>
+</body></html>
