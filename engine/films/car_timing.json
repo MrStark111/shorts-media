@@ -1,0 +1,1093 @@
+{
+ "duration": 61.698958,
+ "phrases": [
+  {
+   "i": 0,
+   "text": "What if your car plunged into a freezing lake at night?",
+   "start": 0.0,
+   "end": 3.708
+  },
+  {
+   "i": 1,
+   "text": "You have sixty seconds.",
+   "start": 4.174,
+   "end": 5.589
+  },
+  {
+   "i": 2,
+   "text": "Here's exactly what happens.",
+   "start": 6.029,
+   "end": 7.774
+  },
+  {
+   "i": 3,
+   "text": "Second zero.",
+   "start": 8.246,
+   "end": 9.445
+  },
+  {
+   "i": 4,
+   "text": "Impact.",
+   "start": 9.445,
+   "end": 10.275
+  },
+  {
+   "i": 5,
+   "text": "The airbags burst.",
+   "start": 10.566,
+   "end": 11.674
+  },
+  {
+   "i": 6,
+   "text": "Black water hits the hood.",
+   "start": 11.939,
+   "end": 13.405
+  },
+  {
+   "i": 7,
+   "text": "Second ten.",
+   "start": 13.877,
+   "end": 14.737
+  },
+  {
+   "i": 8,
+   "text": "The car is floating... for now.",
+   "start": 15.155,
+   "end": 17.26
+  },
+  {
+   "i": 9,
+   "text": "Your instinct says: call for help.",
+   "start": 17.681,
+   "end": 19.625
+  },
+  {
+   "i": 10,
+   "text": "DON'T.",
+   "start": 20.021,
+   "end": 20.409
+  },
+  {
+   "i": 11,
+   "text": "That call can cost you your life.",
+   "start": 20.731,
+   "end": 22.825
+  },
+  {
+   "i": 12,
+   "text": "Second twenty.",
+   "start": 23.265,
+   "end": 24.094
+  },
+  {
+   "i": 13,
+   "text": "You push the door.",
+   "start": 24.482,
+   "end": 25.39
+  },
+  {
+   "i": 14,
+   "text": "It won't move.",
+   "start": 25.703,
+   "end": 26.498
+  },
+  {
+   "i": 15,
+   "text": "Tons of water are pressing on it.",
+   "start": 26.812,
+   "end": 28.671
+  },
+  {
+   "i": 16,
+   "text": "Second thirty.",
+   "start": 29.122,
+   "end": 29.967
+  },
+  {
+   "i": 17,
+   "text": "Water pours through the floor.",
+   "start": 30.331,
+   "end": 31.966
+  },
+  {
+   "i": 18,
+   "text": "The nose tips down.",
+   "start": 32.197,
+   "end": 33.413
+  },
+  {
+   "i": 19,
+   "text": "The windshield?",
+   "start": 33.699,
+   "end": 34.366
+  },
+  {
+   "i": 20,
+   "text": "Forget it.",
+   "start": 34.593,
+   "end": 35.225
+  },
+  {
+   "i": 21,
+   "text": "It's built not to break.",
+   "start": 35.514,
+   "end": 36.784
+  },
+  {
+   "i": 22,
+   "text": "Seatbelt off.",
+   "start": 37.395,
+   "end": 38.322
+  },
+  {
+   "i": 23,
+   "text": "Window down... now, while the power still works.",
+   "start": 38.585,
+   "end": 41.365
+  },
+  {
+   "i": 24,
+   "text": "Second fifty.",
+   "start": 41.754,
+   "end": 42.648
+  },
+  {
+   "i": 25,
+   "text": "Water reaches the glass.",
+   "start": 42.96,
+   "end": 44.477
+  },
+  {
+   "i": 26,
+   "text": "One more second... and that window becomes a wall.",
+   "start": 44.753,
+   "end": 47.831
+  },
+  {
+   "i": 27,
+   "text": "You pull yourself through... and kick toward the surface.",
+   "start": 48.178,
+   "end": 51.125
+  },
+  {
+   "i": 28,
+   "text": "Most people die waiting for the car to fill up.",
+   "start": 51.51,
+   "end": 54.234
+  },
+  {
+   "i": 29,
+   "text": "You survived because you didn't wait.",
+   "start": 54.579,
+   "end": 56.745
+  },
+  {
+   "i": 30,
+   "text": "Would you have made it?",
+   "start": 57.143,
+   "end": 58.964
+  },
+  {
+   "i": 31,
+   "text": "Comment below.",
+   "start": 59.334,
+   "end": 59.955
+  },
+  {
+   "i": 32,
+   "text": "Seatbelt. Window. Out.",
+   "start": 60.311,
+   "end": 61.475
+  }
+ ],
+ "words": [
+  {
+   "w": "What",
+   "p": 0,
+   "start": 0.0,
+   "end": 0.332
+  },
+  {
+   "w": "if",
+   "p": 0,
+   "start": 0.332,
+   "end": 0.553
+  },
+  {
+   "w": "your",
+   "p": 0,
+   "start": 0.553,
+   "end": 0.886
+  },
+  {
+   "w": "car",
+   "p": 0,
+   "start": 0.886,
+   "end": 1.162
+  },
+  {
+   "w": "plunged",
+   "p": 0,
+   "start": 1.162,
+   "end": 1.66
+  },
+  {
+   "w": "into",
+   "p": 0,
+   "start": 1.66,
+   "end": 1.993
+  },
+  {
+   "w": "a",
+   "p": 0,
+   "start": 1.993,
+   "end": 2.159
+  },
+  {
+   "w": "freezing",
+   "p": 0,
+   "start": 2.159,
+   "end": 2.712
+  },
+  {
+   "w": "lake",
+   "p": 0,
+   "start": 2.712,
+   "end": 3.044
+  },
+  {
+   "w": "at",
+   "p": 0,
+   "start": 3.044,
+   "end": 3.266
+  },
+  {
+   "w": "night?",
+   "p": 0,
+   "start": 3.266,
+   "end": 3.708
+  },
+  {
+   "w": "You",
+   "p": 1,
+   "start": 4.174,
+   "end": 4.427
+  },
+  {
+   "w": "have",
+   "p": 1,
+   "start": 4.427,
+   "end": 4.73
+  },
+  {
+   "w": "sixty",
+   "p": 1,
+   "start": 4.73,
+   "end": 5.084
+  },
+  {
+   "w": "seconds.",
+   "p": 1,
+   "start": 5.084,
+   "end": 5.589
+  },
+  {
+   "w": "Here's",
+   "p": 2,
+   "start": 6.029,
+   "end": 6.452
+  },
+  {
+   "w": "exactly",
+   "p": 2,
+   "start": 6.452,
+   "end": 6.928
+  },
+  {
+   "w": "what",
+   "p": 2,
+   "start": 6.928,
+   "end": 7.245
+  },
+  {
+   "w": "happens.",
+   "p": 2,
+   "start": 7.245,
+   "end": 7.774
+  },
+  {
+   "w": "Second",
+   "p": 3,
+   "start": 8.246,
+   "end": 8.886
+  },
+  {
+   "w": "zero.",
+   "p": 3,
+   "start": 8.886,
+   "end": 9.445
+  },
+  {
+   "w": "Impact.",
+   "p": 4,
+   "start": 9.445,
+   "end": 10.275
+  },
+  {
+   "w": "The",
+   "p": 5,
+   "start": 10.566,
+   "end": 10.818
+  },
+  {
+   "w": "airbags",
+   "p": 5,
+   "start": 10.818,
+   "end": 11.271
+  },
+  {
+   "w": "burst.",
+   "p": 5,
+   "start": 11.271,
+   "end": 11.674
+  },
+  {
+   "w": "Black",
+   "p": 6,
+   "start": 11.939,
+   "end": 12.26
+  },
+  {
+   "w": "water",
+   "p": 6,
+   "start": 12.26,
+   "end": 12.58
+  },
+  {
+   "w": "hits",
+   "p": 6,
+   "start": 12.58,
+   "end": 12.855
+  },
+  {
+   "w": "the",
+   "p": 6,
+   "start": 12.855,
+   "end": 13.084
+  },
+  {
+   "w": "hood.",
+   "p": 6,
+   "start": 13.084,
+   "end": 13.405
+  },
+  {
+   "w": "Second",
+   "p": 7,
+   "start": 13.877,
+   "end": 14.369
+  },
+  {
+   "w": "ten.",
+   "p": 7,
+   "start": 14.369,
+   "end": 14.737
+  },
+  {
+   "w": "The",
+   "p": 8,
+   "start": 15.155,
+   "end": 15.432
+  },
+  {
+   "w": "car",
+   "p": 8,
+   "start": 15.432,
+   "end": 15.709
+  },
+  {
+   "w": "is",
+   "p": 8,
+   "start": 15.709,
+   "end": 15.93
+  },
+  {
+   "w": "floating...",
+   "p": 8,
+   "start": 15.93,
+   "end": 16.65
+  },
+  {
+   "w": "for",
+   "p": 8,
+   "start": 16.65,
+   "end": 16.927
+  },
+  {
+   "w": "now.",
+   "p": 8,
+   "start": 16.927,
+   "end": 17.26
+  },
+  {
+   "w": "Your",
+   "p": 9,
+   "start": 17.681,
+   "end": 17.965
+  },
+  {
+   "w": "instinct",
+   "p": 9,
+   "start": 17.965,
+   "end": 18.44
+  },
+  {
+   "w": "says:",
+   "p": 9,
+   "start": 18.44,
+   "end": 18.772
+  },
+  {
+   "w": "call",
+   "p": 9,
+   "start": 18.772,
+   "end": 19.056
+  },
+  {
+   "w": "for",
+   "p": 9,
+   "start": 19.056,
+   "end": 19.293
+  },
+  {
+   "w": "help.",
+   "p": 9,
+   "start": 19.293,
+   "end": 19.625
+  },
+  {
+   "w": "DON'T.",
+   "p": 10,
+   "start": 20.021,
+   "end": 20.409
+  },
+  {
+   "w": "That",
+   "p": 11,
+   "start": 20.731,
+   "end": 21.037
+  },
+  {
+   "w": "call",
+   "p": 11,
+   "start": 21.037,
+   "end": 21.344
+  },
+  {
+   "w": "can",
+   "p": 11,
+   "start": 21.344,
+   "end": 21.599
+  },
+  {
+   "w": "cost",
+   "p": 11,
+   "start": 21.599,
+   "end": 21.905
+  },
+  {
+   "w": "you",
+   "p": 11,
+   "start": 21.905,
+   "end": 22.161
+  },
+  {
+   "w": "your",
+   "p": 11,
+   "start": 22.161,
+   "end": 22.467
+  },
+  {
+   "w": "life.",
+   "p": 11,
+   "start": 22.467,
+   "end": 22.825
+  },
+  {
+   "w": "Second",
+   "p": 12,
+   "start": 23.265,
+   "end": 23.655
+  },
+  {
+   "w": "twenty.",
+   "p": 12,
+   "start": 23.655,
+   "end": 24.094
+  },
+  {
+   "w": "You",
+   "p": 13,
+   "start": 24.482,
+   "end": 24.68
+  },
+  {
+   "w": "push",
+   "p": 13,
+   "start": 24.68,
+   "end": 24.916
+  },
+  {
+   "w": "the",
+   "p": 13,
+   "start": 24.916,
+   "end": 25.114
+  },
+  {
+   "w": "door.",
+   "p": 13,
+   "start": 25.114,
+   "end": 25.39
+  },
+  {
+   "w": "It",
+   "p": 14,
+   "start": 25.703,
+   "end": 25.879
+  },
+  {
+   "w": "won't",
+   "p": 14,
+   "start": 25.879,
+   "end": 26.189
+  },
+  {
+   "w": "move.",
+   "p": 14,
+   "start": 26.189,
+   "end": 26.498
+  },
+  {
+   "w": "Tons",
+   "p": 15,
+   "start": 26.812,
+   "end": 27.084
+  },
+  {
+   "w": "of",
+   "p": 15,
+   "start": 27.084,
+   "end": 27.266
+  },
+  {
+   "w": "water",
+   "p": 15,
+   "start": 27.266,
+   "end": 27.583
+  },
+  {
+   "w": "are",
+   "p": 15,
+   "start": 27.583,
+   "end": 27.81
+  },
+  {
+   "w": "pressing",
+   "p": 15,
+   "start": 27.81,
+   "end": 28.263
+  },
+  {
+   "w": "on",
+   "p": 15,
+   "start": 28.263,
+   "end": 28.444
+  },
+  {
+   "w": "it.",
+   "p": 15,
+   "start": 28.444,
+   "end": 28.671
+  },
+  {
+   "w": "Second",
+   "p": 16,
+   "start": 29.122,
+   "end": 29.519
+  },
+  {
+   "w": "thirty.",
+   "p": 16,
+   "start": 29.519,
+   "end": 29.967
+  },
+  {
+   "w": "Water",
+   "p": 17,
+   "start": 30.331,
+   "end": 30.649
+  },
+  {
+   "w": "pours",
+   "p": 17,
+   "start": 30.649,
+   "end": 30.967
+  },
+  {
+   "w": "through",
+   "p": 17,
+   "start": 30.967,
+   "end": 31.376
+  },
+  {
+   "w": "the",
+   "p": 17,
+   "start": 31.376,
+   "end": 31.603
+  },
+  {
+   "w": "floor.",
+   "p": 17,
+   "start": 31.603,
+   "end": 31.966
+  },
+  {
+   "w": "The",
+   "p": 18,
+   "start": 32.197,
+   "end": 32.45
+  },
+  {
+   "w": "nose",
+   "p": 18,
+   "start": 32.45,
+   "end": 32.754
+  },
+  {
+   "w": "tips",
+   "p": 18,
+   "start": 32.754,
+   "end": 33.058
+  },
+  {
+   "w": "down.",
+   "p": 18,
+   "start": 33.058,
+   "end": 33.413
+  },
+  {
+   "w": "The",
+   "p": 19,
+   "start": 33.699,
+   "end": 33.884
+  },
+  {
+   "w": "windshield?",
+   "p": 19,
+   "start": 33.884,
+   "end": 34.366
+  },
+  {
+   "w": "Forget",
+   "p": 20,
+   "start": 34.593,
+   "end": 34.982
+  },
+  {
+   "w": "it.",
+   "p": 20,
+   "start": 34.982,
+   "end": 35.225
+  },
+  {
+   "w": "It's",
+   "p": 21,
+   "start": 35.514,
+   "end": 35.768
+  },
+  {
+   "w": "built",
+   "p": 21,
+   "start": 35.768,
+   "end": 36.064
+  },
+  {
+   "w": "not",
+   "p": 21,
+   "start": 36.064,
+   "end": 36.276
+  },
+  {
+   "w": "to",
+   "p": 21,
+   "start": 36.276,
+   "end": 36.445
+  },
+  {
+   "w": "break.",
+   "p": 21,
+   "start": 36.445,
+   "end": 36.784
+  },
+  {
+   "w": "Seatbelt",
+   "p": 22,
+   "start": 37.395,
+   "end": 37.974
+  },
+  {
+   "w": "off.",
+   "p": 22,
+   "start": 37.974,
+   "end": 38.322
+  },
+  {
+   "w": "Window",
+   "p": 23,
+   "start": 38.585,
+   "end": 38.975
+  },
+  {
+   "w": "down...",
+   "p": 23,
+   "start": 38.975,
+   "end": 39.414
+  },
+  {
+   "w": "now,",
+   "p": 23,
+   "start": 39.414,
+   "end": 39.706
+  },
+  {
+   "w": "while",
+   "p": 23,
+   "start": 39.706,
+   "end": 40.048
+  },
+  {
+   "w": "the",
+   "p": 23,
+   "start": 40.048,
+   "end": 40.292
+  },
+  {
+   "w": "power",
+   "p": 23,
+   "start": 40.292,
+   "end": 40.633
+  },
+  {
+   "w": "still",
+   "p": 23,
+   "start": 40.633,
+   "end": 40.974
+  },
+  {
+   "w": "works.",
+   "p": 23,
+   "start": 40.974,
+   "end": 41.365
+  },
+  {
+   "w": "Second",
+   "p": 24,
+   "start": 41.754,
+   "end": 42.201
+  },
+  {
+   "w": "fifty.",
+   "p": 24,
+   "start": 42.201,
+   "end": 42.648
+  },
+  {
+   "w": "Water",
+   "p": 25,
+   "start": 42.96,
+   "end": 43.326
+  },
+  {
+   "w": "reaches",
+   "p": 25,
+   "start": 43.326,
+   "end": 43.797
+  },
+  {
+   "w": "the",
+   "p": 25,
+   "start": 43.797,
+   "end": 44.059
+  },
+  {
+   "w": "glass.",
+   "p": 25,
+   "start": 44.059,
+   "end": 44.477
+  },
+  {
+   "w": "One",
+   "p": 26,
+   "start": 44.753,
+   "end": 45.01
+  },
+  {
+   "w": "more",
+   "p": 26,
+   "start": 45.01,
+   "end": 45.318
+  },
+  {
+   "w": "second...",
+   "p": 26,
+   "start": 45.318,
+   "end": 45.882
+  },
+  {
+   "w": "and",
+   "p": 26,
+   "start": 45.882,
+   "end": 46.138
+  },
+  {
+   "w": "that",
+   "p": 26,
+   "start": 46.138,
+   "end": 46.446
+  },
+  {
+   "w": "window",
+   "p": 26,
+   "start": 46.446,
+   "end": 46.857
+  },
+  {
+   "w": "becomes",
+   "p": 26,
+   "start": 46.857,
+   "end": 47.318
+  },
+  {
+   "w": "a",
+   "p": 26,
+   "start": 47.318,
+   "end": 47.472
+  },
+  {
+   "w": "wall.",
+   "p": 26,
+   "start": 47.472,
+   "end": 47.832
+  },
+  {
+   "w": "You",
+   "p": 27,
+   "start": 48.178,
+   "end": 48.398
+  },
+  {
+   "w": "pull",
+   "p": 27,
+   "start": 48.398,
+   "end": 48.662
+  },
+  {
+   "w": "yourself",
+   "p": 27,
+   "start": 48.662,
+   "end": 49.101
+  },
+  {
+   "w": "through...",
+   "p": 27,
+   "start": 49.101,
+   "end": 49.629
+  },
+  {
+   "w": "and",
+   "p": 27,
+   "start": 49.629,
+   "end": 49.849
+  },
+  {
+   "w": "kick",
+   "p": 27,
+   "start": 49.849,
+   "end": 50.113
+  },
+  {
+   "w": "toward",
+   "p": 27,
+   "start": 50.113,
+   "end": 50.465
+  },
+  {
+   "w": "the",
+   "p": 27,
+   "start": 50.465,
+   "end": 50.685
+  },
+  {
+   "w": "surface.",
+   "p": 27,
+   "start": 50.685,
+   "end": 51.125
+  },
+  {
+   "w": "Most",
+   "p": 28,
+   "start": 51.51,
+   "end": 51.792
+  },
+  {
+   "w": "people",
+   "p": 28,
+   "start": 51.792,
+   "end": 52.167
+  },
+  {
+   "w": "die",
+   "p": 28,
+   "start": 52.167,
+   "end": 52.402
+  },
+  {
+   "w": "waiting",
+   "p": 28,
+   "start": 52.402,
+   "end": 52.825
+  },
+  {
+   "w": "for",
+   "p": 28,
+   "start": 52.825,
+   "end": 53.06
+  },
+  {
+   "w": "the",
+   "p": 28,
+   "start": 53.06,
+   "end": 53.295
+  },
+  {
+   "w": "car",
+   "p": 28,
+   "start": 53.295,
+   "end": 53.529
+  },
+  {
+   "w": "to",
+   "p": 28,
+   "start": 53.529,
+   "end": 53.717
+  },
+  {
+   "w": "fill",
+   "p": 28,
+   "start": 53.717,
+   "end": 53.999
+  },
+  {
+   "w": "up.",
+   "p": 28,
+   "start": 53.999,
+   "end": 54.234
+  },
+  {
+   "w": "You",
+   "p": 29,
+   "start": 54.579,
+   "end": 54.825
+  },
+  {
+   "w": "survived",
+   "p": 29,
+   "start": 54.825,
+   "end": 55.317
+  },
+  {
+   "w": "because",
+   "p": 29,
+   "start": 55.317,
+   "end": 55.76
+  },
+  {
+   "w": "you",
+   "p": 29,
+   "start": 55.76,
+   "end": 56.006
+  },
+  {
+   "w": "didn't",
+   "p": 29,
+   "start": 56.006,
+   "end": 56.4
+  },
+  {
+   "w": "wait.",
+   "p": 29,
+   "start": 56.4,
+   "end": 56.745
+  },
+  {
+   "w": "Would",
+   "p": 30,
+   "start": 57.143,
+   "end": 57.582
+  },
+  {
+   "w": "you",
+   "p": 30,
+   "start": 57.582,
+   "end": 57.896
+  },
+  {
+   "w": "have",
+   "p": 30,
+   "start": 57.896,
+   "end": 58.273
+  },
+  {
+   "w": "made",
+   "p": 30,
+   "start": 58.273,
+   "end": 58.65
+  },
+  {
+   "w": "it?",
+   "p": 30,
+   "start": 58.65,
+   "end": 58.964
+  },
+  {
+   "w": "Comment",
+   "p": 31,
+   "start": 59.334,
+   "end": 59.663
+  },
+  {
+   "w": "below.",
+   "p": 31,
+   "start": 59.663,
+   "end": 59.955
+  },
+  {
+   "w": "Seatbelt.",
+   "p": 32,
+   "start": 60.311,
+   "end": 60.804
+  },
+  {
+   "w": "Window.",
+   "p": 32,
+   "start": 60.804,
+   "end": 61.207
+  },
+  {
+   "w": "Out.",
+   "p": 32,
+   "start": 61.207,
+   "end": 61.475
+  }
+ ]
+}
