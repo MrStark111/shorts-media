@@ -1,0 +1,1189 @@
+{
+ "duration": 61.7,
+ "phrases": [
+  {
+   "i": 0,
+   "text": "Every night at three-oh-seven a.m., my best friend logged into Roblox.",
+   "start": 0.0,
+   "end": 4.444
+  },
+  {
+   "i": 1,
+   "text": "Kai moved to Australia two years ago.",
+   "start": 4.938,
+   "end": 6.83
+  },
+  {
+   "i": 2,
+   "text": "He never came online again.",
+   "start": 7.2,
+   "end": 8.638
+  },
+  {
+   "i": 3,
+   "text": "Until now.",
+   "start": 9.194,
+   "end": 9.943
+  },
+  {
+   "i": 4,
+   "text": "His avatar just stood in our old treehouse... facing the wall.",
+   "start": 10.56,
+   "end": 13.833
+  },
+  {
+   "i": 5,
+   "text": "Night after night.",
+   "start": 14.389,
+   "end": 15.424
+  },
+  {
+   "i": 6,
+   "text": "I thought his account was hacked.",
+   "start": 15.918,
+   "end": 17.374
+  },
+  {
+   "i": 7,
+   "text": "So on night nine, I joined.",
+   "start": 17.806,
+   "end": 19.259
+  },
+  {
+   "i": 8,
+   "text": "I typed: who are you?",
+   "start": 19.692,
+   "end": 20.838
+  },
+  {
+   "i": 9,
+   "text": "Don't look at the wall yet.",
+   "start": 21.518,
+   "end": 22.989
+  },
+  {
+   "i": 10,
+   "text": "My heart stopped.",
+   "start": 23.668,
+   "end": 24.683
+  },
+  {
+   "i": 11,
+   "text": "It was him.",
+   "start": 25.116,
+   "end": 25.818
+  },
+  {
+   "i": 12,
+   "text": "Give me one more minute.",
+   "start": 26.436,
+   "end": 27.852
+  },
+  {
+   "i": 13,
+   "text": "Then he walked away from the wall.",
+   "start": 28.469,
+   "end": 29.84
+  },
+  {
+   "i": 14,
+   "text": "And I saw it.",
+   "start": 30.272,
+   "end": 31.117
+  },
+  {
+   "i": 15,
+   "text": "Hundreds of tiny blocks.",
+   "start": 31.734,
+   "end": 33.183
+  },
+  {
+   "i": 16,
+   "text": "Every block was a memory.",
+   "start": 33.616,
+   "end": 34.952
+  },
+  {
+   "i": 17,
+   "text": "Our first obby.",
+   "start": 35.446,
+   "end": 36.389
+  },
+  {
+   "i": 18,
+   "text": "The time we got banned together.",
+   "start": 36.698,
+   "end": 38.097
+  },
+  {
+   "i": 19,
+   "text": "The night we beat the boss.",
+   "start": 38.406,
+   "end": 39.617
+  },
+  {
+   "i": 20,
+   "text": "The last block spelled my name.",
+   "start": 40.05,
+   "end": 41.538
+  },
+  {
+   "i": 21,
+   "text": "Happy birthday, Mia.",
+   "start": 42.156,
+   "end": 43.621
+  },
+  {
+   "i": 22,
+   "text": "It took him three months.",
+   "start": 44.3,
+   "end": 45.468
+  },
+  {
+   "i": 23,
+   "text": "I asked why three-oh-seven.",
+   "start": 45.962,
+   "end": 47.377
+  },
+  {
+   "i": 24,
+   "text": "That's my lunch break.",
+   "start": 47.747,
+   "end": 49.134
+  },
+  {
+   "i": 25,
+   "text": "I skip lunch every day.",
+   "start": 49.504,
+   "end": 51.061
+  },
+  {
+   "i": 26,
+   "text": "I didn't say anything.",
+   "start": 51.679,
+   "end": 52.717
+  },
+  {
+   "i": 27,
+   "text": "I just stood next to him.",
+   "start": 53.087,
+   "end": 54.294
+  },
+  {
+   "i": 28,
+   "text": "Some friends don't need to be online to stay close.",
+   "start": 54.911,
+   "end": 57.532
+  },
+  {
+   "i": 29,
+   "text": "Who would you build a wall for?",
+   "start": 58.273,
+   "end": 59.593
+  },
+  {
+   "i": 30,
+   "text": "Every night at three-oh-seven...",
+   "start": 60.087,
+   "end": 61.7
+  }
+ ],
+ "words": [
+  {
+   "w": "Every",
+   "p": 0,
+   "start": 0.0,
+   "end": 0.409
+  },
+  {
+   "w": "night",
+   "p": 0,
+   "start": 0.409,
+   "end": 0.819
+  },
+  {
+   "w": "at",
+   "p": 0,
+   "start": 0.819,
+   "end": 1.053
+  },
+  {
+   "w": "three-oh-seven",
+   "p": 0,
+   "start": 1.053,
+   "end": 1.871
+  },
+  {
+   "w": "a.m.,",
+   "p": 0,
+   "start": 1.871,
+   "end": 2.105
+  },
+  {
+   "w": "my",
+   "p": 0,
+   "start": 2.105,
+   "end": 2.339
+  },
+  {
+   "w": "best",
+   "p": 0,
+   "start": 2.339,
+   "end": 2.69
+  },
+  {
+   "w": "friend",
+   "p": 0,
+   "start": 2.69,
+   "end": 3.158
+  },
+  {
+   "w": "logged",
+   "p": 0,
+   "start": 3.158,
+   "end": 3.625
+  },
+  {
+   "w": "into",
+   "p": 0,
+   "start": 3.625,
+   "end": 3.976
+  },
+  {
+   "w": "Roblox.",
+   "p": 0,
+   "start": 3.976,
+   "end": 4.444
+  },
+  {
+   "w": "Kai",
+   "p": 1,
+   "start": 4.938,
+   "end": 5.153
+  },
+  {
+   "w": "moved",
+   "p": 1,
+   "start": 5.153,
+   "end": 5.454
+  },
+  {
+   "w": "to",
+   "p": 1,
+   "start": 5.454,
+   "end": 5.626
+  },
+  {
+   "w": "Australia",
+   "p": 1,
+   "start": 5.626,
+   "end": 6.099
+  },
+  {
+   "w": "two",
+   "p": 1,
+   "start": 6.099,
+   "end": 6.314
+  },
+  {
+   "w": "years",
+   "p": 1,
+   "start": 6.314,
+   "end": 6.615
+  },
+  {
+   "w": "ago.",
+   "p": 1,
+   "start": 6.615,
+   "end": 6.83
+  },
+  {
+   "w": "He",
+   "p": 2,
+   "start": 7.2,
+   "end": 7.38
+  },
+  {
+   "w": "never",
+   "p": 2,
+   "start": 7.38,
+   "end": 7.695
+  },
+  {
+   "w": "came",
+   "p": 2,
+   "start": 7.695,
+   "end": 7.964
+  },
+  {
+   "w": "online",
+   "p": 2,
+   "start": 7.964,
+   "end": 8.323
+  },
+  {
+   "w": "again.",
+   "p": 2,
+   "start": 8.323,
+   "end": 8.638
+  },
+  {
+   "w": "Until",
+   "p": 3,
+   "start": 9.194,
+   "end": 9.631
+  },
+  {
+   "w": "now.",
+   "p": 3,
+   "start": 9.631,
+   "end": 9.943
+  },
+  {
+   "w": "His",
+   "p": 4,
+   "start": 10.56,
+   "end": 10.794
+  },
+  {
+   "w": "avatar",
+   "p": 4,
+   "start": 10.794,
+   "end": 11.168
+  },
+  {
+   "w": "just",
+   "p": 4,
+   "start": 11.168,
+   "end": 11.449
+  },
+  {
+   "w": "stood",
+   "p": 4,
+   "start": 11.449,
+   "end": 11.776
+  },
+  {
+   "w": "in",
+   "p": 4,
+   "start": 11.776,
+   "end": 11.963
+  },
+  {
+   "w": "our",
+   "p": 4,
+   "start": 11.963,
+   "end": 12.197
+  },
+  {
+   "w": "old",
+   "p": 4,
+   "start": 12.197,
+   "end": 12.431
+  },
+  {
+   "w": "treehouse...",
+   "p": 4,
+   "start": 12.431,
+   "end": 12.945
+  },
+  {
+   "w": "facing",
+   "p": 4,
+   "start": 12.945,
+   "end": 13.319
+  },
+  {
+   "w": "the",
+   "p": 4,
+   "start": 13.319,
+   "end": 13.553
+  },
+  {
+   "w": "wall.",
+   "p": 4,
+   "start": 13.553,
+   "end": 13.833
+  },
+  {
+   "w": "Night",
+   "p": 5,
+   "start": 14.389,
+   "end": 14.734
+  },
+  {
+   "w": "after",
+   "p": 5,
+   "start": 14.734,
+   "end": 15.079
+  },
+  {
+   "w": "night.",
+   "p": 5,
+   "start": 15.079,
+   "end": 15.424
+  },
+  {
+   "w": "I",
+   "p": 6,
+   "start": 15.918,
+   "end": 16.03
+  },
+  {
+   "w": "thought",
+   "p": 6,
+   "start": 16.03,
+   "end": 16.366
+  },
+  {
+   "w": "his",
+   "p": 6,
+   "start": 16.366,
+   "end": 16.553
+  },
+  {
+   "w": "account",
+   "p": 6,
+   "start": 16.553,
+   "end": 16.889
+  },
+  {
+   "w": "was",
+   "p": 6,
+   "start": 16.889,
+   "end": 17.075
+  },
+  {
+   "w": "hacked.",
+   "p": 6,
+   "start": 17.075,
+   "end": 17.374
+  },
+  {
+   "w": "So",
+   "p": 7,
+   "start": 17.806,
+   "end": 17.988
+  },
+  {
+   "w": "on",
+   "p": 7,
+   "start": 17.988,
+   "end": 18.17
+  },
+  {
+   "w": "night",
+   "p": 7,
+   "start": 18.17,
+   "end": 18.487
+  },
+  {
+   "w": "nine,",
+   "p": 7,
+   "start": 18.487,
+   "end": 18.76
+  },
+  {
+   "w": "I",
+   "p": 7,
+   "start": 18.76,
+   "end": 18.896
+  },
+  {
+   "w": "joined.",
+   "p": 7,
+   "start": 18.896,
+   "end": 19.259
+  },
+  {
+   "w": "I",
+   "p": 8,
+   "start": 19.692,
+   "end": 19.829
+  },
+  {
+   "w": "typed:",
+   "p": 8,
+   "start": 19.829,
+   "end": 20.15
+  },
+  {
+   "w": "who",
+   "p": 8,
+   "start": 20.15,
+   "end": 20.38
+  },
+  {
+   "w": "are",
+   "p": 8,
+   "start": 20.38,
+   "end": 20.609
+  },
+  {
+   "w": "you?",
+   "p": 8,
+   "start": 20.609,
+   "end": 20.838
+  },
+  {
+   "w": "Don't",
+   "p": 9,
+   "start": 21.518,
+   "end": 21.794
+  },
+  {
+   "w": "look",
+   "p": 9,
+   "start": 21.794,
+   "end": 22.069
+  },
+  {
+   "w": "at",
+   "p": 9,
+   "start": 22.069,
+   "end": 22.253
+  },
+  {
+   "w": "the",
+   "p": 9,
+   "start": 22.253,
+   "end": 22.483
+  },
+  {
+   "w": "wall",
+   "p": 9,
+   "start": 22.483,
+   "end": 22.759
+  },
+  {
+   "w": "yet.",
+   "p": 9,
+   "start": 22.759,
+   "end": 22.989
+  },
+  {
+   "w": "My",
+   "p": 10,
+   "start": 23.668,
+   "end": 23.871
+  },
+  {
+   "w": "heart",
+   "p": 10,
+   "start": 23.871,
+   "end": 24.227
+  },
+  {
+   "w": "stopped.",
+   "p": 10,
+   "start": 24.227,
+   "end": 24.683
+  },
+  {
+   "w": "It",
+   "p": 11,
+   "start": 25.116,
+   "end": 25.316
+  },
+  {
+   "w": "was",
+   "p": 11,
+   "start": 25.316,
+   "end": 25.567
+  },
+  {
+   "w": "him.",
+   "p": 11,
+   "start": 25.567,
+   "end": 25.818
+  },
+  {
+   "w": "Give",
+   "p": 12,
+   "start": 26.436,
+   "end": 26.729
+  },
+  {
+   "w": "me",
+   "p": 12,
+   "start": 26.729,
+   "end": 26.924
+  },
+  {
+   "w": "one",
+   "p": 12,
+   "start": 26.924,
+   "end": 27.168
+  },
+  {
+   "w": "more",
+   "p": 12,
+   "start": 27.168,
+   "end": 27.461
+  },
+  {
+   "w": "minute.",
+   "p": 12,
+   "start": 27.461,
+   "end": 27.852
+  },
+  {
+   "w": "Then",
+   "p": 13,
+   "start": 28.469,
+   "end": 28.67
+  },
+  {
+   "w": "he",
+   "p": 13,
+   "start": 28.67,
+   "end": 28.804
+  },
+  {
+   "w": "walked",
+   "p": 13,
+   "start": 28.804,
+   "end": 29.071
+  },
+  {
+   "w": "away",
+   "p": 13,
+   "start": 29.071,
+   "end": 29.272
+  },
+  {
+   "w": "from",
+   "p": 13,
+   "start": 29.272,
+   "end": 29.472
+  },
+  {
+   "w": "the",
+   "p": 13,
+   "start": 29.472,
+   "end": 29.639
+  },
+  {
+   "w": "wall.",
+   "p": 13,
+   "start": 29.639,
+   "end": 29.84
+  },
+  {
+   "w": "And",
+   "p": 14,
+   "start": 30.272,
+   "end": 30.521
+  },
+  {
+   "w": "I",
+   "p": 14,
+   "start": 30.521,
+   "end": 30.67
+  },
+  {
+   "w": "saw",
+   "p": 14,
+   "start": 30.67,
+   "end": 30.918
+  },
+  {
+   "w": "it.",
+   "p": 14,
+   "start": 30.918,
+   "end": 31.117
+  },
+  {
+   "w": "Hundreds",
+   "p": 15,
+   "start": 31.734,
+   "end": 32.252
+  },
+  {
+   "w": "of",
+   "p": 15,
+   "start": 32.252,
+   "end": 32.459
+  },
+  {
+   "w": "tiny",
+   "p": 15,
+   "start": 32.459,
+   "end": 32.769
+  },
+  {
+   "w": "blocks.",
+   "p": 15,
+   "start": 32.769,
+   "end": 33.183
+  },
+  {
+   "w": "Every",
+   "p": 16,
+   "start": 33.616,
+   "end": 33.928
+  },
+  {
+   "w": "block",
+   "p": 16,
+   "start": 33.928,
+   "end": 34.239
+  },
+  {
+   "w": "was",
+   "p": 16,
+   "start": 34.239,
+   "end": 34.462
+  },
+  {
+   "w": "a",
+   "p": 16,
+   "start": 34.462,
+   "end": 34.596
+  },
+  {
+   "w": "memory.",
+   "p": 16,
+   "start": 34.596,
+   "end": 34.952
+  },
+  {
+   "w": "Our",
+   "p": 17,
+   "start": 35.446,
+   "end": 35.708
+  },
+  {
+   "w": "first",
+   "p": 17,
+   "start": 35.708,
+   "end": 36.075
+  },
+  {
+   "w": "obby.",
+   "p": 17,
+   "start": 36.075,
+   "end": 36.389
+  },
+  {
+   "w": "The",
+   "p": 18,
+   "start": 36.698,
+   "end": 36.882
+  },
+  {
+   "w": "time",
+   "p": 18,
+   "start": 36.882,
+   "end": 37.103
+  },
+  {
+   "w": "we",
+   "p": 18,
+   "start": 37.103,
+   "end": 37.25
+  },
+  {
+   "w": "got",
+   "p": 18,
+   "start": 37.25,
+   "end": 37.434
+  },
+  {
+   "w": "banned",
+   "p": 18,
+   "start": 37.434,
+   "end": 37.729
+  },
+  {
+   "w": "together.",
+   "p": 18,
+   "start": 37.729,
+   "end": 38.097
+  },
+  {
+   "w": "The",
+   "p": 19,
+   "start": 38.406,
+   "end": 38.59
+  },
+  {
+   "w": "night",
+   "p": 19,
+   "start": 38.59,
+   "end": 38.847
+  },
+  {
+   "w": "we",
+   "p": 19,
+   "start": 38.847,
+   "end": 38.993
+  },
+  {
+   "w": "beat",
+   "p": 19,
+   "start": 38.993,
+   "end": 39.214
+  },
+  {
+   "w": "the",
+   "p": 19,
+   "start": 39.214,
+   "end": 39.397
+  },
+  {
+   "w": "boss.",
+   "p": 19,
+   "start": 39.397,
+   "end": 39.617
+  },
+  {
+   "w": "The",
+   "p": 20,
+   "start": 40.05,
+   "end": 40.251
+  },
+  {
+   "w": "last",
+   "p": 20,
+   "start": 40.251,
+   "end": 40.492
+  },
+  {
+   "w": "block",
+   "p": 20,
+   "start": 40.492,
+   "end": 40.774
+  },
+  {
+   "w": "spelled",
+   "p": 20,
+   "start": 40.774,
+   "end": 41.136
+  },
+  {
+   "w": "my",
+   "p": 20,
+   "start": 41.136,
+   "end": 41.297
+  },
+  {
+   "w": "name.",
+   "p": 20,
+   "start": 41.297,
+   "end": 41.538
+  },
+  {
+   "w": "Happy",
+   "p": 21,
+   "start": 42.156,
+   "end": 42.622
+  },
+  {
+   "w": "birthday,",
+   "p": 21,
+   "start": 42.622,
+   "end": 43.288
+  },
+  {
+   "w": "Mia.",
+   "p": 21,
+   "start": 43.288,
+   "end": 43.621
+  },
+  {
+   "w": "It",
+   "p": 22,
+   "start": 44.3,
+   "end": 44.456
+  },
+  {
+   "w": "took",
+   "p": 22,
+   "start": 44.456,
+   "end": 44.689
+  },
+  {
+   "w": "him",
+   "p": 22,
+   "start": 44.689,
+   "end": 44.884
+  },
+  {
+   "w": "three",
+   "p": 22,
+   "start": 44.884,
+   "end": 45.156
+  },
+  {
+   "w": "months.",
+   "p": 22,
+   "start": 45.156,
+   "end": 45.468
+  },
+  {
+   "w": "I",
+   "p": 23,
+   "start": 45.962,
+   "end": 46.108
+  },
+  {
+   "w": "asked",
+   "p": 23,
+   "start": 46.108,
+   "end": 46.45
+  },
+  {
+   "w": "why",
+   "p": 23,
+   "start": 46.45,
+   "end": 46.694
+  },
+  {
+   "w": "three-oh-seven.",
+   "p": 23,
+   "start": 46.694,
+   "end": 47.377
+  },
+  {
+   "w": "That's",
+   "p": 24,
+   "start": 47.747,
+   "end": 48.136
+  },
+  {
+   "w": "my",
+   "p": 24,
+   "start": 48.136,
+   "end": 48.357
+  },
+  {
+   "w": "lunch",
+   "p": 24,
+   "start": 48.357,
+   "end": 48.746
+  },
+  {
+   "w": "break.",
+   "p": 24,
+   "start": 48.746,
+   "end": 49.134
+  },
+  {
+   "w": "I",
+   "p": 25,
+   "start": 49.504,
+   "end": 49.671
+  },
+  {
+   "w": "skip",
+   "p": 25,
+   "start": 49.671,
+   "end": 50.005
+  },
+  {
+   "w": "lunch",
+   "p": 25,
+   "start": 50.005,
+   "end": 50.394
+  },
+  {
+   "w": "every",
+   "p": 25,
+   "start": 50.394,
+   "end": 50.783
+  },
+  {
+   "w": "day.",
+   "p": 25,
+   "start": 50.783,
+   "end": 51.061
+  },
+  {
+   "w": "I",
+   "p": 26,
+   "start": 51.679,
+   "end": 51.803
+  },
+  {
+   "w": "didn't",
+   "p": 26,
+   "start": 51.803,
+   "end": 52.094
+  },
+  {
+   "w": "say",
+   "p": 26,
+   "start": 52.094,
+   "end": 52.302
+  },
+  {
+   "w": "anything.",
+   "p": 26,
+   "start": 52.302,
+   "end": 52.717
+  },
+  {
+   "w": "I",
+   "p": 27,
+   "start": 53.087,
+   "end": 53.204
+  },
+  {
+   "w": "just",
+   "p": 27,
+   "start": 53.204,
+   "end": 53.438
+  },
+  {
+   "w": "stood",
+   "p": 27,
+   "start": 53.438,
+   "end": 53.71
+  },
+  {
+   "w": "next",
+   "p": 27,
+   "start": 53.71,
+   "end": 53.943
+  },
+  {
+   "w": "to",
+   "p": 27,
+   "start": 53.943,
+   "end": 54.099
+  },
+  {
+   "w": "him.",
+   "p": 27,
+   "start": 54.099,
+   "end": 54.294
+  },
+  {
+   "w": "Some",
+   "p": 28,
+   "start": 54.911,
+   "end": 55.173
+  },
+  {
+   "w": "friends",
+   "p": 28,
+   "start": 55.173,
+   "end": 55.566
+  },
+  {
+   "w": "don't",
+   "p": 28,
+   "start": 55.566,
+   "end": 55.828
+  },
+  {
+   "w": "need",
+   "p": 28,
+   "start": 55.828,
+   "end": 56.091
+  },
+  {
+   "w": "to",
+   "p": 28,
+   "start": 56.091,
+   "end": 56.265
+  },
+  {
+   "w": "be",
+   "p": 28,
+   "start": 56.265,
+   "end": 56.44
+  },
+  {
+   "w": "online",
+   "p": 28,
+   "start": 56.44,
+   "end": 56.79
+  },
+  {
+   "w": "to",
+   "p": 28,
+   "start": 56.79,
+   "end": 56.964
+  },
+  {
+   "w": "stay",
+   "p": 28,
+   "start": 56.964,
+   "end": 57.226
+  },
+  {
+   "w": "close.",
+   "p": 28,
+   "start": 57.226,
+   "end": 57.532
+  },
+  {
+   "w": "Who",
+   "p": 29,
+   "start": 58.273,
+   "end": 58.447
+  },
+  {
+   "w": "would",
+   "p": 29,
+   "start": 58.447,
+   "end": 58.69
+  },
+  {
+   "w": "you",
+   "p": 29,
+   "start": 58.69,
+   "end": 58.863
+  },
+  {
+   "w": "build",
+   "p": 29,
+   "start": 58.863,
+   "end": 59.107
+  },
+  {
+   "w": "a",
+   "p": 29,
+   "start": 59.107,
+   "end": 59.211
+  },
+  {
+   "w": "wall",
+   "p": 29,
+   "start": 59.211,
+   "end": 59.419
+  },
+  {
+   "w": "for?",
+   "p": 29,
+   "start": 59.419,
+   "end": 59.593
+  },
+  {
+   "w": "Every",
+   "p": 30,
+   "start": 60.087,
+   "end": 60.44
+  },
+  {
+   "w": "night",
+   "p": 30,
+   "start": 60.44,
+   "end": 60.792
+  },
+  {
+   "w": "at",
+   "p": 30,
+   "start": 60.792,
+   "end": 60.994
+  },
+  {
+   "w": "three-oh-seven...",
+   "p": 30,
+   "start": 60.994,
+   "end": 61.7
+  }
+ ]
+}

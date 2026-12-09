@@ -1,0 +1,1003 @@
+{
+ "duration": 62.13016666666667,
+ "phrases": [
+  {
+   "i": 0,
+   "text": "What if you got lost in the Sahara with one bottle of water?",
+   "start": 0.0,
+   "end": 3.657
+  },
+  {
+   "i": 1,
+   "text": "No shade.",
+   "start": 4.107,
+   "end": 5.08
+  },
+  {
+   "i": 2,
+   "text": "Here's exactly what happens.",
+   "start": 5.53,
+   "end": 7.637
+  },
+  {
+   "i": 3,
+   "text": "Hour one.",
+   "start": 8.237,
+   "end": 9.152
+  },
+  {
+   "i": 4,
+   "text": "It's forty-five degrees.",
+   "start": 9.452,
+   "end": 11.138
+  },
+  {
+   "i": 5,
+   "text": "You're sweating almost a liter every hour.",
+   "start": 11.438,
+   "end": 14.125
+  },
+  {
+   "i": 6,
+   "text": "Hour three.",
+   "start": 14.725,
+   "end": 15.687
+  },
+  {
+   "i": 7,
+   "text": "It's noon, and your instinct says: keep walking.",
+   "start": 15.987,
+   "end": 18.9
+  },
+  {
+   "i": 8,
+   "text": "Don't.",
+   "start": 19.35,
+   "end": 20.096
+  },
+  {
+   "i": 9,
+   "text": "Every step burns water you can't replace.",
+   "start": 20.646,
+   "end": 23.463
+  },
+  {
+   "i": 10,
+   "text": "Hour six.",
+   "start": 24.064,
+   "end": 24.982
+  },
+  {
+   "i": 11,
+   "text": "A lake appears on the horizon.",
+   "start": 25.282,
+   "end": 27.501
+  },
+  {
+   "i": 12,
+   "text": "It's hot air, bending the light.",
+   "start": 27.901,
+   "end": 30.008
+  },
+  {
+   "i": 13,
+   "text": "Chase it... and you die chasing it.",
+   "start": 30.408,
+   "end": 32.444
+  },
+  {
+   "i": 14,
+   "text": "Hour twelve.",
+   "start": 33.044,
+   "end": 34.055
+  },
+  {
+   "i": 15,
+   "text": "The sun finally drops.",
+   "start": 34.355,
+   "end": 36.146
+  },
+  {
+   "i": 16,
+   "text": "Now the desert flips.",
+   "start": 36.546,
+   "end": 38.124
+  },
+  {
+   "i": 17,
+   "text": "Five degrees.",
+   "start": 38.474,
+   "end": 39.612
+  },
+  {
+   "i": 18,
+   "text": "This is when you move.",
+   "start": 40.112,
+   "end": 41.743
+  },
+  {
+   "i": 19,
+   "text": "Walk by starlight.",
+   "start": 42.143,
+   "end": 43.553
+  },
+  {
+   "i": 20,
+   "text": "Then find a dry riverbed.",
+   "start": 43.903,
+   "end": 45.804
+  },
+  {
+   "i": 21,
+   "text": "Dig at the outside of the bend.",
+   "start": 46.154,
+   "end": 47.999
+  },
+  {
+   "i": 22,
+   "text": "Water hides there, under the sand.",
+   "start": 48.349,
+   "end": 50.656
+  },
+  {
+   "i": 23,
+   "text": "Dawn. Tie your shirt to a stick.",
+   "start": 51.256,
+   "end": 53.189
+  },
+  {
+   "i": 24,
+   "text": "You survived because you stopped fighting the sun.",
+   "start": 53.589,
+   "end": 56.589
+  },
+  {
+   "i": 25,
+   "text": "Would you have made it?",
+   "start": 57.289,
+   "end": 58.545
+  },
+  {
+   "i": 26,
+   "text": "Tell me in the comments.",
+   "start": 58.945,
+   "end": 60.416
+  },
+  {
+   "i": 27,
+   "text": "What if you got lost...",
+   "start": 60.766,
+   "end": 62.13
+  }
+ ],
+ "words": [
+  {
+   "w": "What",
+   "p": 0,
+   "start": 0.0,
+   "end": 0.301
+  },
+  {
+   "w": "if",
+   "p": 0,
+   "start": 0.301,
+   "end": 0.501
+  },
+  {
+   "w": "you",
+   "p": 0,
+   "start": 0.501,
+   "end": 0.751
+  },
+  {
+   "w": "got",
+   "p": 0,
+   "start": 0.751,
+   "end": 1.002
+  },
+  {
+   "w": "lost",
+   "p": 0,
+   "start": 1.002,
+   "end": 1.302
+  },
+  {
+   "w": "in",
+   "p": 0,
+   "start": 1.302,
+   "end": 1.503
+  },
+  {
+   "w": "the",
+   "p": 0,
+   "start": 1.503,
+   "end": 1.753
+  },
+  {
+   "w": "Sahara",
+   "p": 0,
+   "start": 1.753,
+   "end": 2.154
+  },
+  {
+   "w": "with",
+   "p": 0,
+   "start": 2.154,
+   "end": 2.455
+  },
+  {
+   "w": "one",
+   "p": 0,
+   "start": 2.455,
+   "end": 2.705
+  },
+  {
+   "w": "bottle",
+   "p": 0,
+   "start": 2.705,
+   "end": 3.106
+  },
+  {
+   "w": "of",
+   "p": 0,
+   "start": 3.106,
+   "end": 3.306
+  },
+  {
+   "w": "water?",
+   "p": 0,
+   "start": 3.306,
+   "end": 3.657
+  },
+  {
+   "w": "No",
+   "p": 1,
+   "start": 4.107,
+   "end": 4.461
+  },
+  {
+   "w": "shade.",
+   "p": 1,
+   "start": 4.461,
+   "end": 5.08
+  },
+  {
+   "w": "Here's",
+   "p": 2,
+   "start": 5.53,
+   "end": 6.006
+  },
+  {
+   "w": "exactly",
+   "p": 2,
+   "start": 6.006,
+   "end": 6.618
+  },
+  {
+   "w": "what",
+   "p": 2,
+   "start": 6.618,
+   "end": 7.025
+  },
+  {
+   "w": "happens.",
+   "p": 2,
+   "start": 7.025,
+   "end": 7.637
+  },
+  {
+   "w": "Hour",
+   "p": 3,
+   "start": 8.237,
+   "end": 8.736
+  },
+  {
+   "w": "one.",
+   "p": 3,
+   "start": 8.736,
+   "end": 9.152
+  },
+  {
+   "w": "It's",
+   "p": 4,
+   "start": 9.452,
+   "end": 9.789
+  },
+  {
+   "w": "forty-five",
+   "p": 4,
+   "start": 9.789,
+   "end": 10.531
+  },
+  {
+   "w": "degrees.",
+   "p": 4,
+   "start": 10.531,
+   "end": 11.138
+  },
+  {
+   "w": "You're",
+   "p": 5,
+   "start": 11.438,
+   "end": 11.829
+  },
+  {
+   "w": "sweating",
+   "p": 5,
+   "start": 11.829,
+   "end": 12.389
+  },
+  {
+   "w": "almost",
+   "p": 5,
+   "start": 12.389,
+   "end": 12.837
+  },
+  {
+   "w": "a",
+   "p": 5,
+   "start": 12.837,
+   "end": 13.005
+  },
+  {
+   "w": "liter",
+   "p": 5,
+   "start": 13.005,
+   "end": 13.397
+  },
+  {
+   "w": "every",
+   "p": 5,
+   "start": 13.397,
+   "end": 13.789
+  },
+  {
+   "w": "hour.",
+   "p": 5,
+   "start": 13.789,
+   "end": 14.125
+  },
+  {
+   "w": "Hour",
+   "p": 6,
+   "start": 14.725,
+   "end": 15.169
+  },
+  {
+   "w": "three.",
+   "p": 6,
+   "start": 15.169,
+   "end": 15.687
+  },
+  {
+   "w": "It's",
+   "p": 7,
+   "start": 15.987,
+   "end": 16.262
+  },
+  {
+   "w": "noon,",
+   "p": 7,
+   "start": 16.262,
+   "end": 16.592
+  },
+  {
+   "w": "and",
+   "p": 7,
+   "start": 16.592,
+   "end": 16.867
+  },
+  {
+   "w": "your",
+   "p": 7,
+   "start": 16.867,
+   "end": 17.197
+  },
+  {
+   "w": "instinct",
+   "p": 7,
+   "start": 17.197,
+   "end": 17.746
+  },
+  {
+   "w": "says:",
+   "p": 7,
+   "start": 17.746,
+   "end": 18.076
+  },
+  {
+   "w": "keep",
+   "p": 7,
+   "start": 18.076,
+   "end": 18.406
+  },
+  {
+   "w": "walking.",
+   "p": 7,
+   "start": 18.406,
+   "end": 18.9
+  },
+  {
+   "w": "Don't.",
+   "p": 8,
+   "start": 19.35,
+   "end": 20.096
+  },
+  {
+   "w": "Every",
+   "p": 9,
+   "start": 20.646,
+   "end": 21.065
+  },
+  {
+   "w": "step",
+   "p": 9,
+   "start": 21.065,
+   "end": 21.425
+  },
+  {
+   "w": "burns",
+   "p": 9,
+   "start": 21.425,
+   "end": 21.845
+  },
+  {
+   "w": "water",
+   "p": 9,
+   "start": 21.845,
+   "end": 22.264
+  },
+  {
+   "w": "you",
+   "p": 9,
+   "start": 22.264,
+   "end": 22.564
+  },
+  {
+   "w": "can't",
+   "p": 9,
+   "start": 22.564,
+   "end": 22.924
+  },
+  {
+   "w": "replace.",
+   "p": 9,
+   "start": 22.924,
+   "end": 23.463
+  },
+  {
+   "w": "Hour",
+   "p": 10,
+   "start": 24.064,
+   "end": 24.564
+  },
+  {
+   "w": "six.",
+   "p": 10,
+   "start": 24.564,
+   "end": 24.982
+  },
+  {
+   "w": "A",
+   "p": 11,
+   "start": 25.282,
+   "end": 25.466
+  },
+  {
+   "w": "lake",
+   "p": 11,
+   "start": 25.466,
+   "end": 25.836
+  },
+  {
+   "w": "appears",
+   "p": 11,
+   "start": 25.836,
+   "end": 26.391
+  },
+  {
+   "w": "on",
+   "p": 11,
+   "start": 26.391,
+   "end": 26.638
+  },
+  {
+   "w": "the",
+   "p": 11,
+   "start": 26.638,
+   "end": 26.946
+  },
+  {
+   "w": "horizon.",
+   "p": 11,
+   "start": 26.946,
+   "end": 27.501
+  },
+  {
+   "w": "It's",
+   "p": 12,
+   "start": 27.901,
+   "end": 28.193
+  },
+  {
+   "w": "hot",
+   "p": 12,
+   "start": 28.193,
+   "end": 28.486
+  },
+  {
+   "w": "air,",
+   "p": 12,
+   "start": 28.486,
+   "end": 28.779
+  },
+  {
+   "w": "bending",
+   "p": 12,
+   "start": 28.779,
+   "end": 29.306
+  },
+  {
+   "w": "the",
+   "p": 12,
+   "start": 29.306,
+   "end": 29.599
+  },
+  {
+   "w": "light.",
+   "p": 12,
+   "start": 29.599,
+   "end": 30.008
+  },
+  {
+   "w": "Chase",
+   "p": 13,
+   "start": 30.408,
+   "end": 30.774
+  },
+  {
+   "w": "it...",
+   "p": 13,
+   "start": 30.774,
+   "end": 30.983
+  },
+  {
+   "w": "and",
+   "p": 13,
+   "start": 30.983,
+   "end": 31.244
+  },
+  {
+   "w": "you",
+   "p": 13,
+   "start": 31.244,
+   "end": 31.504
+  },
+  {
+   "w": "die",
+   "p": 13,
+   "start": 31.504,
+   "end": 31.765
+  },
+  {
+   "w": "chasing",
+   "p": 13,
+   "start": 31.765,
+   "end": 32.235
+  },
+  {
+   "w": "it.",
+   "p": 13,
+   "start": 32.235,
+   "end": 32.444
+  },
+  {
+   "w": "Hour",
+   "p": 14,
+   "start": 33.044,
+   "end": 33.477
+  },
+  {
+   "w": "twelve.",
+   "p": 14,
+   "start": 33.477,
+   "end": 34.055
+  },
+  {
+   "w": "The",
+   "p": 15,
+   "start": 34.355,
+   "end": 34.7
+  },
+  {
+   "w": "sun",
+   "p": 15,
+   "start": 34.7,
+   "end": 35.044
+  },
+  {
+   "w": "finally",
+   "p": 15,
+   "start": 35.044,
+   "end": 35.664
+  },
+  {
+   "w": "drops.",
+   "p": 15,
+   "start": 35.664,
+   "end": 36.146
+  },
+  {
+   "w": "Now",
+   "p": 16,
+   "start": 36.546,
+   "end": 36.861
+  },
+  {
+   "w": "the",
+   "p": 16,
+   "start": 36.861,
+   "end": 37.177
+  },
+  {
+   "w": "desert",
+   "p": 16,
+   "start": 37.177,
+   "end": 37.682
+  },
+  {
+   "w": "flips.",
+   "p": 16,
+   "start": 37.682,
+   "end": 38.124
+  },
+  {
+   "w": "Five",
+   "p": 17,
+   "start": 38.474,
+   "end": 38.929
+  },
+  {
+   "w": "degrees.",
+   "p": 17,
+   "start": 38.929,
+   "end": 39.612
+  },
+  {
+   "w": "This",
+   "p": 18,
+   "start": 40.112,
+   "end": 40.475
+  },
+  {
+   "w": "is",
+   "p": 18,
+   "start": 40.475,
+   "end": 40.716
+  },
+  {
+   "w": "when",
+   "p": 18,
+   "start": 40.716,
+   "end": 41.079
+  },
+  {
+   "w": "you",
+   "p": 18,
+   "start": 41.079,
+   "end": 41.381
+  },
+  {
+   "w": "move.",
+   "p": 18,
+   "start": 41.381,
+   "end": 41.743
+  },
+  {
+   "w": "Walk",
+   "p": 19,
+   "start": 42.143,
+   "end": 42.546
+  },
+  {
+   "w": "by",
+   "p": 19,
+   "start": 42.546,
+   "end": 42.814
+  },
+  {
+   "w": "starlight.",
+   "p": 19,
+   "start": 42.814,
+   "end": 43.553
+  },
+  {
+   "w": "Then",
+   "p": 20,
+   "start": 43.903,
+   "end": 44.283
+  },
+  {
+   "w": "find",
+   "p": 20,
+   "start": 44.283,
+   "end": 44.663
+  },
+  {
+   "w": "a",
+   "p": 20,
+   "start": 44.663,
+   "end": 44.853
+  },
+  {
+   "w": "dry",
+   "p": 20,
+   "start": 44.853,
+   "end": 45.17
+  },
+  {
+   "w": "riverbed.",
+   "p": 20,
+   "start": 45.17,
+   "end": 45.804
+  },
+  {
+   "w": "Dig",
+   "p": 21,
+   "start": 46.154,
+   "end": 46.396
+  },
+  {
+   "w": "at",
+   "p": 21,
+   "start": 46.396,
+   "end": 46.591
+  },
+  {
+   "w": "the",
+   "p": 21,
+   "start": 46.591,
+   "end": 46.833
+  },
+  {
+   "w": "outside",
+   "p": 21,
+   "start": 46.833,
+   "end": 47.271
+  },
+  {
+   "w": "of",
+   "p": 21,
+   "start": 47.271,
+   "end": 47.465
+  },
+  {
+   "w": "the",
+   "p": 21,
+   "start": 47.465,
+   "end": 47.708
+  },
+  {
+   "w": "bend.",
+   "p": 21,
+   "start": 47.708,
+   "end": 47.999
+  },
+  {
+   "w": "Water",
+   "p": 22,
+   "start": 48.349,
+   "end": 48.763
+  },
+  {
+   "w": "hides",
+   "p": 22,
+   "start": 48.763,
+   "end": 49.177
+  },
+  {
+   "w": "there,",
+   "p": 22,
+   "start": 49.177,
+   "end": 49.591
+  },
+  {
+   "w": "under",
+   "p": 22,
+   "start": 49.591,
+   "end": 50.005
+  },
+  {
+   "w": "the",
+   "p": 22,
+   "start": 50.005,
+   "end": 50.301
+  },
+  {
+   "w": "sand.",
+   "p": 22,
+   "start": 50.301,
+   "end": 50.656
+  },
+  {
+   "w": "Dawn.",
+   "p": 23,
+   "start": 51.256,
+   "end": 51.561
+  },
+  {
+   "w": "Tie",
+   "p": 23,
+   "start": 51.561,
+   "end": 51.815
+  },
+  {
+   "w": "your",
+   "p": 23,
+   "start": 51.815,
+   "end": 52.12
+  },
+  {
+   "w": "shirt",
+   "p": 23,
+   "start": 52.12,
+   "end": 52.476
+  },
+  {
+   "w": "to",
+   "p": 23,
+   "start": 52.476,
+   "end": 52.68
+  },
+  {
+   "w": "a",
+   "p": 23,
+   "start": 52.68,
+   "end": 52.833
+  },
+  {
+   "w": "stick.",
+   "p": 23,
+   "start": 52.833,
+   "end": 53.189
+  },
+  {
+   "w": "You",
+   "p": 24,
+   "start": 53.589,
+   "end": 53.847
+  },
+  {
+   "w": "survived",
+   "p": 24,
+   "start": 53.847,
+   "end": 54.365
+  },
+  {
+   "w": "because",
+   "p": 24,
+   "start": 54.365,
+   "end": 54.83
+  },
+  {
+   "w": "you",
+   "p": 24,
+   "start": 54.83,
+   "end": 55.089
+  },
+  {
+   "w": "stopped",
+   "p": 24,
+   "start": 55.089,
+   "end": 55.554
+  },
+  {
+   "w": "fighting",
+   "p": 24,
+   "start": 55.554,
+   "end": 56.071
+  },
+  {
+   "w": "the",
+   "p": 24,
+   "start": 56.071,
+   "end": 56.33
+  },
+  {
+   "w": "sun.",
+   "p": 24,
+   "start": 56.33,
+   "end": 56.589
+  },
+  {
+   "w": "Would",
+   "p": 25,
+   "start": 57.289,
+   "end": 57.603
+  },
+  {
+   "w": "you",
+   "p": 25,
+   "start": 57.603,
+   "end": 57.827
+  },
+  {
+   "w": "have",
+   "p": 25,
+   "start": 57.827,
+   "end": 58.096
+  },
+  {
+   "w": "made",
+   "p": 25,
+   "start": 58.096,
+   "end": 58.366
+  },
+  {
+   "w": "it?",
+   "p": 25,
+   "start": 58.366,
+   "end": 58.545
+  },
+  {
+   "w": "Tell",
+   "p": 26,
+   "start": 58.945,
+   "end": 59.25
+  },
+  {
+   "w": "me",
+   "p": 26,
+   "start": 59.25,
+   "end": 59.452
+  },
+  {
+   "w": "in",
+   "p": 26,
+   "start": 59.452,
+   "end": 59.655
+  },
+  {
+   "w": "the",
+   "p": 26,
+   "start": 59.655,
+   "end": 59.909
+  },
+  {
+   "w": "comments.",
+   "p": 26,
+   "start": 59.909,
+   "end": 60.416
+  },
+  {
+   "w": "What",
+   "p": 27,
+   "start": 60.766,
+   "end": 61.081
+  },
+  {
+   "w": "if",
+   "p": 27,
+   "start": 61.081,
+   "end": 61.291
+  },
+  {
+   "w": "you",
+   "p": 27,
+   "start": 61.291,
+   "end": 61.553
+  },
+  {
+   "w": "got",
+   "p": 27,
+   "start": 61.553,
+   "end": 61.815
+  },
+  {
+   "w": "lost...",
+   "p": 27,
+   "start": 61.815,
+   "end": 62.13
+  }
+ ]
+}
