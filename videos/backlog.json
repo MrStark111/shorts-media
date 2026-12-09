@@ -1,0 +1,13 @@
+{
+ "regle": "status pending = à programmer par la tâche auto ; reserved = déjà pris en charge par un rappel ; scheduled = programmé (TikTok + YouTube)",
+ "videos": [
+  {"file": "videos/wys_03_sahara.mp4", "commit": "41f507d347d4d347a3890b8e5ae50b3646d531de", "compte": "wys", "status": "reserved",
+   "note": "YouTube programmé 2026-12-10T19:30Z (post 6b19c787fc2463bb7bc28ca3) ; TikTok WYS à la même heure via rappel de 02:00 Paris, asset 6b19c77ba47c40c486fd7704",
+   "tiktok_text": "You're lost in the Sahara with ONE bottle of water. 45°C. The mirage is lying to you… would you survive? 🏜️ #wouldyousurvive #survival #sahara #whatif #fyp"},
+  {"file": "videos/the_wall_12.mp4", "commit": "db3e1f5cd9c6655dc9dab76389802806ac354180", "compte": "roblox", "status": "reserved",
+   "note": "YouTube + TikTok Roblox 2026-12-11T17:00Z via rappel de 02:00 Paris, asset 6b19c7a3f4f857903b41e17d",
+   "tiktok_text": "My best friend moved to Australia… then he logged in every night at 3:07 AM 🧱💜 wait for the wall #roblox #robloxstory #bestfriend #storytime #fyp",
+   "youtube_title": "He Logged In Every Night at 3:07 AM… Then I Saw the Wall",
+   "youtube_text": "My best friend moved to Australia two years ago. Then his avatar started logging in every night at 3:07 AM, facing the wall of our old treehouse. #roblox #robloxstory #storytime #shorts"}
+ ]
+}
