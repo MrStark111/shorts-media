@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:IB;src:url(../fonts/Inter-Black.otf)}
+@font-face{font-family:IE;src:url(../fonts/Inter-ExtraBold.otf)}
+@font-face{font-family:IBo;src:url(../fonts/Inter-Bold.otf)}
+@font-face{font-family:MO;src:url(../fonts/DejaVuSansMono-Bold.ttf)}
+html,body{margin:0;width:1080px;height:1920px;background:#000;overflow:hidden}
+canvas{position:absolute;left:0;top:0}
+.ov{position:absolute;left:0;top:0;width:1080px;height:1920px;pointer-events:none}
+#port{display:none}
+#drops{opacity:0}
+#fog{opacity:0;background:radial-gradient(circle at 540px 860px,rgba(160,172,178,.9) 0,rgba(150,162,168,.7) 330px,rgba(140,150,155,0) 470px)}
+#red{opacity:0;background:radial-gradient(ellipse at 540px 1720px,rgba(255,25,10,.6) 0,rgba(150,0,0,.28) 650px,rgba(0,0,0,0) 1150px);mix-blend-mode:screen}
+#black{background:#000;opacity:0}
+#flash{background:#fff;opacity:0}
+.sh{text-shadow:0 0 3px #000,0 3px 0 #000,0 -3px 0 #000,3px 0 0 #000,-3px 0 0 #000,2px 2px 0 #000,-2px 2px 0 #000,2px -2px 0 #000,-2px -2px 0 #000,0 6px 20px rgba(0,0,0,.9)}
+#rec{position:absolute;left:62px;top:150px;font:30px MO;color:#e8eef0;letter-spacing:2px;opacity:.9}
+#rec i{display:inline-block;width:20px;height:20px;border-radius:50%;background:#ff2b1c;margin-right:12px;vertical-align:-1px}
+#tc{position:absolute;right:62px;top:150px;font:30px MO;color:#e8eef0;letter-spacing:2px;opacity:.9}
+#brand{position:absolute;left:0;width:1080px;top:205px;text-align:center;font:24px IBo;letter-spacing:9px;color:rgba(232,238,240,.55)}
+#data{position:absolute;left:62px;top:258px;font:26px/40px MO;color:rgba(232,238,240,.85);letter-spacing:1px}
+#data .crit{color:#ff3b2e}
+#frame{position:absolute;left:40px;top:120px;width:1000px;height:1680px;pointer-events:none}
+#frame b{position:absolute;width:60px;height:60px;border-color:rgba(232,238,240,.55);border-style:solid;border-width:0}
+#chap{position:absolute;left:0;width:1080px;top:760px;text-align:center;font:92px MO;color:#f2f5f6;opacity:0;letter-spacing:4px}
+#chap small{display:block;font:30px MO;letter-spacing:10px;color:rgba(232,238,240,.7);margin-bottom:14px}
+#cap{position:absolute;left:0;width:1080px;top:1225px;text-align:center;font:76px IB;line-height:90px;padding:0 80px;box-sizing:border-box;color:#f4f6f7}
+#cap span{display:inline-block;margin:0 9px}
+#badges{position:absolute;left:0;width:1080px;top:470px;display:flex;flex-direction:column;align-items:center;gap:14px}
+.bd{font:34px IE;letter-spacing:2px;padding:12px 26px;border-radius:14px;color:#fff;box-shadow:0 6px 24px rgba(0,0,0,.6);border:3px solid rgba(255,255,255,.25)}
+.bd.r{background:rgba(200,30,20,.88)}.bd.a{background:rgba(205,130,10,.9)}.bd.g{background:rgba(20,150,70,.9)}
+#end{position:absolute;left:0;width:1080px;top:620px;text-align:center;opacity:0}
+#end .a{font:82px IB;color:#f4f6f7;line-height:96px}
+#end .b{margin-top:26px;font:34px MO;letter-spacing:6px;color:rgba(232,238,240,.85)}
+</style>
+</head><body>
+<div id="port"></div>
+<div id="red" class="ov"></div>
+<div id="frame"><b style="left:0;top:0;border-left-width:4px;border-top-width:4px"></b><b style="right:0;top:0;border-right-width:4px;border-top-width:4px"></b><b style="left:0;bottom:0;border-left-width:4px;border-bottom-width:4px"></b><b style="right:0;bottom:0;border-right-width:4px;border-bottom-width:4px"></b></div>
+<div id="rec" class="sh"><i></i><span>REC  CAM 01</span></div>
+<div id="tc" class="sh"></div>
+<div id="brand" class="sh">WOULD YOU SURVIVE?</div>
+<div id="data" class="sh"></div>
+<div id="chap" class="sh"></div>
+<div id="badges"></div>
+<div id="cap" class="sh"></div>
+<div id="end" class="sh"><div class="a">WOULD YOU HAVE<br>MADE IT?</div><div class="b">SIDEWAYS · POCKET · CALM</div></div>
+<div id="flash" class="ov"></div>
+<div id="black" class="ov"></div>
+<script type="module" src="avalanche.js"></script>
+</body></html>

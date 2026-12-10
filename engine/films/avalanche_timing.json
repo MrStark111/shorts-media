@@ -1,0 +1,1021 @@
+{
+ "duration": 61.5,
+ "phrases": [
+  {
+   "i": 0,
+   "text": "What if you got caught in an avalanche?",
+   "start": 0.0,
+   "end": 2.113
+  },
+  {
+   "i": 1,
+   "text": "The slope breaks above you.",
+   "start": 2.516,
+   "end": 4.111
+  },
+  {
+   "i": 2,
+   "text": "You have seconds.",
+   "start": 4.413,
+   "end": 5.554
+  },
+  {
+   "i": 3,
+   "text": "Your instinct says: ski straight down.",
+   "start": 5.956,
+   "end": 8.427
+  },
+  {
+   "i": 4,
+   "text": "Don't.",
+   "start": 8.829,
+   "end": 9.557
+  },
+  {
+   "i": 5,
+   "text": "The snow moves faster than you.",
+   "start": 10.01,
+   "end": 12.19
+  },
+  {
+   "i": 6,
+   "text": "Go sideways. Aim for the edge.",
+   "start": 12.694,
+   "end": 14.801
+  },
+  {
+   "i": 7,
+   "text": "Grab a tree if you can.",
+   "start": 15.204,
+   "end": 16.934
+  },
+  {
+   "i": 8,
+   "text": "Too late. It hits you.",
+   "start": 17.387,
+   "end": 18.897
+  },
+  {
+   "i": 9,
+   "text": "Now, swim.",
+   "start": 19.451,
+   "end": 20.521
+  },
+  {
+   "i": 10,
+   "text": "Fight to stay near the surface.",
+   "start": 20.873,
+   "end": 22.718
+  },
+  {
+   "i": 11,
+   "text": "Kick. Pull. Keep your head up.",
+   "start": 23.07,
+   "end": 24.691
+  },
+  {
+   "i": 12,
+   "text": "Then the snow slows down.",
+   "start": 25.195,
+   "end": 27.095
+  },
+  {
+   "i": 13,
+   "text": "And sets like concrete.",
+   "start": 27.498,
+   "end": 29.132
+  },
+  {
+   "i": 14,
+   "text": "Before it does, make a pocket.",
+   "start": 29.535,
+   "end": 31.51
+  },
+  {
+   "i": 15,
+   "text": "Hands over your face.",
+   "start": 31.862,
+   "end": 33.328
+  },
+  {
+   "i": 16,
+   "text": "That air is your lifeline.",
+   "start": 33.681,
+   "end": 35.532
+  },
+  {
+   "i": 17,
+   "text": "Now push one hand up.",
+   "start": 36.035,
+   "end": 37.572
+  },
+  {
+   "i": 18,
+   "text": "Don't scream. Snow swallows sound.",
+   "start": 38.126,
+   "end": 40.487
+  },
+  {
+   "i": 19,
+   "text": "Save your breath. Stay calm.",
+   "start": 40.89,
+   "end": 42.859
+  },
+  {
+   "i": 20,
+   "text": "Which way is up?",
+   "start": 43.363,
+   "end": 44.601
+  },
+  {
+   "i": 21,
+   "text": "Spit. Gravity pulls it down.",
+   "start": 44.954,
+   "end": 46.935
+  },
+  {
+   "i": 22,
+   "text": "Minute fifteen.",
+   "start": 47.489,
+   "end": 48.612
+  },
+  {
+   "i": 23,
+   "text": "Your friends are digging.",
+   "start": 48.965,
+   "end": 50.643
+  },
+  {
+   "i": 24,
+   "text": "Found fast, most people survive.",
+   "start": 51.096,
+   "end": 53.291
+  },
+  {
+   "i": 25,
+   "text": "You lived because you moved sideways.",
+   "start": 53.845,
+   "end": 56.084
+  },
+  {
+   "i": 26,
+   "text": "Would you have made it?",
+   "start": 56.738,
+   "end": 57.995
+  },
+  {
+   "i": 27,
+   "text": "Tell me in the comments.",
+   "start": 58.398,
+   "end": 59.857
+  },
+  {
+   "i": 28,
+   "text": "What if you got caught...",
+   "start": 60.21,
+   "end": 61.5
+  }
+ ],
+ "words": [
+  {
+   "w": "What",
+   "p": 0,
+   "start": 0.0,
+   "end": 0.27
+  },
+  {
+   "w": "if",
+   "p": 0,
+   "start": 0.27,
+   "end": 0.45
+  },
+  {
+   "w": "you",
+   "p": 0,
+   "start": 0.45,
+   "end": 0.674
+  },
+  {
+   "w": "got",
+   "p": 0,
+   "start": 0.674,
+   "end": 0.899
+  },
+  {
+   "w": "caught",
+   "p": 0,
+   "start": 0.899,
+   "end": 1.259
+  },
+  {
+   "w": "in",
+   "p": 0,
+   "start": 1.259,
+   "end": 1.439
+  },
+  {
+   "w": "an",
+   "p": 0,
+   "start": 1.439,
+   "end": 1.619
+  },
+  {
+   "w": "avalanche?",
+   "p": 0,
+   "start": 1.619,
+   "end": 2.113
+  },
+  {
+   "w": "The",
+   "p": 1,
+   "start": 2.516,
+   "end": 2.765
+  },
+  {
+   "w": "slope",
+   "p": 1,
+   "start": 2.765,
+   "end": 3.114
+  },
+  {
+   "w": "breaks",
+   "p": 1,
+   "start": 3.114,
+   "end": 3.513
+  },
+  {
+   "w": "above",
+   "p": 1,
+   "start": 3.513,
+   "end": 3.862
+  },
+  {
+   "w": "you.",
+   "p": 1,
+   "start": 3.862,
+   "end": 4.111
+  },
+  {
+   "w": "You",
+   "p": 2,
+   "start": 4.413,
+   "end": 4.698
+  },
+  {
+   "w": "have",
+   "p": 2,
+   "start": 4.698,
+   "end": 5.04
+  },
+  {
+   "w": "seconds.",
+   "p": 2,
+   "start": 5.04,
+   "end": 5.554
+  },
+  {
+   "w": "Your",
+   "p": 3,
+   "start": 5.956,
+   "end": 6.301
+  },
+  {
+   "w": "instinct",
+   "p": 3,
+   "start": 6.301,
+   "end": 6.876
+  },
+  {
+   "w": "says:",
+   "p": 3,
+   "start": 6.876,
+   "end": 7.22
+  },
+  {
+   "w": "ski",
+   "p": 3,
+   "start": 7.22,
+   "end": 7.508
+  },
+  {
+   "w": "straight",
+   "p": 3,
+   "start": 7.508,
+   "end": 8.082
+  },
+  {
+   "w": "down.",
+   "p": 3,
+   "start": 8.082,
+   "end": 8.427
+  },
+  {
+   "w": "Don't.",
+   "p": 4,
+   "start": 8.829,
+   "end": 9.557
+  },
+  {
+   "w": "The",
+   "p": 5,
+   "start": 10.01,
+   "end": 10.305
+  },
+  {
+   "w": "snow",
+   "p": 5,
+   "start": 10.305,
+   "end": 10.659
+  },
+  {
+   "w": "moves",
+   "p": 5,
+   "start": 10.659,
+   "end": 11.071
+  },
+  {
+   "w": "faster",
+   "p": 5,
+   "start": 11.071,
+   "end": 11.542
+  },
+  {
+   "w": "than",
+   "p": 5,
+   "start": 11.542,
+   "end": 11.896
+  },
+  {
+   "w": "you.",
+   "p": 5,
+   "start": 11.896,
+   "end": 12.19
+  },
+  {
+   "w": "Go",
+   "p": 6,
+   "start": 12.694,
+   "end": 12.935
+  },
+  {
+   "w": "sideways.",
+   "p": 6,
+   "start": 12.935,
+   "end": 13.537
+  },
+  {
+   "w": "Aim",
+   "p": 6,
+   "start": 13.537,
+   "end": 13.838
+  },
+  {
+   "w": "for",
+   "p": 6,
+   "start": 13.838,
+   "end": 14.139
+  },
+  {
+   "w": "the",
+   "p": 6,
+   "start": 14.139,
+   "end": 14.44
+  },
+  {
+   "w": "edge.",
+   "p": 6,
+   "start": 14.44,
+   "end": 14.801
+  },
+  {
+   "w": "Grab",
+   "p": 7,
+   "start": 15.204,
+   "end": 15.562
+  },
+  {
+   "w": "a",
+   "p": 7,
+   "start": 15.562,
+   "end": 15.741
+  },
+  {
+   "w": "tree",
+   "p": 7,
+   "start": 15.741,
+   "end": 16.099
+  },
+  {
+   "w": "if",
+   "p": 7,
+   "start": 16.099,
+   "end": 16.337
+  },
+  {
+   "w": "you",
+   "p": 7,
+   "start": 16.337,
+   "end": 16.635
+  },
+  {
+   "w": "can.",
+   "p": 7,
+   "start": 16.635,
+   "end": 16.934
+  },
+  {
+   "w": "Too",
+   "p": 8,
+   "start": 17.387,
+   "end": 17.677
+  },
+  {
+   "w": "late.",
+   "p": 8,
+   "start": 17.677,
+   "end": 18.026
+  },
+  {
+   "w": "It",
+   "p": 8,
+   "start": 18.026,
+   "end": 18.258
+  },
+  {
+   "w": "hits",
+   "p": 8,
+   "start": 18.258,
+   "end": 18.607
+  },
+  {
+   "w": "you.",
+   "p": 8,
+   "start": 18.607,
+   "end": 18.897
+  },
+  {
+   "w": "Now,",
+   "p": 9,
+   "start": 19.451,
+   "end": 19.937
+  },
+  {
+   "w": "swim.",
+   "p": 9,
+   "start": 19.937,
+   "end": 20.521
+  },
+  {
+   "w": "Fight",
+   "p": 10,
+   "start": 20.873,
+   "end": 21.222
+  },
+  {
+   "w": "to",
+   "p": 10,
+   "start": 21.222,
+   "end": 21.421
+  },
+  {
+   "w": "stay",
+   "p": 10,
+   "start": 21.421,
+   "end": 21.72
+  },
+  {
+   "w": "near",
+   "p": 10,
+   "start": 21.72,
+   "end": 22.02
+  },
+  {
+   "w": "the",
+   "p": 10,
+   "start": 22.02,
+   "end": 22.269
+  },
+  {
+   "w": "surface.",
+   "p": 10,
+   "start": 22.269,
+   "end": 22.718
+  },
+  {
+   "w": "Kick.",
+   "p": 11,
+   "start": 23.07,
+   "end": 23.356
+  },
+  {
+   "w": "Pull.",
+   "p": 11,
+   "start": 23.356,
+   "end": 23.642
+  },
+  {
+   "w": "Keep",
+   "p": 11,
+   "start": 23.642,
+   "end": 23.928
+  },
+  {
+   "w": "your",
+   "p": 11,
+   "start": 23.928,
+   "end": 24.215
+  },
+  {
+   "w": "head",
+   "p": 11,
+   "start": 24.215,
+   "end": 24.501
+  },
+  {
+   "w": "up.",
+   "p": 11,
+   "start": 24.501,
+   "end": 24.691
+  },
+  {
+   "w": "Then",
+   "p": 12,
+   "start": 25.195,
+   "end": 25.575
+  },
+  {
+   "w": "the",
+   "p": 12,
+   "start": 25.575,
+   "end": 25.892
+  },
+  {
+   "w": "snow",
+   "p": 12,
+   "start": 25.892,
+   "end": 26.272
+  },
+  {
+   "w": "slows",
+   "p": 12,
+   "start": 26.272,
+   "end": 26.715
+  },
+  {
+   "w": "down.",
+   "p": 12,
+   "start": 26.715,
+   "end": 27.095
+  },
+  {
+   "w": "And",
+   "p": 13,
+   "start": 27.498,
+   "end": 27.8
+  },
+  {
+   "w": "sets",
+   "p": 13,
+   "start": 27.8,
+   "end": 28.164
+  },
+  {
+   "w": "like",
+   "p": 13,
+   "start": 28.164,
+   "end": 28.527
+  },
+  {
+   "w": "concrete.",
+   "p": 13,
+   "start": 28.527,
+   "end": 29.132
+  },
+  {
+   "w": "Before",
+   "p": 14,
+   "start": 29.535,
+   "end": 29.986
+  },
+  {
+   "w": "it",
+   "p": 14,
+   "start": 29.986,
+   "end": 30.212
+  },
+  {
+   "w": "does,",
+   "p": 14,
+   "start": 30.212,
+   "end": 30.551
+  },
+  {
+   "w": "make",
+   "p": 14,
+   "start": 30.551,
+   "end": 30.889
+  },
+  {
+   "w": "a",
+   "p": 14,
+   "start": 30.889,
+   "end": 31.059
+  },
+  {
+   "w": "pocket.",
+   "p": 14,
+   "start": 31.059,
+   "end": 31.51
+  },
+  {
+   "w": "Hands",
+   "p": 15,
+   "start": 31.862,
+   "end": 32.273
+  },
+  {
+   "w": "over",
+   "p": 15,
+   "start": 32.273,
+   "end": 32.625
+  },
+  {
+   "w": "your",
+   "p": 15,
+   "start": 32.625,
+   "end": 32.977
+  },
+  {
+   "w": "face.",
+   "p": 15,
+   "start": 32.977,
+   "end": 33.328
+  },
+  {
+   "w": "That",
+   "p": 16,
+   "start": 33.681,
+   "end": 34.039
+  },
+  {
+   "w": "air",
+   "p": 16,
+   "start": 34.039,
+   "end": 34.338
+  },
+  {
+   "w": "is",
+   "p": 16,
+   "start": 34.338,
+   "end": 34.576
+  },
+  {
+   "w": "your",
+   "p": 16,
+   "start": 34.576,
+   "end": 34.935
+  },
+  {
+   "w": "lifeline.",
+   "p": 16,
+   "start": 34.935,
+   "end": 35.532
+  },
+  {
+   "w": "Now",
+   "p": 17,
+   "start": 36.035,
+   "end": 36.331
+  },
+  {
+   "w": "push",
+   "p": 17,
+   "start": 36.331,
+   "end": 36.686
+  },
+  {
+   "w": "one",
+   "p": 17,
+   "start": 36.686,
+   "end": 36.981
+  },
+  {
+   "w": "hand",
+   "p": 17,
+   "start": 36.981,
+   "end": 37.336
+  },
+  {
+   "w": "up.",
+   "p": 17,
+   "start": 37.336,
+   "end": 37.572
+  },
+  {
+   "w": "Don't",
+   "p": 18,
+   "start": 38.126,
+   "end": 38.509
+  },
+  {
+   "w": "scream.",
+   "p": 18,
+   "start": 38.509,
+   "end": 39.019
+  },
+  {
+   "w": "Snow",
+   "p": 18,
+   "start": 39.019,
+   "end": 39.402
+  },
+  {
+   "w": "swallows",
+   "p": 18,
+   "start": 39.402,
+   "end": 40.04
+  },
+  {
+   "w": "sound.",
+   "p": 18,
+   "start": 40.04,
+   "end": 40.487
+  },
+  {
+   "w": "Save",
+   "p": 19,
+   "start": 40.89,
+   "end": 41.259
+  },
+  {
+   "w": "your",
+   "p": 19,
+   "start": 41.259,
+   "end": 41.628
+  },
+  {
+   "w": "breath.",
+   "p": 19,
+   "start": 41.628,
+   "end": 42.121
+  },
+  {
+   "w": "Stay",
+   "p": 19,
+   "start": 42.121,
+   "end": 42.49
+  },
+  {
+   "w": "calm.",
+   "p": 19,
+   "start": 42.49,
+   "end": 42.859
+  },
+  {
+   "w": "Which",
+   "p": 20,
+   "start": 43.363,
+   "end": 43.796
+  },
+  {
+   "w": "way",
+   "p": 20,
+   "start": 43.796,
+   "end": 44.106
+  },
+  {
+   "w": "is",
+   "p": 20,
+   "start": 44.106,
+   "end": 44.354
+  },
+  {
+   "w": "up?",
+   "p": 20,
+   "start": 44.354,
+   "end": 44.601
+  },
+  {
+   "w": "Spit.",
+   "p": 21,
+   "start": 44.954,
+   "end": 45.325
+  },
+  {
+   "w": "Gravity",
+   "p": 21,
+   "start": 45.325,
+   "end": 45.883
+  },
+  {
+   "w": "pulls",
+   "p": 21,
+   "start": 45.883,
+   "end": 46.316
+  },
+  {
+   "w": "it",
+   "p": 21,
+   "start": 46.316,
+   "end": 46.564
+  },
+  {
+   "w": "down.",
+   "p": 21,
+   "start": 46.564,
+   "end": 46.935
+  },
+  {
+   "w": "Minute",
+   "p": 22,
+   "start": 47.489,
+   "end": 48.018
+  },
+  {
+   "w": "fifteen.",
+   "p": 22,
+   "start": 48.018,
+   "end": 48.612
+  },
+  {
+   "w": "Your",
+   "p": 23,
+   "start": 48.965,
+   "end": 49.312
+  },
+  {
+   "w": "friends",
+   "p": 23,
+   "start": 49.312,
+   "end": 49.833
+  },
+  {
+   "w": "are",
+   "p": 23,
+   "start": 49.833,
+   "end": 50.122
+  },
+  {
+   "w": "digging.",
+   "p": 23,
+   "start": 50.122,
+   "end": 50.643
+  },
+  {
+   "w": "Found",
+   "p": 24,
+   "start": 51.096,
+   "end": 51.523
+  },
+  {
+   "w": "fast,",
+   "p": 24,
+   "start": 51.523,
+   "end": 51.889
+  },
+  {
+   "w": "most",
+   "p": 24,
+   "start": 51.889,
+   "end": 52.255
+  },
+  {
+   "w": "people",
+   "p": 24,
+   "start": 52.255,
+   "end": 52.742
+  },
+  {
+   "w": "survive.",
+   "p": 24,
+   "start": 52.742,
+   "end": 53.291
+  },
+  {
+   "w": "You",
+   "p": 25,
+   "start": 53.845,
+   "end": 54.105
+  },
+  {
+   "w": "lived",
+   "p": 25,
+   "start": 54.105,
+   "end": 54.47
+  },
+  {
+   "w": "because",
+   "p": 25,
+   "start": 54.47,
+   "end": 54.938
+  },
+  {
+   "w": "you",
+   "p": 25,
+   "start": 54.938,
+   "end": 55.199
+  },
+  {
+   "w": "moved",
+   "p": 25,
+   "start": 55.199,
+   "end": 55.563
+  },
+  {
+   "w": "sideways.",
+   "p": 25,
+   "start": 55.563,
+   "end": 56.084
+  },
+  {
+   "w": "Would",
+   "p": 26,
+   "start": 56.738,
+   "end": 57.053
+  },
+  {
+   "w": "you",
+   "p": 26,
+   "start": 57.053,
+   "end": 57.277
+  },
+  {
+   "w": "have",
+   "p": 26,
+   "start": 57.277,
+   "end": 57.546
+  },
+  {
+   "w": "made",
+   "p": 26,
+   "start": 57.546,
+   "end": 57.816
+  },
+  {
+   "w": "it?",
+   "p": 26,
+   "start": 57.816,
+   "end": 57.995
+  },
+  {
+   "w": "Tell",
+   "p": 27,
+   "start": 58.398,
+   "end": 58.7
+  },
+  {
+   "w": "me",
+   "p": 27,
+   "start": 58.7,
+   "end": 58.901
+  },
+  {
+   "w": "in",
+   "p": 27,
+   "start": 58.901,
+   "end": 59.102
+  },
+  {
+   "w": "the",
+   "p": 27,
+   "start": 59.102,
+   "end": 59.354
+  },
+  {
+   "w": "comments.",
+   "p": 27,
+   "start": 59.354,
+   "end": 59.857
+  },
+  {
+   "w": "What",
+   "p": 28,
+   "start": 60.21,
+   "end": 60.486
+  },
+  {
+   "w": "if",
+   "p": 28,
+   "start": 60.486,
+   "end": 60.671
+  },
+  {
+   "w": "you",
+   "p": 28,
+   "start": 60.671,
+   "end": 60.901
+  },
+  {
+   "w": "got",
+   "p": 28,
+   "start": 60.901,
+   "end": 61.131
+  },
+  {
+   "w": "caught...",
+   "p": 28,
+   "start": 61.131,
+   "end": 61.5
+  }
+ ]
+}
