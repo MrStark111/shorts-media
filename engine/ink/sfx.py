@@ -34,6 +34,15 @@ if name=='WYS':
     for k in range(10): add(P(21)+k*0.14,lp(rng.standard_normal(int(SR*0.09)),0.3)*env(int(SR*0.09),0.002,0.03),0.8)
     nn=int(SR*6); tt=np.arange(nn)/SR; add(P(23),np.sin(2*np.pi*95*tt+2*np.sin(2*np.pi*9*tt))*np.sin(np.pi*tt/6)**2*0.25,1)
     add(P(13),whoosh(1.0),0.7)
+elif name=='AFK':
+    bed(0,D,0.012,0.4); crickets(P(1),P(14),0.5)
+    for tt in [P(1),P(5),P(8),P(14),P(22),P(25),P(28)]: add(tt-0.25,whoosh(0.5),0.35)
+    for i in [4,15,21]: add(P(i)-0.02,boom(1.0,50),0.5)
+    for k in range(9): add(P(12)+2.2+k*0.08,click(),1)
+    for k in range(9): add(P(19)-0.1+k*0.08,click(),1)
+    add(P(17)-0.1,ping(1500),0.6); add(P(18),ping(1100),0.5); add(P(15)+0.4,ping(1700,0.8),0.6)
+    for k in range(int((P(25)-P(22))/0.95)): add(P(22)+k*0.95,ping(880,0.2),0.35)
+    add(P(25),pad(P(27)-P(25),[392,494,587,784],0.1),1); add(P(28)-0.1,boom(1.2,45),0.4)
 else:
     bed(0,P(1),0.01,0.35); bed(P(3),P(23),0.01,0.35); crickets(P(4),P(14),0.6)
     add(0.2,ping(),0.6); add(P(3)+0.35,ping(1500),0.8); add(P(3)+0.3,boom(0.8,60),0.4)

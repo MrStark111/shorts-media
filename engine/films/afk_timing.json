@@ -1,0 +1,1195 @@
+{
+ "duration": 61.7,
+ "phrases": [
+  {
+   "i": 0,
+   "text": "A kid stood in the middle of my server... and never moved.",
+   "start": 0.0,
+   "end": 2.894
+  },
+  {
+   "i": 1,
+   "text": "Day one. Everyone laughed.",
+   "start": 3.421,
+   "end": 4.84
+  },
+  {
+   "i": 2,
+   "text": "Day nine. They started pushing him.",
+   "start": 5.191,
+   "end": 7.006
+  },
+  {
+   "i": 3,
+   "text": "Day thirty. They stopped seeing him.",
+   "start": 7.357,
+   "end": 9.024
+  },
+  {
+   "i": 4,
+   "text": "He was just AFK.",
+   "start": 9.551,
+   "end": 10.811
+  },
+  {
+   "i": 5,
+   "text": "But I couldn't stop looking.",
+   "start": 11.338,
+   "end": 12.564
+  },
+  {
+   "i": 6,
+   "text": "No friends. No emotes. No chat.",
+   "start": 12.974,
+   "end": 15.001
+  },
+  {
+   "i": 7,
+   "text": "Just a blue shirt, and a flat face.",
+   "start": 15.352,
+   "end": 17.276
+  },
+  {
+   "i": 8,
+   "text": "So one night, I walked up and stood next to him.",
+   "start": 17.862,
+   "end": 20.167
+  },
+  {
+   "i": 9,
+   "text": "I didn't say anything.",
+   "start": 20.636,
+   "end": 21.674
+  },
+  {
+   "i": 10,
+   "text": "I just stayed.",
+   "start": 22.025,
+   "end": 22.836
+  },
+  {
+   "i": 11,
+   "text": "Night after night. Same spot.",
+   "start": 23.421,
+   "end": 25.166
+  },
+  {
+   "i": 12,
+   "text": "Day sixty, someone typed: why do you stand next to the AFK kid?",
+   "start": 25.634,
+   "end": 29.559
+  },
+  {
+   "i": 13,
+   "text": "I typed: someone should.",
+   "start": 30.086,
+   "end": 31.407
+  },
+  {
+   "i": 14,
+   "text": "Day ninety-nine. Three a.m.",
+   "start": 32.051,
+   "end": 33.931
+  },
+  {
+   "i": 15,
+   "text": "His avatar moved.",
+   "start": 34.516,
+   "end": 35.698
+  },
+  {
+   "i": 16,
+   "text": "One step. Then he turned to face me.",
+   "start": 36.284,
+   "end": 38.142
+  },
+  {
+   "i": 17,
+   "text": "Don't leave yet.",
+   "start": 38.669,
+   "end": 39.705
+  },
+  {
+   "i": 18,
+   "text": "A message appeared.",
+   "start": 40.291,
+   "end": 41.279
+  },
+  {
+   "i": 19,
+   "text": "Thank you for staying.",
+   "start": 41.748,
+   "end": 43.12
+  },
+  {
+   "i": 20,
+   "text": "I couldn't breathe.",
+   "start": 43.764,
+   "end": 44.706
+  },
+  {
+   "i": 21,
+   "text": "He wasn't AFK.",
+   "start": 45.175,
+   "end": 46.412
+  },
+  {
+   "i": 22,
+   "text": "He was in a hospital bed.",
+   "start": 46.939,
+   "end": 48.333
+  },
+  {
+   "i": 23,
+   "text": "Too weak to hold a controller.",
+   "start": 48.742,
+   "end": 50.243
+  },
+  {
+   "i": 24,
+   "text": "Until tonight, his nurse held the tablet.",
+   "start": 50.594,
+   "end": 52.8
+  },
+  {
+   "i": 25,
+   "text": "He'd watched me stand there every night.",
+   "start": 53.327,
+   "end": 55.028
+  },
+  {
+   "i": 26,
+   "text": "I typed: I'm not going anywhere.",
+   "start": 55.672,
+   "end": 57.512
+  },
+  {
+   "i": 27,
+   "text": "Who would you stay next to?",
+   "start": 58.156,
+   "end": 59.308
+  },
+  {
+   "i": 28,
+   "text": "A kid stood in the middle of my server...",
+   "start": 59.776,
+   "end": 61.7
+  }
+ ],
+ "words": [
+  {
+   "w": "A",
+   "p": 0,
+   "start": 0.0,
+   "end": 0.13
+  },
+  {
+   "w": "kid",
+   "p": 0,
+   "start": 0.13,
+   "end": 0.346
+  },
+  {
+   "w": "stood",
+   "p": 0,
+   "start": 0.346,
+   "end": 0.648
+  },
+  {
+   "w": "in",
+   "p": 0,
+   "start": 0.648,
+   "end": 0.821
+  },
+  {
+   "w": "the",
+   "p": 0,
+   "start": 0.821,
+   "end": 1.037
+  },
+  {
+   "w": "middle",
+   "p": 0,
+   "start": 1.037,
+   "end": 1.382
+  },
+  {
+   "w": "of",
+   "p": 0,
+   "start": 1.382,
+   "end": 1.555
+  },
+  {
+   "w": "my",
+   "p": 0,
+   "start": 1.555,
+   "end": 1.728
+  },
+  {
+   "w": "server...",
+   "p": 0,
+   "start": 1.728,
+   "end": 2.073
+  },
+  {
+   "w": "and",
+   "p": 0,
+   "start": 2.073,
+   "end": 2.289
+  },
+  {
+   "w": "never",
+   "p": 0,
+   "start": 2.289,
+   "end": 2.592
+  },
+  {
+   "w": "moved.",
+   "p": 0,
+   "start": 2.592,
+   "end": 2.894
+  },
+  {
+   "w": "Day",
+   "p": 1,
+   "start": 3.421,
+   "end": 3.666
+  },
+  {
+   "w": "one.",
+   "p": 1,
+   "start": 3.666,
+   "end": 3.911
+  },
+  {
+   "w": "Everyone",
+   "p": 1,
+   "start": 3.911,
+   "end": 4.4
+  },
+  {
+   "w": "laughed.",
+   "p": 1,
+   "start": 4.4,
+   "end": 4.84
+  },
+  {
+   "w": "Day",
+   "p": 2,
+   "start": 5.191,
+   "end": 5.418
+  },
+  {
+   "w": "nine.",
+   "p": 2,
+   "start": 5.418,
+   "end": 5.69
+  },
+  {
+   "w": "They",
+   "p": 2,
+   "start": 5.69,
+   "end": 5.963
+  },
+  {
+   "w": "started",
+   "p": 2,
+   "start": 5.963,
+   "end": 6.371
+  },
+  {
+   "w": "pushing",
+   "p": 2,
+   "start": 6.371,
+   "end": 6.779
+  },
+  {
+   "w": "him.",
+   "p": 2,
+   "start": 6.779,
+   "end": 7.006
+  },
+  {
+   "w": "Day",
+   "p": 3,
+   "start": 7.357,
+   "end": 7.561
+  },
+  {
+   "w": "thirty.",
+   "p": 3,
+   "start": 7.561,
+   "end": 7.886
+  },
+  {
+   "w": "They",
+   "p": 3,
+   "start": 7.886,
+   "end": 8.13
+  },
+  {
+   "w": "stopped",
+   "p": 3,
+   "start": 8.13,
+   "end": 8.496
+  },
+  {
+   "w": "seeing",
+   "p": 3,
+   "start": 8.496,
+   "end": 8.821
+  },
+  {
+   "w": "him.",
+   "p": 3,
+   "start": 8.821,
+   "end": 9.024
+  },
+  {
+   "w": "He",
+   "p": 4,
+   "start": 9.551,
+   "end": 9.803
+  },
+  {
+   "w": "was",
+   "p": 4,
+   "start": 9.803,
+   "end": 10.118
+  },
+  {
+   "w": "just",
+   "p": 4,
+   "start": 10.118,
+   "end": 10.496
+  },
+  {
+   "w": "AFK.",
+   "p": 4,
+   "start": 10.496,
+   "end": 10.811
+  },
+  {
+   "w": "But",
+   "p": 5,
+   "start": 11.338,
+   "end": 11.529
+  },
+  {
+   "w": "I",
+   "p": 5,
+   "start": 11.529,
+   "end": 11.644
+  },
+  {
+   "w": "couldn't",
+   "p": 5,
+   "start": 11.644,
+   "end": 11.989
+  },
+  {
+   "w": "stop",
+   "p": 5,
+   "start": 11.989,
+   "end": 12.219
+  },
+  {
+   "w": "looking.",
+   "p": 5,
+   "start": 12.219,
+   "end": 12.564
+  },
+  {
+   "w": "No",
+   "p": 6,
+   "start": 12.974,
+   "end": 13.206
+  },
+  {
+   "w": "friends.",
+   "p": 6,
+   "start": 13.206,
+   "end": 13.727
+  },
+  {
+   "w": "No",
+   "p": 6,
+   "start": 13.727,
+   "end": 13.958
+  },
+  {
+   "w": "emotes.",
+   "p": 6,
+   "start": 13.958,
+   "end": 14.422
+  },
+  {
+   "w": "No",
+   "p": 6,
+   "start": 14.422,
+   "end": 14.653
+  },
+  {
+   "w": "chat.",
+   "p": 6,
+   "start": 14.653,
+   "end": 15.001
+  },
+  {
+   "w": "Just",
+   "p": 7,
+   "start": 15.352,
+   "end": 15.627
+  },
+  {
+   "w": "a",
+   "p": 7,
+   "start": 15.627,
+   "end": 15.764
+  },
+  {
+   "w": "blue",
+   "p": 7,
+   "start": 15.764,
+   "end": 16.039
+  },
+  {
+   "w": "shirt,",
+   "p": 7,
+   "start": 16.039,
+   "end": 16.36
+  },
+  {
+   "w": "and",
+   "p": 7,
+   "start": 16.36,
+   "end": 16.589
+  },
+  {
+   "w": "a",
+   "p": 7,
+   "start": 16.589,
+   "end": 16.726
+  },
+  {
+   "w": "flat",
+   "p": 7,
+   "start": 16.726,
+   "end": 17.001
+  },
+  {
+   "w": "face.",
+   "p": 7,
+   "start": 17.001,
+   "end": 17.276
+  },
+  {
+   "w": "So",
+   "p": 8,
+   "start": 17.862,
+   "end": 18.021
+  },
+  {
+   "w": "one",
+   "p": 8,
+   "start": 18.021,
+   "end": 18.219
+  },
+  {
+   "w": "night,",
+   "p": 8,
+   "start": 18.219,
+   "end": 18.498
+  },
+  {
+   "w": "I",
+   "p": 8,
+   "start": 18.498,
+   "end": 18.617
+  },
+  {
+   "w": "walked",
+   "p": 8,
+   "start": 18.617,
+   "end": 18.935
+  },
+  {
+   "w": "up",
+   "p": 8,
+   "start": 18.935,
+   "end": 19.094
+  },
+  {
+   "w": "and",
+   "p": 8,
+   "start": 19.094,
+   "end": 19.293
+  },
+  {
+   "w": "stood",
+   "p": 8,
+   "start": 19.293,
+   "end": 19.571
+  },
+  {
+   "w": "next",
+   "p": 8,
+   "start": 19.571,
+   "end": 19.809
+  },
+  {
+   "w": "to",
+   "p": 8,
+   "start": 19.809,
+   "end": 19.968
+  },
+  {
+   "w": "him.",
+   "p": 8,
+   "start": 19.968,
+   "end": 20.167
+  },
+  {
+   "w": "I",
+   "p": 9,
+   "start": 20.636,
+   "end": 20.76
+  },
+  {
+   "w": "didn't",
+   "p": 9,
+   "start": 20.76,
+   "end": 21.051
+  },
+  {
+   "w": "say",
+   "p": 9,
+   "start": 21.051,
+   "end": 21.259
+  },
+  {
+   "w": "anything.",
+   "p": 9,
+   "start": 21.259,
+   "end": 21.674
+  },
+  {
+   "w": "I",
+   "p": 10,
+   "start": 22.025,
+   "end": 22.168
+  },
+  {
+   "w": "just",
+   "p": 10,
+   "start": 22.168,
+   "end": 22.454
+  },
+  {
+   "w": "stayed.",
+   "p": 10,
+   "start": 22.454,
+   "end": 22.836
+  },
+  {
+   "w": "Night",
+   "p": 11,
+   "start": 23.421,
+   "end": 23.791
+  },
+  {
+   "w": "after",
+   "p": 11,
+   "start": 23.791,
+   "end": 24.161
+  },
+  {
+   "w": "night.",
+   "p": 11,
+   "start": 24.161,
+   "end": 24.531
+  },
+  {
+   "w": "Same",
+   "p": 11,
+   "start": 24.531,
+   "end": 24.848
+  },
+  {
+   "w": "spot.",
+   "p": 11,
+   "start": 24.848,
+   "end": 25.166
+  },
+  {
+   "w": "Day",
+   "p": 12,
+   "start": 25.634,
+   "end": 25.899
+  },
+  {
+   "w": "sixty,",
+   "p": 12,
+   "start": 25.899,
+   "end": 26.271
+  },
+  {
+   "w": "someone",
+   "p": 12,
+   "start": 26.271,
+   "end": 26.748
+  },
+  {
+   "w": "typed:",
+   "p": 12,
+   "start": 26.748,
+   "end": 27.119
+  },
+  {
+   "w": "why",
+   "p": 12,
+   "start": 27.119,
+   "end": 27.384
+  },
+  {
+   "w": "do",
+   "p": 12,
+   "start": 27.384,
+   "end": 27.597
+  },
+  {
+   "w": "you",
+   "p": 12,
+   "start": 27.597,
+   "end": 27.862
+  },
+  {
+   "w": "stand",
+   "p": 12,
+   "start": 27.862,
+   "end": 28.233
+  },
+  {
+   "w": "next",
+   "p": 12,
+   "start": 28.233,
+   "end": 28.551
+  },
+  {
+   "w": "to",
+   "p": 12,
+   "start": 28.551,
+   "end": 28.764
+  },
+  {
+   "w": "the",
+   "p": 12,
+   "start": 28.764,
+   "end": 29.029
+  },
+  {
+   "w": "AFK",
+   "p": 12,
+   "start": 29.029,
+   "end": 29.294
+  },
+  {
+   "w": "kid?",
+   "p": 12,
+   "start": 29.294,
+   "end": 29.559
+  },
+  {
+   "w": "I",
+   "p": 13,
+   "start": 30.086,
+   "end": 30.233
+  },
+  {
+   "w": "typed:",
+   "p": 13,
+   "start": 30.233,
+   "end": 30.575
+  },
+  {
+   "w": "someone",
+   "p": 13,
+   "start": 30.575,
+   "end": 31.016
+  },
+  {
+   "w": "should.",
+   "p": 13,
+   "start": 31.016,
+   "end": 31.407
+  },
+  {
+   "w": "Day",
+   "p": 14,
+   "start": 32.051,
+   "end": 32.387
+  },
+  {
+   "w": "ninety-nine.",
+   "p": 14,
+   "start": 32.387,
+   "end": 33.192
+  },
+  {
+   "w": "Three",
+   "p": 14,
+   "start": 33.192,
+   "end": 33.662
+  },
+  {
+   "w": "a.m.",
+   "p": 14,
+   "start": 33.662,
+   "end": 33.931
+  },
+  {
+   "w": "His",
+   "p": 15,
+   "start": 34.516,
+   "end": 34.812
+  },
+  {
+   "w": "avatar",
+   "p": 15,
+   "start": 34.812,
+   "end": 35.285
+  },
+  {
+   "w": "moved.",
+   "p": 15,
+   "start": 35.285,
+   "end": 35.698
+  },
+  {
+   "w": "One",
+   "p": 16,
+   "start": 36.284,
+   "end": 36.5
+  },
+  {
+   "w": "step.",
+   "p": 16,
+   "start": 36.5,
+   "end": 36.759
+  },
+  {
+   "w": "Then",
+   "p": 16,
+   "start": 36.759,
+   "end": 37.019
+  },
+  {
+   "w": "he",
+   "p": 16,
+   "start": 37.019,
+   "end": 37.191
+  },
+  {
+   "w": "turned",
+   "p": 16,
+   "start": 37.191,
+   "end": 37.537
+  },
+  {
+   "w": "to",
+   "p": 16,
+   "start": 37.537,
+   "end": 37.71
+  },
+  {
+   "w": "face",
+   "p": 16,
+   "start": 37.71,
+   "end": 37.969
+  },
+  {
+   "w": "me.",
+   "p": 16,
+   "start": 37.969,
+   "end": 38.142
+  },
+  {
+   "w": "Don't",
+   "p": 17,
+   "start": 38.669,
+   "end": 39.014
+  },
+  {
+   "w": "leave",
+   "p": 17,
+   "start": 39.014,
+   "end": 39.417
+  },
+  {
+   "w": "yet.",
+   "p": 17,
+   "start": 39.417,
+   "end": 39.705
+  },
+  {
+   "w": "A",
+   "p": 18,
+   "start": 40.291,
+   "end": 40.426
+  },
+  {
+   "w": "message",
+   "p": 18,
+   "start": 40.426,
+   "end": 40.83
+  },
+  {
+   "w": "appeared.",
+   "p": 18,
+   "start": 40.83,
+   "end": 41.279
+  },
+  {
+   "w": "Thank",
+   "p": 19,
+   "start": 41.748,
+   "end": 42.117
+  },
+  {
+   "w": "you",
+   "p": 19,
+   "start": 42.117,
+   "end": 42.381
+  },
+  {
+   "w": "for",
+   "p": 19,
+   "start": 42.381,
+   "end": 42.645
+  },
+  {
+   "w": "staying.",
+   "p": 19,
+   "start": 42.645,
+   "end": 43.12
+  },
+  {
+   "w": "I",
+   "p": 20,
+   "start": 43.764,
+   "end": 43.898
+  },
+  {
+   "w": "couldn't",
+   "p": 20,
+   "start": 43.898,
+   "end": 44.302
+  },
+  {
+   "w": "breathe.",
+   "p": 20,
+   "start": 44.302,
+   "end": 44.706
+  },
+  {
+   "w": "He",
+   "p": 21,
+   "start": 45.175,
+   "end": 45.484
+  },
+  {
+   "w": "wasn't",
+   "p": 21,
+   "start": 45.484,
+   "end": 46.025
+  },
+  {
+   "w": "AFK.",
+   "p": 21,
+   "start": 46.025,
+   "end": 46.412
+  },
+  {
+   "w": "He",
+   "p": 22,
+   "start": 46.939,
+   "end": 47.119
+  },
+  {
+   "w": "was",
+   "p": 22,
+   "start": 47.119,
+   "end": 47.344
+  },
+  {
+   "w": "in",
+   "p": 22,
+   "start": 47.344,
+   "end": 47.523
+  },
+  {
+   "w": "a",
+   "p": 22,
+   "start": 47.523,
+   "end": 47.658
+  },
+  {
+   "w": "hospital",
+   "p": 22,
+   "start": 47.658,
+   "end": 48.108
+  },
+  {
+   "w": "bed.",
+   "p": 22,
+   "start": 48.108,
+   "end": 48.333
+  },
+  {
+   "w": "Too",
+   "p": 23,
+   "start": 48.742,
+   "end": 48.951
+  },
+  {
+   "w": "weak",
+   "p": 23,
+   "start": 48.951,
+   "end": 49.201
+  },
+  {
+   "w": "to",
+   "p": 23,
+   "start": 49.201,
+   "end": 49.368
+  },
+  {
+   "w": "hold",
+   "p": 23,
+   "start": 49.368,
+   "end": 49.618
+  },
+  {
+   "w": "a",
+   "p": 23,
+   "start": 49.618,
+   "end": 49.743
+  },
+  {
+   "w": "controller.",
+   "p": 23,
+   "start": 49.743,
+   "end": 50.243
+  },
+  {
+   "w": "Until",
+   "p": 24,
+   "start": 50.594,
+   "end": 50.923
+  },
+  {
+   "w": "tonight,",
+   "p": 24,
+   "start": 50.923,
+   "end": 51.345
+  },
+  {
+   "w": "his",
+   "p": 24,
+   "start": 51.345,
+   "end": 51.58
+  },
+  {
+   "w": "nurse",
+   "p": 24,
+   "start": 51.58,
+   "end": 51.908
+  },
+  {
+   "w": "held",
+   "p": 24,
+   "start": 51.908,
+   "end": 52.19
+  },
+  {
+   "w": "the",
+   "p": 24,
+   "start": 52.19,
+   "end": 52.425
+  },
+  {
+   "w": "tablet.",
+   "p": 24,
+   "start": 52.425,
+   "end": 52.8
+  },
+  {
+   "w": "He'd",
+   "p": 25,
+   "start": 53.327,
+   "end": 53.512
+  },
+  {
+   "w": "watched",
+   "p": 25,
+   "start": 53.512,
+   "end": 53.845
+  },
+  {
+   "w": "me",
+   "p": 25,
+   "start": 53.845,
+   "end": 53.993
+  },
+  {
+   "w": "stand",
+   "p": 25,
+   "start": 53.993,
+   "end": 54.252
+  },
+  {
+   "w": "there",
+   "p": 25,
+   "start": 54.252,
+   "end": 54.51
+  },
+  {
+   "w": "every",
+   "p": 25,
+   "start": 54.51,
+   "end": 54.769
+  },
+  {
+   "w": "night.",
+   "p": 25,
+   "start": 54.769,
+   "end": 55.028
+  },
+  {
+   "w": "I",
+   "p": 26,
+   "start": 55.672,
+   "end": 55.825
+  },
+  {
+   "w": "typed:",
+   "p": 26,
+   "start": 55.825,
+   "end": 56.183
+  },
+  {
+   "w": "I'm",
+   "p": 26,
+   "start": 56.183,
+   "end": 56.388
+  },
+  {
+   "w": "not",
+   "p": 26,
+   "start": 56.388,
+   "end": 56.643
+  },
+  {
+   "w": "going",
+   "p": 26,
+   "start": 56.643,
+   "end": 57.001
+  },
+  {
+   "w": "anywhere.",
+   "p": 26,
+   "start": 57.001,
+   "end": 57.512
+  },
+  {
+   "w": "Who",
+   "p": 27,
+   "start": 58.156,
+   "end": 58.331
+  },
+  {
+   "w": "would",
+   "p": 27,
+   "start": 58.331,
+   "end": 58.575
+  },
+  {
+   "w": "you",
+   "p": 27,
+   "start": 58.575,
+   "end": 58.75
+  },
+  {
+   "w": "stay",
+   "p": 27,
+   "start": 58.75,
+   "end": 58.959
+  },
+  {
+   "w": "next",
+   "p": 27,
+   "start": 58.959,
+   "end": 59.168
+  },
+  {
+   "w": "to?",
+   "p": 27,
+   "start": 59.168,
+   "end": 59.308
+  },
+  {
+   "w": "A",
+   "p": 28,
+   "start": 59.776,
+   "end": 59.897
+  },
+  {
+   "w": "kid",
+   "p": 28,
+   "start": 59.897,
+   "end": 60.097
+  },
+  {
+   "w": "stood",
+   "p": 28,
+   "start": 60.097,
+   "end": 60.378
+  },
+  {
+   "w": "in",
+   "p": 28,
+   "start": 60.378,
+   "end": 60.538
+  },
+  {
+   "w": "the",
+   "p": 28,
+   "start": 60.538,
+   "end": 60.738
+  },
+  {
+   "w": "middle",
+   "p": 28,
+   "start": 60.738,
+   "end": 61.059
+  },
+  {
+   "w": "of",
+   "p": 28,
+   "start": 61.059,
+   "end": 61.219
+  },
+  {
+   "w": "my",
+   "p": 28,
+   "start": 61.219,
+   "end": 61.379
+  },
+  {
+   "w": "server...",
+   "p": 28,
+   "start": 61.379,
+   "end": 61.7
+  }
+ ]
+}
