@@ -1,0 +1,1081 @@
+{
+ "duration": 61.937583333333336,
+ "phrases": [
+  {
+   "i": 0,
+   "text": "What if you got caught in a rip current?",
+   "start": 0.0,
+   "end": 2.236
+  },
+  {
+   "i": 1,
+   "text": "You're waist deep. Then the sand vanishes.",
+   "start": 2.636,
+   "end": 5.215
+  },
+  {
+   "i": 2,
+   "text": "The water drags you out. Fast.",
+   "start": 5.565,
+   "end": 7.627
+  },
+  {
+   "i": 3,
+   "text": "Your instinct says: swim back to shore.",
+   "start": 8.076,
+   "end": 10.621
+  },
+  {
+   "i": 4,
+   "text": "Don't.",
+   "start": 11.021,
+   "end": 11.749
+  },
+  {
+   "i": 5,
+   "text": "A rip moves faster than an Olympic swimmer.",
+   "start": 12.199,
+   "end": 15.08
+  },
+  {
+   "i": 6,
+   "text": "You'll be exhausted in minutes.",
+   "start": 15.48,
+   "end": 17.364
+  },
+  {
+   "i": 7,
+   "text": "That's how people drown.",
+   "start": 17.714,
+   "end": 19.204
+  },
+  {
+   "i": 8,
+   "text": "Panic hits. Your heart pounds.",
+   "start": 19.754,
+   "end": 21.695
+  },
+  {
+   "i": 9,
+   "text": "Now, float on your back.",
+   "start": 22.095,
+   "end": 23.582
+  },
+  {
+   "i": 10,
+   "text": "Let it carry you.",
+   "start": 23.932,
+   "end": 25.051
+  },
+  {
+   "i": 11,
+   "text": "It feels wrong. It's right.",
+   "start": 25.451,
+   "end": 27.238
+  },
+  {
+   "i": 12,
+   "text": "A rip is a river inside the ocean.",
+   "start": 27.738,
+   "end": 30.4
+  },
+  {
+   "i": 13,
+   "text": "And it's narrow. Often just a few dozen feet.",
+   "start": 30.8,
+   "end": 33.726
+  },
+  {
+   "i": 14,
+   "text": "Now swim parallel to the beach.",
+   "start": 34.226,
+   "end": 36.207
+  },
+  {
+   "i": 15,
+   "text": "Sideways. Never against it.",
+   "start": 36.607,
+   "end": 38.495
+  },
+  {
+   "i": 16,
+   "text": "Wave one arm. Call for help.",
+   "start": 38.895,
+   "end": 40.837
+  },
+  {
+   "i": 17,
+   "text": "A few strokes over, the current lets go.",
+   "start": 41.337,
+   "end": 43.972
+  },
+  {
+   "i": 18,
+   "text": "Now angle back toward the shore.",
+   "start": 44.422,
+   "end": 46.487
+  },
+  {
+   "i": 19,
+   "text": "Let the waves push you in.",
+   "start": 46.887,
+   "end": 48.473
+  },
+  {
+   "i": 20,
+   "text": "Minute ten.",
+   "start": 48.973,
+   "end": 49.956
+  },
+  {
+   "i": 21,
+   "text": "Your legs shake.",
+   "start": 50.306,
+   "end": 51.419
+  },
+  {
+   "i": 22,
+   "text": "But your feet touch sand.",
+   "start": 51.769,
+   "end": 53.402
+  },
+  {
+   "i": 23,
+   "text": "You lived because you stopped fighting the ocean.",
+   "start": 53.952,
+   "end": 56.531
+  },
+  {
+   "i": 24,
+   "text": "Would you have made it?",
+   "start": 57.181,
+   "end": 58.438
+  },
+  {
+   "i": 25,
+   "text": "Tell me in the comments.",
+   "start": 58.838,
+   "end": 60.297
+  },
+  {
+   "i": 26,
+   "text": "What if you got caught...",
+   "start": 60.647,
+   "end": 61.938
+  }
+ ],
+ "words": [
+  {
+   "w": "What",
+   "p": 0,
+   "start": 0.0,
+   "end": 0.274
+  },
+  {
+   "w": "if",
+   "p": 0,
+   "start": 0.274,
+   "end": 0.456
+  },
+  {
+   "w": "you",
+   "p": 0,
+   "start": 0.456,
+   "end": 0.685
+  },
+  {
+   "w": "got",
+   "p": 0,
+   "start": 0.685,
+   "end": 0.913
+  },
+  {
+   "w": "caught",
+   "p": 0,
+   "start": 0.913,
+   "end": 1.278
+  },
+  {
+   "w": "in",
+   "p": 0,
+   "start": 1.278,
+   "end": 1.46
+  },
+  {
+   "w": "a",
+   "p": 0,
+   "start": 1.46,
+   "end": 1.597
+  },
+  {
+   "w": "rip",
+   "p": 0,
+   "start": 1.597,
+   "end": 1.826
+  },
+  {
+   "w": "current?",
+   "p": 0,
+   "start": 1.826,
+   "end": 2.236
+  },
+  {
+   "w": "You're",
+   "p": 1,
+   "start": 2.636,
+   "end": 3.02
+  },
+  {
+   "w": "waist",
+   "p": 1,
+   "start": 3.02,
+   "end": 3.404
+  },
+  {
+   "w": "deep.",
+   "p": 1,
+   "start": 3.404,
+   "end": 3.733
+  },
+  {
+   "w": "Then",
+   "p": 1,
+   "start": 3.733,
+   "end": 4.063
+  },
+  {
+   "w": "the",
+   "p": 1,
+   "start": 4.063,
+   "end": 4.337
+  },
+  {
+   "w": "sand",
+   "p": 1,
+   "start": 4.337,
+   "end": 4.666
+  },
+  {
+   "w": "vanishes.",
+   "p": 1,
+   "start": 4.666,
+   "end": 5.215
+  },
+  {
+   "w": "The",
+   "p": 2,
+   "start": 5.565,
+   "end": 5.859
+  },
+  {
+   "w": "water",
+   "p": 2,
+   "start": 5.859,
+   "end": 6.272
+  },
+  {
+   "w": "drags",
+   "p": 2,
+   "start": 6.272,
+   "end": 6.684
+  },
+  {
+   "w": "you",
+   "p": 2,
+   "start": 6.684,
+   "end": 6.978
+  },
+  {
+   "w": "out.",
+   "p": 2,
+   "start": 6.978,
+   "end": 7.273
+  },
+  {
+   "w": "Fast.",
+   "p": 2,
+   "start": 7.273,
+   "end": 7.627
+  },
+  {
+   "w": "Your",
+   "p": 3,
+   "start": 8.076,
+   "end": 8.416
+  },
+  {
+   "w": "instinct",
+   "p": 3,
+   "start": 8.416,
+   "end": 8.981
+  },
+  {
+   "w": "says:",
+   "p": 3,
+   "start": 8.981,
+   "end": 9.32
+  },
+  {
+   "w": "swim",
+   "p": 3,
+   "start": 9.32,
+   "end": 9.66
+  },
+  {
+   "w": "back",
+   "p": 3,
+   "start": 9.66,
+   "end": 9.999
+  },
+  {
+   "w": "to",
+   "p": 3,
+   "start": 9.999,
+   "end": 10.225
+  },
+  {
+   "w": "shore.",
+   "p": 3,
+   "start": 10.225,
+   "end": 10.621
+  },
+  {
+   "w": "Don't.",
+   "p": 4,
+   "start": 11.021,
+   "end": 11.749
+  },
+  {
+   "w": "A",
+   "p": 5,
+   "start": 12.199,
+   "end": 12.368
+  },
+  {
+   "w": "rip",
+   "p": 5,
+   "start": 12.368,
+   "end": 12.651
+  },
+  {
+   "w": "moves",
+   "p": 5,
+   "start": 12.651,
+   "end": 13.046
+  },
+  {
+   "w": "faster",
+   "p": 5,
+   "start": 13.046,
+   "end": 13.498
+  },
+  {
+   "w": "than",
+   "p": 5,
+   "start": 13.498,
+   "end": 13.837
+  },
+  {
+   "w": "an",
+   "p": 5,
+   "start": 13.837,
+   "end": 14.063
+  },
+  {
+   "w": "Olympic",
+   "p": 5,
+   "start": 14.063,
+   "end": 14.571
+  },
+  {
+   "w": "swimmer.",
+   "p": 5,
+   "start": 14.571,
+   "end": 15.08
+  },
+  {
+   "w": "You'll",
+   "p": 6,
+   "start": 15.48,
+   "end": 15.857
+  },
+  {
+   "w": "be",
+   "p": 6,
+   "start": 15.857,
+   "end": 16.072
+  },
+  {
+   "w": "exhausted",
+   "p": 6,
+   "start": 16.072,
+   "end": 16.664
+  },
+  {
+   "w": "in",
+   "p": 6,
+   "start": 16.664,
+   "end": 16.88
+  },
+  {
+   "w": "minutes.",
+   "p": 6,
+   "start": 16.88,
+   "end": 17.364
+  },
+  {
+   "w": "That's",
+   "p": 7,
+   "start": 17.714,
+   "end": 18.1
+  },
+  {
+   "w": "how",
+   "p": 7,
+   "start": 18.1,
+   "end": 18.376
+  },
+  {
+   "w": "people",
+   "p": 7,
+   "start": 18.376,
+   "end": 18.818
+  },
+  {
+   "w": "drown.",
+   "p": 7,
+   "start": 18.818,
+   "end": 19.204
+  },
+  {
+   "w": "Panic",
+   "p": 8,
+   "start": 19.754,
+   "end": 20.154
+  },
+  {
+   "w": "hits.",
+   "p": 8,
+   "start": 20.154,
+   "end": 20.496
+  },
+  {
+   "w": "Your",
+   "p": 8,
+   "start": 20.496,
+   "end": 20.839
+  },
+  {
+   "w": "heart",
+   "p": 8,
+   "start": 20.839,
+   "end": 21.238
+  },
+  {
+   "w": "pounds.",
+   "p": 8,
+   "start": 21.238,
+   "end": 21.695
+  },
+  {
+   "w": "Now,",
+   "p": 9,
+   "start": 22.095,
+   "end": 22.36
+  },
+  {
+   "w": "float",
+   "p": 9,
+   "start": 22.36,
+   "end": 22.732
+  },
+  {
+   "w": "on",
+   "p": 9,
+   "start": 22.732,
+   "end": 22.945
+  },
+  {
+   "w": "your",
+   "p": 9,
+   "start": 22.945,
+   "end": 23.263
+  },
+  {
+   "w": "back.",
+   "p": 9,
+   "start": 23.263,
+   "end": 23.582
+  },
+  {
+   "w": "Let",
+   "p": 10,
+   "start": 23.932,
+   "end": 24.199
+  },
+  {
+   "w": "it",
+   "p": 10,
+   "start": 24.199,
+   "end": 24.412
+  },
+  {
+   "w": "carry",
+   "p": 10,
+   "start": 24.412,
+   "end": 24.785
+  },
+  {
+   "w": "you.",
+   "p": 10,
+   "start": 24.785,
+   "end": 25.051
+  },
+  {
+   "w": "It",
+   "p": 11,
+   "start": 25.451,
+   "end": 25.689
+  },
+  {
+   "w": "feels",
+   "p": 11,
+   "start": 25.689,
+   "end": 26.106
+  },
+  {
+   "w": "wrong.",
+   "p": 11,
+   "start": 26.106,
+   "end": 26.523
+  },
+  {
+   "w": "It's",
+   "p": 11,
+   "start": 26.523,
+   "end": 26.821
+  },
+  {
+   "w": "right.",
+   "p": 11,
+   "start": 26.821,
+   "end": 27.238
+  },
+  {
+   "w": "A",
+   "p": 12,
+   "start": 27.738,
+   "end": 27.928
+  },
+  {
+   "w": "rip",
+   "p": 12,
+   "start": 27.928,
+   "end": 28.245
+  },
+  {
+   "w": "is",
+   "p": 12,
+   "start": 28.245,
+   "end": 28.499
+  },
+  {
+   "w": "a",
+   "p": 12,
+   "start": 28.499,
+   "end": 28.689
+  },
+  {
+   "w": "river",
+   "p": 12,
+   "start": 28.689,
+   "end": 29.132
+  },
+  {
+   "w": "inside",
+   "p": 12,
+   "start": 29.132,
+   "end": 29.64
+  },
+  {
+   "w": "the",
+   "p": 12,
+   "start": 29.64,
+   "end": 29.956
+  },
+  {
+   "w": "ocean.",
+   "p": 12,
+   "start": 29.956,
+   "end": 30.4
+  },
+  {
+   "w": "And",
+   "p": 13,
+   "start": 30.8,
+   "end": 31.082
+  },
+  {
+   "w": "it's",
+   "p": 13,
+   "start": 31.082,
+   "end": 31.363
+  },
+  {
+   "w": "narrow.",
+   "p": 13,
+   "start": 31.363,
+   "end": 31.813
+  },
+  {
+   "w": "Often",
+   "p": 13,
+   "start": 31.813,
+   "end": 32.207
+  },
+  {
+   "w": "just",
+   "p": 13,
+   "start": 32.207,
+   "end": 32.545
+  },
+  {
+   "w": "a",
+   "p": 13,
+   "start": 32.545,
+   "end": 32.713
+  },
+  {
+   "w": "few",
+   "p": 13,
+   "start": 32.713,
+   "end": 32.995
+  },
+  {
+   "w": "dozen",
+   "p": 13,
+   "start": 32.995,
+   "end": 33.389
+  },
+  {
+   "w": "feet.",
+   "p": 13,
+   "start": 33.389,
+   "end": 33.726
+  },
+  {
+   "w": "Now",
+   "p": 14,
+   "start": 34.226,
+   "end": 34.494
+  },
+  {
+   "w": "swim",
+   "p": 14,
+   "start": 34.494,
+   "end": 34.815
+  },
+  {
+   "w": "parallel",
+   "p": 14,
+   "start": 34.815,
+   "end": 35.35
+  },
+  {
+   "w": "to",
+   "p": 14,
+   "start": 35.35,
+   "end": 35.564
+  },
+  {
+   "w": "the",
+   "p": 14,
+   "start": 35.564,
+   "end": 35.832
+  },
+  {
+   "w": "beach.",
+   "p": 14,
+   "start": 35.832,
+   "end": 36.207
+  },
+  {
+   "w": "Sideways.",
+   "p": 15,
+   "start": 36.607,
+   "end": 37.236
+  },
+  {
+   "w": "Never",
+   "p": 15,
+   "start": 37.236,
+   "end": 37.677
+  },
+  {
+   "w": "against",
+   "p": 15,
+   "start": 37.677,
+   "end": 38.243
+  },
+  {
+   "w": "it.",
+   "p": 15,
+   "start": 38.243,
+   "end": 38.495
+  },
+  {
+   "w": "Wave",
+   "p": 16,
+   "start": 38.895,
+   "end": 39.248
+  },
+  {
+   "w": "one",
+   "p": 16,
+   "start": 39.248,
+   "end": 39.542
+  },
+  {
+   "w": "arm.",
+   "p": 16,
+   "start": 39.542,
+   "end": 39.836
+  },
+  {
+   "w": "Call",
+   "p": 16,
+   "start": 39.836,
+   "end": 40.19
+  },
+  {
+   "w": "for",
+   "p": 16,
+   "start": 40.19,
+   "end": 40.484
+  },
+  {
+   "w": "help.",
+   "p": 16,
+   "start": 40.484,
+   "end": 40.837
+  },
+  {
+   "w": "A",
+   "p": 17,
+   "start": 41.337,
+   "end": 41.505
+  },
+  {
+   "w": "few",
+   "p": 17,
+   "start": 41.505,
+   "end": 41.786
+  },
+  {
+   "w": "strokes",
+   "p": 17,
+   "start": 41.786,
+   "end": 42.29
+  },
+  {
+   "w": "over,",
+   "p": 17,
+   "start": 42.29,
+   "end": 42.627
+  },
+  {
+   "w": "the",
+   "p": 17,
+   "start": 42.627,
+   "end": 42.907
+  },
+  {
+   "w": "current",
+   "p": 17,
+   "start": 42.907,
+   "end": 43.411
+  },
+  {
+   "w": "lets",
+   "p": 17,
+   "start": 43.411,
+   "end": 43.748
+  },
+  {
+   "w": "go.",
+   "p": 17,
+   "start": 43.748,
+   "end": 43.972
+  },
+  {
+   "w": "Now",
+   "p": 18,
+   "start": 44.422,
+   "end": 44.694
+  },
+  {
+   "w": "angle",
+   "p": 18,
+   "start": 44.694,
+   "end": 45.074
+  },
+  {
+   "w": "back",
+   "p": 18,
+   "start": 45.074,
+   "end": 45.4
+  },
+  {
+   "w": "toward",
+   "p": 18,
+   "start": 45.4,
+   "end": 45.835
+  },
+  {
+   "w": "the",
+   "p": 18,
+   "start": 45.835,
+   "end": 46.106
+  },
+  {
+   "w": "shore.",
+   "p": 18,
+   "start": 46.106,
+   "end": 46.487
+  },
+  {
+   "w": "Let",
+   "p": 19,
+   "start": 46.887,
+   "end": 47.135
+  },
+  {
+   "w": "the",
+   "p": 19,
+   "start": 47.135,
+   "end": 47.383
+  },
+  {
+   "w": "waves",
+   "p": 19,
+   "start": 47.383,
+   "end": 47.73
+  },
+  {
+   "w": "push",
+   "p": 19,
+   "start": 47.73,
+   "end": 48.027
+  },
+  {
+   "w": "you",
+   "p": 19,
+   "start": 48.027,
+   "end": 48.275
+  },
+  {
+   "w": "in.",
+   "p": 19,
+   "start": 48.275,
+   "end": 48.473
+  },
+  {
+   "w": "Minute",
+   "p": 20,
+   "start": 48.973,
+   "end": 49.578
+  },
+  {
+   "w": "ten.",
+   "p": 20,
+   "start": 49.578,
+   "end": 49.956
+  },
+  {
+   "w": "Your",
+   "p": 21,
+   "start": 50.306,
+   "end": 50.657
+  },
+  {
+   "w": "legs",
+   "p": 21,
+   "start": 50.657,
+   "end": 51.009
+  },
+  {
+   "w": "shake.",
+   "p": 21,
+   "start": 51.009,
+   "end": 51.419
+  },
+  {
+   "w": "But",
+   "p": 22,
+   "start": 51.769,
+   "end": 52.041
+  },
+  {
+   "w": "your",
+   "p": 22,
+   "start": 52.041,
+   "end": 52.368
+  },
+  {
+   "w": "feet",
+   "p": 22,
+   "start": 52.368,
+   "end": 52.694
+  },
+  {
+   "w": "touch",
+   "p": 22,
+   "start": 52.694,
+   "end": 53.075
+  },
+  {
+   "w": "sand.",
+   "p": 22,
+   "start": 53.075,
+   "end": 53.402
+  },
+  {
+   "w": "You",
+   "p": 23,
+   "start": 53.952,
+   "end": 54.178
+  },
+  {
+   "w": "lived",
+   "p": 23,
+   "start": 54.178,
+   "end": 54.495
+  },
+  {
+   "w": "because",
+   "p": 23,
+   "start": 54.495,
+   "end": 54.902
+  },
+  {
+   "w": "you",
+   "p": 23,
+   "start": 54.902,
+   "end": 55.128
+  },
+  {
+   "w": "stopped",
+   "p": 23,
+   "start": 55.128,
+   "end": 55.536
+  },
+  {
+   "w": "fighting",
+   "p": 23,
+   "start": 55.536,
+   "end": 55.988
+  },
+  {
+   "w": "the",
+   "p": 23,
+   "start": 55.988,
+   "end": 56.214
+  },
+  {
+   "w": "ocean.",
+   "p": 23,
+   "start": 56.214,
+   "end": 56.531
+  },
+  {
+   "w": "Would",
+   "p": 24,
+   "start": 57.181,
+   "end": 57.495
+  },
+  {
+   "w": "you",
+   "p": 24,
+   "start": 57.495,
+   "end": 57.72
+  },
+  {
+   "w": "have",
+   "p": 24,
+   "start": 57.72,
+   "end": 57.989
+  },
+  {
+   "w": "made",
+   "p": 24,
+   "start": 57.989,
+   "end": 58.258
+  },
+  {
+   "w": "it?",
+   "p": 24,
+   "start": 58.258,
+   "end": 58.438
+  },
+  {
+   "w": "Tell",
+   "p": 25,
+   "start": 58.838,
+   "end": 59.14
+  },
+  {
+   "w": "me",
+   "p": 25,
+   "start": 59.14,
+   "end": 59.341
+  },
+  {
+   "w": "in",
+   "p": 25,
+   "start": 59.341,
+   "end": 59.542
+  },
+  {
+   "w": "the",
+   "p": 25,
+   "start": 59.542,
+   "end": 59.794
+  },
+  {
+   "w": "comments.",
+   "p": 25,
+   "start": 59.794,
+   "end": 60.297
+  },
+  {
+   "w": "What",
+   "p": 26,
+   "start": 60.647,
+   "end": 60.924
+  },
+  {
+   "w": "if",
+   "p": 26,
+   "start": 60.924,
+   "end": 61.108
+  },
+  {
+   "w": "you",
+   "p": 26,
+   "start": 61.108,
+   "end": 61.339
+  },
+  {
+   "w": "got",
+   "p": 26,
+   "start": 61.339,
+   "end": 61.569
+  },
+  {
+   "w": "caught...",
+   "p": 26,
+   "start": 61.569,
+   "end": 61.938
+  }
+ ]
+}
