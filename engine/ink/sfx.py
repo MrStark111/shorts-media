@@ -43,6 +43,16 @@ elif name=='RIP':
     add(P(22)+0.3,ping(1760,1.0),0.4); add(P(15)+0.2,ping(1320,0.5),0.35)
     add(P(23),pad(P(25)-P(23),[392,494,587],0.1),1)
     add(P(26)-0.1,boom(1.2,45),0.4)
+elif name=='QS':
+    bed(0,D,0.02,0.6,0.3); bed(P(5),P(9),0.01,0.6,0.4)
+    for i in [4,10,23]: add(P(i)-0.02,boom(1.0,50),0.55)
+    for tt in [P(1),P(2),P(5),P(9),P(13),P(16),P(21),P(24)]: add(tt-0.25,whoosh(0.6),0.45)
+    for k in range(7): add(P(8)+k*0.55,beat(),0.8)
+    for k in range(5): add(P(6)+k*0.4,lp(rng.standard_normal(int(SR*0.15)),0.1)*env(int(SR*0.15),0.01,0.06),0.8)
+    for k in range(4): add(P(17)+k*0.5,pop(),0.4)
+    add(P(22)+0.2,ping(1760,1.0),0.4); add(P(18),ping(1320,0.6),0.35)
+    add(P(23),pad(P(25)-P(23),[392,494,587],0.1),1)
+    add(P(26)-0.1,boom(1.2,45),0.4)
 elif name=='AFK':
     bed(0,D,0.012,0.4); crickets(P(1),P(14),0.5)
     for tt in [P(1),P(5),P(8),P(14),P(22),P(25),P(28)]: add(tt-0.25,whoosh(0.5),0.35)
