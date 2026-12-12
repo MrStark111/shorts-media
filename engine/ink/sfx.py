@@ -53,6 +53,15 @@ elif name=='QS':
     add(P(22)+0.2,ping(1760,1.0),0.4); add(P(18),ping(1320,0.6),0.35)
     add(P(23),pad(P(25)-P(23),[392,494,587],0.1),1)
     add(P(26)-0.1,boom(1.2,45),0.4)
+elif name=='LT':
+    bed(0,D,0.02,0.6,0.35); bed(P(1),P(19),0.012,0.5,0.4)
+    for tt in [P(2)+0.3,P(3)-0.2,P(6)+0.1,P(8)+0.6,P(10)+0.2,P(15)+0.4,P(18)+0.5]: add(tt,boom(1.4,45),0.7); add(tt,lp(rng.standard_normal(int(SR*0.25)),0.4)*env(int(SR*0.25),0.001,0.06),0.8)
+    for tt in [P(1),P(2),P(5),P(9),P(11),P(16),P(19),P(21)]: add(tt-0.25,whoosh(0.6),0.4)
+    for k in range(6): add(P(4)+k*0.5,beat(),0.7)
+    for k in range(5): add(P(7)+k*0.5,beat(),0.7)
+    add(P(12)+0.9,ping(1320,0.5),0.35); add(P(19)+0.2,ping(1760,1.0),0.4)
+    add(P(20),pad(P(22)-P(20),[392,494,587],0.1),1)
+    add(P(23)-0.1,boom(1.2,45),0.4)
 elif name=='AFK':
     bed(0,D,0.012,0.4); crickets(P(1),P(14),0.5)
     for tt in [P(1),P(5),P(8),P(14),P(22),P(25),P(28)]: add(tt-0.25,whoosh(0.5),0.35)

@@ -1,0 +1,1015 @@
+{
+ "duration": 61.7,
+ "phrases": [
+  {
+   "i": 0,
+   "text": "What if lightning caught you in an open field?",
+   "start": 0.0,
+   "end": 2.797
+  },
+  {
+   "i": 1,
+   "text": "The sky turns black. The wind picks up.",
+   "start": 3.231,
+   "end": 6.036
+  },
+  {
+   "i": 2,
+   "text": "A flash. You count the seconds.",
+   "start": 6.47,
+   "end": 8.405
+  },
+  {
+   "i": 3,
+   "text": "Thunder at three. About one kilometer away.",
+   "start": 8.839,
+   "end": 11.727
+  },
+  {
+   "i": 4,
+   "text": "Your hair stands on end.",
+   "start": 12.27,
+   "end": 13.925
+  },
+  {
+   "i": 5,
+   "text": "Your instinct says: lie flat.",
+   "start": 14.414,
+   "end": 16.557
+  },
+  {
+   "i": 6,
+   "text": "Don't.",
+   "start": 16.991,
+   "end": 17.737
+  },
+  {
+   "i": 7,
+   "text": "Lying down makes you a bigger target.",
+   "start": 18.225,
+   "end": 20.767
+  },
+  {
+   "i": 8,
+   "text": "Lightning spreads through the ground in a ring.",
+   "start": 21.201,
+   "end": 23.79
+  },
+  {
+   "i": 9,
+   "text": "And never hide under a lone tree.",
+   "start": 24.224,
+   "end": 26.62
+  },
+  {
+   "i": 10,
+   "text": "Trees get struck, and the current jumps.",
+   "start": 27.054,
+   "end": 29.597
+  },
+  {
+   "i": 11,
+   "text": "Here's what works.",
+   "start": 30.194,
+   "end": 31.354
+  },
+  {
+   "i": 12,
+   "text": "Crouch low, on the balls of your feet.",
+   "start": 31.788,
+   "end": 34.109
+  },
+  {
+   "i": 13,
+   "text": "Feet together. Head tucked.",
+   "start": 34.543,
+   "end": 36.326
+  },
+  {
+   "i": 14,
+   "text": "Cover your ears.",
+   "start": 36.76,
+   "end": 38.042
+  },
+  {
+   "i": 15,
+   "text": "Touch the ground as little as possible.",
+   "start": 38.476,
+   "end": 41.019
+  },
+  {
+   "i": 16,
+   "text": "Run for a car or a building.",
+   "start": 41.562,
+   "end": 43.653
+  },
+  {
+   "i": 17,
+   "text": "A hard roof works. Don't touch the metal.",
+   "start": 44.141,
+   "end": 46.779
+  },
+  {
+   "i": 18,
+   "text": "Then wait thirty minutes after the last thunder.",
+   "start": 47.268,
+   "end": 50.116
+  },
+  {
+   "i": 19,
+   "text": "Silence. The sky clears.",
+   "start": 50.713,
+   "end": 52.603
+  },
+  {
+   "i": 20,
+   "text": "You lived because you made yourself small.",
+   "start": 53.146,
+   "end": 55.588
+  },
+  {
+   "i": 21,
+   "text": "Would you have made it?",
+   "start": 56.293,
+   "end": 57.576
+  },
+  {
+   "i": 22,
+   "text": "Tell me in the comments.",
+   "start": 58.011,
+   "end": 59.545
+  },
+  {
+   "i": 23,
+   "text": "What if lightning caught you...",
+   "start": 59.925,
+   "end": 61.7
+  }
+ ],
+ "words": [
+  {
+   "w": "What",
+   "p": 0,
+   "start": 0.0,
+   "end": 0.305
+  },
+  {
+   "w": "if",
+   "p": 0,
+   "start": 0.305,
+   "end": 0.509
+  },
+  {
+   "w": "lightning",
+   "p": 0,
+   "start": 0.509,
+   "end": 1.068
+  },
+  {
+   "w": "caught",
+   "p": 0,
+   "start": 1.068,
+   "end": 1.475
+  },
+  {
+   "w": "you",
+   "p": 0,
+   "start": 1.475,
+   "end": 1.729
+  },
+  {
+   "w": "in",
+   "p": 0,
+   "start": 1.729,
+   "end": 1.932
+  },
+  {
+   "w": "an",
+   "p": 0,
+   "start": 1.932,
+   "end": 2.136
+  },
+  {
+   "w": "open",
+   "p": 0,
+   "start": 2.136,
+   "end": 2.441
+  },
+  {
+   "w": "field?",
+   "p": 0,
+   "start": 2.441,
+   "end": 2.797
+  },
+  {
+   "w": "The",
+   "p": 1,
+   "start": 3.231,
+   "end": 3.536
+  },
+  {
+   "w": "sky",
+   "p": 1,
+   "start": 3.536,
+   "end": 3.841
+  },
+  {
+   "w": "turns",
+   "p": 1,
+   "start": 3.841,
+   "end": 4.268
+  },
+  {
+   "w": "black.",
+   "p": 1,
+   "start": 4.268,
+   "end": 4.694
+  },
+  {
+   "w": "The",
+   "p": 1,
+   "start": 4.694,
+   "end": 4.999
+  },
+  {
+   "w": "wind",
+   "p": 1,
+   "start": 4.999,
+   "end": 5.365
+  },
+  {
+   "w": "picks",
+   "p": 1,
+   "start": 5.365,
+   "end": 5.792
+  },
+  {
+   "w": "up.",
+   "p": 1,
+   "start": 5.792,
+   "end": 6.036
+  },
+  {
+   "w": "A",
+   "p": 2,
+   "start": 6.47,
+   "end": 6.631
+  },
+  {
+   "w": "flash.",
+   "p": 2,
+   "start": 6.631,
+   "end": 7.007
+  },
+  {
+   "w": "You",
+   "p": 2,
+   "start": 7.007,
+   "end": 7.276
+  },
+  {
+   "w": "count",
+   "p": 2,
+   "start": 7.276,
+   "end": 7.652
+  },
+  {
+   "w": "the",
+   "p": 2,
+   "start": 7.652,
+   "end": 7.921
+  },
+  {
+   "w": "seconds.",
+   "p": 2,
+   "start": 7.921,
+   "end": 8.405
+  },
+  {
+   "w": "Thunder",
+   "p": 3,
+   "start": 8.839,
+   "end": 9.369
+  },
+  {
+   "w": "at",
+   "p": 3,
+   "start": 9.369,
+   "end": 9.605
+  },
+  {
+   "w": "three.",
+   "p": 3,
+   "start": 9.605,
+   "end": 10.018
+  },
+  {
+   "w": "About",
+   "p": 3,
+   "start": 10.018,
+   "end": 10.43
+  },
+  {
+   "w": "one",
+   "p": 3,
+   "start": 10.43,
+   "end": 10.725
+  },
+  {
+   "w": "kilometer",
+   "p": 3,
+   "start": 10.725,
+   "end": 11.373
+  },
+  {
+   "w": "away.",
+   "p": 3,
+   "start": 11.373,
+   "end": 11.727
+  },
+  {
+   "w": "Your",
+   "p": 4,
+   "start": 12.27,
+   "end": 12.612
+  },
+  {
+   "w": "hair",
+   "p": 4,
+   "start": 12.612,
+   "end": 12.955
+  },
+  {
+   "w": "stands",
+   "p": 4,
+   "start": 12.955,
+   "end": 13.411
+  },
+  {
+   "w": "on",
+   "p": 4,
+   "start": 13.411,
+   "end": 13.64
+  },
+  {
+   "w": "end.",
+   "p": 4,
+   "start": 13.64,
+   "end": 13.925
+  },
+  {
+   "w": "Your",
+   "p": 5,
+   "start": 14.414,
+   "end": 14.803
+  },
+  {
+   "w": "instinct",
+   "p": 5,
+   "start": 14.803,
+   "end": 15.453
+  },
+  {
+   "w": "says:",
+   "p": 5,
+   "start": 15.453,
+   "end": 15.843
+  },
+  {
+   "w": "lie",
+   "p": 5,
+   "start": 15.843,
+   "end": 16.167
+  },
+  {
+   "w": "flat.",
+   "p": 5,
+   "start": 16.167,
+   "end": 16.557
+  },
+  {
+   "w": "Don't.",
+   "p": 6,
+   "start": 16.991,
+   "end": 17.737
+  },
+  {
+   "w": "Lying",
+   "p": 7,
+   "start": 18.225,
+   "end": 18.63
+  },
+  {
+   "w": "down",
+   "p": 7,
+   "start": 18.63,
+   "end": 18.976
+  },
+  {
+   "w": "makes",
+   "p": 7,
+   "start": 18.976,
+   "end": 19.381
+  },
+  {
+   "w": "you",
+   "p": 7,
+   "start": 19.381,
+   "end": 19.67
+  },
+  {
+   "w": "a",
+   "p": 7,
+   "start": 19.67,
+   "end": 19.843
+  },
+  {
+   "w": "bigger",
+   "p": 7,
+   "start": 19.843,
+   "end": 20.305
+  },
+  {
+   "w": "target.",
+   "p": 7,
+   "start": 20.305,
+   "end": 20.767
+  },
+  {
+   "w": "Lightning",
+   "p": 8,
+   "start": 21.201,
+   "end": 21.719
+  },
+  {
+   "w": "spreads",
+   "p": 8,
+   "start": 21.719,
+   "end": 22.143
+  },
+  {
+   "w": "through",
+   "p": 8,
+   "start": 22.143,
+   "end": 22.566
+  },
+  {
+   "w": "the",
+   "p": 8,
+   "start": 22.566,
+   "end": 22.802
+  },
+  {
+   "w": "ground",
+   "p": 8,
+   "start": 22.802,
+   "end": 23.178
+  },
+  {
+   "w": "in",
+   "p": 8,
+   "start": 23.178,
+   "end": 23.367
+  },
+  {
+   "w": "a",
+   "p": 8,
+   "start": 23.367,
+   "end": 23.508
+  },
+  {
+   "w": "ring.",
+   "p": 8,
+   "start": 23.508,
+   "end": 23.79
+  },
+  {
+   "w": "And",
+   "p": 9,
+   "start": 24.224,
+   "end": 24.524
+  },
+  {
+   "w": "never",
+   "p": 9,
+   "start": 24.524,
+   "end": 24.943
+  },
+  {
+   "w": "hide",
+   "p": 9,
+   "start": 24.943,
+   "end": 25.303
+  },
+  {
+   "w": "under",
+   "p": 9,
+   "start": 25.303,
+   "end": 25.722
+  },
+  {
+   "w": "a",
+   "p": 9,
+   "start": 25.722,
+   "end": 25.901
+  },
+  {
+   "w": "lone",
+   "p": 9,
+   "start": 25.901,
+   "end": 26.261
+  },
+  {
+   "w": "tree.",
+   "p": 9,
+   "start": 26.261,
+   "end": 26.62
+  },
+  {
+   "w": "Trees",
+   "p": 10,
+   "start": 27.054,
+   "end": 27.441
+  },
+  {
+   "w": "get",
+   "p": 10,
+   "start": 27.441,
+   "end": 27.718
+  },
+  {
+   "w": "struck,",
+   "p": 10,
+   "start": 27.718,
+   "end": 28.16
+  },
+  {
+   "w": "and",
+   "p": 10,
+   "start": 28.16,
+   "end": 28.436
+  },
+  {
+   "w": "the",
+   "p": 10,
+   "start": 28.436,
+   "end": 28.712
+  },
+  {
+   "w": "current",
+   "p": 10,
+   "start": 28.712,
+   "end": 29.21
+  },
+  {
+   "w": "jumps.",
+   "p": 10,
+   "start": 29.21,
+   "end": 29.597
+  },
+  {
+   "w": "Here's",
+   "p": 11,
+   "start": 30.194,
+   "end": 30.6
+  },
+  {
+   "w": "what",
+   "p": 11,
+   "start": 30.6,
+   "end": 30.948
+  },
+  {
+   "w": "works.",
+   "p": 11,
+   "start": 30.948,
+   "end": 31.354
+  },
+  {
+   "w": "Crouch",
+   "p": 12,
+   "start": 31.788,
+   "end": 32.201
+  },
+  {
+   "w": "low,",
+   "p": 12,
+   "start": 32.201,
+   "end": 32.458
+  },
+  {
+   "w": "on",
+   "p": 12,
+   "start": 32.458,
+   "end": 32.665
+  },
+  {
+   "w": "the",
+   "p": 12,
+   "start": 32.665,
+   "end": 32.923
+  },
+  {
+   "w": "balls",
+   "p": 12,
+   "start": 32.923,
+   "end": 33.284
+  },
+  {
+   "w": "of",
+   "p": 12,
+   "start": 33.284,
+   "end": 33.49
+  },
+  {
+   "w": "your",
+   "p": 12,
+   "start": 33.49,
+   "end": 33.8
+  },
+  {
+   "w": "feet.",
+   "p": 12,
+   "start": 33.8,
+   "end": 34.109
+  },
+  {
+   "w": "Feet",
+   "p": 13,
+   "start": 34.543,
+   "end": 34.9
+  },
+  {
+   "w": "together.",
+   "p": 13,
+   "start": 34.9,
+   "end": 35.494
+  },
+  {
+   "w": "Head",
+   "p": 13,
+   "start": 35.494,
+   "end": 35.85
+  },
+  {
+   "w": "tucked.",
+   "p": 13,
+   "start": 35.85,
+   "end": 36.326
+  },
+  {
+   "w": "Cover",
+   "p": 14,
+   "start": 36.76,
+   "end": 37.232
+  },
+  {
+   "w": "your",
+   "p": 14,
+   "start": 37.232,
+   "end": 37.637
+  },
+  {
+   "w": "ears.",
+   "p": 14,
+   "start": 37.637,
+   "end": 38.042
+  },
+  {
+   "w": "Touch",
+   "p": 15,
+   "start": 38.476,
+   "end": 38.863
+  },
+  {
+   "w": "the",
+   "p": 15,
+   "start": 38.863,
+   "end": 39.139
+  },
+  {
+   "w": "ground",
+   "p": 15,
+   "start": 39.139,
+   "end": 39.582
+  },
+  {
+   "w": "as",
+   "p": 15,
+   "start": 39.582,
+   "end": 39.803
+  },
+  {
+   "w": "little",
+   "p": 15,
+   "start": 39.803,
+   "end": 40.245
+  },
+  {
+   "w": "as",
+   "p": 15,
+   "start": 40.245,
+   "end": 40.466
+  },
+  {
+   "w": "possible.",
+   "p": 15,
+   "start": 40.466,
+   "end": 41.019
+  },
+  {
+   "w": "Run",
+   "p": 16,
+   "start": 41.562,
+   "end": 41.86
+  },
+  {
+   "w": "for",
+   "p": 16,
+   "start": 41.86,
+   "end": 42.159
+  },
+  {
+   "w": "a",
+   "p": 16,
+   "start": 42.159,
+   "end": 42.338
+  },
+  {
+   "w": "car",
+   "p": 16,
+   "start": 42.338,
+   "end": 42.637
+  },
+  {
+   "w": "or",
+   "p": 16,
+   "start": 42.637,
+   "end": 42.876
+  },
+  {
+   "w": "a",
+   "p": 16,
+   "start": 42.876,
+   "end": 43.055
+  },
+  {
+   "w": "building.",
+   "p": 16,
+   "start": 43.055,
+   "end": 43.653
+  },
+  {
+   "w": "A",
+   "p": 17,
+   "start": 44.141,
+   "end": 44.31
+  },
+  {
+   "w": "hard",
+   "p": 17,
+   "start": 44.31,
+   "end": 44.646
+  },
+  {
+   "w": "roof",
+   "p": 17,
+   "start": 44.646,
+   "end": 44.983
+  },
+  {
+   "w": "works.",
+   "p": 17,
+   "start": 44.983,
+   "end": 45.376
+  },
+  {
+   "w": "Don't",
+   "p": 17,
+   "start": 45.376,
+   "end": 45.713
+  },
+  {
+   "w": "touch",
+   "p": 17,
+   "start": 45.713,
+   "end": 46.106
+  },
+  {
+   "w": "the",
+   "p": 17,
+   "start": 46.106,
+   "end": 46.386
+  },
+  {
+   "w": "metal.",
+   "p": 17,
+   "start": 46.386,
+   "end": 46.779
+  },
+  {
+   "w": "Then",
+   "p": 18,
+   "start": 47.268,
+   "end": 47.573
+  },
+  {
+   "w": "wait",
+   "p": 18,
+   "start": 47.573,
+   "end": 47.878
+  },
+  {
+   "w": "thirty",
+   "p": 18,
+   "start": 47.878,
+   "end": 48.285
+  },
+  {
+   "w": "minutes",
+   "p": 18,
+   "start": 48.285,
+   "end": 48.743
+  },
+  {
+   "w": "after",
+   "p": 18,
+   "start": 48.743,
+   "end": 49.099
+  },
+  {
+   "w": "the",
+   "p": 18,
+   "start": 49.099,
+   "end": 49.353
+  },
+  {
+   "w": "last",
+   "p": 18,
+   "start": 49.353,
+   "end": 49.658
+  },
+  {
+   "w": "thunder.",
+   "p": 18,
+   "start": 49.658,
+   "end": 50.116
+  },
+  {
+   "w": "Silence.",
+   "p": 19,
+   "start": 50.713,
+   "end": 51.343
+  },
+  {
+   "w": "The",
+   "p": 19,
+   "start": 51.343,
+   "end": 51.693
+  },
+  {
+   "w": "sky",
+   "p": 19,
+   "start": 51.693,
+   "end": 52.043
+  },
+  {
+   "w": "clears.",
+   "p": 19,
+   "start": 52.043,
+   "end": 52.603
+  },
+  {
+   "w": "You",
+   "p": 20,
+   "start": 53.146,
+   "end": 53.395
+  },
+  {
+   "w": "lived",
+   "p": 20,
+   "start": 53.395,
+   "end": 53.744
+  },
+  {
+   "w": "because",
+   "p": 20,
+   "start": 53.744,
+   "end": 54.192
+  },
+  {
+   "w": "you",
+   "p": 20,
+   "start": 54.192,
+   "end": 54.441
+  },
+  {
+   "w": "made",
+   "p": 20,
+   "start": 54.441,
+   "end": 54.74
+  },
+  {
+   "w": "yourself",
+   "p": 20,
+   "start": 54.74,
+   "end": 55.239
+  },
+  {
+   "w": "small.",
+   "p": 20,
+   "start": 55.239,
+   "end": 55.588
+  },
+  {
+   "w": "Would",
+   "p": 21,
+   "start": 56.293,
+   "end": 56.614
+  },
+  {
+   "w": "you",
+   "p": 21,
+   "start": 56.614,
+   "end": 56.843
+  },
+  {
+   "w": "have",
+   "p": 21,
+   "start": 56.843,
+   "end": 57.118
+  },
+  {
+   "w": "made",
+   "p": 21,
+   "start": 57.118,
+   "end": 57.393
+  },
+  {
+   "w": "it?",
+   "p": 21,
+   "start": 57.393,
+   "end": 57.576
+  },
+  {
+   "w": "Tell",
+   "p": 22,
+   "start": 58.011,
+   "end": 58.328
+  },
+  {
+   "w": "me",
+   "p": 22,
+   "start": 58.328,
+   "end": 58.54
+  },
+  {
+   "w": "in",
+   "p": 22,
+   "start": 58.54,
+   "end": 58.752
+  },
+  {
+   "w": "the",
+   "p": 22,
+   "start": 58.752,
+   "end": 59.016
+  },
+  {
+   "w": "comments.",
+   "p": 22,
+   "start": 59.016,
+   "end": 59.545
+  },
+  {
+   "w": "What",
+   "p": 23,
+   "start": 59.925,
+   "end": 60.238
+  },
+  {
+   "w": "if",
+   "p": 23,
+   "start": 60.238,
+   "end": 60.447
+  },
+  {
+   "w": "lightning",
+   "p": 23,
+   "start": 60.447,
+   "end": 61.021
+  },
+  {
+   "w": "caught",
+   "p": 23,
+   "start": 61.021,
+   "end": 61.439
+  },
+  {
+   "w": "you...",
+   "p": 23,
+   "start": 61.439,
+   "end": 61.7
+  }
+ ]
+}
