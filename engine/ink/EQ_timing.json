@@ -1,0 +1,1009 @@
+{
+ "duration": 61.7,
+ "phrases": [
+  {
+   "i": 0,
+   "text": "What if the ground started shaking while you were inside?",
+   "start": 0.0,
+   "end": 3.021
+  },
+  {
+   "i": 1,
+   "text": "The floor jolts. Lamps swing.",
+   "start": 3.444,
+   "end": 5.493
+  },
+  {
+   "i": 2,
+   "text": "Your instinct says: run for the door.",
+   "start": 5.916,
+   "end": 8.35
+  },
+  {
+   "i": 3,
+   "text": "Don't.",
+   "start": 8.773,
+   "end": 9.478
+  },
+  {
+   "i": 4,
+   "text": "People get hurt trying to move.",
+   "start": 9.954,
+   "end": 11.942
+  },
+  {
+   "i": 5,
+   "text": "A doorway? That is an old myth.",
+   "start": 12.47,
+   "end": 14.462
+  },
+  {
+   "i": 6,
+   "text": "Modern doorways aren't any stronger than the walls.",
+   "start": 14.885,
+   "end": 17.892
+  },
+  {
+   "i": 7,
+   "text": "Here's what works.",
+   "start": 18.474,
+   "end": 19.595
+  },
+  {
+   "i": 8,
+   "text": "Drop to your hands and knees.",
+   "start": 20.018,
+   "end": 21.966
+  },
+  {
+   "i": 9,
+   "text": "Cover your head and neck.",
+   "start": 22.389,
+   "end": 24.108
+  },
+  {
+   "i": 10,
+   "text": "Get under a sturdy table.",
+   "start": 24.531,
+   "end": 26.119
+  },
+  {
+   "i": 11,
+   "text": "Hold on to its leg.",
+   "start": 26.542,
+   "end": 27.974
+  },
+  {
+   "i": 12,
+   "text": "No table? Crawl against an inside wall.",
+   "start": 28.503,
+   "end": 31.161
+  },
+  {
+   "i": 13,
+   "text": "Stay away from windows.",
+   "start": 31.689,
+   "end": 33.187
+  },
+  {
+   "i": 14,
+   "text": "Glass shatters and flies.",
+   "start": 33.609,
+   "end": 35.458
+  },
+  {
+   "i": 15,
+   "text": "The shaking can last a full minute.",
+   "start": 36.04,
+   "end": 38.397
+  },
+  {
+   "i": 16,
+   "text": "Don't run outside.",
+   "start": 38.926,
+   "end": 40.405
+  },
+  {
+   "i": 17,
+   "text": "Bricks and glass fall from above.",
+   "start": 40.828,
+   "end": 42.85
+  },
+  {
+   "i": 18,
+   "text": "Don't use the elevator.",
+   "start": 43.378,
+   "end": 44.909
+  },
+  {
+   "i": 19,
+   "text": "Wait until it fully stops.",
+   "start": 45.438,
+   "end": 47.232
+  },
+  {
+   "i": 20,
+   "text": "Silence. Dust settles.",
+   "start": 47.707,
+   "end": 49.257
+  },
+  {
+   "i": 21,
+   "text": "Expect aftershocks. Take the stairs.",
+   "start": 49.785,
+   "end": 52.194
+  },
+  {
+   "i": 22,
+   "text": "You lived because you dropped, covered, and held on.",
+   "start": 52.723,
+   "end": 55.65
+  },
+  {
+   "i": 23,
+   "text": "Would you have made it?",
+   "start": 56.337,
+   "end": 57.549
+  },
+  {
+   "i": 24,
+   "text": "Tell me in the comments.",
+   "start": 57.972,
+   "end": 59.395
+  },
+  {
+   "i": 25,
+   "text": "What if the ground started shaking...",
+   "start": 59.765,
+   "end": 61.7
+  }
+ ],
+ "words": [
+  {
+   "w": "What",
+   "p": 0,
+   "start": 0.0,
+   "end": 0.271
+  },
+  {
+   "w": "if",
+   "p": 0,
+   "start": 0.271,
+   "end": 0.451
+  },
+  {
+   "w": "the",
+   "p": 0,
+   "start": 0.451,
+   "end": 0.676
+  },
+  {
+   "w": "ground",
+   "p": 0,
+   "start": 0.676,
+   "end": 1.037
+  },
+  {
+   "w": "started",
+   "p": 0,
+   "start": 1.037,
+   "end": 1.443
+  },
+  {
+   "w": "shaking",
+   "p": 0,
+   "start": 1.443,
+   "end": 1.849
+  },
+  {
+   "w": "while",
+   "p": 0,
+   "start": 1.849,
+   "end": 2.164
+  },
+  {
+   "w": "you",
+   "p": 0,
+   "start": 2.164,
+   "end": 2.39
+  },
+  {
+   "w": "were",
+   "p": 0,
+   "start": 2.39,
+   "end": 2.66
+  },
+  {
+   "w": "inside?",
+   "p": 0,
+   "start": 2.66,
+   "end": 3.021
+  },
+  {
+   "w": "The",
+   "p": 1,
+   "start": 3.444,
+   "end": 3.754
+  },
+  {
+   "w": "floor",
+   "p": 1,
+   "start": 3.754,
+   "end": 4.189
+  },
+  {
+   "w": "jolts.",
+   "p": 1,
+   "start": 4.189,
+   "end": 4.623
+  },
+  {
+   "w": "Lamps",
+   "p": 1,
+   "start": 4.623,
+   "end": 5.058
+  },
+  {
+   "w": "swing.",
+   "p": 1,
+   "start": 5.058,
+   "end": 5.493
+  },
+  {
+   "w": "Your",
+   "p": 2,
+   "start": 5.916,
+   "end": 6.255
+  },
+  {
+   "w": "instinct",
+   "p": 2,
+   "start": 6.255,
+   "end": 6.822
+  },
+  {
+   "w": "says:",
+   "p": 2,
+   "start": 6.822,
+   "end": 7.161
+  },
+  {
+   "w": "run",
+   "p": 2,
+   "start": 7.161,
+   "end": 7.445
+  },
+  {
+   "w": "for",
+   "p": 2,
+   "start": 7.445,
+   "end": 7.728
+  },
+  {
+   "w": "the",
+   "p": 2,
+   "start": 7.728,
+   "end": 8.011
+  },
+  {
+   "w": "door.",
+   "p": 2,
+   "start": 8.011,
+   "end": 8.35
+  },
+  {
+   "w": "Don't.",
+   "p": 3,
+   "start": 8.773,
+   "end": 9.478
+  },
+  {
+   "w": "People",
+   "p": 4,
+   "start": 9.954,
+   "end": 10.383
+  },
+  {
+   "w": "get",
+   "p": 4,
+   "start": 10.383,
+   "end": 10.652
+  },
+  {
+   "w": "hurt",
+   "p": 4,
+   "start": 10.652,
+   "end": 10.975
+  },
+  {
+   "w": "trying",
+   "p": 4,
+   "start": 10.975,
+   "end": 11.404
+  },
+  {
+   "w": "to",
+   "p": 4,
+   "start": 11.404,
+   "end": 11.619
+  },
+  {
+   "w": "move.",
+   "p": 4,
+   "start": 11.619,
+   "end": 11.942
+  },
+  {
+   "w": "A",
+   "p": 5,
+   "start": 12.47,
+   "end": 12.632
+  },
+  {
+   "w": "doorway?",
+   "p": 5,
+   "start": 12.632,
+   "end": 13.116
+  },
+  {
+   "w": "That",
+   "p": 5,
+   "start": 13.116,
+   "end": 13.439
+  },
+  {
+   "w": "is",
+   "p": 5,
+   "start": 13.439,
+   "end": 13.655
+  },
+  {
+   "w": "an",
+   "p": 5,
+   "start": 13.655,
+   "end": 13.87
+  },
+  {
+   "w": "old",
+   "p": 5,
+   "start": 13.87,
+   "end": 14.139
+  },
+  {
+   "w": "myth.",
+   "p": 5,
+   "start": 14.139,
+   "end": 14.462
+  },
+  {
+   "w": "Modern",
+   "p": 6,
+   "start": 14.885,
+   "end": 15.3
+  },
+  {
+   "w": "doorways",
+   "p": 6,
+   "start": 15.3,
+   "end": 15.818
+  },
+  {
+   "w": "aren't",
+   "p": 6,
+   "start": 15.818,
+   "end": 16.181
+  },
+  {
+   "w": "any",
+   "p": 6,
+   "start": 16.181,
+   "end": 16.441
+  },
+  {
+   "w": "stronger",
+   "p": 6,
+   "start": 16.441,
+   "end": 16.959
+  },
+  {
+   "w": "than",
+   "p": 6,
+   "start": 16.959,
+   "end": 17.27
+  },
+  {
+   "w": "the",
+   "p": 6,
+   "start": 17.27,
+   "end": 17.529
+  },
+  {
+   "w": "walls.",
+   "p": 6,
+   "start": 17.529,
+   "end": 17.892
+  },
+  {
+   "w": "Here's",
+   "p": 7,
+   "start": 18.474,
+   "end": 18.866
+  },
+  {
+   "w": "what",
+   "p": 7,
+   "start": 18.866,
+   "end": 19.203
+  },
+  {
+   "w": "works.",
+   "p": 7,
+   "start": 19.203,
+   "end": 19.595
+  },
+  {
+   "w": "Drop",
+   "p": 8,
+   "start": 20.018,
+   "end": 20.352
+  },
+  {
+   "w": "to",
+   "p": 8,
+   "start": 20.352,
+   "end": 20.575
+  },
+  {
+   "w": "your",
+   "p": 8,
+   "start": 20.575,
+   "end": 20.909
+  },
+  {
+   "w": "hands",
+   "p": 8,
+   "start": 20.909,
+   "end": 21.298
+  },
+  {
+   "w": "and",
+   "p": 8,
+   "start": 21.298,
+   "end": 21.577
+  },
+  {
+   "w": "knees.",
+   "p": 8,
+   "start": 21.577,
+   "end": 21.966
+  },
+  {
+   "w": "Cover",
+   "p": 9,
+   "start": 22.389,
+   "end": 22.79
+  },
+  {
+   "w": "your",
+   "p": 9,
+   "start": 22.79,
+   "end": 23.134
+  },
+  {
+   "w": "head",
+   "p": 9,
+   "start": 23.134,
+   "end": 23.478
+  },
+  {
+   "w": "and",
+   "p": 9,
+   "start": 23.478,
+   "end": 23.765
+  },
+  {
+   "w": "neck.",
+   "p": 9,
+   "start": 23.765,
+   "end": 24.108
+  },
+  {
+   "w": "Get",
+   "p": 10,
+   "start": 24.531,
+   "end": 24.796
+  },
+  {
+   "w": "under",
+   "p": 10,
+   "start": 24.796,
+   "end": 25.167
+  },
+  {
+   "w": "a",
+   "p": 10,
+   "start": 25.167,
+   "end": 25.325
+  },
+  {
+   "w": "sturdy",
+   "p": 10,
+   "start": 25.325,
+   "end": 25.749
+  },
+  {
+   "w": "table.",
+   "p": 10,
+   "start": 25.749,
+   "end": 26.119
+  },
+  {
+   "w": "Hold",
+   "p": 11,
+   "start": 26.542,
+   "end": 26.9
+  },
+  {
+   "w": "on",
+   "p": 11,
+   "start": 26.9,
+   "end": 27.139
+  },
+  {
+   "w": "to",
+   "p": 11,
+   "start": 27.139,
+   "end": 27.378
+  },
+  {
+   "w": "its",
+   "p": 11,
+   "start": 27.378,
+   "end": 27.676
+  },
+  {
+   "w": "leg.",
+   "p": 11,
+   "start": 27.676,
+   "end": 27.974
+  },
+  {
+   "w": "No",
+   "p": 12,
+   "start": 28.503,
+   "end": 28.739
+  },
+  {
+   "w": "table?",
+   "p": 12,
+   "start": 28.739,
+   "end": 29.152
+  },
+  {
+   "w": "Crawl",
+   "p": 12,
+   "start": 29.152,
+   "end": 29.566
+  },
+  {
+   "w": "against",
+   "p": 12,
+   "start": 29.566,
+   "end": 30.097
+  },
+  {
+   "w": "an",
+   "p": 12,
+   "start": 30.097,
+   "end": 30.334
+  },
+  {
+   "w": "inside",
+   "p": 12,
+   "start": 30.334,
+   "end": 30.806
+  },
+  {
+   "w": "wall.",
+   "p": 12,
+   "start": 30.806,
+   "end": 31.161
+  },
+  {
+   "w": "Stay",
+   "p": 13,
+   "start": 31.689,
+   "end": 32.022
+  },
+  {
+   "w": "away",
+   "p": 13,
+   "start": 32.022,
+   "end": 32.355
+  },
+  {
+   "w": "from",
+   "p": 13,
+   "start": 32.355,
+   "end": 32.687
+  },
+  {
+   "w": "windows.",
+   "p": 13,
+   "start": 32.687,
+   "end": 33.187
+  },
+  {
+   "w": "Glass",
+   "p": 14,
+   "start": 33.609,
+   "end": 34.056
+  },
+  {
+   "w": "shatters",
+   "p": 14,
+   "start": 34.056,
+   "end": 34.693
+  },
+  {
+   "w": "and",
+   "p": 14,
+   "start": 34.693,
+   "end": 35.012
+  },
+  {
+   "w": "flies.",
+   "p": 14,
+   "start": 35.012,
+   "end": 35.458
+  },
+  {
+   "w": "The",
+   "p": 15,
+   "start": 36.04,
+   "end": 36.32
+  },
+  {
+   "w": "shaking",
+   "p": 15,
+   "start": 36.32,
+   "end": 36.826
+  },
+  {
+   "w": "can",
+   "p": 15,
+   "start": 36.826,
+   "end": 37.106
+  },
+  {
+   "w": "last",
+   "p": 15,
+   "start": 37.106,
+   "end": 37.443
+  },
+  {
+   "w": "a",
+   "p": 15,
+   "start": 37.443,
+   "end": 37.611
+  },
+  {
+   "w": "full",
+   "p": 15,
+   "start": 37.611,
+   "end": 37.948
+  },
+  {
+   "w": "minute.",
+   "p": 15,
+   "start": 37.948,
+   "end": 38.397
+  },
+  {
+   "w": "Don't",
+   "p": 16,
+   "start": 38.926,
+   "end": 39.37
+  },
+  {
+   "w": "run",
+   "p": 16,
+   "start": 39.37,
+   "end": 39.739
+  },
+  {
+   "w": "outside.",
+   "p": 16,
+   "start": 39.739,
+   "end": 40.405
+  },
+  {
+   "w": "Bricks",
+   "p": 17,
+   "start": 40.828,
+   "end": 41.243
+  },
+  {
+   "w": "and",
+   "p": 17,
+   "start": 41.243,
+   "end": 41.502
+  },
+  {
+   "w": "glass",
+   "p": 17,
+   "start": 41.502,
+   "end": 41.865
+  },
+  {
+   "w": "fall",
+   "p": 17,
+   "start": 41.865,
+   "end": 42.176
+  },
+  {
+   "w": "from",
+   "p": 17,
+   "start": 42.176,
+   "end": 42.487
+  },
+  {
+   "w": "above.",
+   "p": 17,
+   "start": 42.487,
+   "end": 42.85
+  },
+  {
+   "w": "Don't",
+   "p": 18,
+   "start": 43.378,
+   "end": 43.732
+  },
+  {
+   "w": "use",
+   "p": 18,
+   "start": 43.732,
+   "end": 44.026
+  },
+  {
+   "w": "the",
+   "p": 18,
+   "start": 44.026,
+   "end": 44.321
+  },
+  {
+   "w": "elevator.",
+   "p": 18,
+   "start": 44.321,
+   "end": 44.909
+  },
+  {
+   "w": "Wait",
+   "p": 19,
+   "start": 45.438,
+   "end": 45.785
+  },
+  {
+   "w": "until",
+   "p": 19,
+   "start": 45.785,
+   "end": 46.19
+  },
+  {
+   "w": "it",
+   "p": 19,
+   "start": 46.19,
+   "end": 46.422
+  },
+  {
+   "w": "fully",
+   "p": 19,
+   "start": 46.422,
+   "end": 46.827
+  },
+  {
+   "w": "stops.",
+   "p": 19,
+   "start": 46.827,
+   "end": 47.232
+  },
+  {
+   "w": "Silence.",
+   "p": 20,
+   "start": 47.707,
+   "end": 48.288
+  },
+  {
+   "w": "Dust",
+   "p": 20,
+   "start": 48.288,
+   "end": 48.676
+  },
+  {
+   "w": "settles.",
+   "p": 20,
+   "start": 48.676,
+   "end": 49.257
+  },
+  {
+   "w": "Expect",
+   "p": 21,
+   "start": 49.785,
+   "end": 50.267
+  },
+  {
+   "w": "aftershocks.",
+   "p": 21,
+   "start": 50.267,
+   "end": 51.05
+  },
+  {
+   "w": "Take",
+   "p": 21,
+   "start": 51.05,
+   "end": 51.411
+  },
+  {
+   "w": "the",
+   "p": 21,
+   "start": 51.411,
+   "end": 51.712
+  },
+  {
+   "w": "stairs.",
+   "p": 21,
+   "start": 51.712,
+   "end": 52.194
+  },
+  {
+   "w": "You",
+   "p": 22,
+   "start": 52.723,
+   "end": 52.971
+  },
+  {
+   "w": "lived",
+   "p": 22,
+   "start": 52.971,
+   "end": 53.318
+  },
+  {
+   "w": "because",
+   "p": 22,
+   "start": 53.318,
+   "end": 53.765
+  },
+  {
+   "w": "you",
+   "p": 22,
+   "start": 53.765,
+   "end": 54.013
+  },
+  {
+   "w": "dropped,",
+   "p": 22,
+   "start": 54.013,
+   "end": 54.459
+  },
+  {
+   "w": "covered,",
+   "p": 22,
+   "start": 54.459,
+   "end": 54.906
+  },
+  {
+   "w": "and",
+   "p": 22,
+   "start": 54.906,
+   "end": 55.154
+  },
+  {
+   "w": "held",
+   "p": 22,
+   "start": 55.154,
+   "end": 55.452
+  },
+  {
+   "w": "on.",
+   "p": 22,
+   "start": 55.452,
+   "end": 55.65
+  },
+  {
+   "w": "Would",
+   "p": 23,
+   "start": 56.337,
+   "end": 56.64
+  },
+  {
+   "w": "you",
+   "p": 23,
+   "start": 56.64,
+   "end": 56.857
+  },
+  {
+   "w": "have",
+   "p": 23,
+   "start": 56.857,
+   "end": 57.116
+  },
+  {
+   "w": "made",
+   "p": 23,
+   "start": 57.116,
+   "end": 57.376
+  },
+  {
+   "w": "it?",
+   "p": 23,
+   "start": 57.376,
+   "end": 57.549
+  },
+  {
+   "w": "Tell",
+   "p": 24,
+   "start": 57.972,
+   "end": 58.266
+  },
+  {
+   "w": "me",
+   "p": 24,
+   "start": 58.266,
+   "end": 58.463
+  },
+  {
+   "w": "in",
+   "p": 24,
+   "start": 58.463,
+   "end": 58.659
+  },
+  {
+   "w": "the",
+   "p": 24,
+   "start": 58.659,
+   "end": 58.904
+  },
+  {
+   "w": "comments.",
+   "p": 24,
+   "start": 58.904,
+   "end": 59.395
+  },
+  {
+   "w": "What",
+   "p": 25,
+   "start": 59.765,
+   "end": 60.048
+  },
+  {
+   "w": "if",
+   "p": 25,
+   "start": 60.048,
+   "end": 60.237
+  },
+  {
+   "w": "the",
+   "p": 25,
+   "start": 60.237,
+   "end": 60.473
+  },
+  {
+   "w": "ground",
+   "p": 25,
+   "start": 60.473,
+   "end": 60.851
+  },
+  {
+   "w": "started",
+   "p": 25,
+   "start": 60.851,
+   "end": 61.275
+  },
+  {
+   "w": "shaking...",
+   "p": 25,
+   "start": 61.275,
+   "end": 61.7
+  }
+ ]
+}

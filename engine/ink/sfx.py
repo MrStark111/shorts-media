@@ -73,6 +73,15 @@ elif name=='BEAR':
     add(P(10)+0.2,ping(1320,0.5),0.35); add(P(20)+0.2,ping(1760,1.0),0.4)
     add(P(21),pad(P(23)-P(21),[392,494,587],0.1),1)
     add(P(24)-0.1,boom(1.2,45),0.4)
+elif name=='EQ':
+    bed(0,D,0.02,0.5,0.35); bed(0,P(20),0.006,1.1,0.5); crickets(P(20),D,0.5)
+    for tt in [P(0)+0.2,P(1)+0.3,P(4)+0.2,P(14)+0.3,P(17)+0.2,P(17)+0.8]: add(tt,boom(1.2,42),0.7)
+    for tt in [P(1),P(2),P(5),P(8),P(13),P(16),P(18),P(20),P(21)]: add(tt-0.25,whoosh(0.6),0.4)
+    for k in range(8): add(P(2)+k*0.4,beat(),0.7)
+    for k in range(6): add(P(14)+k*0.07,lp(rng.standard_normal(int(SR*0.2)),0.35)*env(int(SR*0.2),0.002,0.06),0.8)
+    add(P(13)+0.9,ping(1320,0.5),0.3); add(P(20)+0.2,ping(1760,1.0),0.4)
+    add(P(21),pad(P(23)-P(21),[392,494,587],0.1),1)
+    add(P(25)-0.1,boom(1.2,45),0.4)
 elif name=='AFK':
     bed(0,D,0.012,0.4); crickets(P(1),P(14),0.5)
     for tt in [P(1),P(5),P(8),P(14),P(22),P(25),P(28)]: add(tt-0.25,whoosh(0.5),0.35)
