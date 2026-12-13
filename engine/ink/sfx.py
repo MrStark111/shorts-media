@@ -62,6 +62,17 @@ elif name=='LT':
     add(P(12)+0.9,ping(1320,0.5),0.35); add(P(19)+0.2,ping(1760,1.0),0.4)
     add(P(20),pad(P(22)-P(20),[392,494,587],0.1),1)
     add(P(23)-0.1,boom(1.2,45),0.4)
+elif name=='BEAR':
+    bed(0,D,0.02,0.6,0.35); bed(P(1),P(20),0.012,0.5,0.4); crickets(P(20),D,0.6)
+    for tt in [P(1)+0.1,P(14)+0.3,P(14)+0.9,P(17)+0.3]: add(tt,boom(1.2,45),0.7)
+    for tt in [P(1),P(2),P(5),P(8),P(12),P(16),P(18),P(20)]: add(tt-0.25,whoosh(0.6),0.4)
+    for k in range(6): add(P(3)+k*0.5,beat(),0.7)
+    for k in range(6): add(P(6)+k*0.45,beat(),0.8)
+    for k in range(4): add(P(15)+k*0.45,lp(rng.standard_normal(int(SR*0.25)),0.15)*env(int(SR*0.25),0.01,0.08),0.9)
+    add(P(16)+0.1,lp(rng.standard_normal(int(SR*1.4)),0.5)*env(int(SR*1.4),0.01,0.5),0.7)
+    add(P(10)+0.2,ping(1320,0.5),0.35); add(P(20)+0.2,ping(1760,1.0),0.4)
+    add(P(21),pad(P(23)-P(21),[392,494,587],0.1),1)
+    add(P(24)-0.1,boom(1.2,45),0.4)
 elif name=='AFK':
     bed(0,D,0.012,0.4); crickets(P(1),P(14),0.5)
     for tt in [P(1),P(5),P(8),P(14),P(22),P(25),P(28)]: add(tt-0.25,whoosh(0.5),0.35)
