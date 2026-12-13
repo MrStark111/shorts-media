@@ -33,10 +33,11 @@
    "file": "videos/roblox_13_afk_kid.mp4",
    "commit": "e004563db3229aabf4ec23944a1ac1f061045fba",
    "compte": "roblox",
-   "status": "pending",
+   "status": "scheduled",
    "tiktok_text": "A kid stood in my Roblox server for 99 days and never moved… I stayed next to him 🥺 wait for the end #roblox #robloxstory #storytime #wholesome #fyp",
    "youtube_title": "The AFK Kid Never Moved for 99 Days… Then He Typed This",
-   "youtube_text": "Everyone laughed at the AFK kid. I just stood next to him, every night. On day 99, he finally typed something. #roblox #robloxstory #storytime #shorts"
+   "youtube_text": "Everyone laughed at the AFK kid. I just stood next to him, every night. On day 99, he finally typed something. #roblox #robloxstory #storytime #shorts",
+   "note": "TikTok Roblox 6b1e90252efac0defc174b65 + YouTube 6b1e9026bee0e9daaedd5e42, 2026-12-14 18:00 Paris"
   },
   {
    "file": "videos/gary_rock_12.mp4",
@@ -89,11 +90,12 @@
   {
    "file": "videos/wys_08_bear.mp4",
    "compte": "wys",
-   "status": "pending",
+   "status": "scheduled",
    "tiktok_text": "A bear stands up 30 meters away. Your instinct says RUN… that's the worst move. Would you survive? 🐻 #wouldyousurvive #survival #bear #whatif #fyp",
    "youtube_title": "Bear on the Trail: Why You Must Never Run",
    "youtube_text": "Don't run. Stay calm, talk low, raise your arms, back away slowly. If it charges, play dead. Would you have made it? #wouldyousurvive #survival #bear #shorts",
-   "commit": "7d5838355df443d232c4b877727c6a7b3bbfe21b"
+   "commit": "7d5838355df443d232c4b877727c6a7b3bbfe21b",
+   "note": "TikTok WYS 6b1e9026576400542878699a + YouTube 6b1e9032bee0e9daaedd6018, 2026-12-15 01:15 Paris (YouTube max 2/jour)"
   }
  ]
 }
