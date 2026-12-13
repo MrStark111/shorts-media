@@ -1,0 +1,1225 @@
+{
+ "duration": 61.7,
+ "phrases": [
+  {
+   "i": 0,
+   "text": "In this town, a timer floats over your head... counting down to the day you meet your best friend.",
+   "start": 0.0,
+   "end": 4.776
+  },
+  {
+   "i": 1,
+   "text": "Everyone's timer was ticking.",
+   "start": 5.238,
+   "end": 6.635
+  },
+  {
+   "i": 2,
+   "text": "Days. Hours. Minutes. Seconds.",
+   "start": 6.943,
+   "end": 8.678
+  },
+  {
+   "i": 3,
+   "text": "Mine said zero. Zero, zero, zero.",
+   "start": 9.139,
+   "end": 11.552
+  },
+  {
+   "i": 4,
+   "text": "Stuck. Since the day I joined.",
+   "start": 11.962,
+   "end": 13.483
+  },
+  {
+   "i": 5,
+   "text": "Kids pointed. Broken timer.",
+   "start": 13.945,
+   "end": 15.682
+  },
+  {
+   "i": 6,
+   "text": "They said: nobody will ever like you.",
+   "start": 15.989,
+   "end": 17.898
+  },
+  {
+   "i": 7,
+   "text": "So I stopped looking up.",
+   "start": 18.411,
+   "end": 19.599
+  },
+  {
+   "i": 8,
+   "text": "I watched other timers hit zero.",
+   "start": 20.009,
+   "end": 21.611
+  },
+  {
+   "i": 9,
+   "text": "Confetti. Two strangers hugging.",
+   "start": 21.97,
+   "end": 23.621
+  },
+  {
+   "i": 10,
+   "text": "I clapped for everyone.",
+   "start": 24.082,
+   "end": 25.221
+  },
+  {
+   "i": 11,
+   "text": "And every day, one kid sat on the bench next to me.",
+   "start": 25.733,
+   "end": 28.279
+  },
+  {
+   "i": 12,
+   "text": "Jake. Same bench. Same spot.",
+   "start": 28.689,
+   "end": 30.426
+  },
+  {
+   "i": 13,
+   "text": "His timer was broken too.",
+   "start": 30.888,
+   "end": 32.284
+  },
+  {
+   "i": 14,
+   "text": "Zero, zero, zero.",
+   "start": 32.642,
+   "end": 33.943
+  },
+  {
+   "i": 15,
+   "text": "I never thought about it.",
+   "start": 34.455,
+   "end": 35.601
+  },
+  {
+   "i": 16,
+   "text": "Until the whole town gathered at the fountain.",
+   "start": 36.063,
+   "end": 38.029
+  },
+  {
+   "i": 17,
+   "text": "An old lady looked at us and said:",
+   "start": 38.439,
+   "end": 39.991
+  },
+  {
+   "i": 18,
+   "text": "Timers only count to strangers.",
+   "start": 40.35,
+   "end": 42.182
+  },
+  {
+   "i": 19,
+   "text": "Zero doesn't mean never.",
+   "start": 42.694,
+   "end": 43.979
+  },
+  {
+   "i": 20,
+   "text": "It means you already met.",
+   "start": 44.389,
+   "end": 45.666
+  },
+  {
+   "i": 21,
+   "text": "I turned to Jake.",
+   "start": 46.23,
+   "end": 47.154
+  },
+  {
+   "i": 22,
+   "text": "Same bench. Every day. Since day one.",
+   "start": 47.564,
+   "end": 49.884
+  },
+  {
+   "i": 23,
+   "text": "He smiled.",
+   "start": 50.397,
+   "end": 51.135
+  },
+  {
+   "i": 24,
+   "text": "Took you long enough.",
+   "start": 51.494,
+   "end": 52.673
+  },
+  {
+   "i": 25,
+   "text": "My timer wasn't broken.",
+   "start": 53.237,
+   "end": 54.561
+  },
+  {
+   "i": 26,
+   "text": "My best friend was already sitting next to me.",
+   "start": 54.971,
+   "end": 57.141
+  },
+  {
+   "i": 27,
+   "text": "Who's been sitting next to you?",
+   "start": 57.705,
+   "end": 58.925
+  },
+  {
+   "i": 28,
+   "text": "In this town, a timer floats over your head...",
+   "start": 59.335,
+   "end": 61.7
+  }
+ ],
+ "words": [
+  {
+   "w": "In",
+   "p": 0,
+   "start": 0.0,
+   "end": 0.169
+  },
+  {
+   "w": "this",
+   "p": 0,
+   "start": 0.169,
+   "end": 0.423
+  },
+  {
+   "w": "town,",
+   "p": 0,
+   "start": 0.423,
+   "end": 0.676
+  },
+  {
+   "w": "a",
+   "p": 0,
+   "start": 0.676,
+   "end": 0.803
+  },
+  {
+   "w": "timer",
+   "p": 0,
+   "start": 0.803,
+   "end": 1.099
+  },
+  {
+   "w": "floats",
+   "p": 0,
+   "start": 1.099,
+   "end": 1.437
+  },
+  {
+   "w": "over",
+   "p": 0,
+   "start": 1.437,
+   "end": 1.691
+  },
+  {
+   "w": "your",
+   "p": 0,
+   "start": 1.691,
+   "end": 1.944
+  },
+  {
+   "w": "head...",
+   "p": 0,
+   "start": 1.944,
+   "end": 2.198
+  },
+  {
+   "w": "counting",
+   "p": 0,
+   "start": 2.198,
+   "end": 2.621
+  },
+  {
+   "w": "down",
+   "p": 0,
+   "start": 2.621,
+   "end": 2.874
+  },
+  {
+   "w": "to",
+   "p": 0,
+   "start": 2.874,
+   "end": 3.043
+  },
+  {
+   "w": "the",
+   "p": 0,
+   "start": 3.043,
+   "end": 3.255
+  },
+  {
+   "w": "day",
+   "p": 0,
+   "start": 3.255,
+   "end": 3.466
+  },
+  {
+   "w": "you",
+   "p": 0,
+   "start": 3.466,
+   "end": 3.677
+  },
+  {
+   "w": "meet",
+   "p": 0,
+   "start": 3.677,
+   "end": 3.931
+  },
+  {
+   "w": "your",
+   "p": 0,
+   "start": 3.931,
+   "end": 4.184
+  },
+  {
+   "w": "best",
+   "p": 0,
+   "start": 4.184,
+   "end": 4.438
+  },
+  {
+   "w": "friend.",
+   "p": 0,
+   "start": 4.438,
+   "end": 4.776
+  },
+  {
+   "w": "Everyone's",
+   "p": 1,
+   "start": 5.238,
+   "end": 5.718
+  },
+  {
+   "w": "timer",
+   "p": 1,
+   "start": 5.718,
+   "end": 6.024
+  },
+  {
+   "w": "was",
+   "p": 1,
+   "start": 6.024,
+   "end": 6.242
+  },
+  {
+   "w": "ticking.",
+   "p": 1,
+   "start": 6.242,
+   "end": 6.635
+  },
+  {
+   "w": "Days.",
+   "p": 2,
+   "start": 6.943,
+   "end": 7.279
+  },
+  {
+   "w": "Hours.",
+   "p": 2,
+   "start": 7.279,
+   "end": 7.67
+  },
+  {
+   "w": "Minutes.",
+   "p": 2,
+   "start": 7.67,
+   "end": 8.174
+  },
+  {
+   "w": "Seconds.",
+   "p": 2,
+   "start": 8.174,
+   "end": 8.678
+  },
+  {
+   "w": "Mine",
+   "p": 3,
+   "start": 9.139,
+   "end": 9.541
+  },
+  {
+   "w": "said",
+   "p": 3,
+   "start": 9.541,
+   "end": 9.943
+  },
+  {
+   "w": "zero.",
+   "p": 3,
+   "start": 9.943,
+   "end": 10.346
+  },
+  {
+   "w": "Zero,",
+   "p": 3,
+   "start": 10.346,
+   "end": 10.748
+  },
+  {
+   "w": "zero,",
+   "p": 3,
+   "start": 10.748,
+   "end": 11.15
+  },
+  {
+   "w": "zero.",
+   "p": 3,
+   "start": 11.15,
+   "end": 11.552
+  },
+  {
+   "w": "Stuck.",
+   "p": 4,
+   "start": 11.962,
+   "end": 12.266
+  },
+  {
+   "w": "Since",
+   "p": 4,
+   "start": 12.266,
+   "end": 12.571
+  },
+  {
+   "w": "the",
+   "p": 4,
+   "start": 12.571,
+   "end": 12.788
+  },
+  {
+   "w": "day",
+   "p": 4,
+   "start": 12.788,
+   "end": 13.005
+  },
+  {
+   "w": "I",
+   "p": 4,
+   "start": 13.005,
+   "end": 13.136
+  },
+  {
+   "w": "joined.",
+   "p": 4,
+   "start": 13.136,
+   "end": 13.483
+  },
+  {
+   "w": "Kids",
+   "p": 5,
+   "start": 13.945,
+   "end": 14.292
+  },
+  {
+   "w": "pointed.",
+   "p": 5,
+   "start": 14.292,
+   "end": 14.813
+  },
+  {
+   "w": "Broken",
+   "p": 5,
+   "start": 14.813,
+   "end": 15.277
+  },
+  {
+   "w": "timer.",
+   "p": 5,
+   "start": 15.277,
+   "end": 15.682
+  },
+  {
+   "w": "They",
+   "p": 6,
+   "start": 15.989,
+   "end": 16.256
+  },
+  {
+   "w": "said:",
+   "p": 6,
+   "start": 16.256,
+   "end": 16.522
+  },
+  {
+   "w": "nobody",
+   "p": 6,
+   "start": 16.522,
+   "end": 16.877
+  },
+  {
+   "w": "will",
+   "p": 6,
+   "start": 16.877,
+   "end": 17.144
+  },
+  {
+   "w": "ever",
+   "p": 6,
+   "start": 17.144,
+   "end": 17.41
+  },
+  {
+   "w": "like",
+   "p": 6,
+   "start": 17.41,
+   "end": 17.676
+  },
+  {
+   "w": "you.",
+   "p": 6,
+   "start": 17.676,
+   "end": 17.898
+  },
+  {
+   "w": "So",
+   "p": 7,
+   "start": 18.411,
+   "end": 18.575
+  },
+  {
+   "w": "I",
+   "p": 7,
+   "start": 18.575,
+   "end": 18.698
+  },
+  {
+   "w": "stopped",
+   "p": 7,
+   "start": 18.698,
+   "end": 19.066
+  },
+  {
+   "w": "looking",
+   "p": 7,
+   "start": 19.066,
+   "end": 19.435
+  },
+  {
+   "w": "up.",
+   "p": 7,
+   "start": 19.435,
+   "end": 19.599
+  },
+  {
+   "w": "I",
+   "p": 8,
+   "start": 20.009,
+   "end": 20.135
+  },
+  {
+   "w": "watched",
+   "p": 8,
+   "start": 20.135,
+   "end": 20.515
+  },
+  {
+   "w": "other",
+   "p": 8,
+   "start": 20.515,
+   "end": 20.81
+  },
+  {
+   "w": "timers",
+   "p": 8,
+   "start": 20.81,
+   "end": 21.147
+  },
+  {
+   "w": "hit",
+   "p": 8,
+   "start": 21.147,
+   "end": 21.358
+  },
+  {
+   "w": "zero.",
+   "p": 8,
+   "start": 21.358,
+   "end": 21.611
+  },
+  {
+   "w": "Confetti.",
+   "p": 9,
+   "start": 21.97,
+   "end": 22.442
+  },
+  {
+   "w": "Two",
+   "p": 9,
+   "start": 22.442,
+   "end": 22.677
+  },
+  {
+   "w": "strangers",
+   "p": 9,
+   "start": 22.677,
+   "end": 23.196
+  },
+  {
+   "w": "hugging.",
+   "p": 9,
+   "start": 23.196,
+   "end": 23.621
+  },
+  {
+   "w": "I",
+   "p": 10,
+   "start": 24.082,
+   "end": 24.209
+  },
+  {
+   "w": "clapped",
+   "p": 10,
+   "start": 24.209,
+   "end": 24.588
+  },
+  {
+   "w": "for",
+   "p": 10,
+   "start": 24.588,
+   "end": 24.799
+  },
+  {
+   "w": "everyone.",
+   "p": 10,
+   "start": 24.799,
+   "end": 25.221
+  },
+  {
+   "w": "And",
+   "p": 11,
+   "start": 25.733,
+   "end": 25.939
+  },
+  {
+   "w": "every",
+   "p": 11,
+   "start": 25.939,
+   "end": 26.226
+  },
+  {
+   "w": "day,",
+   "p": 11,
+   "start": 26.226,
+   "end": 26.431
+  },
+  {
+   "w": "one",
+   "p": 11,
+   "start": 26.431,
+   "end": 26.637
+  },
+  {
+   "w": "kid",
+   "p": 11,
+   "start": 26.637,
+   "end": 26.842
+  },
+  {
+   "w": "sat",
+   "p": 11,
+   "start": 26.842,
+   "end": 27.047
+  },
+  {
+   "w": "on",
+   "p": 11,
+   "start": 27.047,
+   "end": 27.212
+  },
+  {
+   "w": "the",
+   "p": 11,
+   "start": 27.212,
+   "end": 27.417
+  },
+  {
+   "w": "bench",
+   "p": 11,
+   "start": 27.417,
+   "end": 27.704
+  },
+  {
+   "w": "next",
+   "p": 11,
+   "start": 27.704,
+   "end": 27.951
+  },
+  {
+   "w": "to",
+   "p": 11,
+   "start": 27.951,
+   "end": 28.115
+  },
+  {
+   "w": "me.",
+   "p": 11,
+   "start": 28.115,
+   "end": 28.279
+  },
+  {
+   "w": "Jake.",
+   "p": 12,
+   "start": 28.689,
+   "end": 29.026
+  },
+  {
+   "w": "Same",
+   "p": 12,
+   "start": 29.026,
+   "end": 29.362
+  },
+  {
+   "w": "bench.",
+   "p": 12,
+   "start": 29.362,
+   "end": 29.754
+  },
+  {
+   "w": "Same",
+   "p": 12,
+   "start": 29.754,
+   "end": 30.09
+  },
+  {
+   "w": "spot.",
+   "p": 12,
+   "start": 30.09,
+   "end": 30.426
+  },
+  {
+   "w": "His",
+   "p": 13,
+   "start": 30.888,
+   "end": 31.12
+  },
+  {
+   "w": "timer",
+   "p": 13,
+   "start": 31.12,
+   "end": 31.446
+  },
+  {
+   "w": "was",
+   "p": 13,
+   "start": 31.446,
+   "end": 31.679
+  },
+  {
+   "w": "broken",
+   "p": 13,
+   "start": 31.679,
+   "end": 32.051
+  },
+  {
+   "w": "too.",
+   "p": 13,
+   "start": 32.051,
+   "end": 32.284
+  },
+  {
+   "w": "Zero,",
+   "p": 14,
+   "start": 32.642,
+   "end": 33.076
+  },
+  {
+   "w": "zero,",
+   "p": 14,
+   "start": 33.076,
+   "end": 33.509
+  },
+  {
+   "w": "zero.",
+   "p": 14,
+   "start": 33.509,
+   "end": 33.943
+  },
+  {
+   "w": "I",
+   "p": 15,
+   "start": 34.455,
+   "end": 34.57
+  },
+  {
+   "w": "never",
+   "p": 15,
+   "start": 34.57,
+   "end": 34.837
+  },
+  {
+   "w": "thought",
+   "p": 15,
+   "start": 34.837,
+   "end": 35.181
+  },
+  {
+   "w": "about",
+   "p": 15,
+   "start": 35.181,
+   "end": 35.448
+  },
+  {
+   "w": "it.",
+   "p": 15,
+   "start": 35.448,
+   "end": 35.601
+  },
+  {
+   "w": "Until",
+   "p": 16,
+   "start": 36.063,
+   "end": 36.318
+  },
+  {
+   "w": "the",
+   "p": 16,
+   "start": 36.318,
+   "end": 36.5
+  },
+  {
+   "w": "whole",
+   "p": 16,
+   "start": 36.5,
+   "end": 36.754
+  },
+  {
+   "w": "town",
+   "p": 16,
+   "start": 36.754,
+   "end": 36.973
+  },
+  {
+   "w": "gathered",
+   "p": 16,
+   "start": 36.973,
+   "end": 37.337
+  },
+  {
+   "w": "at",
+   "p": 16,
+   "start": 37.337,
+   "end": 37.483
+  },
+  {
+   "w": "the",
+   "p": 16,
+   "start": 37.483,
+   "end": 37.665
+  },
+  {
+   "w": "fountain.",
+   "p": 16,
+   "start": 37.665,
+   "end": 38.029
+  },
+  {
+   "w": "An",
+   "p": 17,
+   "start": 38.439,
+   "end": 38.587
+  },
+  {
+   "w": "old",
+   "p": 17,
+   "start": 38.587,
+   "end": 38.772
+  },
+  {
+   "w": "lady",
+   "p": 17,
+   "start": 38.772,
+   "end": 38.993
+  },
+  {
+   "w": "looked",
+   "p": 17,
+   "start": 38.993,
+   "end": 39.289
+  },
+  {
+   "w": "at",
+   "p": 17,
+   "start": 39.289,
+   "end": 39.437
+  },
+  {
+   "w": "us",
+   "p": 17,
+   "start": 39.437,
+   "end": 39.584
+  },
+  {
+   "w": "and",
+   "p": 17,
+   "start": 39.584,
+   "end": 39.769
+  },
+  {
+   "w": "said:",
+   "p": 17,
+   "start": 39.769,
+   "end": 39.991
+  },
+  {
+   "w": "Timers",
+   "p": 18,
+   "start": 40.35,
+   "end": 40.757
+  },
+  {
+   "w": "only",
+   "p": 18,
+   "start": 40.757,
+   "end": 41.062
+  },
+  {
+   "w": "count",
+   "p": 18,
+   "start": 41.062,
+   "end": 41.418
+  },
+  {
+   "w": "to",
+   "p": 18,
+   "start": 41.418,
+   "end": 41.622
+  },
+  {
+   "w": "strangers.",
+   "p": 18,
+   "start": 41.622,
+   "end": 42.182
+  },
+  {
+   "w": "Zero",
+   "p": 19,
+   "start": 42.694,
+   "end": 42.98
+  },
+  {
+   "w": "doesn't",
+   "p": 19,
+   "start": 42.98,
+   "end": 43.361
+  },
+  {
+   "w": "mean",
+   "p": 19,
+   "start": 43.361,
+   "end": 43.646
+  },
+  {
+   "w": "never.",
+   "p": 19,
+   "start": 43.646,
+   "end": 43.979
+  },
+  {
+   "w": "It",
+   "p": 20,
+   "start": 44.389,
+   "end": 44.56
+  },
+  {
+   "w": "means",
+   "p": 20,
+   "start": 44.56,
+   "end": 44.858
+  },
+  {
+   "w": "you",
+   "p": 20,
+   "start": 44.858,
+   "end": 45.07
+  },
+  {
+   "w": "already",
+   "p": 20,
+   "start": 45.07,
+   "end": 45.454
+  },
+  {
+   "w": "met.",
+   "p": 20,
+   "start": 45.454,
+   "end": 45.666
+  },
+  {
+   "w": "I",
+   "p": 21,
+   "start": 46.23,
+   "end": 46.362
+  },
+  {
+   "w": "turned",
+   "p": 21,
+   "start": 46.362,
+   "end": 46.714
+  },
+  {
+   "w": "to",
+   "p": 21,
+   "start": 46.714,
+   "end": 46.89
+  },
+  {
+   "w": "Jake.",
+   "p": 21,
+   "start": 46.89,
+   "end": 47.154
+  },
+  {
+   "w": "Same",
+   "p": 22,
+   "start": 47.564,
+   "end": 47.896
+  },
+  {
+   "w": "bench.",
+   "p": 22,
+   "start": 47.896,
+   "end": 48.283
+  },
+  {
+   "w": "Every",
+   "p": 22,
+   "start": 48.283,
+   "end": 48.669
+  },
+  {
+   "w": "day.",
+   "p": 22,
+   "start": 48.669,
+   "end": 48.945
+  },
+  {
+   "w": "Since",
+   "p": 22,
+   "start": 48.945,
+   "end": 49.332
+  },
+  {
+   "w": "day",
+   "p": 22,
+   "start": 49.332,
+   "end": 49.608
+  },
+  {
+   "w": "one.",
+   "p": 22,
+   "start": 49.608,
+   "end": 49.884
+  },
+  {
+   "w": "He",
+   "p": 23,
+   "start": 50.397,
+   "end": 50.643
+  },
+  {
+   "w": "smiled.",
+   "p": 23,
+   "start": 50.643,
+   "end": 51.135
+  },
+  {
+   "w": "Took",
+   "p": 24,
+   "start": 51.494,
+   "end": 51.777
+  },
+  {
+   "w": "you",
+   "p": 24,
+   "start": 51.777,
+   "end": 52.013
+  },
+  {
+   "w": "long",
+   "p": 24,
+   "start": 52.013,
+   "end": 52.296
+  },
+  {
+   "w": "enough.",
+   "p": 24,
+   "start": 52.296,
+   "end": 52.673
+  },
+  {
+   "w": "My",
+   "p": 25,
+   "start": 53.237,
+   "end": 53.441
+  },
+  {
+   "w": "timer",
+   "p": 25,
+   "start": 53.441,
+   "end": 53.797
+  },
+  {
+   "w": "wasn't",
+   "p": 25,
+   "start": 53.797,
+   "end": 54.154
+  },
+  {
+   "w": "broken.",
+   "p": 25,
+   "start": 54.154,
+   "end": 54.561
+  },
+  {
+   "w": "My",
+   "p": 26,
+   "start": 54.971,
+   "end": 55.129
+  },
+  {
+   "w": "best",
+   "p": 26,
+   "start": 55.129,
+   "end": 55.366
+  },
+  {
+   "w": "friend",
+   "p": 26,
+   "start": 55.366,
+   "end": 55.681
+  },
+  {
+   "w": "was",
+   "p": 26,
+   "start": 55.681,
+   "end": 55.878
+  },
+  {
+   "w": "already",
+   "p": 26,
+   "start": 55.878,
+   "end": 56.233
+  },
+  {
+   "w": "sitting",
+   "p": 26,
+   "start": 56.233,
+   "end": 56.588
+  },
+  {
+   "w": "next",
+   "p": 26,
+   "start": 56.588,
+   "end": 56.825
+  },
+  {
+   "w": "to",
+   "p": 26,
+   "start": 56.825,
+   "end": 56.983
+  },
+  {
+   "w": "me.",
+   "p": 26,
+   "start": 56.983,
+   "end": 57.141
+  },
+  {
+   "w": "Who's",
+   "p": 27,
+   "start": 57.705,
+   "end": 57.908
+  },
+  {
+   "w": "been",
+   "p": 27,
+   "start": 57.908,
+   "end": 58.111
+  },
+  {
+   "w": "sitting",
+   "p": 27,
+   "start": 58.111,
+   "end": 58.416
+  },
+  {
+   "w": "next",
+   "p": 27,
+   "start": 58.416,
+   "end": 58.62
+  },
+  {
+   "w": "to",
+   "p": 27,
+   "start": 58.62,
+   "end": 58.755
+  },
+  {
+   "w": "you?",
+   "p": 27,
+   "start": 58.755,
+   "end": 58.925
+  },
+  {
+   "w": "In",
+   "p": 28,
+   "start": 59.335,
+   "end": 59.517
+  },
+  {
+   "w": "this",
+   "p": 28,
+   "start": 59.517,
+   "end": 59.79
+  },
+  {
+   "w": "town,",
+   "p": 28,
+   "start": 59.79,
+   "end": 60.063
+  },
+  {
+   "w": "a",
+   "p": 28,
+   "start": 60.063,
+   "end": 60.199
+  },
+  {
+   "w": "timer",
+   "p": 28,
+   "start": 60.199,
+   "end": 60.517
+  },
+  {
+   "w": "floats",
+   "p": 28,
+   "start": 60.517,
+   "end": 60.881
+  },
+  {
+   "w": "over",
+   "p": 28,
+   "start": 60.881,
+   "end": 61.154
+  },
+  {
+   "w": "your",
+   "p": 28,
+   "start": 61.154,
+   "end": 61.427
+  },
+  {
+   "w": "head...",
+   "p": 28,
+   "start": 61.427,
+   "end": 61.7
+  }
+ ]
+}

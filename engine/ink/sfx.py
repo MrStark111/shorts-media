@@ -82,6 +82,17 @@ elif name=='EQ':
     add(P(13)+0.9,ping(1320,0.5),0.3); add(P(20)+0.2,ping(1760,1.0),0.4)
     add(P(21),pad(P(23)-P(21),[392,494,587],0.1),1)
     add(P(25)-0.1,boom(1.2,45),0.4)
+elif name=='TMR':
+    bed(0,D,0.012,0.4); crickets(P(1),P(15),0.4)
+    for tt in [P(1),P(5),P(8),P(11),P(16),P(21),P(25),P(28)]: add(tt-0.25,whoosh(0.5),0.35)
+    for i in [3,6,14,19]: add(P(i)-0.02,boom(1.0,50),0.5)
+    for k in range(int((P(3)-P(2))/0.9)): add(P(2)+k*0.9,click(),0.9)
+    for k in range(9): add(P(9)+k*0.07,pop(),0.5)
+    add(P(9)+0.1,ping(1500,0.8),0.6)
+    add(P(14),boom(1.2,52),0.5)
+    add(P(20),ping(1320,0.9),0.6); add(P(20)+0.3,ping(1760,1.0),0.5)
+    add(P(24)-0.1,pop(),0.7)
+    add(P(25),pad(P(27)-P(25),[392,494,587,784],0.1),1); add(P(28)-0.1,boom(1.2,45),0.4)
 elif name=='AFK':
     bed(0,D,0.012,0.4); crickets(P(1),P(14),0.5)
     for tt in [P(1),P(5),P(8),P(14),P(22),P(25),P(28)]: add(tt-0.25,whoosh(0.5),0.35)
