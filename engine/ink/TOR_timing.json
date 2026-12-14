@@ -1,0 +1,1105 @@
+{
+ "duration": 61.7,
+ "phrases": [
+  {
+   "i": 0,
+   "text": "What if you saw a tornado while driving on an open road?",
+   "start": 0.0,
+   "end": 3.373
+  },
+  {
+   "i": 1,
+   "text": "It touches down. Two kilometers away.",
+   "start": 3.789,
+   "end": 6.18
+  },
+  {
+   "i": 2,
+   "text": "It's heading straight for you.",
+   "start": 6.596,
+   "end": 8.044
+  },
+  {
+   "i": 3,
+   "text": "Your instinct says: hide under the overpass.",
+   "start": 8.513,
+   "end": 11.153
+  },
+  {
+   "i": 4,
+   "text": "Don't.",
+   "start": 11.569,
+   "end": 12.21
+  },
+  {
+   "i": 5,
+   "text": "The strongest tornadoes top three hundred kilometers an hour.",
+   "start": 12.678,
+   "end": 16.177
+  },
+  {
+   "i": 6,
+   "text": "Under a bridge, the wind speeds up. Debris flies straight through.",
+   "start": 16.593,
+   "end": 20.384
+  },
+  {
+   "i": 7,
+   "text": "Here's what works.",
+   "start": 20.956,
+   "end": 22.03
+  },
+  {
+   "i": 8,
+   "text": "Pull over and park.",
+   "start": 22.446,
+   "end": 23.88
+  },
+  {
+   "i": 9,
+   "text": "Seatbelt on. Keep it on.",
+   "start": 24.296,
+   "end": 26.064
+  },
+  {
+   "i": 10,
+   "text": "Get your head below the windows.",
+   "start": 26.481,
+   "end": 28.295
+  },
+  {
+   "i": 11,
+   "text": "Cover it with your hands and a jacket.",
+   "start": 28.711,
+   "end": 30.947
+  },
+  {
+   "i": 12,
+   "text": "Stay away from the glass.",
+   "start": 31.467,
+   "end": 32.908
+  },
+  {
+   "i": 13,
+   "text": "The roar sounds like a freight train.",
+   "start": 33.428,
+   "end": 35.514
+  },
+  {
+   "i": 14,
+   "text": "The car shakes. Hold on.",
+   "start": 36.034,
+   "end": 37.701
+  },
+  {
+   "i": 15,
+   "text": "Is there a ditch lower than the road?",
+   "start": 38.221,
+   "end": 40.315
+  },
+  {
+   "i": 16,
+   "text": "Then run to it and lie flat.",
+   "start": 40.835,
+   "end": 42.812
+  },
+  {
+   "i": 17,
+   "text": "Cover your head and neck with your arms.",
+   "start": 43.228,
+   "end": 45.62
+  },
+  {
+   "i": 18,
+   "text": "Never wait under a bridge.",
+   "start": 46.14,
+   "end": 47.931
+  },
+  {
+   "i": 19,
+   "text": "Don't try to outrun it in traffic.",
+   "start": 48.451,
+   "end": 50.579
+  },
+  {
+   "i": 20,
+   "text": "Silence. The sky clears.",
+   "start": 51.151,
+   "end": 52.898
+  },
+  {
+   "i": 21,
+   "text": "You lived because you got low and covered up.",
+   "start": 53.418,
+   "end": 55.981
+  },
+  {
+   "i": 22,
+   "text": "Would you have made it?",
+   "start": 56.657,
+   "end": 57.823
+  },
+  {
+   "i": 23,
+   "text": "Tell me in the comments.",
+   "start": 58.239,
+   "end": 59.53
+  },
+  {
+   "i": 24,
+   "text": "What if you saw a tornado...",
+   "start": 59.895,
+   "end": 61.7
+  }
+ ],
+ "words": [
+  {
+   "w": "What",
+   "p": 0,
+   "start": 0.0,
+   "end": 0.298
+  },
+  {
+   "w": "if",
+   "p": 0,
+   "start": 0.298,
+   "end": 0.496
+  },
+  {
+   "w": "you",
+   "p": 0,
+   "start": 0.496,
+   "end": 0.744
+  },
+  {
+   "w": "saw",
+   "p": 0,
+   "start": 0.744,
+   "end": 0.992
+  },
+  {
+   "w": "a",
+   "p": 0,
+   "start": 0.992,
+   "end": 1.141
+  },
+  {
+   "w": "tornado",
+   "p": 0,
+   "start": 1.141,
+   "end": 1.587
+  },
+  {
+   "w": "while",
+   "p": 0,
+   "start": 1.587,
+   "end": 1.935
+  },
+  {
+   "w": "driving",
+   "p": 0,
+   "start": 1.935,
+   "end": 2.381
+  },
+  {
+   "w": "on",
+   "p": 0,
+   "start": 2.381,
+   "end": 2.579
+  },
+  {
+   "w": "an",
+   "p": 0,
+   "start": 2.579,
+   "end": 2.778
+  },
+  {
+   "w": "open",
+   "p": 0,
+   "start": 2.778,
+   "end": 3.075
+  },
+  {
+   "w": "road?",
+   "p": 0,
+   "start": 3.075,
+   "end": 3.373
+  },
+  {
+   "w": "It",
+   "p": 1,
+   "start": 3.789,
+   "end": 4.017
+  },
+  {
+   "w": "touches",
+   "p": 1,
+   "start": 4.017,
+   "end": 4.529
+  },
+  {
+   "w": "down.",
+   "p": 1,
+   "start": 4.529,
+   "end": 4.871
+  },
+  {
+   "w": "Two",
+   "p": 1,
+   "start": 4.871,
+   "end": 5.155
+  },
+  {
+   "w": "kilometers",
+   "p": 1,
+   "start": 5.155,
+   "end": 5.838
+  },
+  {
+   "w": "away.",
+   "p": 1,
+   "start": 5.838,
+   "end": 6.18
+  },
+  {
+   "w": "It's",
+   "p": 2,
+   "start": 6.596,
+   "end": 6.809
+  },
+  {
+   "w": "heading",
+   "p": 2,
+   "start": 6.809,
+   "end": 7.192
+  },
+  {
+   "w": "straight",
+   "p": 2,
+   "start": 7.192,
+   "end": 7.618
+  },
+  {
+   "w": "for",
+   "p": 2,
+   "start": 7.618,
+   "end": 7.831
+  },
+  {
+   "w": "you.",
+   "p": 2,
+   "start": 7.831,
+   "end": 8.044
+  },
+  {
+   "w": "Your",
+   "p": 3,
+   "start": 8.513,
+   "end": 8.83
+  },
+  {
+   "w": "instinct",
+   "p": 3,
+   "start": 8.83,
+   "end": 9.358
+  },
+  {
+   "w": "says:",
+   "p": 3,
+   "start": 9.358,
+   "end": 9.674
+  },
+  {
+   "w": "hide",
+   "p": 3,
+   "start": 9.674,
+   "end": 9.991
+  },
+  {
+   "w": "under",
+   "p": 3,
+   "start": 9.991,
+   "end": 10.361
+  },
+  {
+   "w": "the",
+   "p": 3,
+   "start": 10.361,
+   "end": 10.625
+  },
+  {
+   "w": "overpass.",
+   "p": 3,
+   "start": 10.625,
+   "end": 11.153
+  },
+  {
+   "w": "Don't.",
+   "p": 4,
+   "start": 11.569,
+   "end": 12.21
+  },
+  {
+   "w": "The",
+   "p": 5,
+   "start": 12.678,
+   "end": 12.928
+  },
+  {
+   "w": "strongest",
+   "p": 5,
+   "start": 12.928,
+   "end": 13.478
+  },
+  {
+   "w": "tornadoes",
+   "p": 5,
+   "start": 13.478,
+   "end": 14.028
+  },
+  {
+   "w": "top",
+   "p": 5,
+   "start": 14.028,
+   "end": 14.278
+  },
+  {
+   "w": "three",
+   "p": 5,
+   "start": 14.278,
+   "end": 14.628
+  },
+  {
+   "w": "hundred",
+   "p": 5,
+   "start": 14.628,
+   "end": 15.077
+  },
+  {
+   "w": "kilometers",
+   "p": 5,
+   "start": 15.077,
+   "end": 15.677
+  },
+  {
+   "w": "an",
+   "p": 5,
+   "start": 15.677,
+   "end": 15.877
+  },
+  {
+   "w": "hour.",
+   "p": 5,
+   "start": 15.877,
+   "end": 16.177
+  },
+  {
+   "w": "Under",
+   "p": 6,
+   "start": 16.593,
+   "end": 16.947
+  },
+  {
+   "w": "a",
+   "p": 6,
+   "start": 16.947,
+   "end": 17.099
+  },
+  {
+   "w": "bridge,",
+   "p": 6,
+   "start": 17.099,
+   "end": 17.503
+  },
+  {
+   "w": "the",
+   "p": 6,
+   "start": 17.503,
+   "end": 17.756
+  },
+  {
+   "w": "wind",
+   "p": 6,
+   "start": 17.756,
+   "end": 18.059
+  },
+  {
+   "w": "speeds",
+   "p": 6,
+   "start": 18.059,
+   "end": 18.463
+  },
+  {
+   "w": "up.",
+   "p": 6,
+   "start": 18.463,
+   "end": 18.665
+  },
+  {
+   "w": "Debris",
+   "p": 6,
+   "start": 18.665,
+   "end": 19.07
+  },
+  {
+   "w": "flies",
+   "p": 6,
+   "start": 19.07,
+   "end": 19.424
+  },
+  {
+   "w": "straight",
+   "p": 6,
+   "start": 19.424,
+   "end": 19.929
+  },
+  {
+   "w": "through.",
+   "p": 6,
+   "start": 19.929,
+   "end": 20.384
+  },
+  {
+   "w": "Here's",
+   "p": 7,
+   "start": 20.956,
+   "end": 21.332
+  },
+  {
+   "w": "what",
+   "p": 7,
+   "start": 21.332,
+   "end": 21.654
+  },
+  {
+   "w": "works.",
+   "p": 7,
+   "start": 21.654,
+   "end": 22.03
+  },
+  {
+   "w": "Pull",
+   "p": 8,
+   "start": 22.446,
+   "end": 22.82
+  },
+  {
+   "w": "over",
+   "p": 8,
+   "start": 22.82,
+   "end": 23.194
+  },
+  {
+   "w": "and",
+   "p": 8,
+   "start": 23.194,
+   "end": 23.506
+  },
+  {
+   "w": "park.",
+   "p": 8,
+   "start": 23.506,
+   "end": 23.88
+  },
+  {
+   "w": "Seatbelt",
+   "p": 9,
+   "start": 24.296,
+   "end": 24.928
+  },
+  {
+   "w": "on.",
+   "p": 9,
+   "start": 24.928,
+   "end": 25.18
+  },
+  {
+   "w": "Keep",
+   "p": 9,
+   "start": 25.18,
+   "end": 25.559
+  },
+  {
+   "w": "it",
+   "p": 9,
+   "start": 25.559,
+   "end": 25.812
+  },
+  {
+   "w": "on.",
+   "p": 9,
+   "start": 25.812,
+   "end": 26.064
+  },
+  {
+   "w": "Get",
+   "p": 10,
+   "start": 26.481,
+   "end": 26.719
+  },
+  {
+   "w": "your",
+   "p": 10,
+   "start": 26.719,
+   "end": 27.006
+  },
+  {
+   "w": "head",
+   "p": 10,
+   "start": 27.006,
+   "end": 27.292
+  },
+  {
+   "w": "below",
+   "p": 10,
+   "start": 27.292,
+   "end": 27.626
+  },
+  {
+   "w": "the",
+   "p": 10,
+   "start": 27.626,
+   "end": 27.865
+  },
+  {
+   "w": "windows.",
+   "p": 10,
+   "start": 27.865,
+   "end": 28.295
+  },
+  {
+   "w": "Cover",
+   "p": 11,
+   "start": 28.711,
+   "end": 29.051
+  },
+  {
+   "w": "it",
+   "p": 11,
+   "start": 29.051,
+   "end": 29.246
+  },
+  {
+   "w": "with",
+   "p": 11,
+   "start": 29.246,
+   "end": 29.537
+  },
+  {
+   "w": "your",
+   "p": 11,
+   "start": 29.537,
+   "end": 29.829
+  },
+  {
+   "w": "hands",
+   "p": 11,
+   "start": 29.829,
+   "end": 30.169
+  },
+  {
+   "w": "and",
+   "p": 11,
+   "start": 30.169,
+   "end": 30.412
+  },
+  {
+   "w": "a",
+   "p": 11,
+   "start": 30.412,
+   "end": 30.558
+  },
+  {
+   "w": "jacket.",
+   "p": 11,
+   "start": 30.558,
+   "end": 30.947
+  },
+  {
+   "w": "Stay",
+   "p": 12,
+   "start": 31.467,
+   "end": 31.755
+  },
+  {
+   "w": "away",
+   "p": 12,
+   "start": 31.755,
+   "end": 32.043
+  },
+  {
+   "w": "from",
+   "p": 12,
+   "start": 32.043,
+   "end": 32.332
+  },
+  {
+   "w": "the",
+   "p": 12,
+   "start": 32.332,
+   "end": 32.572
+  },
+  {
+   "w": "glass.",
+   "p": 12,
+   "start": 32.572,
+   "end": 32.908
+  },
+  {
+   "w": "The",
+   "p": 13,
+   "start": 33.428,
+   "end": 33.665
+  },
+  {
+   "w": "roar",
+   "p": 13,
+   "start": 33.665,
+   "end": 33.95
+  },
+  {
+   "w": "sounds",
+   "p": 13,
+   "start": 33.95,
+   "end": 34.329
+  },
+  {
+   "w": "like",
+   "p": 13,
+   "start": 34.329,
+   "end": 34.613
+  },
+  {
+   "w": "a",
+   "p": 13,
+   "start": 34.613,
+   "end": 34.755
+  },
+  {
+   "w": "freight",
+   "p": 13,
+   "start": 34.755,
+   "end": 35.182
+  },
+  {
+   "w": "train.",
+   "p": 13,
+   "start": 35.182,
+   "end": 35.514
+  },
+  {
+   "w": "The",
+   "p": 14,
+   "start": 36.034,
+   "end": 36.332
+  },
+  {
+   "w": "car",
+   "p": 14,
+   "start": 36.332,
+   "end": 36.629
+  },
+  {
+   "w": "shakes.",
+   "p": 14,
+   "start": 36.629,
+   "end": 37.106
+  },
+  {
+   "w": "Hold",
+   "p": 14,
+   "start": 37.106,
+   "end": 37.463
+  },
+  {
+   "w": "on.",
+   "p": 14,
+   "start": 37.463,
+   "end": 37.701
+  },
+  {
+   "w": "Is",
+   "p": 15,
+   "start": 38.221,
+   "end": 38.407
+  },
+  {
+   "w": "there",
+   "p": 15,
+   "start": 38.407,
+   "end": 38.733
+  },
+  {
+   "w": "a",
+   "p": 15,
+   "start": 38.733,
+   "end": 38.873
+  },
+  {
+   "w": "ditch",
+   "p": 15,
+   "start": 38.873,
+   "end": 39.198
+  },
+  {
+   "w": "lower",
+   "p": 15,
+   "start": 39.198,
+   "end": 39.524
+  },
+  {
+   "w": "than",
+   "p": 15,
+   "start": 39.524,
+   "end": 39.803
+  },
+  {
+   "w": "the",
+   "p": 15,
+   "start": 39.803,
+   "end": 40.036
+  },
+  {
+   "w": "road?",
+   "p": 15,
+   "start": 40.036,
+   "end": 40.315
+  },
+  {
+   "w": "Then",
+   "p": 16,
+   "start": 40.835,
+   "end": 41.174
+  },
+  {
+   "w": "run",
+   "p": 16,
+   "start": 41.174,
+   "end": 41.457
+  },
+  {
+   "w": "to",
+   "p": 16,
+   "start": 41.457,
+   "end": 41.682
+  },
+  {
+   "w": "it",
+   "p": 16,
+   "start": 41.682,
+   "end": 41.908
+  },
+  {
+   "w": "and",
+   "p": 16,
+   "start": 41.908,
+   "end": 42.191
+  },
+  {
+   "w": "lie",
+   "p": 16,
+   "start": 42.191,
+   "end": 42.473
+  },
+  {
+   "w": "flat.",
+   "p": 16,
+   "start": 42.473,
+   "end": 42.812
+  },
+  {
+   "w": "Cover",
+   "p": 17,
+   "start": 43.228,
+   "end": 43.577
+  },
+  {
+   "w": "your",
+   "p": 17,
+   "start": 43.577,
+   "end": 43.876
+  },
+  {
+   "w": "head",
+   "p": 17,
+   "start": 43.876,
+   "end": 44.175
+  },
+  {
+   "w": "and",
+   "p": 17,
+   "start": 44.175,
+   "end": 44.424
+  },
+  {
+   "w": "neck",
+   "p": 17,
+   "start": 44.424,
+   "end": 44.723
+  },
+  {
+   "w": "with",
+   "p": 17,
+   "start": 44.723,
+   "end": 45.022
+  },
+  {
+   "w": "your",
+   "p": 17,
+   "start": 45.022,
+   "end": 45.321
+  },
+  {
+   "w": "arms.",
+   "p": 17,
+   "start": 45.321,
+   "end": 45.62
+  },
+  {
+   "w": "Never",
+   "p": 18,
+   "start": 46.14,
+   "end": 46.544
+  },
+  {
+   "w": "wait",
+   "p": 18,
+   "start": 46.544,
+   "end": 46.891
+  },
+  {
+   "w": "under",
+   "p": 18,
+   "start": 46.891,
+   "end": 47.295
+  },
+  {
+   "w": "a",
+   "p": 18,
+   "start": 47.295,
+   "end": 47.469
+  },
+  {
+   "w": "bridge.",
+   "p": 18,
+   "start": 47.469,
+   "end": 47.931
+  },
+  {
+   "w": "Don't",
+   "p": 19,
+   "start": 48.451,
+   "end": 48.77
+  },
+  {
+   "w": "try",
+   "p": 19,
+   "start": 48.77,
+   "end": 49.036
+  },
+  {
+   "w": "to",
+   "p": 19,
+   "start": 49.036,
+   "end": 49.249
+  },
+  {
+   "w": "outrun",
+   "p": 19,
+   "start": 49.249,
+   "end": 49.674
+  },
+  {
+   "w": "it",
+   "p": 19,
+   "start": 49.674,
+   "end": 49.887
+  },
+  {
+   "w": "in",
+   "p": 19,
+   "start": 49.887,
+   "end": 50.1
+  },
+  {
+   "w": "traffic.",
+   "p": 19,
+   "start": 50.1,
+   "end": 50.579
+  },
+  {
+   "w": "Silence.",
+   "p": 20,
+   "start": 51.151,
+   "end": 51.733
+  },
+  {
+   "w": "The",
+   "p": 20,
+   "start": 51.733,
+   "end": 52.057
+  },
+  {
+   "w": "sky",
+   "p": 20,
+   "start": 52.057,
+   "end": 52.38
+  },
+  {
+   "w": "clears.",
+   "p": 20,
+   "start": 52.38,
+   "end": 52.898
+  },
+  {
+   "w": "You",
+   "p": 21,
+   "start": 53.418,
+   "end": 53.655
+  },
+  {
+   "w": "lived",
+   "p": 21,
+   "start": 53.655,
+   "end": 53.987
+  },
+  {
+   "w": "because",
+   "p": 21,
+   "start": 53.987,
+   "end": 54.415
+  },
+  {
+   "w": "you",
+   "p": 21,
+   "start": 54.415,
+   "end": 54.652
+  },
+  {
+   "w": "got",
+   "p": 21,
+   "start": 54.652,
+   "end": 54.889
+  },
+  {
+   "w": "low",
+   "p": 21,
+   "start": 54.889,
+   "end": 55.127
+  },
+  {
+   "w": "and",
+   "p": 21,
+   "start": 55.127,
+   "end": 55.364
+  },
+  {
+   "w": "covered",
+   "p": 21,
+   "start": 55.364,
+   "end": 55.791
+  },
+  {
+   "w": "up.",
+   "p": 21,
+   "start": 55.791,
+   "end": 55.981
+  },
+  {
+   "w": "Would",
+   "p": 22,
+   "start": 56.657,
+   "end": 56.949
+  },
+  {
+   "w": "you",
+   "p": 22,
+   "start": 56.949,
+   "end": 57.157
+  },
+  {
+   "w": "have",
+   "p": 22,
+   "start": 57.157,
+   "end": 57.406
+  },
+  {
+   "w": "made",
+   "p": 22,
+   "start": 57.406,
+   "end": 57.656
+  },
+  {
+   "w": "it?",
+   "p": 22,
+   "start": 57.656,
+   "end": 57.823
+  },
+  {
+   "w": "Tell",
+   "p": 23,
+   "start": 58.239,
+   "end": 58.506
+  },
+  {
+   "w": "me",
+   "p": 23,
+   "start": 58.506,
+   "end": 58.684
+  },
+  {
+   "w": "in",
+   "p": 23,
+   "start": 58.684,
+   "end": 58.862
+  },
+  {
+   "w": "the",
+   "p": 23,
+   "start": 58.862,
+   "end": 59.085
+  },
+  {
+   "w": "comments.",
+   "p": 23,
+   "start": 59.085,
+   "end": 59.53
+  },
+  {
+   "w": "What",
+   "p": 24,
+   "start": 59.895,
+   "end": 60.233
+  },
+  {
+   "w": "if",
+   "p": 24,
+   "start": 60.233,
+   "end": 60.459
+  },
+  {
+   "w": "you",
+   "p": 24,
+   "start": 60.459,
+   "end": 60.741
+  },
+  {
+   "w": "saw",
+   "p": 24,
+   "start": 60.741,
+   "end": 61.023
+  },
+  {
+   "w": "a",
+   "p": 24,
+   "start": 61.023,
+   "end": 61.192
+  },
+  {
+   "w": "tornado...",
+   "p": 24,
+   "start": 61.192,
+   "end": 61.7
+  }
+ ]
+}
