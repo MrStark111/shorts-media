@@ -101,19 +101,21 @@
    "file": "videos/wys_09_earthquake.mp4",
    "commit": "5453cce8d71152c3450e57cc95279a2d6115dc66",
    "compte": "wys",
-   "status": "pending",
+   "status": "scheduled",
    "tiktok_text": "The ground starts shaking. Your instinct says run for the doorway… that's a MYTH. Would you survive? 🌍 #wouldyousurvive #survival #earthquake #whatif #fyp",
    "youtube_title": "Earthquake Inside a Building: Why the Doorway Myth Can Get You Hurt",
-   "youtube_text": "Don't run, don't trust the doorway. Drop to your hands and knees, cover your head and neck, get under a sturdy table and hold on. Would you have made it? #wouldyousurvive #survival #earthquake #shorts"
+   "youtube_text": "Don't run, don't trust the doorway. Drop to your hands and knees, cover your head and neck, get under a sturdy table and hold on. Would you have made it? #wouldyousurvive #survival #earthquake #shorts",
+   "note": "TikTok WYS 6b1f38e74e5641fbccf41e03 + YouTube 6b1f38e84e5641fbccf41e04, 2026-12-14 12:30 Paris"
   },
   {
    "file": "videos/roblox_14_friend_timer.mp4",
    "compte": "roblox",
-   "status": "pending",
+   "status": "scheduled",
    "tiktok_text": "In this town, a timer counts down to the day you meet your best friend… mine says ZERO 😳⏱️ wait for the bench #roblox #robloxstory #inthistown #storytime #fyp",
    "youtube_title": "My Best Friend Timer Says Zero… Then I Understood Why",
    "youtube_text": "In this town, a timer floats over your head counting down to the day you meet your best friend. Mine was stuck on zero. Everyone said it was broken. #roblox #robloxstory #inthistown #shorts",
-   "commit": "34d33f8a6891b961cc5e53c72d8e89eb761cc951"
+   "commit": "34d33f8a6891b961cc5e53c72d8e89eb761cc951",
+   "note": "TikTok Roblox 6b1f38e8cc218f1d97d9021a + YouTube 6b1f38e9cc218f1d97d9021b, 2026-12-14 18:00 Paris"
   }
  ]
 }
