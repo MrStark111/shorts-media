@@ -83,6 +83,18 @@ elif name=='TOR':
     add(P(11)+0.2,ping(1320,0.5),0.35); add(P(20)+0.2,ping(1760,1.0),0.4)
     add(P(21),pad(P(23)-P(21),[392,494,587],0.1),1)
     add(P(24)-0.1,boom(1.2,45),0.4)
+elif name=='ICE':
+    bed(0,D,0.02,0.6,0.35); bed(P(1),P(20),0.012,0.5,0.4); crickets(P(20),D,0.5)
+    for tt in [P(1)+0.1,P(4)+0.2,P(14)+0.3,P(18)+0.2]: add(tt,boom(1.2,45),0.7)
+    for k in range(5): add(0.2+k*0.5,lp(rng.standard_normal(int(SR*0.05)),0.5)*env(int(SR*0.05),0.001,0.01),0.9)
+    add(P(1)+0.55,lp(rng.standard_normal(int(SR*1.2)),0.3)*env(int(SR*1.2),0.005,0.3),0.9)
+    for tt in [P(1),P(2),P(5),P(7),P(9),P(11),P(14),P(16),P(19),P(20)]: add(tt-0.25,whoosh(0.6),0.4)
+    for k in range(6): add(P(2)+k*0.5,beat(),0.7)
+    for k in range(6): add(P(5)+k*0.45,beat(),0.8)
+    for k in range(7): add(P(12)+k*0.28,lp(rng.standard_normal(int(SR*0.2)),0.2)*env(int(SR*0.2),0.01,0.06),0.7)
+    add(P(10)+0.2,ping(1320,0.5),0.35); add(P(21)+0.2,ping(1760,1.0),0.4)
+    add(P(22),pad(P(24)-P(22),[392,494,587],0.1),1)
+    add(P(24)-0.1,boom(1.2,45),0.4)
 elif name=='EQ':
     bed(0,D,0.02,0.5,0.35); bed(0,P(20),0.006,1.1,0.5); crickets(P(20),D,0.5)
     for tt in [P(0)+0.2,P(1)+0.3,P(4)+0.2,P(14)+0.3,P(17)+0.2,P(17)+0.8]: add(tt,boom(1.2,42),0.7)

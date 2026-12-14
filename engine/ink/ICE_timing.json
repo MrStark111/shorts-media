@@ -1,0 +1,1111 @@
+{
+ "duration": 61.8,
+ "phrases": [
+  {
+   "i": 0,
+   "text": "What if you fell through the ice of a frozen lake?",
+   "start": 0.0,
+   "end": 2.703
+  },
+  {
+   "i": 1,
+   "text": "The ice cracks. You drop into the water.",
+   "start": 3.096,
+   "end": 5.519
+  },
+  {
+   "i": 2,
+   "text": "Near freezing. Your body gasps.",
+   "start": 5.911,
+   "end": 8.082
+  },
+  {
+   "i": 3,
+   "text": "Your instinct says: climb out right now.",
+   "start": 8.524,
+   "end": 10.914
+  },
+  {
+   "i": 4,
+   "text": "Don't.",
+   "start": 11.307,
+   "end": 11.999
+  },
+  {
+   "i": 5,
+   "text": "Cold shock lasts about one minute. Your breathing goes wild.",
+   "start": 12.441,
+   "end": 16.271
+  },
+  {
+   "i": 6,
+   "text": "Panic now, and you can drown in seconds.",
+   "start": 16.713,
+   "end": 19.226
+  },
+  {
+   "i": 7,
+   "text": "Here's what works.",
+   "start": 19.766,
+   "end": 20.867
+  },
+  {
+   "i": 8,
+   "text": "First, slow your breathing. Stay calm.",
+   "start": 21.259,
+   "end": 23.503
+  },
+  {
+   "i": 9,
+   "text": "Turn back toward where you came from.",
+   "start": 23.896,
+   "end": 26.141
+  },
+  {
+   "i": 10,
+   "text": "That ice already held your weight.",
+   "start": 26.533,
+   "end": 28.452
+  },
+  {
+   "i": 11,
+   "text": "Put your arms flat on the ice edge.",
+   "start": 28.894,
+   "end": 31.054
+  },
+  {
+   "i": 12,
+   "text": "Kick your legs behind you, like swimming.",
+   "start": 31.446,
+   "end": 33.847
+  },
+  {
+   "i": 13,
+   "text": "Kick and pull until your chest slides out.",
+   "start": 34.24,
+   "end": 36.783
+  },
+  {
+   "i": 14,
+   "text": "Don't stand up.",
+   "start": 37.274,
+   "end": 38.396
+  },
+  {
+   "i": 15,
+   "text": "Roll away from the hole.",
+   "start": 38.838,
+   "end": 40.465
+  },
+  {
+   "i": 16,
+   "text": "Then crawl back the way you came.",
+   "start": 40.858,
+   "end": 42.89
+  },
+  {
+   "i": 17,
+   "text": "Spread your weight. Stay low.",
+   "start": 43.332,
+   "end": 45.051
+  },
+  {
+   "i": 18,
+   "text": "Never stand on weak ice.",
+   "start": 45.542,
+   "end": 47.482
+  },
+  {
+   "i": 19,
+   "text": "You have about ten minutes before your arms fail.",
+   "start": 47.972,
+   "end": 50.76
+  },
+  {
+   "i": 20,
+   "text": "Get to shelter. Get warm.",
+   "start": 51.251,
+   "end": 52.98
+  },
+  {
+   "i": 21,
+   "text": "You lived because you stayed calm and crawled.",
+   "start": 53.52,
+   "end": 56.017
+  },
+  {
+   "i": 22,
+   "text": "Would you have made it?",
+   "start": 56.655,
+   "end": 57.845
+  },
+  {
+   "i": 23,
+   "text": "Tell me in the comments.",
+   "start": 58.238,
+   "end": 59.635
+  },
+  {
+   "i": 24,
+   "text": "What if you fell through the ice...",
+   "start": 59.978,
+   "end": 61.8
+  }
+ ],
+ "words": [
+  {
+   "w": "What",
+   "p": 0,
+   "start": 0.0,
+   "end": 0.266
+  },
+  {
+   "w": "if",
+   "p": 0,
+   "start": 0.266,
+   "end": 0.444
+  },
+  {
+   "w": "you",
+   "p": 0,
+   "start": 0.444,
+   "end": 0.665
+  },
+  {
+   "w": "fell",
+   "p": 0,
+   "start": 0.665,
+   "end": 0.931
+  },
+  {
+   "w": "through",
+   "p": 0,
+   "start": 0.931,
+   "end": 1.33
+  },
+  {
+   "w": "the",
+   "p": 0,
+   "start": 1.33,
+   "end": 1.551
+  },
+  {
+   "w": "ice",
+   "p": 0,
+   "start": 1.551,
+   "end": 1.773
+  },
+  {
+   "w": "of",
+   "p": 0,
+   "start": 1.773,
+   "end": 1.95
+  },
+  {
+   "w": "a",
+   "p": 0,
+   "start": 1.95,
+   "end": 2.083
+  },
+  {
+   "w": "frozen",
+   "p": 0,
+   "start": 2.083,
+   "end": 2.437
+  },
+  {
+   "w": "lake?",
+   "p": 0,
+   "start": 2.437,
+   "end": 2.703
+  },
+  {
+   "w": "The",
+   "p": 1,
+   "start": 3.096,
+   "end": 3.354
+  },
+  {
+   "w": "ice",
+   "p": 1,
+   "start": 3.354,
+   "end": 3.611
+  },
+  {
+   "w": "cracks.",
+   "p": 1,
+   "start": 3.611,
+   "end": 4.024
+  },
+  {
+   "w": "You",
+   "p": 1,
+   "start": 4.024,
+   "end": 4.282
+  },
+  {
+   "w": "drop",
+   "p": 1,
+   "start": 4.282,
+   "end": 4.591
+  },
+  {
+   "w": "into",
+   "p": 1,
+   "start": 4.591,
+   "end": 4.9
+  },
+  {
+   "w": "the",
+   "p": 1,
+   "start": 4.9,
+   "end": 5.157
+  },
+  {
+   "w": "water.",
+   "p": 1,
+   "start": 5.157,
+   "end": 5.519
+  },
+  {
+   "w": "Near",
+   "p": 2,
+   "start": 5.911,
+   "end": 6.283
+  },
+  {
+   "w": "freezing.",
+   "p": 2,
+   "start": 6.283,
+   "end": 6.904
+  },
+  {
+   "w": "Your",
+   "p": 2,
+   "start": 6.904,
+   "end": 7.277
+  },
+  {
+   "w": "body",
+   "p": 2,
+   "start": 7.277,
+   "end": 7.649
+  },
+  {
+   "w": "gasps.",
+   "p": 2,
+   "start": 7.649,
+   "end": 8.082
+  },
+  {
+   "w": "Your",
+   "p": 3,
+   "start": 8.524,
+   "end": 8.836
+  },
+  {
+   "w": "instinct",
+   "p": 3,
+   "start": 8.836,
+   "end": 9.356
+  },
+  {
+   "w": "says:",
+   "p": 3,
+   "start": 9.356,
+   "end": 9.668
+  },
+  {
+   "w": "climb",
+   "p": 3,
+   "start": 9.668,
+   "end": 10.031
+  },
+  {
+   "w": "out",
+   "p": 3,
+   "start": 10.031,
+   "end": 10.291
+  },
+  {
+   "w": "right",
+   "p": 3,
+   "start": 10.291,
+   "end": 10.655
+  },
+  {
+   "w": "now.",
+   "p": 3,
+   "start": 10.655,
+   "end": 10.914
+  },
+  {
+   "w": "Don't.",
+   "p": 4,
+   "start": 11.307,
+   "end": 11.999
+  },
+  {
+   "w": "Cold",
+   "p": 5,
+   "start": 12.441,
+   "end": 12.773
+  },
+  {
+   "w": "shock",
+   "p": 5,
+   "start": 12.773,
+   "end": 13.162
+  },
+  {
+   "w": "lasts",
+   "p": 5,
+   "start": 13.162,
+   "end": 13.551
+  },
+  {
+   "w": "about",
+   "p": 5,
+   "start": 13.551,
+   "end": 13.94
+  },
+  {
+   "w": "one",
+   "p": 5,
+   "start": 13.94,
+   "end": 14.216
+  },
+  {
+   "w": "minute.",
+   "p": 5,
+   "start": 14.216,
+   "end": 14.661
+  },
+  {
+   "w": "Your",
+   "p": 5,
+   "start": 14.661,
+   "end": 14.994
+  },
+  {
+   "w": "breathing",
+   "p": 5,
+   "start": 14.994,
+   "end": 15.604
+  },
+  {
+   "w": "goes",
+   "p": 5,
+   "start": 15.604,
+   "end": 15.937
+  },
+  {
+   "w": "wild.",
+   "p": 5,
+   "start": 15.937,
+   "end": 16.271
+  },
+  {
+   "w": "Panic",
+   "p": 6,
+   "start": 16.713,
+   "end": 17.087
+  },
+  {
+   "w": "now,",
+   "p": 6,
+   "start": 17.087,
+   "end": 17.355
+  },
+  {
+   "w": "and",
+   "p": 6,
+   "start": 17.355,
+   "end": 17.622
+  },
+  {
+   "w": "you",
+   "p": 6,
+   "start": 17.622,
+   "end": 17.889
+  },
+  {
+   "w": "can",
+   "p": 6,
+   "start": 17.889,
+   "end": 18.156
+  },
+  {
+   "w": "drown",
+   "p": 6,
+   "start": 18.156,
+   "end": 18.531
+  },
+  {
+   "w": "in",
+   "p": 6,
+   "start": 18.531,
+   "end": 18.745
+  },
+  {
+   "w": "seconds.",
+   "p": 6,
+   "start": 18.745,
+   "end": 19.226
+  },
+  {
+   "w": "Here's",
+   "p": 7,
+   "start": 19.766,
+   "end": 20.152
+  },
+  {
+   "w": "what",
+   "p": 7,
+   "start": 20.152,
+   "end": 20.482
+  },
+  {
+   "w": "works.",
+   "p": 7,
+   "start": 20.482,
+   "end": 20.867
+  },
+  {
+   "w": "First,",
+   "p": 8,
+   "start": 21.259,
+   "end": 21.633
+  },
+  {
+   "w": "slow",
+   "p": 8,
+   "start": 21.633,
+   "end": 21.954
+  },
+  {
+   "w": "your",
+   "p": 8,
+   "start": 21.954,
+   "end": 22.275
+  },
+  {
+   "w": "breathing.",
+   "p": 8,
+   "start": 22.275,
+   "end": 22.862
+  },
+  {
+   "w": "Stay",
+   "p": 8,
+   "start": 22.862,
+   "end": 23.183
+  },
+  {
+   "w": "calm.",
+   "p": 8,
+   "start": 23.183,
+   "end": 23.503
+  },
+  {
+   "w": "Turn",
+   "p": 9,
+   "start": 23.896,
+   "end": 24.202
+  },
+  {
+   "w": "back",
+   "p": 9,
+   "start": 24.202,
+   "end": 24.508
+  },
+  {
+   "w": "toward",
+   "p": 9,
+   "start": 24.508,
+   "end": 24.917
+  },
+  {
+   "w": "where",
+   "p": 9,
+   "start": 24.917,
+   "end": 25.274
+  },
+  {
+   "w": "you",
+   "p": 9,
+   "start": 25.274,
+   "end": 25.529
+  },
+  {
+   "w": "came",
+   "p": 9,
+   "start": 25.529,
+   "end": 25.834
+  },
+  {
+   "w": "from.",
+   "p": 9,
+   "start": 25.834,
+   "end": 26.141
+  },
+  {
+   "w": "That",
+   "p": 10,
+   "start": 26.533,
+   "end": 26.821
+  },
+  {
+   "w": "ice",
+   "p": 10,
+   "start": 26.821,
+   "end": 27.061
+  },
+  {
+   "w": "already",
+   "p": 10,
+   "start": 27.061,
+   "end": 27.492
+  },
+  {
+   "w": "held",
+   "p": 10,
+   "start": 27.492,
+   "end": 27.781
+  },
+  {
+   "w": "your",
+   "p": 10,
+   "start": 27.781,
+   "end": 28.069
+  },
+  {
+   "w": "weight.",
+   "p": 10,
+   "start": 28.069,
+   "end": 28.452
+  },
+  {
+   "w": "Put",
+   "p": 11,
+   "start": 28.894,
+   "end": 29.144
+  },
+  {
+   "w": "your",
+   "p": 11,
+   "start": 29.144,
+   "end": 29.446
+  },
+  {
+   "w": "arms",
+   "p": 11,
+   "start": 29.446,
+   "end": 29.747
+  },
+  {
+   "w": "flat",
+   "p": 11,
+   "start": 29.747,
+   "end": 30.048
+  },
+  {
+   "w": "on",
+   "p": 11,
+   "start": 30.048,
+   "end": 30.25
+  },
+  {
+   "w": "the",
+   "p": 11,
+   "start": 30.25,
+   "end": 30.501
+  },
+  {
+   "w": "ice",
+   "p": 11,
+   "start": 30.501,
+   "end": 30.752
+  },
+  {
+   "w": "edge.",
+   "p": 11,
+   "start": 30.752,
+   "end": 31.054
+  },
+  {
+   "w": "Kick",
+   "p": 12,
+   "start": 31.446,
+   "end": 31.753
+  },
+  {
+   "w": "your",
+   "p": 12,
+   "start": 31.753,
+   "end": 32.06
+  },
+  {
+   "w": "legs",
+   "p": 12,
+   "start": 32.06,
+   "end": 32.366
+  },
+  {
+   "w": "behind",
+   "p": 12,
+   "start": 32.366,
+   "end": 32.774
+  },
+  {
+   "w": "you,",
+   "p": 12,
+   "start": 32.774,
+   "end": 33.031
+  },
+  {
+   "w": "like",
+   "p": 12,
+   "start": 33.031,
+   "end": 33.337
+  },
+  {
+   "w": "swimming.",
+   "p": 12,
+   "start": 33.337,
+   "end": 33.847
+  },
+  {
+   "w": "Kick",
+   "p": 13,
+   "start": 34.24,
+   "end": 34.545
+  },
+  {
+   "w": "and",
+   "p": 13,
+   "start": 34.545,
+   "end": 34.799
+  },
+  {
+   "w": "pull",
+   "p": 13,
+   "start": 34.799,
+   "end": 35.105
+  },
+  {
+   "w": "until",
+   "p": 13,
+   "start": 35.105,
+   "end": 35.461
+  },
+  {
+   "w": "your",
+   "p": 13,
+   "start": 35.461,
+   "end": 35.766
+  },
+  {
+   "w": "chest",
+   "p": 13,
+   "start": 35.766,
+   "end": 36.122
+  },
+  {
+   "w": "slides",
+   "p": 13,
+   "start": 36.122,
+   "end": 36.529
+  },
+  {
+   "w": "out.",
+   "p": 13,
+   "start": 36.529,
+   "end": 36.783
+  },
+  {
+   "w": "Don't",
+   "p": 14,
+   "start": 37.274,
+   "end": 37.67
+  },
+  {
+   "w": "stand",
+   "p": 14,
+   "start": 37.67,
+   "end": 38.132
+  },
+  {
+   "w": "up.",
+   "p": 14,
+   "start": 38.132,
+   "end": 38.396
+  },
+  {
+   "w": "Roll",
+   "p": 15,
+   "start": 38.838,
+   "end": 39.174
+  },
+  {
+   "w": "away",
+   "p": 15,
+   "start": 39.174,
+   "end": 39.511
+  },
+  {
+   "w": "from",
+   "p": 15,
+   "start": 39.511,
+   "end": 39.848
+  },
+  {
+   "w": "the",
+   "p": 15,
+   "start": 39.848,
+   "end": 40.128
+  },
+  {
+   "w": "hole.",
+   "p": 15,
+   "start": 40.128,
+   "end": 40.465
+  },
+  {
+   "w": "Then",
+   "p": 16,
+   "start": 40.858,
+   "end": 41.163
+  },
+  {
+   "w": "crawl",
+   "p": 16,
+   "start": 41.163,
+   "end": 41.518
+  },
+  {
+   "w": "back",
+   "p": 16,
+   "start": 41.518,
+   "end": 41.824
+  },
+  {
+   "w": "the",
+   "p": 16,
+   "start": 41.824,
+   "end": 42.077
+  },
+  {
+   "w": "way",
+   "p": 16,
+   "start": 42.077,
+   "end": 42.331
+  },
+  {
+   "w": "you",
+   "p": 16,
+   "start": 42.331,
+   "end": 42.585
+  },
+  {
+   "w": "came.",
+   "p": 16,
+   "start": 42.585,
+   "end": 42.891
+  },
+  {
+   "w": "Spread",
+   "p": 17,
+   "start": 43.332,
+   "end": 43.749
+  },
+  {
+   "w": "your",
+   "p": 17,
+   "start": 43.749,
+   "end": 44.062
+  },
+  {
+   "w": "weight.",
+   "p": 17,
+   "start": 44.062,
+   "end": 44.478
+  },
+  {
+   "w": "Stay",
+   "p": 17,
+   "start": 44.478,
+   "end": 44.791
+  },
+  {
+   "w": "low.",
+   "p": 17,
+   "start": 44.791,
+   "end": 45.051
+  },
+  {
+   "w": "Never",
+   "p": 18,
+   "start": 45.542,
+   "end": 46.01
+  },
+  {
+   "w": "stand",
+   "p": 18,
+   "start": 46.01,
+   "end": 46.478
+  },
+  {
+   "w": "on",
+   "p": 18,
+   "start": 46.478,
+   "end": 46.746
+  },
+  {
+   "w": "weak",
+   "p": 18,
+   "start": 46.746,
+   "end": 47.147
+  },
+  {
+   "w": "ice.",
+   "p": 18,
+   "start": 47.147,
+   "end": 47.482
+  },
+  {
+   "w": "You",
+   "p": 19,
+   "start": 47.972,
+   "end": 48.213
+  },
+  {
+   "w": "have",
+   "p": 19,
+   "start": 48.213,
+   "end": 48.501
+  },
+  {
+   "w": "about",
+   "p": 19,
+   "start": 48.501,
+   "end": 48.837
+  },
+  {
+   "w": "ten",
+   "p": 19,
+   "start": 48.837,
+   "end": 49.078
+  },
+  {
+   "w": "minutes",
+   "p": 19,
+   "start": 49.078,
+   "end": 49.51
+  },
+  {
+   "w": "before",
+   "p": 19,
+   "start": 49.51,
+   "end": 49.895
+  },
+  {
+   "w": "your",
+   "p": 19,
+   "start": 49.895,
+   "end": 50.183
+  },
+  {
+   "w": "arms",
+   "p": 19,
+   "start": 50.183,
+   "end": 50.471
+  },
+  {
+   "w": "fail.",
+   "p": 19,
+   "start": 50.471,
+   "end": 50.76
+  },
+  {
+   "w": "Get",
+   "p": 20,
+   "start": 51.251,
+   "end": 51.549
+  },
+  {
+   "w": "to",
+   "p": 20,
+   "start": 51.549,
+   "end": 51.788
+  },
+  {
+   "w": "shelter.",
+   "p": 20,
+   "start": 51.788,
+   "end": 52.325
+  },
+  {
+   "w": "Get",
+   "p": 20,
+   "start": 52.325,
+   "end": 52.623
+  },
+  {
+   "w": "warm.",
+   "p": 20,
+   "start": 52.623,
+   "end": 52.98
+  },
+  {
+   "w": "You",
+   "p": 21,
+   "start": 53.52,
+   "end": 53.752
+  },
+  {
+   "w": "lived",
+   "p": 21,
+   "start": 53.752,
+   "end": 54.076
+  },
+  {
+   "w": "because",
+   "p": 21,
+   "start": 54.076,
+   "end": 54.492
+  },
+  {
+   "w": "you",
+   "p": 21,
+   "start": 54.492,
+   "end": 54.723
+  },
+  {
+   "w": "stayed",
+   "p": 21,
+   "start": 54.723,
+   "end": 55.093
+  },
+  {
+   "w": "calm",
+   "p": 21,
+   "start": 55.093,
+   "end": 55.371
+  },
+  {
+   "w": "and",
+   "p": 21,
+   "start": 55.371,
+   "end": 55.601
+  },
+  {
+   "w": "crawled.",
+   "p": 21,
+   "start": 55.601,
+   "end": 56.017
+  },
+  {
+   "w": "Would",
+   "p": 22,
+   "start": 56.655,
+   "end": 56.953
+  },
+  {
+   "w": "you",
+   "p": 22,
+   "start": 56.953,
+   "end": 57.166
+  },
+  {
+   "w": "have",
+   "p": 22,
+   "start": 57.166,
+   "end": 57.42
+  },
+  {
+   "w": "made",
+   "p": 22,
+   "start": 57.42,
+   "end": 57.675
+  },
+  {
+   "w": "it?",
+   "p": 22,
+   "start": 57.675,
+   "end": 57.845
+  },
+  {
+   "w": "Tell",
+   "p": 23,
+   "start": 58.238,
+   "end": 58.526
+  },
+  {
+   "w": "me",
+   "p": 23,
+   "start": 58.526,
+   "end": 58.72
+  },
+  {
+   "w": "in",
+   "p": 23,
+   "start": 58.72,
+   "end": 58.912
+  },
+  {
+   "w": "the",
+   "p": 23,
+   "start": 58.912,
+   "end": 59.153
+  },
+  {
+   "w": "comments.",
+   "p": 23,
+   "start": 59.153,
+   "end": 59.635
+  },
+  {
+   "w": "What",
+   "p": 24,
+   "start": 59.978,
+   "end": 60.251
+  },
+  {
+   "w": "if",
+   "p": 24,
+   "start": 60.251,
+   "end": 60.434
+  },
+  {
+   "w": "you",
+   "p": 24,
+   "start": 60.434,
+   "end": 60.661
+  },
+  {
+   "w": "fell",
+   "p": 24,
+   "start": 60.661,
+   "end": 60.934
+  },
+  {
+   "w": "through",
+   "p": 24,
+   "start": 60.934,
+   "end": 61.345
+  },
+  {
+   "w": "the",
+   "p": 24,
+   "start": 61.345,
+   "end": 61.572
+  },
+  {
+   "w": "ice...",
+   "p": 24,
+   "start": 61.572,
+   "end": 61.8
+  }
+ ]
+}
