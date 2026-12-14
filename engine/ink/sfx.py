@@ -92,7 +92,7 @@ elif name=='EQ':
     add(P(13)+0.9,ping(1320,0.5),0.3); add(P(20)+0.2,ping(1760,1.0),0.4)
     add(P(21),pad(P(23)-P(21),[392,494,587],0.1),1)
     add(P(25)-0.1,boom(1.2,45),0.4)
-elif name=='TMR':
+elif name in ('TMR','LSTN'):
     bed(0,D,0.012,0.4); crickets(P(1),P(15),0.4)
     for tt in [P(1),P(5),P(8),P(11),P(16),P(21),P(25),P(28)]: add(tt-0.25,whoosh(0.5),0.35)
     for i in [3,6,14,19]: add(P(i)-0.02,boom(1.0,50),0.5)
