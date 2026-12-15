@@ -1,0 +1,1987 @@
+{
+ "duration": 96.42825,
+ "phrases": [
+  {
+   "i": 0,
+   "text": "My number said three.",
+   "start": 0.0,
+   "end": 1.459
+  },
+  {
+   "i": 1,
+   "text": "Three people in this whole town remembered me.",
+   "start": 1.759,
+   "end": 4.073
+  },
+  {
+   "i": 2,
+   "text": "In this town, a number floats over your head.",
+   "start": 4.423,
+   "end": 6.569
+  },
+  {
+   "i": 3,
+   "text": "It counts how many people remember you.",
+   "start": 6.869,
+   "end": 8.809
+  },
+  {
+   "i": 4,
+   "text": "Hit zero, and you fade away. For good.",
+   "start": 9.109,
+   "end": 11.294
+  },
+  {
+   "i": 5,
+   "text": "Mine used to say forty.",
+   "start": 11.694,
+   "end": 13.231
+  },
+  {
+   "i": 6,
+   "text": "Then we moved, and I started a new school.",
+   "start": 13.531,
+   "end": 15.425
+  },
+  {
+   "i": 7,
+   "text": "Nobody knew my name.",
+   "start": 15.725,
+   "end": 17.262
+  },
+  {
+   "i": 8,
+   "text": "Hey, are you new? Sorry, I'll forget your name by lunch.",
+   "start": 17.562,
+   "end": 20.619
+  },
+  {
+   "i": 9,
+   "text": "Thirty. Twenty. Twelve.",
+   "start": 20.919,
+   "end": 22.291
+  },
+  {
+   "i": 10,
+   "text": "At lunch, I ate behind the gym.",
+   "start": 22.691,
+   "end": 24.545
+  },
+  {
+   "i": 11,
+   "text": "Every table had a seat for somebody. Not for me.",
+   "start": 24.845,
+   "end": 27.503
+  },
+  {
+   "i": 12,
+   "text": "One rainy morning, a girl sat shivering at the bus stop.",
+   "start": 27.853,
+   "end": 30.612
+  },
+  {
+   "i": 13,
+   "text": "I gave her my umbrella.",
+   "start": 30.912,
+   "end": 32.464
+  },
+  {
+   "i": 14,
+   "text": "Thank you! What's your name?",
+   "start": 32.764,
+   "end": 33.903
+  },
+  {
+   "i": 15,
+   "text": "It doesn't matter. Nobody remembers it.",
+   "start": 34.203,
+   "end": 36.256
+  },
+  {
+   "i": 16,
+   "text": "I will.",
+   "start": 36.556,
+   "end": 37.094
+  },
+  {
+   "i": 17,
+   "text": "I walked home in the rain. My hand looked blurry.",
+   "start": 37.594,
+   "end": 40.061
+  },
+  {
+   "i": 18,
+   "text": "Mom! My fingers are see-through!",
+   "start": 40.361,
+   "end": 41.917
+  },
+  {
+   "i": 19,
+   "text": "Oh, sweetheart. I will never forget you.",
+   "start": 42.167,
+   "end": 45.569
+  },
+  {
+   "i": 20,
+   "text": "Mom. Dad. And my dog, Biscuit.",
+   "start": 45.969,
+   "end": 47.847
+  },
+  {
+   "i": 21,
+   "text": "Dogs count. That's three.",
+   "start": 48.147,
+   "end": 49.664
+  },
+  {
+   "i": 22,
+   "text": "But below ten, you flicker.",
+   "start": 50.064,
+   "end": 51.631
+  },
+  {
+   "i": 23,
+   "text": "Every day, I got a little more see-through.",
+   "start": 51.931,
+   "end": 53.953
+  },
+  {
+   "i": 24,
+   "text": "Nobody at school even looked up.",
+   "start": 54.253,
+   "end": 56.103
+  },
+  {
+   "i": 25,
+   "text": "I waved at a kid in the hallway. He walked right through my hand.",
+   "start": 56.403,
+   "end": 59.539
+  },
+  {
+   "i": 26,
+   "text": "Hey! Is somebody there?",
+   "start": 59.839,
+   "end": 61.085
+  },
+  {
+   "i": 27,
+   "text": "Must be the wind.",
+   "start": 61.335,
+   "end": 62.383
+  },
+  {
+   "i": 28,
+   "text": "That's when I knew.",
+   "start": 62.783,
+   "end": 64.071
+  },
+  {
+   "i": 29,
+   "text": "Tomorrow, I might be gone.",
+   "start": 64.421,
+   "end": 66.095
+  },
+  {
+   "i": 30,
+   "text": "I went to the bus stop one last time.",
+   "start": 66.495,
+   "end": 68.598
+  },
+  {
+   "i": 31,
+   "text": "Just to watch the sun come up.",
+   "start": 68.898,
+   "end": 70.71
+  },
+  {
+   "i": 32,
+   "text": "And there she was.",
+   "start": 71.11,
+   "end": 72.378
+  },
+  {
+   "i": 33,
+   "text": "The girl from the rain. With a crowd behind her.",
+   "start": 72.778,
+   "end": 75.087
+  },
+  {
+   "i": 34,
+   "text": "That's him! The boy with the umbrella!",
+   "start": 75.387,
+   "end": 77.118
+  },
+  {
+   "i": 35,
+   "text": "I told everyone. I told the whole school.",
+   "start": 77.418,
+   "end": 79.547
+  },
+  {
+   "i": 36,
+   "text": "Every kid held an umbrella, open, in the sunshine.",
+   "start": 79.847,
+   "end": 82.471
+  },
+  {
+   "i": 37,
+   "text": "Thank you, Eli.",
+   "start": 82.771,
+   "end": 83.592
+  },
+  {
+   "i": 38,
+   "text": "My number jumped. Ten. Forty. Ninety.",
+   "start": 83.992,
+   "end": 86.053
+  },
+  {
+   "i": 39,
+   "text": "Two hundred and forty-seven.",
+   "start": 86.353,
+   "end": 88.065
+  },
+  {
+   "i": 40,
+   "text": "I could see my hands again.",
+   "start": 88.465,
+   "end": 90.012
+  },
+  {
+   "i": 41,
+   "text": "All it took was one small kindness.",
+   "start": 90.362,
+   "end": 92.377
+  },
+  {
+   "i": 42,
+   "text": "Who would remember you?",
+   "start": 92.777,
+   "end": 94.122
+  },
+  {
+   "i": 43,
+   "text": "My number used to say three...",
+   "start": 94.522,
+   "end": 96.428
+  }
+ ],
+ "words": [
+  {
+   "w": "My",
+   "p": 0,
+   "start": 0.0,
+   "end": 0.233
+  },
+  {
+   "w": "number",
+   "p": 0,
+   "start": 0.233,
+   "end": 0.7
+  },
+  {
+   "w": "said",
+   "p": 0,
+   "start": 0.7,
+   "end": 1.051
+  },
+  {
+   "w": "three.",
+   "p": 0,
+   "start": 1.051,
+   "end": 1.459
+  },
+  {
+   "w": "Three",
+   "p": 1,
+   "start": 1.759,
+   "end": 2.059
+  },
+  {
+   "w": "people",
+   "p": 1,
+   "start": 2.059,
+   "end": 2.402
+  },
+  {
+   "w": "in",
+   "p": 1,
+   "start": 2.402,
+   "end": 2.573
+  },
+  {
+   "w": "this",
+   "p": 1,
+   "start": 2.573,
+   "end": 2.83
+  },
+  {
+   "w": "whole",
+   "p": 1,
+   "start": 2.83,
+   "end": 3.13
+  },
+  {
+   "w": "town",
+   "p": 1,
+   "start": 3.13,
+   "end": 3.387
+  },
+  {
+   "w": "remembered",
+   "p": 1,
+   "start": 3.387,
+   "end": 3.902
+  },
+  {
+   "w": "me.",
+   "p": 1,
+   "start": 3.902,
+   "end": 4.073
+  },
+  {
+   "w": "In",
+   "p": 2,
+   "start": 4.423,
+   "end": 4.585
+  },
+  {
+   "w": "this",
+   "p": 2,
+   "start": 4.585,
+   "end": 4.828
+  },
+  {
+   "w": "town,",
+   "p": 2,
+   "start": 4.828,
+   "end": 5.071
+  },
+  {
+   "w": "a",
+   "p": 2,
+   "start": 5.071,
+   "end": 5.192
+  },
+  {
+   "w": "number",
+   "p": 2,
+   "start": 5.192,
+   "end": 5.516
+  },
+  {
+   "w": "floats",
+   "p": 2,
+   "start": 5.516,
+   "end": 5.84
+  },
+  {
+   "w": "over",
+   "p": 2,
+   "start": 5.84,
+   "end": 6.083
+  },
+  {
+   "w": "your",
+   "p": 2,
+   "start": 6.083,
+   "end": 6.326
+  },
+  {
+   "w": "head.",
+   "p": 2,
+   "start": 6.326,
+   "end": 6.569
+  },
+  {
+   "w": "It",
+   "p": 3,
+   "start": 6.869,
+   "end": 7.037
+  },
+  {
+   "w": "counts",
+   "p": 3,
+   "start": 7.037,
+   "end": 7.375
+  },
+  {
+   "w": "how",
+   "p": 3,
+   "start": 7.375,
+   "end": 7.586
+  },
+  {
+   "w": "many",
+   "p": 3,
+   "start": 7.586,
+   "end": 7.839
+  },
+  {
+   "w": "people",
+   "p": 3,
+   "start": 7.839,
+   "end": 8.176
+  },
+  {
+   "w": "remember",
+   "p": 3,
+   "start": 8.176,
+   "end": 8.598
+  },
+  {
+   "w": "you.",
+   "p": 3,
+   "start": 8.598,
+   "end": 8.809
+  },
+  {
+   "w": "Hit",
+   "p": 4,
+   "start": 9.109,
+   "end": 9.357
+  },
+  {
+   "w": "zero,",
+   "p": 4,
+   "start": 9.357,
+   "end": 9.655
+  },
+  {
+   "w": "and",
+   "p": 4,
+   "start": 9.655,
+   "end": 9.904
+  },
+  {
+   "w": "you",
+   "p": 4,
+   "start": 9.904,
+   "end": 10.152
+  },
+  {
+   "w": "fade",
+   "p": 4,
+   "start": 10.152,
+   "end": 10.45
+  },
+  {
+   "w": "away.",
+   "p": 4,
+   "start": 10.45,
+   "end": 10.748
+  },
+  {
+   "w": "For",
+   "p": 4,
+   "start": 10.748,
+   "end": 10.996
+  },
+  {
+   "w": "good.",
+   "p": 4,
+   "start": 10.996,
+   "end": 11.294
+  },
+  {
+   "w": "Mine",
+   "p": 5,
+   "start": 11.694,
+   "end": 12.024
+  },
+  {
+   "w": "used",
+   "p": 5,
+   "start": 12.024,
+   "end": 12.353
+  },
+  {
+   "w": "to",
+   "p": 5,
+   "start": 12.353,
+   "end": 12.572
+  },
+  {
+   "w": "say",
+   "p": 5,
+   "start": 12.572,
+   "end": 12.847
+  },
+  {
+   "w": "forty.",
+   "p": 5,
+   "start": 12.847,
+   "end": 13.231
+  },
+  {
+   "w": "Then",
+   "p": 6,
+   "start": 13.531,
+   "end": 13.758
+  },
+  {
+   "w": "we",
+   "p": 6,
+   "start": 13.758,
+   "end": 13.91
+  },
+  {
+   "w": "moved,",
+   "p": 6,
+   "start": 13.91,
+   "end": 14.175
+  },
+  {
+   "w": "and",
+   "p": 6,
+   "start": 14.175,
+   "end": 14.364
+  },
+  {
+   "w": "I",
+   "p": 6,
+   "start": 14.364,
+   "end": 14.478
+  },
+  {
+   "w": "started",
+   "p": 6,
+   "start": 14.478,
+   "end": 14.819
+  },
+  {
+   "w": "a",
+   "p": 6,
+   "start": 14.819,
+   "end": 14.932
+  },
+  {
+   "w": "new",
+   "p": 6,
+   "start": 14.932,
+   "end": 15.122
+  },
+  {
+   "w": "school.",
+   "p": 6,
+   "start": 15.122,
+   "end": 15.425
+  },
+  {
+   "w": "Nobody",
+   "p": 7,
+   "start": 15.725,
+   "end": 16.237
+  },
+  {
+   "w": "knew",
+   "p": 7,
+   "start": 16.237,
+   "end": 16.621
+  },
+  {
+   "w": "my",
+   "p": 7,
+   "start": 16.621,
+   "end": 16.877
+  },
+  {
+   "w": "name.",
+   "p": 7,
+   "start": 16.877,
+   "end": 17.262
+  },
+  {
+   "w": "Hey,",
+   "p": 8,
+   "start": 17.562,
+   "end": 17.804
+  },
+  {
+   "w": "are",
+   "p": 8,
+   "start": 17.804,
+   "end": 18.047
+  },
+  {
+   "w": "you",
+   "p": 8,
+   "start": 18.047,
+   "end": 18.29
+  },
+  {
+   "w": "new?",
+   "p": 8,
+   "start": 18.29,
+   "end": 18.532
+  },
+  {
+   "w": "Sorry,",
+   "p": 8,
+   "start": 18.532,
+   "end": 18.872
+  },
+  {
+   "w": "I'll",
+   "p": 8,
+   "start": 18.872,
+   "end": 19.115
+  },
+  {
+   "w": "forget",
+   "p": 8,
+   "start": 19.115,
+   "end": 19.503
+  },
+  {
+   "w": "your",
+   "p": 8,
+   "start": 19.503,
+   "end": 19.794
+  },
+  {
+   "w": "name",
+   "p": 8,
+   "start": 19.794,
+   "end": 20.085
+  },
+  {
+   "w": "by",
+   "p": 8,
+   "start": 20.085,
+   "end": 20.28
+  },
+  {
+   "w": "lunch.",
+   "p": 8,
+   "start": 20.28,
+   "end": 20.619
+  },
+  {
+   "w": "Thirty.",
+   "p": 9,
+   "start": 20.919,
+   "end": 21.377
+  },
+  {
+   "w": "Twenty.",
+   "p": 9,
+   "start": 21.377,
+   "end": 21.834
+  },
+  {
+   "w": "Twelve.",
+   "p": 9,
+   "start": 21.834,
+   "end": 22.291
+  },
+  {
+   "w": "At",
+   "p": 10,
+   "start": 22.691,
+   "end": 22.891
+  },
+  {
+   "w": "lunch,",
+   "p": 10,
+   "start": 22.891,
+   "end": 23.242
+  },
+  {
+   "w": "I",
+   "p": 10,
+   "start": 23.242,
+   "end": 23.393
+  },
+  {
+   "w": "ate",
+   "p": 10,
+   "start": 23.393,
+   "end": 23.643
+  },
+  {
+   "w": "behind",
+   "p": 10,
+   "start": 23.643,
+   "end": 24.044
+  },
+  {
+   "w": "the",
+   "p": 10,
+   "start": 24.044,
+   "end": 24.295
+  },
+  {
+   "w": "gym.",
+   "p": 10,
+   "start": 24.295,
+   "end": 24.545
+  },
+  {
+   "w": "Every",
+   "p": 11,
+   "start": 24.845,
+   "end": 25.172
+  },
+  {
+   "w": "table",
+   "p": 11,
+   "start": 25.172,
+   "end": 25.498
+  },
+  {
+   "w": "had",
+   "p": 11,
+   "start": 25.498,
+   "end": 25.731
+  },
+  {
+   "w": "a",
+   "p": 11,
+   "start": 25.731,
+   "end": 25.871
+  },
+  {
+   "w": "seat",
+   "p": 11,
+   "start": 25.871,
+   "end": 26.151
+  },
+  {
+   "w": "for",
+   "p": 11,
+   "start": 26.151,
+   "end": 26.384
+  },
+  {
+   "w": "somebody.",
+   "p": 11,
+   "start": 26.384,
+   "end": 26.85
+  },
+  {
+   "w": "Not",
+   "p": 11,
+   "start": 26.85,
+   "end": 27.083
+  },
+  {
+   "w": "for",
+   "p": 11,
+   "start": 27.083,
+   "end": 27.317
+  },
+  {
+   "w": "me.",
+   "p": 11,
+   "start": 27.317,
+   "end": 27.503
+  },
+  {
+   "w": "One",
+   "p": 12,
+   "start": 27.853,
+   "end": 28.062
+  },
+  {
+   "w": "rainy",
+   "p": 12,
+   "start": 28.062,
+   "end": 28.355
+  },
+  {
+   "w": "morning,",
+   "p": 12,
+   "start": 28.355,
+   "end": 28.731
+  },
+  {
+   "w": "a",
+   "p": 12,
+   "start": 28.731,
+   "end": 28.856
+  },
+  {
+   "w": "girl",
+   "p": 12,
+   "start": 28.856,
+   "end": 29.107
+  },
+  {
+   "w": "sat",
+   "p": 12,
+   "start": 29.107,
+   "end": 29.316
+  },
+  {
+   "w": "shivering",
+   "p": 12,
+   "start": 29.316,
+   "end": 29.776
+  },
+  {
+   "w": "at",
+   "p": 12,
+   "start": 29.776,
+   "end": 29.943
+  },
+  {
+   "w": "the",
+   "p": 12,
+   "start": 29.943,
+   "end": 30.152
+  },
+  {
+   "w": "bus",
+   "p": 12,
+   "start": 30.152,
+   "end": 30.361
+  },
+  {
+   "w": "stop.",
+   "p": 12,
+   "start": 30.361,
+   "end": 30.612
+  },
+  {
+   "w": "I",
+   "p": 13,
+   "start": 30.912,
+   "end": 31.078
+  },
+  {
+   "w": "gave",
+   "p": 13,
+   "start": 31.078,
+   "end": 31.411
+  },
+  {
+   "w": "her",
+   "p": 13,
+   "start": 31.411,
+   "end": 31.688
+  },
+  {
+   "w": "my",
+   "p": 13,
+   "start": 31.688,
+   "end": 31.909
+  },
+  {
+   "w": "umbrella.",
+   "p": 13,
+   "start": 31.909,
+   "end": 32.464
+  },
+  {
+   "w": "Thank",
+   "p": 14,
+   "start": 32.764,
+   "end": 33.021
+  },
+  {
+   "w": "you!",
+   "p": 14,
+   "start": 33.021,
+   "end": 33.204
+  },
+  {
+   "w": "What's",
+   "p": 14,
+   "start": 33.204,
+   "end": 33.462
+  },
+  {
+   "w": "your",
+   "p": 14,
+   "start": 33.462,
+   "end": 33.682
+  },
+  {
+   "w": "name?",
+   "p": 14,
+   "start": 33.682,
+   "end": 33.903
+  },
+  {
+   "w": "It",
+   "p": 15,
+   "start": 34.203,
+   "end": 34.394
+  },
+  {
+   "w": "doesn't",
+   "p": 15,
+   "start": 34.394,
+   "end": 34.776
+  },
+  {
+   "w": "matter.",
+   "p": 15,
+   "start": 34.776,
+   "end": 35.158
+  },
+  {
+   "w": "Nobody",
+   "p": 15,
+   "start": 35.158,
+   "end": 35.54
+  },
+  {
+   "w": "remembers",
+   "p": 15,
+   "start": 35.54,
+   "end": 36.065
+  },
+  {
+   "w": "it.",
+   "p": 15,
+   "start": 36.065,
+   "end": 36.256
+  },
+  {
+   "w": "I",
+   "p": 16,
+   "start": 36.556,
+   "end": 36.736
+  },
+  {
+   "w": "will.",
+   "p": 16,
+   "start": 36.736,
+   "end": 37.094
+  },
+  {
+   "w": "I",
+   "p": 17,
+   "start": 37.594,
+   "end": 37.722
+  },
+  {
+   "w": "walked",
+   "p": 17,
+   "start": 37.722,
+   "end": 38.062
+  },
+  {
+   "w": "home",
+   "p": 17,
+   "start": 38.062,
+   "end": 38.317
+  },
+  {
+   "w": "in",
+   "p": 17,
+   "start": 38.317,
+   "end": 38.487
+  },
+  {
+   "w": "the",
+   "p": 17,
+   "start": 38.487,
+   "end": 38.7
+  },
+  {
+   "w": "rain.",
+   "p": 17,
+   "start": 38.7,
+   "end": 38.955
+  },
+  {
+   "w": "My",
+   "p": 17,
+   "start": 38.955,
+   "end": 39.125
+  },
+  {
+   "w": "hand",
+   "p": 17,
+   "start": 39.125,
+   "end": 39.381
+  },
+  {
+   "w": "looked",
+   "p": 17,
+   "start": 39.381,
+   "end": 39.721
+  },
+  {
+   "w": "blurry.",
+   "p": 17,
+   "start": 39.721,
+   "end": 40.061
+  },
+  {
+   "w": "Mom!",
+   "p": 18,
+   "start": 40.361,
+   "end": 40.584
+  },
+  {
+   "w": "My",
+   "p": 18,
+   "start": 40.584,
+   "end": 40.761
+  },
+  {
+   "w": "fingers",
+   "p": 18,
+   "start": 40.761,
+   "end": 41.161
+  },
+  {
+   "w": "are",
+   "p": 18,
+   "start": 41.161,
+   "end": 41.384
+  },
+  {
+   "w": "see-through!",
+   "p": 18,
+   "start": 41.384,
+   "end": 41.917
+  },
+  {
+   "w": "Oh,",
+   "p": 19,
+   "start": 42.167,
+   "end": 42.469
+  },
+  {
+   "w": "sweetheart.",
+   "p": 19,
+   "start": 42.469,
+   "end": 43.377
+  },
+  {
+   "w": "I",
+   "p": 19,
+   "start": 43.377,
+   "end": 43.603
+  },
+  {
+   "w": "will",
+   "p": 19,
+   "start": 43.603,
+   "end": 44.057
+  },
+  {
+   "w": "never",
+   "p": 19,
+   "start": 44.057,
+   "end": 44.586
+  },
+  {
+   "w": "forget",
+   "p": 19,
+   "start": 44.586,
+   "end": 45.191
+  },
+  {
+   "w": "you.",
+   "p": 19,
+   "start": 45.191,
+   "end": 45.569
+  },
+  {
+   "w": "Mom.",
+   "p": 20,
+   "start": 45.969,
+   "end": 46.254
+  },
+  {
+   "w": "Dad.",
+   "p": 20,
+   "start": 46.254,
+   "end": 46.538
+  },
+  {
+   "w": "And",
+   "p": 20,
+   "start": 46.538,
+   "end": 46.823
+  },
+  {
+   "w": "my",
+   "p": 20,
+   "start": 46.823,
+   "end": 47.051
+  },
+  {
+   "w": "dog,",
+   "p": 20,
+   "start": 47.051,
+   "end": 47.335
+  },
+  {
+   "w": "Biscuit.",
+   "p": 20,
+   "start": 47.335,
+   "end": 47.847
+  },
+  {
+   "w": "Dogs",
+   "p": 21,
+   "start": 48.147,
+   "end": 48.484
+  },
+  {
+   "w": "count.",
+   "p": 21,
+   "start": 48.484,
+   "end": 48.878
+  },
+  {
+   "w": "That's",
+   "p": 21,
+   "start": 48.878,
+   "end": 49.271
+  },
+  {
+   "w": "three.",
+   "p": 21,
+   "start": 49.271,
+   "end": 49.664
+  },
+  {
+   "w": "But",
+   "p": 22,
+   "start": 50.064,
+   "end": 50.317
+  },
+  {
+   "w": "below",
+   "p": 22,
+   "start": 50.317,
+   "end": 50.671
+  },
+  {
+   "w": "ten,",
+   "p": 22,
+   "start": 50.671,
+   "end": 50.923
+  },
+  {
+   "w": "you",
+   "p": 22,
+   "start": 50.923,
+   "end": 51.176
+  },
+  {
+   "w": "flicker.",
+   "p": 22,
+   "start": 51.176,
+   "end": 51.631
+  },
+  {
+   "w": "Every",
+   "p": 23,
+   "start": 51.931,
+   "end": 52.22
+  },
+  {
+   "w": "day,",
+   "p": 23,
+   "start": 52.22,
+   "end": 52.426
+  },
+  {
+   "w": "I",
+   "p": 23,
+   "start": 52.426,
+   "end": 52.55
+  },
+  {
+   "w": "got",
+   "p": 23,
+   "start": 52.55,
+   "end": 52.757
+  },
+  {
+   "w": "a",
+   "p": 23,
+   "start": 52.757,
+   "end": 52.88
+  },
+  {
+   "w": "little",
+   "p": 23,
+   "start": 52.88,
+   "end": 53.21
+  },
+  {
+   "w": "more",
+   "p": 23,
+   "start": 53.21,
+   "end": 53.458
+  },
+  {
+   "w": "see-through.",
+   "p": 23,
+   "start": 53.458,
+   "end": 53.953
+  },
+  {
+   "w": "Nobody",
+   "p": 24,
+   "start": 54.253,
+   "end": 54.643
+  },
+  {
+   "w": "at",
+   "p": 24,
+   "start": 54.643,
+   "end": 54.837
+  },
+  {
+   "w": "school",
+   "p": 24,
+   "start": 54.837,
+   "end": 55.227
+  },
+  {
+   "w": "even",
+   "p": 24,
+   "start": 55.227,
+   "end": 55.519
+  },
+  {
+   "w": "looked",
+   "p": 24,
+   "start": 55.519,
+   "end": 55.909
+  },
+  {
+   "w": "up.",
+   "p": 24,
+   "start": 55.909,
+   "end": 56.103
+  },
+  {
+   "w": "I",
+   "p": 25,
+   "start": 56.403,
+   "end": 56.524
+  },
+  {
+   "w": "waved",
+   "p": 25,
+   "start": 56.524,
+   "end": 56.805
+  },
+  {
+   "w": "at",
+   "p": 25,
+   "start": 56.805,
+   "end": 56.966
+  },
+  {
+   "w": "a",
+   "p": 25,
+   "start": 56.966,
+   "end": 57.087
+  },
+  {
+   "w": "kid",
+   "p": 25,
+   "start": 57.087,
+   "end": 57.288
+  },
+  {
+   "w": "in",
+   "p": 25,
+   "start": 57.288,
+   "end": 57.449
+  },
+  {
+   "w": "the",
+   "p": 25,
+   "start": 57.449,
+   "end": 57.65
+  },
+  {
+   "w": "hallway.",
+   "p": 25,
+   "start": 57.65,
+   "end": 58.011
+  },
+  {
+   "w": "He",
+   "p": 25,
+   "start": 58.011,
+   "end": 58.172
+  },
+  {
+   "w": "walked",
+   "p": 25,
+   "start": 58.172,
+   "end": 58.494
+  },
+  {
+   "w": "right",
+   "p": 25,
+   "start": 58.494,
+   "end": 58.775
+  },
+  {
+   "w": "through",
+   "p": 25,
+   "start": 58.775,
+   "end": 59.137
+  },
+  {
+   "w": "my",
+   "p": 25,
+   "start": 59.137,
+   "end": 59.298
+  },
+  {
+   "w": "hand.",
+   "p": 25,
+   "start": 59.298,
+   "end": 59.539
+  },
+  {
+   "w": "Hey!",
+   "p": 26,
+   "start": 59.839,
+   "end": 60.079
+  },
+  {
+   "w": "Is",
+   "p": 26,
+   "start": 60.079,
+   "end": 60.271
+  },
+  {
+   "w": "somebody",
+   "p": 26,
+   "start": 60.271,
+   "end": 60.75
+  },
+  {
+   "w": "there?",
+   "p": 26,
+   "start": 60.75,
+   "end": 61.085
+  },
+  {
+   "w": "Must",
+   "p": 27,
+   "start": 61.335,
+   "end": 61.635
+  },
+  {
+   "w": "be",
+   "p": 27,
+   "start": 61.635,
+   "end": 61.834
+  },
+  {
+   "w": "the",
+   "p": 27,
+   "start": 61.834,
+   "end": 62.083
+  },
+  {
+   "w": "wind.",
+   "p": 27,
+   "start": 62.083,
+   "end": 62.383
+  },
+  {
+   "w": "That's",
+   "p": 28,
+   "start": 62.783,
+   "end": 63.193
+  },
+  {
+   "w": "when",
+   "p": 28,
+   "start": 63.193,
+   "end": 63.544
+  },
+  {
+   "w": "I",
+   "p": 28,
+   "start": 63.544,
+   "end": 63.719
+  },
+  {
+   "w": "knew.",
+   "p": 28,
+   "start": 63.719,
+   "end": 64.071
+  },
+  {
+   "w": "Tomorrow,",
+   "p": 29,
+   "start": 64.421,
+   "end": 64.979
+  },
+  {
+   "w": "I",
+   "p": 29,
+   "start": 64.979,
+   "end": 65.146
+  },
+  {
+   "w": "might",
+   "p": 29,
+   "start": 65.146,
+   "end": 65.537
+  },
+  {
+   "w": "be",
+   "p": 29,
+   "start": 65.537,
+   "end": 65.76
+  },
+  {
+   "w": "gone.",
+   "p": 29,
+   "start": 65.76,
+   "end": 66.095
+  },
+  {
+   "w": "I",
+   "p": 30,
+   "start": 66.495,
+   "end": 66.632
+  },
+  {
+   "w": "went",
+   "p": 30,
+   "start": 66.632,
+   "end": 66.907
+  },
+  {
+   "w": "to",
+   "p": 30,
+   "start": 66.907,
+   "end": 67.09
+  },
+  {
+   "w": "the",
+   "p": 30,
+   "start": 67.09,
+   "end": 67.318
+  },
+  {
+   "w": "bus",
+   "p": 30,
+   "start": 67.318,
+   "end": 67.547
+  },
+  {
+   "w": "stop",
+   "p": 30,
+   "start": 67.547,
+   "end": 67.821
+  },
+  {
+   "w": "one",
+   "p": 30,
+   "start": 67.821,
+   "end": 68.049
+  },
+  {
+   "w": "last",
+   "p": 30,
+   "start": 68.049,
+   "end": 68.324
+  },
+  {
+   "w": "time.",
+   "p": 30,
+   "start": 68.324,
+   "end": 68.598
+  },
+  {
+   "w": "Just",
+   "p": 31,
+   "start": 68.898,
+   "end": 69.192
+  },
+  {
+   "w": "to",
+   "p": 31,
+   "start": 69.192,
+   "end": 69.388
+  },
+  {
+   "w": "watch",
+   "p": 31,
+   "start": 69.388,
+   "end": 69.731
+  },
+  {
+   "w": "the",
+   "p": 31,
+   "start": 69.731,
+   "end": 69.975
+  },
+  {
+   "w": "sun",
+   "p": 31,
+   "start": 69.975,
+   "end": 70.22
+  },
+  {
+   "w": "come",
+   "p": 31,
+   "start": 70.22,
+   "end": 70.514
+  },
+  {
+   "w": "up.",
+   "p": 31,
+   "start": 70.514,
+   "end": 70.71
+  },
+  {
+   "w": "And",
+   "p": 32,
+   "start": 71.11,
+   "end": 71.398
+  },
+  {
+   "w": "there",
+   "p": 32,
+   "start": 71.398,
+   "end": 71.802
+  },
+  {
+   "w": "she",
+   "p": 32,
+   "start": 71.802,
+   "end": 72.09
+  },
+  {
+   "w": "was.",
+   "p": 32,
+   "start": 72.09,
+   "end": 72.378
+  },
+  {
+   "w": "The",
+   "p": 33,
+   "start": 72.778,
+   "end": 72.981
+  },
+  {
+   "w": "girl",
+   "p": 33,
+   "start": 72.981,
+   "end": 73.224
+  },
+  {
+   "w": "from",
+   "p": 33,
+   "start": 73.224,
+   "end": 73.467
+  },
+  {
+   "w": "the",
+   "p": 33,
+   "start": 73.467,
+   "end": 73.669
+  },
+  {
+   "w": "rain.",
+   "p": 33,
+   "start": 73.669,
+   "end": 73.912
+  },
+  {
+   "w": "With",
+   "p": 33,
+   "start": 73.912,
+   "end": 74.156
+  },
+  {
+   "w": "a",
+   "p": 33,
+   "start": 74.156,
+   "end": 74.277
+  },
+  {
+   "w": "crowd",
+   "p": 33,
+   "start": 74.277,
+   "end": 74.561
+  },
+  {
+   "w": "behind",
+   "p": 33,
+   "start": 74.561,
+   "end": 74.885
+  },
+  {
+   "w": "her.",
+   "p": 33,
+   "start": 74.885,
+   "end": 75.087
+  },
+  {
+   "w": "That's",
+   "p": 34,
+   "start": 75.387,
+   "end": 75.669
+  },
+  {
+   "w": "him!",
+   "p": 34,
+   "start": 75.669,
+   "end": 75.87
+  },
+  {
+   "w": "The",
+   "p": 34,
+   "start": 75.87,
+   "end": 76.071
+  },
+  {
+   "w": "boy",
+   "p": 34,
+   "start": 76.071,
+   "end": 76.273
+  },
+  {
+   "w": "with",
+   "p": 34,
+   "start": 76.273,
+   "end": 76.514
+  },
+  {
+   "w": "the",
+   "p": 34,
+   "start": 76.514,
+   "end": 76.715
+  },
+  {
+   "w": "umbrella!",
+   "p": 34,
+   "start": 76.715,
+   "end": 77.118
+  },
+  {
+   "w": "I",
+   "p": 35,
+   "start": 77.418,
+   "end": 77.551
+  },
+  {
+   "w": "told",
+   "p": 35,
+   "start": 77.551,
+   "end": 77.817
+  },
+  {
+   "w": "everyone.",
+   "p": 35,
+   "start": 77.817,
+   "end": 78.26
+  },
+  {
+   "w": "I",
+   "p": 35,
+   "start": 78.26,
+   "end": 78.393
+  },
+  {
+   "w": "told",
+   "p": 35,
+   "start": 78.393,
+   "end": 78.66
+  },
+  {
+   "w": "the",
+   "p": 35,
+   "start": 78.66,
+   "end": 78.881
+  },
+  {
+   "w": "whole",
+   "p": 35,
+   "start": 78.881,
+   "end": 79.192
+  },
+  {
+   "w": "school.",
+   "p": 35,
+   "start": 79.192,
+   "end": 79.547
+  },
+  {
+   "w": "Every",
+   "p": 36,
+   "start": 79.847,
+   "end": 80.169
+  },
+  {
+   "w": "kid",
+   "p": 36,
+   "start": 80.169,
+   "end": 80.399
+  },
+  {
+   "w": "held",
+   "p": 36,
+   "start": 80.399,
+   "end": 80.675
+  },
+  {
+   "w": "an",
+   "p": 36,
+   "start": 80.675,
+   "end": 80.859
+  },
+  {
+   "w": "umbrella,",
+   "p": 36,
+   "start": 80.859,
+   "end": 81.32
+  },
+  {
+   "w": "open,",
+   "p": 36,
+   "start": 81.32,
+   "end": 81.596
+  },
+  {
+   "w": "in",
+   "p": 36,
+   "start": 81.596,
+   "end": 81.78
+  },
+  {
+   "w": "the",
+   "p": 36,
+   "start": 81.78,
+   "end": 82.01
+  },
+  {
+   "w": "sunshine.",
+   "p": 36,
+   "start": 82.01,
+   "end": 82.471
+  },
+  {
+   "w": "Thank",
+   "p": 37,
+   "start": 82.771,
+   "end": 83.109
+  },
+  {
+   "w": "you,",
+   "p": 37,
+   "start": 83.109,
+   "end": 83.35
+  },
+  {
+   "w": "Eli.",
+   "p": 37,
+   "start": 83.35,
+   "end": 83.592
+  },
+  {
+   "w": "My",
+   "p": 38,
+   "start": 83.992,
+   "end": 84.198
+  },
+  {
+   "w": "number",
+   "p": 38,
+   "start": 84.198,
+   "end": 84.61
+  },
+  {
+   "w": "jumped.",
+   "p": 38,
+   "start": 84.61,
+   "end": 85.022
+  },
+  {
+   "w": "Ten.",
+   "p": 38,
+   "start": 85.022,
+   "end": 85.28
+  },
+  {
+   "w": "Forty.",
+   "p": 38,
+   "start": 85.28,
+   "end": 85.641
+  },
+  {
+   "w": "Ninety.",
+   "p": 38,
+   "start": 85.641,
+   "end": 86.053
+  },
+  {
+   "w": "Two",
+   "p": 39,
+   "start": 86.353,
+   "end": 86.629
+  },
+  {
+   "w": "hundred",
+   "p": 39,
+   "start": 86.629,
+   "end": 87.126
+  },
+  {
+   "w": "and",
+   "p": 39,
+   "start": 87.126,
+   "end": 87.402
+  },
+  {
+   "w": "forty-seven.",
+   "p": 39,
+   "start": 87.402,
+   "end": 88.065
+  },
+  {
+   "w": "I",
+   "p": 40,
+   "start": 88.465,
+   "end": 88.606
+  },
+  {
+   "w": "could",
+   "p": 40,
+   "start": 88.606,
+   "end": 88.934
+  },
+  {
+   "w": "see",
+   "p": 40,
+   "start": 88.934,
+   "end": 89.168
+  },
+  {
+   "w": "my",
+   "p": 40,
+   "start": 89.168,
+   "end": 89.356
+  },
+  {
+   "w": "hands",
+   "p": 40,
+   "start": 89.356,
+   "end": 89.684
+  },
+  {
+   "w": "again.",
+   "p": 40,
+   "start": 89.684,
+   "end": 90.012
+  },
+  {
+   "w": "All",
+   "p": 41,
+   "start": 90.362,
+   "end": 90.602
+  },
+  {
+   "w": "it",
+   "p": 41,
+   "start": 90.602,
+   "end": 90.794
+  },
+  {
+   "w": "took",
+   "p": 41,
+   "start": 90.794,
+   "end": 91.082
+  },
+  {
+   "w": "was",
+   "p": 41,
+   "start": 91.082,
+   "end": 91.322
+  },
+  {
+   "w": "one",
+   "p": 41,
+   "start": 91.322,
+   "end": 91.562
+  },
+  {
+   "w": "small",
+   "p": 41,
+   "start": 91.562,
+   "end": 91.898
+  },
+  {
+   "w": "kindness.",
+   "p": 41,
+   "start": 91.898,
+   "end": 92.377
+  },
+  {
+   "w": "Who",
+   "p": 42,
+   "start": 92.777,
+   "end": 93.027
+  },
+  {
+   "w": "would",
+   "p": 42,
+   "start": 93.027,
+   "end": 93.375
+  },
+  {
+   "w": "remember",
+   "p": 42,
+   "start": 93.375,
+   "end": 93.873
+  },
+  {
+   "w": "you?",
+   "p": 42,
+   "start": 93.873,
+   "end": 94.122
+  },
+  {
+   "w": "My",
+   "p": 43,
+   "start": 94.522,
+   "end": 94.747
+  },
+  {
+   "w": "number",
+   "p": 43,
+   "start": 94.747,
+   "end": 95.195
+  },
+  {
+   "w": "used",
+   "p": 43,
+   "start": 95.195,
+   "end": 95.531
+  },
+  {
+   "w": "to",
+   "p": 43,
+   "start": 95.531,
+   "end": 95.756
+  },
+  {
+   "w": "say",
+   "p": 43,
+   "start": 95.756,
+   "end": 96.036
+  },
+  {
+   "w": "three...",
+   "p": 43,
+   "start": 96.036,
+   "end": 96.428
+  }
+ ]
+}

@@ -1,0 +1,1243 @@
+{
+ "duration": 74.20016666666666,
+ "phrases": [
+  {
+   "i": 0,
+   "text": "You would not last one minute on Venus.",
+   "start": 0.0,
+   "end": 2.419
+  },
+  {
+   "i": 1,
+   "text": "Here is what would really happen.",
+   "start": 2.819,
+   "end": 4.827
+  },
+  {
+   "i": 2,
+   "text": "First, the heat. The surface is four hundred sixty-five degrees Celsius.",
+   "start": 5.227,
+   "end": 9.707
+  },
+  {
+   "i": 3,
+   "text": "Hot enough to melt lead. Hotter than any kitchen oven.",
+   "start": 10.157,
+   "end": 13.325
+  },
+  {
+   "i": 4,
+   "text": "Second, the pressure. The air is ninety times heavier than ours.",
+   "start": 13.825,
+   "end": 17.626
+  },
+  {
+   "i": 5,
+   "text": "It feels like standing nine hundred meters under the ocean.",
+   "start": 18.076,
+   "end": 21.704
+  },
+  {
+   "i": 6,
+   "text": "Third, the air itself. It is almost all carbon dioxide.",
+   "start": 22.204,
+   "end": 25.982
+  },
+  {
+   "i": 7,
+   "text": "Nothing to breathe. And the clouds above you are made of sulfuric acid.",
+   "start": 26.432,
+   "end": 30.746
+  },
+  {
+   "i": 8,
+   "text": "The wind is slow, almost a breeze. But in air this thick, it hits like water.",
+   "start": 31.246,
+   "end": 36.301
+  },
+  {
+   "i": 9,
+   "text": "A normal suit would fail in seconds.",
+   "start": 36.801,
+   "end": 39.238
+  },
+  {
+   "i": 10,
+   "text": "Even our best machines struggle.",
+   "start": 39.738,
+   "end": 41.705
+  },
+  {
+   "i": 11,
+   "text": "In 1970, a Soviet probe called Venera 7 landed there.",
+   "start": 42.155,
+   "end": 47.071
+  },
+  {
+   "i": 12,
+   "text": "It sent signals for twenty-three minutes.",
+   "start": 47.521,
+   "end": 50.055
+  },
+  {
+   "i": 13,
+   "text": "The record belongs to Venera 13. A hundred twenty-seven minutes. Then silence.",
+   "start": 50.505,
+   "end": 55.807
+  },
+  {
+   "i": 14,
+   "text": "But there is one place where a human could survive.",
+   "start": 56.357,
+   "end": 59.201
+  },
+  {
+   "i": 15,
+   "text": "Fifty kilometers up, in the clouds. There, pressure and temperature are almost like Earth.",
+   "start": 59.651,
+   "end": 64.806
+  },
+  {
+   "i": 16,
+   "text": "You would still need a sealed suit and your own air.",
+   "start": 65.306,
+   "end": 68.124
+  },
+  {
+   "i": 17,
+   "text": "Would you have made it?",
+   "start": 68.624,
+   "end": 69.881
+  },
+  {
+   "i": 18,
+   "text": "Tell me in the comments.",
+   "start": 70.281,
+   "end": 71.751
+  },
+  {
+   "i": 19,
+   "text": "What would really happen on Venus...",
+   "start": 72.101,
+   "end": 74.2
+  }
+ ],
+ "words": [
+  {
+   "w": "You",
+   "p": 0,
+   "start": 0.0,
+   "end": 0.257
+  },
+  {
+   "w": "would",
+   "p": 0,
+   "start": 0.257,
+   "end": 0.618
+  },
+  {
+   "w": "not",
+   "p": 0,
+   "start": 0.618,
+   "end": 0.875
+  },
+  {
+   "w": "last",
+   "p": 0,
+   "start": 0.875,
+   "end": 1.184
+  },
+  {
+   "w": "one",
+   "p": 0,
+   "start": 1.184,
+   "end": 1.441
+  },
+  {
+   "w": "minute",
+   "p": 0,
+   "start": 1.441,
+   "end": 1.853
+  },
+  {
+   "w": "on",
+   "p": 0,
+   "start": 1.853,
+   "end": 2.059
+  },
+  {
+   "w": "Venus.",
+   "p": 0,
+   "start": 2.059,
+   "end": 2.419
+  },
+  {
+   "w": "Here",
+   "p": 1,
+   "start": 2.819,
+   "end": 3.128
+  },
+  {
+   "w": "is",
+   "p": 1,
+   "start": 3.128,
+   "end": 3.334
+  },
+  {
+   "w": "what",
+   "p": 1,
+   "start": 3.334,
+   "end": 3.643
+  },
+  {
+   "w": "would",
+   "p": 1,
+   "start": 3.643,
+   "end": 4.003
+  },
+  {
+   "w": "really",
+   "p": 1,
+   "start": 4.003,
+   "end": 4.415
+  },
+  {
+   "w": "happen.",
+   "p": 1,
+   "start": 4.415,
+   "end": 4.827
+  },
+  {
+   "w": "First,",
+   "p": 2,
+   "start": 5.227,
+   "end": 5.619
+  },
+  {
+   "w": "the",
+   "p": 2,
+   "start": 5.619,
+   "end": 5.899
+  },
+  {
+   "w": "heat.",
+   "p": 2,
+   "start": 5.899,
+   "end": 6.235
+  },
+  {
+   "w": "The",
+   "p": 2,
+   "start": 6.235,
+   "end": 6.515
+  },
+  {
+   "w": "surface",
+   "p": 2,
+   "start": 6.515,
+   "end": 7.019
+  },
+  {
+   "w": "is",
+   "p": 2,
+   "start": 7.019,
+   "end": 7.243
+  },
+  {
+   "w": "four",
+   "p": 2,
+   "start": 7.243,
+   "end": 7.579
+  },
+  {
+   "w": "hundred",
+   "p": 2,
+   "start": 7.579,
+   "end": 8.083
+  },
+  {
+   "w": "sixty-five",
+   "p": 2,
+   "start": 8.083,
+   "end": 8.699
+  },
+  {
+   "w": "degrees",
+   "p": 2,
+   "start": 8.699,
+   "end": 9.203
+  },
+  {
+   "w": "Celsius.",
+   "p": 2,
+   "start": 9.203,
+   "end": 9.707
+  },
+  {
+   "w": "Hot",
+   "p": 3,
+   "start": 10.157,
+   "end": 10.409
+  },
+  {
+   "w": "enough",
+   "p": 3,
+   "start": 10.409,
+   "end": 10.811
+  },
+  {
+   "w": "to",
+   "p": 3,
+   "start": 10.811,
+   "end": 11.012
+  },
+  {
+   "w": "melt",
+   "p": 3,
+   "start": 11.012,
+   "end": 11.314
+  },
+  {
+   "w": "lead.",
+   "p": 3,
+   "start": 11.314,
+   "end": 11.616
+  },
+  {
+   "w": "Hotter",
+   "p": 3,
+   "start": 11.616,
+   "end": 12.018
+  },
+  {
+   "w": "than",
+   "p": 3,
+   "start": 12.018,
+   "end": 12.32
+  },
+  {
+   "w": "any",
+   "p": 3,
+   "start": 12.32,
+   "end": 12.571
+  },
+  {
+   "w": "kitchen",
+   "p": 3,
+   "start": 12.571,
+   "end": 13.024
+  },
+  {
+   "w": "oven.",
+   "p": 3,
+   "start": 13.024,
+   "end": 13.325
+  },
+  {
+   "w": "Second,",
+   "p": 4,
+   "start": 13.825,
+   "end": 14.242
+  },
+  {
+   "w": "the",
+   "p": 4,
+   "start": 14.242,
+   "end": 14.502
+  },
+  {
+   "w": "pressure.",
+   "p": 4,
+   "start": 14.502,
+   "end": 15.023
+  },
+  {
+   "w": "The",
+   "p": 4,
+   "start": 15.023,
+   "end": 15.283
+  },
+  {
+   "w": "air",
+   "p": 4,
+   "start": 15.283,
+   "end": 15.543
+  },
+  {
+   "w": "is",
+   "p": 4,
+   "start": 15.543,
+   "end": 15.752
+  },
+  {
+   "w": "ninety",
+   "p": 4,
+   "start": 15.752,
+   "end": 16.168
+  },
+  {
+   "w": "times",
+   "p": 4,
+   "start": 16.168,
+   "end": 16.533
+  },
+  {
+   "w": "heavier",
+   "p": 4,
+   "start": 16.533,
+   "end": 17.001
+  },
+  {
+   "w": "than",
+   "p": 4,
+   "start": 17.001,
+   "end": 17.313
+  },
+  {
+   "w": "ours.",
+   "p": 4,
+   "start": 17.313,
+   "end": 17.626
+  },
+  {
+   "w": "It",
+   "p": 5,
+   "start": 18.076,
+   "end": 18.286
+  },
+  {
+   "w": "feels",
+   "p": 5,
+   "start": 18.286,
+   "end": 18.654
+  },
+  {
+   "w": "like",
+   "p": 5,
+   "start": 18.654,
+   "end": 18.97
+  },
+  {
+   "w": "standing",
+   "p": 5,
+   "start": 18.97,
+   "end": 19.496
+  },
+  {
+   "w": "nine",
+   "p": 5,
+   "start": 19.496,
+   "end": 19.811
+  },
+  {
+   "w": "hundred",
+   "p": 5,
+   "start": 19.811,
+   "end": 20.284
+  },
+  {
+   "w": "meters",
+   "p": 5,
+   "start": 20.284,
+   "end": 20.705
+  },
+  {
+   "w": "under",
+   "p": 5,
+   "start": 20.705,
+   "end": 21.073
+  },
+  {
+   "w": "the",
+   "p": 5,
+   "start": 21.073,
+   "end": 21.336
+  },
+  {
+   "w": "ocean.",
+   "p": 5,
+   "start": 21.336,
+   "end": 21.704
+  },
+  {
+   "w": "Third,",
+   "p": 6,
+   "start": 22.204,
+   "end": 22.624
+  },
+  {
+   "w": "the",
+   "p": 6,
+   "start": 22.624,
+   "end": 22.924
+  },
+  {
+   "w": "air",
+   "p": 6,
+   "start": 22.924,
+   "end": 23.224
+  },
+  {
+   "w": "itself.",
+   "p": 6,
+   "start": 23.224,
+   "end": 23.703
+  },
+  {
+   "w": "It",
+   "p": 6,
+   "start": 23.703,
+   "end": 23.943
+  },
+  {
+   "w": "is",
+   "p": 6,
+   "start": 23.943,
+   "end": 24.183
+  },
+  {
+   "w": "almost",
+   "p": 6,
+   "start": 24.183,
+   "end": 24.663
+  },
+  {
+   "w": "all",
+   "p": 6,
+   "start": 24.663,
+   "end": 24.962
+  },
+  {
+   "w": "carbon",
+   "p": 6,
+   "start": 24.962,
+   "end": 25.442
+  },
+  {
+   "w": "dioxide.",
+   "p": 6,
+   "start": 25.442,
+   "end": 25.982
+  },
+  {
+   "w": "Nothing",
+   "p": 7,
+   "start": 26.432,
+   "end": 26.899
+  },
+  {
+   "w": "to",
+   "p": 7,
+   "start": 26.899,
+   "end": 27.107
+  },
+  {
+   "w": "breathe.",
+   "p": 7,
+   "start": 27.107,
+   "end": 27.575
+  },
+  {
+   "w": "And",
+   "p": 7,
+   "start": 27.575,
+   "end": 27.835
+  },
+  {
+   "w": "the",
+   "p": 7,
+   "start": 27.835,
+   "end": 28.095
+  },
+  {
+   "w": "clouds",
+   "p": 7,
+   "start": 28.095,
+   "end": 28.511
+  },
+  {
+   "w": "above",
+   "p": 7,
+   "start": 28.511,
+   "end": 28.874
+  },
+  {
+   "w": "you",
+   "p": 7,
+   "start": 28.874,
+   "end": 29.134
+  },
+  {
+   "w": "are",
+   "p": 7,
+   "start": 29.134,
+   "end": 29.394
+  },
+  {
+   "w": "made",
+   "p": 7,
+   "start": 29.394,
+   "end": 29.706
+  },
+  {
+   "w": "of",
+   "p": 7,
+   "start": 29.706,
+   "end": 29.914
+  },
+  {
+   "w": "sulfuric",
+   "p": 7,
+   "start": 29.914,
+   "end": 30.434
+  },
+  {
+   "w": "acid.",
+   "p": 7,
+   "start": 30.434,
+   "end": 30.746
+  },
+  {
+   "w": "The",
+   "p": 8,
+   "start": 31.246,
+   "end": 31.526
+  },
+  {
+   "w": "wind",
+   "p": 8,
+   "start": 31.526,
+   "end": 31.863
+  },
+  {
+   "w": "is",
+   "p": 8,
+   "start": 31.863,
+   "end": 32.088
+  },
+  {
+   "w": "slow,",
+   "p": 8,
+   "start": 32.088,
+   "end": 32.425
+  },
+  {
+   "w": "almost",
+   "p": 8,
+   "start": 32.425,
+   "end": 32.875
+  },
+  {
+   "w": "a",
+   "p": 8,
+   "start": 32.875,
+   "end": 33.043
+  },
+  {
+   "w": "breeze.",
+   "p": 8,
+   "start": 33.043,
+   "end": 33.492
+  },
+  {
+   "w": "But",
+   "p": 8,
+   "start": 33.492,
+   "end": 33.773
+  },
+  {
+   "w": "in",
+   "p": 8,
+   "start": 33.773,
+   "end": 33.998
+  },
+  {
+   "w": "air",
+   "p": 8,
+   "start": 33.998,
+   "end": 34.279
+  },
+  {
+   "w": "this",
+   "p": 8,
+   "start": 34.279,
+   "end": 34.616
+  },
+  {
+   "w": "thick,",
+   "p": 8,
+   "start": 34.616,
+   "end": 35.009
+  },
+  {
+   "w": "it",
+   "p": 8,
+   "start": 35.009,
+   "end": 35.234
+  },
+  {
+   "w": "hits",
+   "p": 8,
+   "start": 35.234,
+   "end": 35.571
+  },
+  {
+   "w": "like",
+   "p": 8,
+   "start": 35.571,
+   "end": 35.908
+  },
+  {
+   "w": "water.",
+   "p": 8,
+   "start": 35.908,
+   "end": 36.301
+  },
+  {
+   "w": "A",
+   "p": 9,
+   "start": 36.801,
+   "end": 36.971
+  },
+  {
+   "w": "normal",
+   "p": 9,
+   "start": 36.971,
+   "end": 37.424
+  },
+  {
+   "w": "suit",
+   "p": 9,
+   "start": 37.424,
+   "end": 37.764
+  },
+  {
+   "w": "would",
+   "p": 9,
+   "start": 37.764,
+   "end": 38.161
+  },
+  {
+   "w": "fail",
+   "p": 9,
+   "start": 38.161,
+   "end": 38.501
+  },
+  {
+   "w": "in",
+   "p": 9,
+   "start": 38.501,
+   "end": 38.728
+  },
+  {
+   "w": "seconds.",
+   "p": 9,
+   "start": 38.728,
+   "end": 39.238
+  },
+  {
+   "w": "Even",
+   "p": 10,
+   "start": 39.738,
+   "end": 40.057
+  },
+  {
+   "w": "our",
+   "p": 10,
+   "start": 40.057,
+   "end": 40.323
+  },
+  {
+   "w": "best",
+   "p": 10,
+   "start": 40.323,
+   "end": 40.642
+  },
+  {
+   "w": "machines",
+   "p": 10,
+   "start": 40.642,
+   "end": 41.174
+  },
+  {
+   "w": "struggle.",
+   "p": 10,
+   "start": 41.174,
+   "end": 41.705
+  },
+  {
+   "w": "In",
+   "p": 11,
+   "start": 42.155,
+   "end": 42.5
+  },
+  {
+   "w": "1970,",
+   "p": 11,
+   "start": 42.5,
+   "end": 42.673
+  },
+  {
+   "w": "a",
+   "p": 11,
+   "start": 42.673,
+   "end": 42.931
+  },
+  {
+   "w": "Soviet",
+   "p": 11,
+   "start": 42.931,
+   "end": 43.621
+  },
+  {
+   "w": "probe",
+   "p": 11,
+   "start": 43.621,
+   "end": 44.225
+  },
+  {
+   "w": "called",
+   "p": 11,
+   "start": 44.225,
+   "end": 44.915
+  },
+  {
+   "w": "Venera",
+   "p": 11,
+   "start": 44.915,
+   "end": 45.605
+  },
+  {
+   "w": "7",
+   "p": 11,
+   "start": 45.605,
+   "end": 45.777
+  },
+  {
+   "w": "landed",
+   "p": 11,
+   "start": 45.777,
+   "end": 46.467
+  },
+  {
+   "w": "there.",
+   "p": 11,
+   "start": 46.467,
+   "end": 47.071
+  },
+  {
+   "w": "It",
+   "p": 12,
+   "start": 47.521,
+   "end": 47.741
+  },
+  {
+   "w": "sent",
+   "p": 12,
+   "start": 47.741,
+   "end": 48.072
+  },
+  {
+   "w": "signals",
+   "p": 12,
+   "start": 48.072,
+   "end": 48.568
+  },
+  {
+   "w": "for",
+   "p": 12,
+   "start": 48.568,
+   "end": 48.843
+  },
+  {
+   "w": "twenty-three",
+   "p": 12,
+   "start": 48.843,
+   "end": 49.559
+  },
+  {
+   "w": "minutes.",
+   "p": 12,
+   "start": 49.559,
+   "end": 50.055
+  },
+  {
+   "w": "The",
+   "p": 13,
+   "start": 50.505,
+   "end": 50.817
+  },
+  {
+   "w": "record",
+   "p": 13,
+   "start": 50.817,
+   "end": 51.316
+  },
+  {
+   "w": "belongs",
+   "p": 13,
+   "start": 51.316,
+   "end": 51.877
+  },
+  {
+   "w": "to",
+   "p": 13,
+   "start": 51.877,
+   "end": 52.127
+  },
+  {
+   "w": "Venera",
+   "p": 13,
+   "start": 52.127,
+   "end": 52.626
+  },
+  {
+   "w": "13.",
+   "p": 13,
+   "start": 52.626,
+   "end": 52.751
+  },
+  {
+   "w": "A",
+   "p": 13,
+   "start": 52.751,
+   "end": 52.938
+  },
+  {
+   "w": "hundred",
+   "p": 13,
+   "start": 52.938,
+   "end": 53.499
+  },
+  {
+   "w": "twenty-seven",
+   "p": 13,
+   "start": 53.499,
+   "end": 54.31
+  },
+  {
+   "w": "minutes.",
+   "p": 13,
+   "start": 54.31,
+   "end": 54.871
+  },
+  {
+   "w": "Then",
+   "p": 13,
+   "start": 54.871,
+   "end": 55.246
+  },
+  {
+   "w": "silence.",
+   "p": 13,
+   "start": 55.246,
+   "end": 55.807
+  },
+  {
+   "w": "But",
+   "p": 14,
+   "start": 56.357,
+   "end": 56.59
+  },
+  {
+   "w": "there",
+   "p": 14,
+   "start": 56.59,
+   "end": 56.916
+  },
+  {
+   "w": "is",
+   "p": 14,
+   "start": 56.916,
+   "end": 57.103
+  },
+  {
+   "w": "one",
+   "p": 14,
+   "start": 57.103,
+   "end": 57.336
+  },
+  {
+   "w": "place",
+   "p": 14,
+   "start": 57.336,
+   "end": 57.663
+  },
+  {
+   "w": "where",
+   "p": 14,
+   "start": 57.663,
+   "end": 57.989
+  },
+  {
+   "w": "a",
+   "p": 14,
+   "start": 57.989,
+   "end": 58.129
+  },
+  {
+   "w": "human",
+   "p": 14,
+   "start": 58.129,
+   "end": 58.455
+  },
+  {
+   "w": "could",
+   "p": 14,
+   "start": 58.455,
+   "end": 58.782
+  },
+  {
+   "w": "survive.",
+   "p": 14,
+   "start": 58.782,
+   "end": 59.201
+  },
+  {
+   "w": "Fifty",
+   "p": 15,
+   "start": 59.651,
+   "end": 60.009
+  },
+  {
+   "w": "kilometers",
+   "p": 15,
+   "start": 60.009,
+   "end": 60.621
+  },
+  {
+   "w": "up,",
+   "p": 15,
+   "start": 60.621,
+   "end": 60.825
+  },
+  {
+   "w": "in",
+   "p": 15,
+   "start": 60.825,
+   "end": 61.029
+  },
+  {
+   "w": "the",
+   "p": 15,
+   "start": 61.029,
+   "end": 61.284
+  },
+  {
+   "w": "clouds.",
+   "p": 15,
+   "start": 61.284,
+   "end": 61.693
+  },
+  {
+   "w": "There,",
+   "p": 15,
+   "start": 61.693,
+   "end": 62.05
+  },
+  {
+   "w": "pressure",
+   "p": 15,
+   "start": 62.05,
+   "end": 62.56
+  },
+  {
+   "w": "and",
+   "p": 15,
+   "start": 62.56,
+   "end": 62.815
+  },
+  {
+   "w": "temperature",
+   "p": 15,
+   "start": 62.815,
+   "end": 63.479
+  },
+  {
+   "w": "are",
+   "p": 15,
+   "start": 63.479,
+   "end": 63.734
+  },
+  {
+   "w": "almost",
+   "p": 15,
+   "start": 63.734,
+   "end": 64.142
+  },
+  {
+   "w": "like",
+   "p": 15,
+   "start": 64.142,
+   "end": 64.448
+  },
+  {
+   "w": "Earth.",
+   "p": 15,
+   "start": 64.448,
+   "end": 64.806
+  },
+  {
+   "w": "You",
+   "p": 16,
+   "start": 65.306,
+   "end": 65.529
+  },
+  {
+   "w": "would",
+   "p": 16,
+   "start": 65.529,
+   "end": 65.842
+  },
+  {
+   "w": "still",
+   "p": 16,
+   "start": 65.842,
+   "end": 66.156
+  },
+  {
+   "w": "need",
+   "p": 16,
+   "start": 66.156,
+   "end": 66.424
+  },
+  {
+   "w": "a",
+   "p": 16,
+   "start": 66.424,
+   "end": 66.558
+  },
+  {
+   "w": "sealed",
+   "p": 16,
+   "start": 66.558,
+   "end": 66.916
+  },
+  {
+   "w": "suit",
+   "p": 16,
+   "start": 66.916,
+   "end": 67.184
+  },
+  {
+   "w": "and",
+   "p": 16,
+   "start": 67.184,
+   "end": 67.408
+  },
+  {
+   "w": "your",
+   "p": 16,
+   "start": 67.408,
+   "end": 67.676
+  },
+  {
+   "w": "own",
+   "p": 16,
+   "start": 67.676,
+   "end": 67.9
+  },
+  {
+   "w": "air.",
+   "p": 16,
+   "start": 67.9,
+   "end": 68.124
+  },
+  {
+   "w": "Would",
+   "p": 17,
+   "start": 68.624,
+   "end": 68.938
+  },
+  {
+   "w": "you",
+   "p": 17,
+   "start": 68.938,
+   "end": 69.162
+  },
+  {
+   "w": "have",
+   "p": 17,
+   "start": 69.162,
+   "end": 69.432
+  },
+  {
+   "w": "made",
+   "p": 17,
+   "start": 69.432,
+   "end": 69.701
+  },
+  {
+   "w": "it?",
+   "p": 17,
+   "start": 69.701,
+   "end": 69.881
+  },
+  {
+   "w": "Tell",
+   "p": 18,
+   "start": 70.281,
+   "end": 70.585
+  },
+  {
+   "w": "me",
+   "p": 18,
+   "start": 70.585,
+   "end": 70.788
+  },
+  {
+   "w": "in",
+   "p": 18,
+   "start": 70.788,
+   "end": 70.99
+  },
+  {
+   "w": "the",
+   "p": 18,
+   "start": 70.99,
+   "end": 71.244
+  },
+  {
+   "w": "comments.",
+   "p": 18,
+   "start": 71.244,
+   "end": 71.751
+  },
+  {
+   "w": "What",
+   "p": 19,
+   "start": 72.101,
+   "end": 72.416
+  },
+  {
+   "w": "would",
+   "p": 19,
+   "start": 72.416,
+   "end": 72.783
+  },
+  {
+   "w": "really",
+   "p": 19,
+   "start": 72.783,
+   "end": 73.203
+  },
+  {
+   "w": "happen",
+   "p": 19,
+   "start": 73.203,
+   "end": 73.623
+  },
+  {
+   "w": "on",
+   "p": 19,
+   "start": 73.623,
+   "end": 73.833
+  },
+  {
+   "w": "Venus...",
+   "p": 19,
+   "start": 73.833,
+   "end": 74.2
+  }
+ ]
+}
