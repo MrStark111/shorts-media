@@ -1,0 +1,1195 @@
+{
+ "duration": 72.1255,
+ "phrases": [
+  {
+   "i": 0,
+   "text": "What would REALLY happen if you floated into space with no suit?",
+   "start": 0.0,
+   "end": 3.909
+  },
+  {
+   "i": 1,
+   "text": "Forget the movies. You would not explode.",
+   "start": 4.309,
+   "end": 6.848
+  },
+  {
+   "i": 2,
+   "text": "Your skin is tough enough to hold you together.",
+   "start": 7.248,
+   "end": 9.922
+  },
+  {
+   "i": 3,
+   "text": "But the clock starts now.",
+   "start": 10.322,
+   "end": 11.921
+  },
+  {
+   "i": 4,
+   "text": "Space has almost no pressure.",
+   "start": 12.371,
+   "end": 14.44
+  },
+  {
+   "i": 5,
+   "text": "The air in your lungs wants out. So breathe out. Never hold your breath.",
+   "start": 14.84,
+   "end": 19.219
+  },
+  {
+   "i": 6,
+   "text": "Hold it, and your lungs can tear.",
+   "start": 19.669,
+   "end": 21.943
+  },
+  {
+   "i": 7,
+   "text": "Within seconds, the water on your tongue starts to boil.",
+   "start": 22.443,
+   "end": 25.934
+  },
+  {
+   "i": 8,
+   "text": "Not from heat. From missing pressure.",
+   "start": 26.384,
+   "end": 28.662
+  },
+  {
+   "i": 9,
+   "text": "Your body swells a little. But you won't burst.",
+   "start": 29.162,
+   "end": 32.053
+  },
+  {
+   "i": 10,
+   "text": "You won't freeze instantly either.",
+   "start": 32.553,
+   "end": 34.962
+  },
+  {
+   "i": 11,
+   "text": "With no air around you, heat escapes very slowly.",
+   "start": 35.362,
+   "end": 38.626
+  },
+  {
+   "i": 12,
+   "text": "The real problem is oxygen.",
+   "start": 39.126,
+   "end": 41.546
+  },
+  {
+   "i": 13,
+   "text": "Your blood runs out of it, and your brain starts shutting down.",
+   "start": 41.996,
+   "end": 45.631
+  },
+  {
+   "i": 14,
+   "text": "After about ten seconds, you lose consciousness.",
+   "start": 46.031,
+   "end": 49.214
+  },
+  {
+   "i": 15,
+   "text": "A rescuer would have to reach you within about a minute.",
+   "start": 49.714,
+   "end": 52.935
+  },
+  {
+   "i": 16,
+   "text": "In 1966, a NASA technician lost suit pressure during a test.",
+   "start": 53.435,
+   "end": 58.953
+  },
+  {
+   "i": 17,
+   "text": "He stayed aware for roughly fourteen seconds.",
+   "start": 59.403,
+   "end": 62.321
+  },
+  {
+   "i": 18,
+   "text": "Then darkness. But he was rescued, and he survived.",
+   "start": 62.721,
+   "end": 65.966
+  },
+  {
+   "i": 19,
+   "text": "Would you have made it?",
+   "start": 66.516,
+   "end": 67.824
+  },
+  {
+   "i": 20,
+   "text": "Tell me in the comments.",
+   "start": 68.224,
+   "end": 69.759
+  },
+  {
+   "i": 21,
+   "text": "What would really happen in space...",
+   "start": 70.109,
+   "end": 72.125
+  }
+ ],
+ "words": [
+  {
+   "w": "What",
+   "p": 0,
+   "start": 0.0,
+   "end": 0.309
+  },
+  {
+   "w": "would",
+   "p": 0,
+   "start": 0.309,
+   "end": 0.669
+  },
+  {
+   "w": "REALLY",
+   "p": 0,
+   "start": 0.669,
+   "end": 1.08
+  },
+  {
+   "w": "happen",
+   "p": 0,
+   "start": 1.08,
+   "end": 1.492
+  },
+  {
+   "w": "if",
+   "p": 0,
+   "start": 1.492,
+   "end": 1.698
+  },
+  {
+   "w": "you",
+   "p": 0,
+   "start": 1.698,
+   "end": 1.955
+  },
+  {
+   "w": "floated",
+   "p": 0,
+   "start": 1.955,
+   "end": 2.418
+  },
+  {
+   "w": "into",
+   "p": 0,
+   "start": 2.418,
+   "end": 2.726
+  },
+  {
+   "w": "space",
+   "p": 0,
+   "start": 2.726,
+   "end": 3.086
+  },
+  {
+   "w": "with",
+   "p": 0,
+   "start": 3.086,
+   "end": 3.395
+  },
+  {
+   "w": "no",
+   "p": 0,
+   "start": 3.395,
+   "end": 3.601
+  },
+  {
+   "w": "suit?",
+   "p": 0,
+   "start": 3.601,
+   "end": 3.909
+  },
+  {
+   "w": "Forget",
+   "p": 1,
+   "start": 4.309,
+   "end": 4.742
+  },
+  {
+   "w": "the",
+   "p": 1,
+   "start": 4.742,
+   "end": 5.012
+  },
+  {
+   "w": "movies.",
+   "p": 1,
+   "start": 5.012,
+   "end": 5.444
+  },
+  {
+   "w": "You",
+   "p": 1,
+   "start": 5.444,
+   "end": 5.714
+  },
+  {
+   "w": "would",
+   "p": 1,
+   "start": 5.714,
+   "end": 6.092
+  },
+  {
+   "w": "not",
+   "p": 1,
+   "start": 6.092,
+   "end": 6.362
+  },
+  {
+   "w": "explode.",
+   "p": 1,
+   "start": 6.362,
+   "end": 6.848
+  },
+  {
+   "w": "Your",
+   "p": 2,
+   "start": 7.248,
+   "end": 7.535
+  },
+  {
+   "w": "skin",
+   "p": 2,
+   "start": 7.535,
+   "end": 7.821
+  },
+  {
+   "w": "is",
+   "p": 2,
+   "start": 7.821,
+   "end": 8.012
+  },
+  {
+   "w": "tough",
+   "p": 2,
+   "start": 8.012,
+   "end": 8.346
+  },
+  {
+   "w": "enough",
+   "p": 2,
+   "start": 8.346,
+   "end": 8.728
+  },
+  {
+   "w": "to",
+   "p": 2,
+   "start": 8.728,
+   "end": 8.919
+  },
+  {
+   "w": "hold",
+   "p": 2,
+   "start": 8.919,
+   "end": 9.206
+  },
+  {
+   "w": "you",
+   "p": 2,
+   "start": 9.206,
+   "end": 9.445
+  },
+  {
+   "w": "together.",
+   "p": 2,
+   "start": 9.445,
+   "end": 9.922
+  },
+  {
+   "w": "But",
+   "p": 3,
+   "start": 10.322,
+   "end": 10.589
+  },
+  {
+   "w": "the",
+   "p": 3,
+   "start": 10.589,
+   "end": 10.855
+  },
+  {
+   "w": "clock",
+   "p": 3,
+   "start": 10.855,
+   "end": 11.228
+  },
+  {
+   "w": "starts",
+   "p": 3,
+   "start": 11.228,
+   "end": 11.654
+  },
+  {
+   "w": "now.",
+   "p": 3,
+   "start": 11.654,
+   "end": 11.921
+  },
+  {
+   "w": "Space",
+   "p": 4,
+   "start": 12.371,
+   "end": 12.797
+  },
+  {
+   "w": "has",
+   "p": 4,
+   "start": 12.797,
+   "end": 13.101
+  },
+  {
+   "w": "almost",
+   "p": 4,
+   "start": 13.101,
+   "end": 13.588
+  },
+  {
+   "w": "no",
+   "p": 4,
+   "start": 13.588,
+   "end": 13.832
+  },
+  {
+   "w": "pressure.",
+   "p": 4,
+   "start": 13.832,
+   "end": 14.44
+  },
+  {
+   "w": "The",
+   "p": 5,
+   "start": 14.84,
+   "end": 15.101
+  },
+  {
+   "w": "air",
+   "p": 5,
+   "start": 15.101,
+   "end": 15.362
+  },
+  {
+   "w": "in",
+   "p": 5,
+   "start": 15.362,
+   "end": 15.57
+  },
+  {
+   "w": "your",
+   "p": 5,
+   "start": 15.57,
+   "end": 15.883
+  },
+  {
+   "w": "lungs",
+   "p": 5,
+   "start": 15.883,
+   "end": 16.248
+  },
+  {
+   "w": "wants",
+   "p": 5,
+   "start": 16.248,
+   "end": 16.613
+  },
+  {
+   "w": "out.",
+   "p": 5,
+   "start": 16.613,
+   "end": 16.873
+  },
+  {
+   "w": "So",
+   "p": 5,
+   "start": 16.873,
+   "end": 17.082
+  },
+  {
+   "w": "breathe",
+   "p": 5,
+   "start": 17.082,
+   "end": 17.551
+  },
+  {
+   "w": "out.",
+   "p": 5,
+   "start": 17.551,
+   "end": 17.811
+  },
+  {
+   "w": "Never",
+   "p": 5,
+   "start": 17.811,
+   "end": 18.176
+  },
+  {
+   "w": "hold",
+   "p": 5,
+   "start": 18.176,
+   "end": 18.489
+  },
+  {
+   "w": "your",
+   "p": 5,
+   "start": 18.489,
+   "end": 18.802
+  },
+  {
+   "w": "breath.",
+   "p": 5,
+   "start": 18.802,
+   "end": 19.219
+  },
+  {
+   "w": "Hold",
+   "p": 6,
+   "start": 19.669,
+   "end": 20.019
+  },
+  {
+   "w": "it,",
+   "p": 6,
+   "start": 20.019,
+   "end": 20.252
+  },
+  {
+   "w": "and",
+   "p": 6,
+   "start": 20.252,
+   "end": 20.543
+  },
+  {
+   "w": "your",
+   "p": 6,
+   "start": 20.543,
+   "end": 20.893
+  },
+  {
+   "w": "lungs",
+   "p": 6,
+   "start": 20.893,
+   "end": 21.301
+  },
+  {
+   "w": "can",
+   "p": 6,
+   "start": 21.301,
+   "end": 21.593
+  },
+  {
+   "w": "tear.",
+   "p": 6,
+   "start": 21.593,
+   "end": 21.943
+  },
+  {
+   "w": "Within",
+   "p": 7,
+   "start": 22.443,
+   "end": 22.873
+  },
+  {
+   "w": "seconds,",
+   "p": 7,
+   "start": 22.873,
+   "end": 23.356
+  },
+  {
+   "w": "the",
+   "p": 7,
+   "start": 23.356,
+   "end": 23.625
+  },
+  {
+   "w": "water",
+   "p": 7,
+   "start": 23.625,
+   "end": 24.001
+  },
+  {
+   "w": "on",
+   "p": 7,
+   "start": 24.001,
+   "end": 24.215
+  },
+  {
+   "w": "your",
+   "p": 7,
+   "start": 24.215,
+   "end": 24.538
+  },
+  {
+   "w": "tongue",
+   "p": 7,
+   "start": 24.538,
+   "end": 24.967
+  },
+  {
+   "w": "starts",
+   "p": 7,
+   "start": 24.967,
+   "end": 25.397
+  },
+  {
+   "w": "to",
+   "p": 7,
+   "start": 25.397,
+   "end": 25.612
+  },
+  {
+   "w": "boil.",
+   "p": 7,
+   "start": 25.612,
+   "end": 25.934
+  },
+  {
+   "w": "Not",
+   "p": 8,
+   "start": 26.384,
+   "end": 26.655
+  },
+  {
+   "w": "from",
+   "p": 8,
+   "start": 26.655,
+   "end": 26.981
+  },
+  {
+   "w": "heat.",
+   "p": 8,
+   "start": 26.981,
+   "end": 27.306
+  },
+  {
+   "w": "From",
+   "p": 8,
+   "start": 27.306,
+   "end": 27.632
+  },
+  {
+   "w": "missing",
+   "p": 8,
+   "start": 27.632,
+   "end": 28.12
+  },
+  {
+   "w": "pressure.",
+   "p": 8,
+   "start": 28.12,
+   "end": 28.662
+  },
+  {
+   "w": "Your",
+   "p": 9,
+   "start": 29.162,
+   "end": 29.483
+  },
+  {
+   "w": "body",
+   "p": 9,
+   "start": 29.483,
+   "end": 29.805
+  },
+  {
+   "w": "swells",
+   "p": 9,
+   "start": 29.805,
+   "end": 30.233
+  },
+  {
+   "w": "a",
+   "p": 9,
+   "start": 30.233,
+   "end": 30.393
+  },
+  {
+   "w": "little.",
+   "p": 9,
+   "start": 30.393,
+   "end": 30.822
+  },
+  {
+   "w": "But",
+   "p": 9,
+   "start": 30.822,
+   "end": 31.089
+  },
+  {
+   "w": "you",
+   "p": 9,
+   "start": 31.089,
+   "end": 31.357
+  },
+  {
+   "w": "won't",
+   "p": 9,
+   "start": 31.357,
+   "end": 31.678
+  },
+  {
+   "w": "burst.",
+   "p": 9,
+   "start": 31.678,
+   "end": 32.053
+  },
+  {
+   "w": "You",
+   "p": 10,
+   "start": 32.553,
+   "end": 32.87
+  },
+  {
+   "w": "won't",
+   "p": 10,
+   "start": 32.87,
+   "end": 33.25
+  },
+  {
+   "w": "freeze",
+   "p": 10,
+   "start": 33.25,
+   "end": 33.758
+  },
+  {
+   "w": "instantly",
+   "p": 10,
+   "start": 33.758,
+   "end": 34.455
+  },
+  {
+   "w": "either.",
+   "p": 10,
+   "start": 34.455,
+   "end": 34.962
+  },
+  {
+   "w": "With",
+   "p": 11,
+   "start": 35.362,
+   "end": 35.706
+  },
+  {
+   "w": "no",
+   "p": 11,
+   "start": 35.706,
+   "end": 35.935
+  },
+  {
+   "w": "air",
+   "p": 11,
+   "start": 35.935,
+   "end": 36.221
+  },
+  {
+   "w": "around",
+   "p": 11,
+   "start": 36.221,
+   "end": 36.679
+  },
+  {
+   "w": "you,",
+   "p": 11,
+   "start": 36.679,
+   "end": 36.965
+  },
+  {
+   "w": "heat",
+   "p": 11,
+   "start": 36.965,
+   "end": 37.309
+  },
+  {
+   "w": "escapes",
+   "p": 11,
+   "start": 37.309,
+   "end": 37.824
+  },
+  {
+   "w": "very",
+   "p": 11,
+   "start": 37.824,
+   "end": 38.168
+  },
+  {
+   "w": "slowly.",
+   "p": 11,
+   "start": 38.168,
+   "end": 38.626
+  },
+  {
+   "w": "The",
+   "p": 12,
+   "start": 39.126,
+   "end": 39.504
+  },
+  {
+   "w": "real",
+   "p": 12,
+   "start": 39.504,
+   "end": 39.958
+  },
+  {
+   "w": "problem",
+   "p": 12,
+   "start": 39.958,
+   "end": 40.638
+  },
+  {
+   "w": "is",
+   "p": 12,
+   "start": 40.638,
+   "end": 40.941
+  },
+  {
+   "w": "oxygen.",
+   "p": 12,
+   "start": 40.941,
+   "end": 41.546
+  },
+  {
+   "w": "Your",
+   "p": 13,
+   "start": 41.996,
+   "end": 42.29
+  },
+  {
+   "w": "blood",
+   "p": 13,
+   "start": 42.29,
+   "end": 42.634
+  },
+  {
+   "w": "runs",
+   "p": 13,
+   "start": 42.634,
+   "end": 42.929
+  },
+  {
+   "w": "out",
+   "p": 13,
+   "start": 42.929,
+   "end": 43.175
+  },
+  {
+   "w": "of",
+   "p": 13,
+   "start": 43.175,
+   "end": 43.371
+  },
+  {
+   "w": "it,",
+   "p": 13,
+   "start": 43.371,
+   "end": 43.568
+  },
+  {
+   "w": "and",
+   "p": 13,
+   "start": 43.568,
+   "end": 43.813
+  },
+  {
+   "w": "your",
+   "p": 13,
+   "start": 43.813,
+   "end": 44.108
+  },
+  {
+   "w": "brain",
+   "p": 13,
+   "start": 44.108,
+   "end": 44.452
+  },
+  {
+   "w": "starts",
+   "p": 13,
+   "start": 44.452,
+   "end": 44.845
+  },
+  {
+   "w": "shutting",
+   "p": 13,
+   "start": 44.845,
+   "end": 45.336
+  },
+  {
+   "w": "down.",
+   "p": 13,
+   "start": 45.336,
+   "end": 45.631
+  },
+  {
+   "w": "After",
+   "p": 14,
+   "start": 46.031,
+   "end": 46.444
+  },
+  {
+   "w": "about",
+   "p": 14,
+   "start": 46.444,
+   "end": 46.856
+  },
+  {
+   "w": "ten",
+   "p": 14,
+   "start": 46.856,
+   "end": 47.151
+  },
+  {
+   "w": "seconds,",
+   "p": 14,
+   "start": 47.151,
+   "end": 47.681
+  },
+  {
+   "w": "you",
+   "p": 14,
+   "start": 47.681,
+   "end": 47.976
+  },
+  {
+   "w": "lose",
+   "p": 14,
+   "start": 47.976,
+   "end": 48.33
+  },
+  {
+   "w": "consciousness.",
+   "p": 14,
+   "start": 48.33,
+   "end": 49.214
+  },
+  {
+   "w": "A",
+   "p": 15,
+   "start": 49.714,
+   "end": 49.858
+  },
+  {
+   "w": "rescuer",
+   "p": 15,
+   "start": 49.858,
+   "end": 50.291
+  },
+  {
+   "w": "would",
+   "p": 15,
+   "start": 50.291,
+   "end": 50.627
+  },
+  {
+   "w": "have",
+   "p": 15,
+   "start": 50.627,
+   "end": 50.916
+  },
+  {
+   "w": "to",
+   "p": 15,
+   "start": 50.916,
+   "end": 51.108
+  },
+  {
+   "w": "reach",
+   "p": 15,
+   "start": 51.108,
+   "end": 51.445
+  },
+  {
+   "w": "you",
+   "p": 15,
+   "start": 51.445,
+   "end": 51.685
+  },
+  {
+   "w": "within",
+   "p": 15,
+   "start": 51.685,
+   "end": 52.07
+  },
+  {
+   "w": "about",
+   "p": 15,
+   "start": 52.07,
+   "end": 52.406
+  },
+  {
+   "w": "a",
+   "p": 15,
+   "start": 52.406,
+   "end": 52.55
+  },
+  {
+   "w": "minute.",
+   "p": 15,
+   "start": 52.55,
+   "end": 52.935
+  },
+  {
+   "w": "In",
+   "p": 16,
+   "start": 53.435,
+   "end": 53.77
+  },
+  {
+   "w": "1966,",
+   "p": 16,
+   "start": 53.77,
+   "end": 53.937
+  },
+  {
+   "w": "a",
+   "p": 16,
+   "start": 53.937,
+   "end": 54.188
+  },
+  {
+   "w": "NASA",
+   "p": 16,
+   "start": 54.188,
+   "end": 54.689
+  },
+  {
+   "w": "technician",
+   "p": 16,
+   "start": 54.689,
+   "end": 55.693
+  },
+  {
+   "w": "lost",
+   "p": 16,
+   "start": 55.693,
+   "end": 56.194
+  },
+  {
+   "w": "suit",
+   "p": 16,
+   "start": 56.194,
+   "end": 56.696
+  },
+  {
+   "w": "pressure",
+   "p": 16,
+   "start": 56.696,
+   "end": 57.532
+  },
+  {
+   "w": "during",
+   "p": 16,
+   "start": 57.532,
+   "end": 58.201
+  },
+  {
+   "w": "a",
+   "p": 16,
+   "start": 58.201,
+   "end": 58.452
+  },
+  {
+   "w": "test.",
+   "p": 16,
+   "start": 58.452,
+   "end": 58.953
+  },
+  {
+   "w": "He",
+   "p": 17,
+   "start": 59.403,
+   "end": 59.628
+  },
+  {
+   "w": "stayed",
+   "p": 17,
+   "start": 59.628,
+   "end": 60.077
+  },
+  {
+   "w": "aware",
+   "p": 17,
+   "start": 60.077,
+   "end": 60.469
+  },
+  {
+   "w": "for",
+   "p": 17,
+   "start": 60.469,
+   "end": 60.75
+  },
+  {
+   "w": "roughly",
+   "p": 17,
+   "start": 60.75,
+   "end": 61.255
+  },
+  {
+   "w": "fourteen",
+   "p": 17,
+   "start": 61.255,
+   "end": 61.816
+  },
+  {
+   "w": "seconds.",
+   "p": 17,
+   "start": 61.816,
+   "end": 62.321
+  },
+  {
+   "w": "Then",
+   "p": 18,
+   "start": 62.721,
+   "end": 63.057
+  },
+  {
+   "w": "darkness.",
+   "p": 18,
+   "start": 63.057,
+   "end": 63.616
+  },
+  {
+   "w": "But",
+   "p": 18,
+   "start": 63.616,
+   "end": 63.896
+  },
+  {
+   "w": "he",
+   "p": 18,
+   "start": 63.896,
+   "end": 64.12
+  },
+  {
+   "w": "was",
+   "p": 18,
+   "start": 64.12,
+   "end": 64.4
+  },
+  {
+   "w": "rescued,",
+   "p": 18,
+   "start": 64.4,
+   "end": 64.903
+  },
+  {
+   "w": "and",
+   "p": 18,
+   "start": 64.903,
+   "end": 65.183
+  },
+  {
+   "w": "he",
+   "p": 18,
+   "start": 65.183,
+   "end": 65.407
+  },
+  {
+   "w": "survived.",
+   "p": 18,
+   "start": 65.407,
+   "end": 65.966
+  },
+  {
+   "w": "Would",
+   "p": 19,
+   "start": 66.516,
+   "end": 66.843
+  },
+  {
+   "w": "you",
+   "p": 19,
+   "start": 66.843,
+   "end": 67.077
+  },
+  {
+   "w": "have",
+   "p": 19,
+   "start": 67.077,
+   "end": 67.357
+  },
+  {
+   "w": "made",
+   "p": 19,
+   "start": 67.357,
+   "end": 67.637
+  },
+  {
+   "w": "it?",
+   "p": 19,
+   "start": 67.637,
+   "end": 67.824
+  },
+  {
+   "w": "Tell",
+   "p": 20,
+   "start": 68.224,
+   "end": 68.542
+  },
+  {
+   "w": "me",
+   "p": 20,
+   "start": 68.542,
+   "end": 68.753
+  },
+  {
+   "w": "in",
+   "p": 20,
+   "start": 68.753,
+   "end": 68.965
+  },
+  {
+   "w": "the",
+   "p": 20,
+   "start": 68.965,
+   "end": 69.23
+  },
+  {
+   "w": "comments.",
+   "p": 20,
+   "start": 69.23,
+   "end": 69.759
+  },
+  {
+   "w": "What",
+   "p": 21,
+   "start": 70.109,
+   "end": 70.411
+  },
+  {
+   "w": "would",
+   "p": 21,
+   "start": 70.411,
+   "end": 70.764
+  },
+  {
+   "w": "really",
+   "p": 21,
+   "start": 70.764,
+   "end": 71.168
+  },
+  {
+   "w": "happen",
+   "p": 21,
+   "start": 71.168,
+   "end": 71.571
+  },
+  {
+   "w": "in",
+   "p": 21,
+   "start": 71.571,
+   "end": 71.773
+  },
+  {
+   "w": "space...",
+   "p": 21,
+   "start": 71.773,
+   "end": 72.125
+  }
+ ]
+}
