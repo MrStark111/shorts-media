@@ -1,0 +1,2401 @@
+{
+ "duration": 122.906375,
+ "phrases": [
+  {
+   "i": 0,
+   "text": "My battery hit zero. And the whole town surrounded me.",
+   "start": 0.0,
+   "end": 3.079
+  },
+  {
+   "i": 1,
+   "text": "In this town, everyone has a battery over their head.",
+   "start": 3.479,
+   "end": 6.133
+  },
+  {
+   "i": 2,
+   "text": "Sleep fills it. Helping people drains it. Ten percent per favor.",
+   "start": 6.433,
+   "end": 10.048
+  },
+  {
+   "i": 3,
+   "text": "At zero, you freeze solid until sunrise.",
+   "start": 10.348,
+   "end": 12.759
+  },
+  {
+   "i": 4,
+   "text": "So I never helped anyone. My battery was always one hundred.",
+   "start": 13.109,
+   "end": 16.368
+  },
+  {
+   "i": 5,
+   "text": "Zoe! Can you help me carry this?",
+   "start": 16.768,
+   "end": 18.509
+  },
+  {
+   "i": 6,
+   "text": "Nope. That costs ten percent.",
+   "start": 18.759,
+   "end": 20.288
+  },
+  {
+   "i": 7,
+   "text": "Look at her. A hundred percent, zero friends.",
+   "start": 20.588,
+   "end": 23.141
+  },
+  {
+   "i": 8,
+   "text": "I laughed. But it stung.",
+   "start": 23.441,
+   "end": 24.711
+  },
+  {
+   "i": 9,
+   "text": "Then there was Mr. Pip. His battery was always at three percent.",
+   "start": 25.111,
+   "end": 28.738
+  },
+  {
+   "i": 10,
+   "text": "He fixed fences. Carried groceries. Walked everyone home.",
+   "start": 29.038,
+   "end": 32.215
+  },
+  {
+   "i": 11,
+   "text": "Mr. Pip, you're basically empty. Why do you keep giving?",
+   "start": 32.565,
+   "end": 35.596
+  },
+  {
+   "i": 12,
+   "text": "Because a hug is free, Zoe. Remember that.",
+   "start": 35.896,
+   "end": 38.303
+  },
+  {
+   "i": 13,
+   "text": "I didn't understand. I just rolled my eyes.",
+   "start": 38.703,
+   "end": 41.091
+  },
+  {
+   "i": 14,
+   "text": "Then one night, the river rose.",
+   "start": 41.491,
+   "end": 43.013
+  },
+  {
+   "i": 15,
+   "text": "The old bridge was the only way to the hill. Someone had to hold the gate lever. Every minute cost ten percent.",
+   "start": 43.363,
+   "end": 49.507
+  },
+  {
+   "i": 16,
+   "text": "Everyone's on the wrong side! Who can hold it?",
+   "start": 49.857,
+   "end": 51.968
+  },
+  {
+   "i": 17,
+   "text": "I only have three percent. I'm so sorry.",
+   "start": 52.218,
+   "end": 54.828
+  },
+  {
+   "i": 18,
+   "text": "Everyone checked their numbers. Forty. Sixty. Twenty. Nobody had enough.",
+   "start": 55.178,
+   "end": 59.481
+  },
+  {
+   "i": 19,
+   "text": "Nobody, except me. One hundred percent. Exactly ten minutes.",
+   "start": 59.831,
+   "end": 63.692
+  },
+  {
+   "i": 20,
+   "text": "I could walk away. Nobody would blame me.",
+   "start": 64.092,
+   "end": 66.252
+  },
+  {
+   "i": 21,
+   "text": "I'll hold it.",
+   "start": 66.653,
+   "end": 67.443
+  },
+  {
+   "i": 22,
+   "text": "I grabbed the lever. Ninety. Eighty. Seventy.",
+   "start": 67.843,
+   "end": 70.556
+  },
+  {
+   "i": 23,
+   "text": "The whole town ran across. Kids. Moms. Even the ones who laughed.",
+   "start": 70.856,
+   "end": 74.779
+  },
+  {
+   "i": 24,
+   "text": "Fifty. Forty. My hands shook.",
+   "start": 75.129,
+   "end": 76.949
+  },
+  {
+   "i": 25,
+   "text": "Zoe, you're going to freeze!",
+   "start": 77.249,
+   "end": 78.692
+  },
+  {
+   "i": 26,
+   "text": "Keep going! Keep going!",
+   "start": 78.942,
+   "end": 80.036
+  },
+  {
+   "i": 27,
+   "text": "Twenty. Ten. Mr. Pip was the last one across. He took my hand.",
+   "start": 80.336,
+   "end": 84.149
+  },
+  {
+   "i": 28,
+   "text": "You didn't have to do this.",
+   "start": 84.499,
+   "end": 86.173
+  },
+  {
+   "i": 29,
+   "text": "I wanted to.",
+   "start": 86.523,
+   "end": 87.425
+  },
+  {
+   "i": 30,
+   "text": "Zero. Everything went silent. I couldn't move. I couldn't speak.",
+   "start": 87.875,
+   "end": 91.493
+  },
+  {
+   "i": 31,
+   "text": "But they didn't leave. All night, the whole town stood around me in the rain.",
+   "start": 91.893,
+   "end": 95.387
+  },
+  {
+   "i": 32,
+   "text": "One by one, they hugged me. Max first. Then the girl who laughed. Then Mr. Pip.",
+   "start": 95.737,
+   "end": 100.209
+  },
+  {
+   "i": 33,
+   "text": "Every hug gives back what you spent, Zoe.",
+   "start": 100.609,
+   "end": 103.148
+  },
+  {
+   "i": 34,
+   "text": "At sunrise, I opened my eyes. One hundred percent.",
+   "start": 103.598,
+   "end": 106.76
+  },
+  {
+   "i": 35,
+   "text": "The first thing I did was run to Mr. Pip, and hug him.",
+   "start": 107.16,
+   "end": 110.273
+  },
+  {
+   "i": 36,
+   "text": "His battery jumped to sixty.",
+   "start": 110.573,
+   "end": 112.145
+  },
+  {
+   "i": 37,
+   "text": "Nobody has hugged me in years, Zoe.",
+   "start": 112.545,
+   "end": 114.884
+  },
+  {
+   "i": 38,
+   "text": "Now I know why he gave everything away.",
+   "start": 115.384,
+   "end": 117.522
+  },
+  {
+   "i": 39,
+   "text": "Would you have held the lever?",
+   "start": 117.972,
+   "end": 119.111
+  },
+  {
+   "i": 40,
+   "text": "My battery hit zero. And the whole town was holding me.",
+   "start": 119.561,
+   "end": 122.906
+  }
+ ],
+ "words": [
+  {
+   "w": "My",
+   "p": 0,
+   "start": 0.0,
+   "end": 0.195
+  },
+  {
+   "w": "battery",
+   "p": 0,
+   "start": 0.195,
+   "end": 0.635
+  },
+  {
+   "w": "hit",
+   "p": 0,
+   "start": 0.635,
+   "end": 0.88
+  },
+  {
+   "w": "zero.",
+   "p": 0,
+   "start": 0.88,
+   "end": 1.173
+  },
+  {
+   "w": "And",
+   "p": 0,
+   "start": 1.173,
+   "end": 1.417
+  },
+  {
+   "w": "the",
+   "p": 0,
+   "start": 1.417,
+   "end": 1.662
+  },
+  {
+   "w": "whole",
+   "p": 0,
+   "start": 1.662,
+   "end": 2.004
+  },
+  {
+   "w": "town",
+   "p": 0,
+   "start": 2.004,
+   "end": 2.297
+  },
+  {
+   "w": "surrounded",
+   "p": 0,
+   "start": 2.297,
+   "end": 2.883
+  },
+  {
+   "w": "me.",
+   "p": 0,
+   "start": 2.883,
+   "end": 3.079
+  },
+  {
+   "w": "In",
+   "p": 1,
+   "start": 3.479,
+   "end": 3.65
+  },
+  {
+   "w": "this",
+   "p": 1,
+   "start": 3.65,
+   "end": 3.907
+  },
+  {
+   "w": "town,",
+   "p": 1,
+   "start": 3.907,
+   "end": 4.164
+  },
+  {
+   "w": "everyone",
+   "p": 1,
+   "start": 4.164,
+   "end": 4.592
+  },
+  {
+   "w": "has",
+   "p": 1,
+   "start": 4.592,
+   "end": 4.806
+  },
+  {
+   "w": "a",
+   "p": 1,
+   "start": 4.806,
+   "end": 4.935
+  },
+  {
+   "w": "battery",
+   "p": 1,
+   "start": 4.935,
+   "end": 5.32
+  },
+  {
+   "w": "over",
+   "p": 1,
+   "start": 5.32,
+   "end": 5.577
+  },
+  {
+   "w": "their",
+   "p": 1,
+   "start": 5.577,
+   "end": 5.877
+  },
+  {
+   "w": "head.",
+   "p": 1,
+   "start": 5.877,
+   "end": 6.133
+  },
+  {
+   "w": "Sleep",
+   "p": 2,
+   "start": 6.433,
+   "end": 6.78
+  },
+  {
+   "w": "fills",
+   "p": 2,
+   "start": 6.78,
+   "end": 7.127
+  },
+  {
+   "w": "it.",
+   "p": 2,
+   "start": 7.127,
+   "end": 7.325
+  },
+  {
+   "w": "Helping",
+   "p": 2,
+   "start": 7.325,
+   "end": 7.77
+  },
+  {
+   "w": "people",
+   "p": 2,
+   "start": 7.77,
+   "end": 8.167
+  },
+  {
+   "w": "drains",
+   "p": 2,
+   "start": 8.167,
+   "end": 8.563
+  },
+  {
+   "w": "it.",
+   "p": 2,
+   "start": 8.563,
+   "end": 8.761
+  },
+  {
+   "w": "Ten",
+   "p": 2,
+   "start": 8.761,
+   "end": 9.008
+  },
+  {
+   "w": "percent",
+   "p": 2,
+   "start": 9.008,
+   "end": 9.454
+  },
+  {
+   "w": "per",
+   "p": 2,
+   "start": 9.454,
+   "end": 9.702
+  },
+  {
+   "w": "favor.",
+   "p": 2,
+   "start": 9.702,
+   "end": 10.048
+  },
+  {
+   "w": "At",
+   "p": 3,
+   "start": 10.348,
+   "end": 10.558
+  },
+  {
+   "w": "zero,",
+   "p": 3,
+   "start": 10.558,
+   "end": 10.872
+  },
+  {
+   "w": "you",
+   "p": 3,
+   "start": 10.872,
+   "end": 11.135
+  },
+  {
+   "w": "freeze",
+   "p": 3,
+   "start": 11.135,
+   "end": 11.554
+  },
+  {
+   "w": "solid",
+   "p": 3,
+   "start": 11.554,
+   "end": 11.921
+  },
+  {
+   "w": "until",
+   "p": 3,
+   "start": 11.921,
+   "end": 12.288
+  },
+  {
+   "w": "sunrise.",
+   "p": 3,
+   "start": 12.288,
+   "end": 12.759
+  },
+  {
+   "w": "So",
+   "p": 4,
+   "start": 13.109,
+   "end": 13.296
+  },
+  {
+   "w": "I",
+   "p": 4,
+   "start": 13.296,
+   "end": 13.435
+  },
+  {
+   "w": "never",
+   "p": 4,
+   "start": 13.435,
+   "end": 13.761
+  },
+  {
+   "w": "helped",
+   "p": 4,
+   "start": 13.761,
+   "end": 14.134
+  },
+  {
+   "w": "anyone.",
+   "p": 4,
+   "start": 14.134,
+   "end": 14.506
+  },
+  {
+   "w": "My",
+   "p": 4,
+   "start": 14.506,
+   "end": 14.692
+  },
+  {
+   "w": "battery",
+   "p": 4,
+   "start": 14.692,
+   "end": 15.111
+  },
+  {
+   "w": "was",
+   "p": 4,
+   "start": 15.111,
+   "end": 15.344
+  },
+  {
+   "w": "always",
+   "p": 4,
+   "start": 15.344,
+   "end": 15.717
+  },
+  {
+   "w": "one",
+   "p": 4,
+   "start": 15.717,
+   "end": 15.949
+  },
+  {
+   "w": "hundred.",
+   "p": 4,
+   "start": 15.949,
+   "end": 16.368
+  },
+  {
+   "w": "Zoe!",
+   "p": 5,
+   "start": 16.768,
+   "end": 16.997
+  },
+  {
+   "w": "Can",
+   "p": 5,
+   "start": 16.997,
+   "end": 17.227
+  },
+  {
+   "w": "you",
+   "p": 5,
+   "start": 17.227,
+   "end": 17.456
+  },
+  {
+   "w": "help",
+   "p": 5,
+   "start": 17.456,
+   "end": 17.731
+  },
+  {
+   "w": "me",
+   "p": 5,
+   "start": 17.731,
+   "end": 17.914
+  },
+  {
+   "w": "carry",
+   "p": 5,
+   "start": 17.914,
+   "end": 18.235
+  },
+  {
+   "w": "this?",
+   "p": 5,
+   "start": 18.235,
+   "end": 18.509
+  },
+  {
+   "w": "Nope.",
+   "p": 6,
+   "start": 18.759,
+   "end": 19.037
+  },
+  {
+   "w": "That",
+   "p": 6,
+   "start": 19.037,
+   "end": 19.315
+  },
+  {
+   "w": "costs",
+   "p": 6,
+   "start": 19.315,
+   "end": 19.639
+  },
+  {
+   "w": "ten",
+   "p": 6,
+   "start": 19.639,
+   "end": 19.871
+  },
+  {
+   "w": "percent.",
+   "p": 6,
+   "start": 19.871,
+   "end": 20.288
+  },
+  {
+   "w": "Look",
+   "p": 7,
+   "start": 20.588,
+   "end": 20.888
+  },
+  {
+   "w": "at",
+   "p": 7,
+   "start": 20.888,
+   "end": 21.088
+  },
+  {
+   "w": "her.",
+   "p": 7,
+   "start": 21.088,
+   "end": 21.339
+  },
+  {
+   "w": "A",
+   "p": 7,
+   "start": 21.339,
+   "end": 21.489
+  },
+  {
+   "w": "hundred",
+   "p": 7,
+   "start": 21.489,
+   "end": 21.94
+  },
+  {
+   "w": "percent,",
+   "p": 7,
+   "start": 21.94,
+   "end": 22.39
+  },
+  {
+   "w": "zero",
+   "p": 7,
+   "start": 22.39,
+   "end": 22.691
+  },
+  {
+   "w": "friends.",
+   "p": 7,
+   "start": 22.691,
+   "end": 23.141
+  },
+  {
+   "w": "I",
+   "p": 8,
+   "start": 23.441,
+   "end": 23.577
+  },
+  {
+   "w": "laughed.",
+   "p": 8,
+   "start": 23.577,
+   "end": 23.986
+  },
+  {
+   "w": "But",
+   "p": 8,
+   "start": 23.986,
+   "end": 24.212
+  },
+  {
+   "w": "it",
+   "p": 8,
+   "start": 24.212,
+   "end": 24.394
+  },
+  {
+   "w": "stung.",
+   "p": 8,
+   "start": 24.394,
+   "end": 24.711
+  },
+  {
+   "w": "Then",
+   "p": 9,
+   "start": 25.111,
+   "end": 25.405
+  },
+  {
+   "w": "there",
+   "p": 9,
+   "start": 25.405,
+   "end": 25.748
+  },
+  {
+   "w": "was",
+   "p": 9,
+   "start": 25.748,
+   "end": 25.993
+  },
+  {
+   "w": "Mr.",
+   "p": 9,
+   "start": 25.993,
+   "end": 26.189
+  },
+  {
+   "w": "Pip.",
+   "p": 9,
+   "start": 26.189,
+   "end": 26.434
+  },
+  {
+   "w": "His",
+   "p": 9,
+   "start": 26.434,
+   "end": 26.679
+  },
+  {
+   "w": "battery",
+   "p": 9,
+   "start": 26.679,
+   "end": 27.12
+  },
+  {
+   "w": "was",
+   "p": 9,
+   "start": 27.12,
+   "end": 27.365
+  },
+  {
+   "w": "always",
+   "p": 9,
+   "start": 27.365,
+   "end": 27.757
+  },
+  {
+   "w": "at",
+   "p": 9,
+   "start": 27.757,
+   "end": 27.953
+  },
+  {
+   "w": "three",
+   "p": 9,
+   "start": 27.953,
+   "end": 28.297
+  },
+  {
+   "w": "percent.",
+   "p": 9,
+   "start": 28.297,
+   "end": 28.738
+  },
+  {
+   "w": "He",
+   "p": 10,
+   "start": 29.038,
+   "end": 29.239
+  },
+  {
+   "w": "fixed",
+   "p": 10,
+   "start": 29.239,
+   "end": 29.592
+  },
+  {
+   "w": "fences.",
+   "p": 10,
+   "start": 29.592,
+   "end": 29.996
+  },
+  {
+   "w": "Carried",
+   "p": 10,
+   "start": 29.996,
+   "end": 30.45
+  },
+  {
+   "w": "groceries.",
+   "p": 10,
+   "start": 30.45,
+   "end": 31.004
+  },
+  {
+   "w": "Walked",
+   "p": 10,
+   "start": 31.004,
+   "end": 31.408
+  },
+  {
+   "w": "everyone",
+   "p": 10,
+   "start": 31.408,
+   "end": 31.912
+  },
+  {
+   "w": "home.",
+   "p": 10,
+   "start": 31.912,
+   "end": 32.214
+  },
+  {
+   "w": "Mr.",
+   "p": 11,
+   "start": 32.565,
+   "end": 32.76
+  },
+  {
+   "w": "Pip,",
+   "p": 11,
+   "start": 32.76,
+   "end": 33.005
+  },
+  {
+   "w": "you're",
+   "p": 11,
+   "start": 33.005,
+   "end": 33.347
+  },
+  {
+   "w": "basically",
+   "p": 11,
+   "start": 33.347,
+   "end": 33.885
+  },
+  {
+   "w": "empty.",
+   "p": 11,
+   "start": 33.885,
+   "end": 34.227
+  },
+  {
+   "w": "Why",
+   "p": 11,
+   "start": 34.227,
+   "end": 34.471
+  },
+  {
+   "w": "do",
+   "p": 11,
+   "start": 34.471,
+   "end": 34.667
+  },
+  {
+   "w": "you",
+   "p": 11,
+   "start": 34.667,
+   "end": 34.911
+  },
+  {
+   "w": "keep",
+   "p": 11,
+   "start": 34.911,
+   "end": 35.205
+  },
+  {
+   "w": "giving?",
+   "p": 11,
+   "start": 35.205,
+   "end": 35.596
+  },
+  {
+   "w": "Because",
+   "p": 12,
+   "start": 35.896,
+   "end": 36.347
+  },
+  {
+   "w": "a",
+   "p": 12,
+   "start": 36.347,
+   "end": 36.498
+  },
+  {
+   "w": "hug",
+   "p": 12,
+   "start": 36.498,
+   "end": 36.748
+  },
+  {
+   "w": "is",
+   "p": 12,
+   "start": 36.748,
+   "end": 36.949
+  },
+  {
+   "w": "free,",
+   "p": 12,
+   "start": 36.949,
+   "end": 37.25
+  },
+  {
+   "w": "Zoe.",
+   "p": 12,
+   "start": 37.25,
+   "end": 37.501
+  },
+  {
+   "w": "Remember",
+   "p": 12,
+   "start": 37.501,
+   "end": 38.002
+  },
+  {
+   "w": "that.",
+   "p": 12,
+   "start": 38.002,
+   "end": 38.303
+  },
+  {
+   "w": "I",
+   "p": 13,
+   "start": 38.703,
+   "end": 38.85
+  },
+  {
+   "w": "didn't",
+   "p": 13,
+   "start": 38.85,
+   "end": 39.191
+  },
+  {
+   "w": "understand.",
+   "p": 13,
+   "start": 39.191,
+   "end": 39.775
+  },
+  {
+   "w": "I",
+   "p": 13,
+   "start": 39.775,
+   "end": 39.922
+  },
+  {
+   "w": "just",
+   "p": 13,
+   "start": 39.922,
+   "end": 40.214
+  },
+  {
+   "w": "rolled",
+   "p": 13,
+   "start": 40.214,
+   "end": 40.604
+  },
+  {
+   "w": "my",
+   "p": 13,
+   "start": 40.604,
+   "end": 40.799
+  },
+  {
+   "w": "eyes.",
+   "p": 13,
+   "start": 40.799,
+   "end": 41.091
+  },
+  {
+   "w": "Then",
+   "p": 14,
+   "start": 41.491,
+   "end": 41.745
+  },
+  {
+   "w": "one",
+   "p": 14,
+   "start": 41.745,
+   "end": 41.956
+  },
+  {
+   "w": "night,",
+   "p": 14,
+   "start": 41.956,
+   "end": 42.252
+  },
+  {
+   "w": "the",
+   "p": 14,
+   "start": 42.252,
+   "end": 42.464
+  },
+  {
+   "w": "river",
+   "p": 14,
+   "start": 42.464,
+   "end": 42.76
+  },
+  {
+   "w": "rose.",
+   "p": 14,
+   "start": 42.76,
+   "end": 43.013
+  },
+  {
+   "w": "The",
+   "p": 15,
+   "start": 43.363,
+   "end": 43.598
+  },
+  {
+   "w": "old",
+   "p": 15,
+   "start": 43.598,
+   "end": 43.832
+  },
+  {
+   "w": "bridge",
+   "p": 15,
+   "start": 43.832,
+   "end": 44.208
+  },
+  {
+   "w": "was",
+   "p": 15,
+   "start": 44.208,
+   "end": 44.442
+  },
+  {
+   "w": "the",
+   "p": 15,
+   "start": 44.442,
+   "end": 44.677
+  },
+  {
+   "w": "only",
+   "p": 15,
+   "start": 44.677,
+   "end": 44.958
+  },
+  {
+   "w": "way",
+   "p": 15,
+   "start": 44.958,
+   "end": 45.193
+  },
+  {
+   "w": "to",
+   "p": 15,
+   "start": 45.193,
+   "end": 45.38
+  },
+  {
+   "w": "the",
+   "p": 15,
+   "start": 45.38,
+   "end": 45.615
+  },
+  {
+   "w": "hill.",
+   "p": 15,
+   "start": 45.615,
+   "end": 45.896
+  },
+  {
+   "w": "Someone",
+   "p": 15,
+   "start": 45.896,
+   "end": 46.318
+  },
+  {
+   "w": "had",
+   "p": 15,
+   "start": 46.318,
+   "end": 46.553
+  },
+  {
+   "w": "to",
+   "p": 15,
+   "start": 46.553,
+   "end": 46.74
+  },
+  {
+   "w": "hold",
+   "p": 15,
+   "start": 46.74,
+   "end": 47.022
+  },
+  {
+   "w": "the",
+   "p": 15,
+   "start": 47.022,
+   "end": 47.256
+  },
+  {
+   "w": "gate",
+   "p": 15,
+   "start": 47.256,
+   "end": 47.538
+  },
+  {
+   "w": "lever.",
+   "p": 15,
+   "start": 47.538,
+   "end": 47.866
+  },
+  {
+   "w": "Every",
+   "p": 15,
+   "start": 47.866,
+   "end": 48.194
+  },
+  {
+   "w": "minute",
+   "p": 15,
+   "start": 48.194,
+   "end": 48.569
+  },
+  {
+   "w": "cost",
+   "p": 15,
+   "start": 48.569,
+   "end": 48.851
+  },
+  {
+   "w": "ten",
+   "p": 15,
+   "start": 48.851,
+   "end": 49.085
+  },
+  {
+   "w": "percent.",
+   "p": 15,
+   "start": 49.085,
+   "end": 49.507
+  },
+  {
+   "w": "Everyone's",
+   "p": 16,
+   "start": 49.857,
+   "end": 50.295
+  },
+  {
+   "w": "on",
+   "p": 16,
+   "start": 50.295,
+   "end": 50.455
+  },
+  {
+   "w": "the",
+   "p": 16,
+   "start": 50.455,
+   "end": 50.654
+  },
+  {
+   "w": "wrong",
+   "p": 16,
+   "start": 50.654,
+   "end": 50.933
+  },
+  {
+   "w": "side!",
+   "p": 16,
+   "start": 50.933,
+   "end": 51.171
+  },
+  {
+   "w": "Who",
+   "p": 16,
+   "start": 51.171,
+   "end": 51.371
+  },
+  {
+   "w": "can",
+   "p": 16,
+   "start": 51.371,
+   "end": 51.57
+  },
+  {
+   "w": "hold",
+   "p": 16,
+   "start": 51.57,
+   "end": 51.809
+  },
+  {
+   "w": "it?",
+   "p": 16,
+   "start": 51.809,
+   "end": 51.968
+  },
+  {
+   "w": "I",
+   "p": 17,
+   "start": 52.218,
+   "end": 52.388
+  },
+  {
+   "w": "only",
+   "p": 17,
+   "start": 52.388,
+   "end": 52.728
+  },
+  {
+   "w": "have",
+   "p": 17,
+   "start": 52.728,
+   "end": 53.069
+  },
+  {
+   "w": "three",
+   "p": 17,
+   "start": 53.069,
+   "end": 53.466
+  },
+  {
+   "w": "percent.",
+   "p": 17,
+   "start": 53.466,
+   "end": 53.977
+  },
+  {
+   "w": "I'm",
+   "p": 17,
+   "start": 53.977,
+   "end": 54.204
+  },
+  {
+   "w": "so",
+   "p": 17,
+   "start": 54.204,
+   "end": 54.43
+  },
+  {
+   "w": "sorry.",
+   "p": 17,
+   "start": 54.43,
+   "end": 54.828
+  },
+  {
+   "w": "Everyone",
+   "p": 18,
+   "start": 55.178,
+   "end": 55.729
+  },
+  {
+   "w": "checked",
+   "p": 18,
+   "start": 55.729,
+   "end": 56.226
+  },
+  {
+   "w": "their",
+   "p": 18,
+   "start": 56.226,
+   "end": 56.612
+  },
+  {
+   "w": "numbers.",
+   "p": 18,
+   "start": 56.612,
+   "end": 57.109
+  },
+  {
+   "w": "Forty.",
+   "p": 18,
+   "start": 57.109,
+   "end": 57.495
+  },
+  {
+   "w": "Sixty.",
+   "p": 18,
+   "start": 57.495,
+   "end": 57.881
+  },
+  {
+   "w": "Twenty.",
+   "p": 18,
+   "start": 57.881,
+   "end": 58.323
+  },
+  {
+   "w": "Nobody",
+   "p": 18,
+   "start": 58.323,
+   "end": 58.764
+  },
+  {
+   "w": "had",
+   "p": 18,
+   "start": 58.764,
+   "end": 59.04
+  },
+  {
+   "w": "enough.",
+   "p": 18,
+   "start": 59.04,
+   "end": 59.481
+  },
+  {
+   "w": "Nobody,",
+   "p": 19,
+   "start": 59.831,
+   "end": 60.299
+  },
+  {
+   "w": "except",
+   "p": 19,
+   "start": 60.299,
+   "end": 60.767
+  },
+  {
+   "w": "me.",
+   "p": 19,
+   "start": 60.767,
+   "end": 61.001
+  },
+  {
+   "w": "One",
+   "p": 19,
+   "start": 61.001,
+   "end": 61.294
+  },
+  {
+   "w": "hundred",
+   "p": 19,
+   "start": 61.294,
+   "end": 61.82
+  },
+  {
+   "w": "percent.",
+   "p": 19,
+   "start": 61.82,
+   "end": 62.347
+  },
+  {
+   "w": "Exactly",
+   "p": 19,
+   "start": 62.347,
+   "end": 62.873
+  },
+  {
+   "w": "ten",
+   "p": 19,
+   "start": 62.873,
+   "end": 63.166
+  },
+  {
+   "w": "minutes.",
+   "p": 19,
+   "start": 63.166,
+   "end": 63.692
+  },
+  {
+   "w": "I",
+   "p": 20,
+   "start": 64.092,
+   "end": 64.227
+  },
+  {
+   "w": "could",
+   "p": 20,
+   "start": 64.227,
+   "end": 64.542
+  },
+  {
+   "w": "walk",
+   "p": 20,
+   "start": 64.542,
+   "end": 64.812
+  },
+  {
+   "w": "away.",
+   "p": 20,
+   "start": 64.812,
+   "end": 65.082
+  },
+  {
+   "w": "Nobody",
+   "p": 20,
+   "start": 65.082,
+   "end": 65.442
+  },
+  {
+   "w": "would",
+   "p": 20,
+   "start": 65.442,
+   "end": 65.757
+  },
+  {
+   "w": "blame",
+   "p": 20,
+   "start": 65.757,
+   "end": 66.072
+  },
+  {
+   "w": "me.",
+   "p": 20,
+   "start": 66.072,
+   "end": 66.252
+  },
+  {
+   "w": "I'll",
+   "p": 21,
+   "start": 66.653,
+   "end": 66.916
+  },
+  {
+   "w": "hold",
+   "p": 21,
+   "start": 66.916,
+   "end": 67.232
+  },
+  {
+   "w": "it.",
+   "p": 21,
+   "start": 67.232,
+   "end": 67.443
+  },
+  {
+   "w": "I",
+   "p": 22,
+   "start": 67.843,
+   "end": 68.009
+  },
+  {
+   "w": "grabbed",
+   "p": 22,
+   "start": 68.009,
+   "end": 68.508
+  },
+  {
+   "w": "the",
+   "p": 22,
+   "start": 68.508,
+   "end": 68.785
+  },
+  {
+   "w": "lever.",
+   "p": 22,
+   "start": 68.785,
+   "end": 69.172
+  },
+  {
+   "w": "Ninety.",
+   "p": 22,
+   "start": 69.172,
+   "end": 69.615
+  },
+  {
+   "w": "Eighty.",
+   "p": 22,
+   "start": 69.615,
+   "end": 70.058
+  },
+  {
+   "w": "Seventy.",
+   "p": 22,
+   "start": 70.058,
+   "end": 70.556
+  },
+  {
+   "w": "The",
+   "p": 23,
+   "start": 70.856,
+   "end": 71.121
+  },
+  {
+   "w": "whole",
+   "p": 23,
+   "start": 71.121,
+   "end": 71.492
+  },
+  {
+   "w": "town",
+   "p": 23,
+   "start": 71.492,
+   "end": 71.811
+  },
+  {
+   "w": "ran",
+   "p": 23,
+   "start": 71.811,
+   "end": 72.076
+  },
+  {
+   "w": "across.",
+   "p": 23,
+   "start": 72.076,
+   "end": 72.5
+  },
+  {
+   "w": "Kids.",
+   "p": 23,
+   "start": 72.5,
+   "end": 72.818
+  },
+  {
+   "w": "Moms.",
+   "p": 23,
+   "start": 72.818,
+   "end": 73.136
+  },
+  {
+   "w": "Even",
+   "p": 23,
+   "start": 73.136,
+   "end": 73.454
+  },
+  {
+   "w": "the",
+   "p": 23,
+   "start": 73.454,
+   "end": 73.719
+  },
+  {
+   "w": "ones",
+   "p": 23,
+   "start": 73.719,
+   "end": 74.037
+  },
+  {
+   "w": "who",
+   "p": 23,
+   "start": 74.037,
+   "end": 74.302
+  },
+  {
+   "w": "laughed.",
+   "p": 23,
+   "start": 74.302,
+   "end": 74.779
+  },
+  {
+   "w": "Fifty.",
+   "p": 24,
+   "start": 75.129,
+   "end": 75.527
+  },
+  {
+   "w": "Forty.",
+   "p": 24,
+   "start": 75.527,
+   "end": 75.925
+  },
+  {
+   "w": "My",
+   "p": 24,
+   "start": 75.925,
+   "end": 76.153
+  },
+  {
+   "w": "hands",
+   "p": 24,
+   "start": 76.153,
+   "end": 76.551
+  },
+  {
+   "w": "shook.",
+   "p": 24,
+   "start": 76.551,
+   "end": 76.949
+  },
+  {
+   "w": "Zoe,",
+   "p": 25,
+   "start": 77.249,
+   "end": 77.482
+  },
+  {
+   "w": "you're",
+   "p": 25,
+   "start": 77.482,
+   "end": 77.808
+  },
+  {
+   "w": "going",
+   "p": 25,
+   "start": 77.808,
+   "end": 78.134
+  },
+  {
+   "w": "to",
+   "p": 25,
+   "start": 78.134,
+   "end": 78.32
+  },
+  {
+   "w": "freeze!",
+   "p": 25,
+   "start": 78.32,
+   "end": 78.692
+  },
+  {
+   "w": "Keep",
+   "p": 26,
+   "start": 78.942,
+   "end": 79.195
+  },
+  {
+   "w": "going!",
+   "p": 26,
+   "start": 79.195,
+   "end": 79.489
+  },
+  {
+   "w": "Keep",
+   "p": 26,
+   "start": 79.489,
+   "end": 79.742
+  },
+  {
+   "w": "going!",
+   "p": 26,
+   "start": 79.742,
+   "end": 80.036
+  },
+  {
+   "w": "Twenty.",
+   "p": 27,
+   "start": 80.336,
+   "end": 80.766
+  },
+  {
+   "w": "Ten.",
+   "p": 27,
+   "start": 80.766,
+   "end": 81.034
+  },
+  {
+   "w": "Mr.",
+   "p": 27,
+   "start": 81.034,
+   "end": 81.249
+  },
+  {
+   "w": "Pip",
+   "p": 27,
+   "start": 81.249,
+   "end": 81.518
+  },
+  {
+   "w": "was",
+   "p": 27,
+   "start": 81.518,
+   "end": 81.786
+  },
+  {
+   "w": "the",
+   "p": 27,
+   "start": 81.786,
+   "end": 82.055
+  },
+  {
+   "w": "last",
+   "p": 27,
+   "start": 82.055,
+   "end": 82.377
+  },
+  {
+   "w": "one",
+   "p": 27,
+   "start": 82.377,
+   "end": 82.645
+  },
+  {
+   "w": "across.",
+   "p": 27,
+   "start": 82.645,
+   "end": 83.075
+  },
+  {
+   "w": "He",
+   "p": 27,
+   "start": 83.075,
+   "end": 83.29
+  },
+  {
+   "w": "took",
+   "p": 27,
+   "start": 83.29,
+   "end": 83.612
+  },
+  {
+   "w": "my",
+   "p": 27,
+   "start": 83.612,
+   "end": 83.827
+  },
+  {
+   "w": "hand.",
+   "p": 27,
+   "start": 83.827,
+   "end": 84.149
+  },
+  {
+   "w": "You",
+   "p": 28,
+   "start": 84.499,
+   "end": 84.76
+  },
+  {
+   "w": "didn't",
+   "p": 28,
+   "start": 84.76,
+   "end": 85.127
+  },
+  {
+   "w": "have",
+   "p": 28,
+   "start": 85.127,
+   "end": 85.44
+  },
+  {
+   "w": "to",
+   "p": 28,
+   "start": 85.44,
+   "end": 85.65
+  },
+  {
+   "w": "do",
+   "p": 28,
+   "start": 85.65,
+   "end": 85.859
+  },
+  {
+   "w": "this.",
+   "p": 28,
+   "start": 85.859,
+   "end": 86.173
+  },
+  {
+   "w": "I",
+   "p": 29,
+   "start": 86.523,
+   "end": 86.703
+  },
+  {
+   "w": "wanted",
+   "p": 29,
+   "start": 86.703,
+   "end": 87.184
+  },
+  {
+   "w": "to.",
+   "p": 29,
+   "start": 87.184,
+   "end": 87.425
+  },
+  {
+   "w": "Zero.",
+   "p": 30,
+   "start": 87.875,
+   "end": 88.189
+  },
+  {
+   "w": "Everything",
+   "p": 30,
+   "start": 88.189,
+   "end": 88.819
+  },
+  {
+   "w": "went",
+   "p": 30,
+   "start": 88.819,
+   "end": 89.133
+  },
+  {
+   "w": "silent.",
+   "p": 30,
+   "start": 89.133,
+   "end": 89.553
+  },
+  {
+   "w": "I",
+   "p": 30,
+   "start": 89.553,
+   "end": 89.71
+  },
+  {
+   "w": "couldn't",
+   "p": 30,
+   "start": 89.71,
+   "end": 90.182
+  },
+  {
+   "w": "move.",
+   "p": 30,
+   "start": 90.182,
+   "end": 90.497
+  },
+  {
+   "w": "I",
+   "p": 30,
+   "start": 90.497,
+   "end": 90.654
+  },
+  {
+   "w": "couldn't",
+   "p": 30,
+   "start": 90.654,
+   "end": 91.126
+  },
+  {
+   "w": "speak.",
+   "p": 30,
+   "start": 91.126,
+   "end": 91.493
+  },
+  {
+   "w": "But",
+   "p": 31,
+   "start": 91.893,
+   "end": 92.089
+  },
+  {
+   "w": "they",
+   "p": 31,
+   "start": 92.089,
+   "end": 92.325
+  },
+  {
+   "w": "didn't",
+   "p": 31,
+   "start": 92.325,
+   "end": 92.6
+  },
+  {
+   "w": "leave.",
+   "p": 31,
+   "start": 92.6,
+   "end": 92.874
+  },
+  {
+   "w": "All",
+   "p": 31,
+   "start": 92.874,
+   "end": 93.071
+  },
+  {
+   "w": "night,",
+   "p": 31,
+   "start": 93.071,
+   "end": 93.345
+  },
+  {
+   "w": "the",
+   "p": 31,
+   "start": 93.345,
+   "end": 93.542
+  },
+  {
+   "w": "whole",
+   "p": 31,
+   "start": 93.542,
+   "end": 93.817
+  },
+  {
+   "w": "town",
+   "p": 31,
+   "start": 93.817,
+   "end": 94.052
+  },
+  {
+   "w": "stood",
+   "p": 31,
+   "start": 94.052,
+   "end": 94.327
+  },
+  {
+   "w": "around",
+   "p": 31,
+   "start": 94.327,
+   "end": 94.641
+  },
+  {
+   "w": "me",
+   "p": 31,
+   "start": 94.641,
+   "end": 94.798
+  },
+  {
+   "w": "in",
+   "p": 31,
+   "start": 94.798,
+   "end": 94.955
+  },
+  {
+   "w": "the",
+   "p": 31,
+   "start": 94.955,
+   "end": 95.151
+  },
+  {
+   "w": "rain.",
+   "p": 31,
+   "start": 95.151,
+   "end": 95.387
+  },
+  {
+   "w": "One",
+   "p": 32,
+   "start": 95.737,
+   "end": 95.985
+  },
+  {
+   "w": "by",
+   "p": 32,
+   "start": 95.985,
+   "end": 96.184
+  },
+  {
+   "w": "one,",
+   "p": 32,
+   "start": 96.184,
+   "end": 96.432
+  },
+  {
+   "w": "they",
+   "p": 32,
+   "start": 96.432,
+   "end": 96.73
+  },
+  {
+   "w": "hugged",
+   "p": 32,
+   "start": 96.73,
+   "end": 97.128
+  },
+  {
+   "w": "me.",
+   "p": 32,
+   "start": 97.128,
+   "end": 97.327
+  },
+  {
+   "w": "Max",
+   "p": 32,
+   "start": 97.327,
+   "end": 97.575
+  },
+  {
+   "w": "first.",
+   "p": 32,
+   "start": 97.575,
+   "end": 97.923
+  },
+  {
+   "w": "Then",
+   "p": 32,
+   "start": 97.923,
+   "end": 98.221
+  },
+  {
+   "w": "the",
+   "p": 32,
+   "start": 98.221,
+   "end": 98.47
+  },
+  {
+   "w": "girl",
+   "p": 32,
+   "start": 98.47,
+   "end": 98.768
+  },
+  {
+   "w": "who",
+   "p": 32,
+   "start": 98.768,
+   "end": 99.016
+  },
+  {
+   "w": "laughed.",
+   "p": 32,
+   "start": 99.016,
+   "end": 99.463
+  },
+  {
+   "w": "Then",
+   "p": 32,
+   "start": 99.463,
+   "end": 99.761
+  },
+  {
+   "w": "Mr.",
+   "p": 32,
+   "start": 99.761,
+   "end": 99.96
+  },
+  {
+   "w": "Pip.",
+   "p": 32,
+   "start": 99.96,
+   "end": 100.209
+  },
+  {
+   "w": "Every",
+   "p": 33,
+   "start": 100.609,
+   "end": 100.979
+  },
+  {
+   "w": "hug",
+   "p": 33,
+   "start": 100.979,
+   "end": 101.243
+  },
+  {
+   "w": "gives",
+   "p": 33,
+   "start": 101.243,
+   "end": 101.614
+  },
+  {
+   "w": "back",
+   "p": 33,
+   "start": 101.614,
+   "end": 101.931
+  },
+  {
+   "w": "what",
+   "p": 33,
+   "start": 101.931,
+   "end": 102.248
+  },
+  {
+   "w": "you",
+   "p": 33,
+   "start": 102.248,
+   "end": 102.513
+  },
+  {
+   "w": "spent,",
+   "p": 33,
+   "start": 102.513,
+   "end": 102.883
+  },
+  {
+   "w": "Zoe.",
+   "p": 33,
+   "start": 102.883,
+   "end": 103.148
+  },
+  {
+   "w": "At",
+   "p": 34,
+   "start": 103.598,
+   "end": 103.82
+  },
+  {
+   "w": "sunrise,",
+   "p": 34,
+   "start": 103.82,
+   "end": 104.319
+  },
+  {
+   "w": "I",
+   "p": 34,
+   "start": 104.319,
+   "end": 104.485
+  },
+  {
+   "w": "opened",
+   "p": 34,
+   "start": 104.485,
+   "end": 104.929
+  },
+  {
+   "w": "my",
+   "p": 34,
+   "start": 104.929,
+   "end": 105.151
+  },
+  {
+   "w": "eyes.",
+   "p": 34,
+   "start": 105.151,
+   "end": 105.484
+  },
+  {
+   "w": "One",
+   "p": 34,
+   "start": 105.484,
+   "end": 105.761
+  },
+  {
+   "w": "hundred",
+   "p": 34,
+   "start": 105.761,
+   "end": 106.26
+  },
+  {
+   "w": "percent.",
+   "p": 34,
+   "start": 106.26,
+   "end": 106.76
+  },
+  {
+   "w": "The",
+   "p": 35,
+   "start": 107.16,
+   "end": 107.399
+  },
+  {
+   "w": "first",
+   "p": 35,
+   "start": 107.399,
+   "end": 107.735
+  },
+  {
+   "w": "thing",
+   "p": 35,
+   "start": 107.735,
+   "end": 108.07
+  },
+  {
+   "w": "I",
+   "p": 35,
+   "start": 108.07,
+   "end": 108.214
+  },
+  {
+   "w": "did",
+   "p": 35,
+   "start": 108.214,
+   "end": 108.453
+  },
+  {
+   "w": "was",
+   "p": 35,
+   "start": 108.453,
+   "end": 108.693
+  },
+  {
+   "w": "run",
+   "p": 35,
+   "start": 108.693,
+   "end": 108.932
+  },
+  {
+   "w": "to",
+   "p": 35,
+   "start": 108.932,
+   "end": 109.124
+  },
+  {
+   "w": "Mr.",
+   "p": 35,
+   "start": 109.124,
+   "end": 109.315
+  },
+  {
+   "w": "Pip,",
+   "p": 35,
+   "start": 109.315,
+   "end": 109.555
+  },
+  {
+   "w": "and",
+   "p": 35,
+   "start": 109.555,
+   "end": 109.794
+  },
+  {
+   "w": "hug",
+   "p": 35,
+   "start": 109.794,
+   "end": 110.034
+  },
+  {
+   "w": "him.",
+   "p": 35,
+   "start": 110.034,
+   "end": 110.273
+  },
+  {
+   "w": "His",
+   "p": 36,
+   "start": 110.573,
+   "end": 110.811
+  },
+  {
+   "w": "battery",
+   "p": 36,
+   "start": 110.811,
+   "end": 111.24
+  },
+  {
+   "w": "jumped",
+   "p": 36,
+   "start": 111.24,
+   "end": 111.621
+  },
+  {
+   "w": "to",
+   "p": 36,
+   "start": 111.621,
+   "end": 111.812
+  },
+  {
+   "w": "sixty.",
+   "p": 36,
+   "start": 111.812,
+   "end": 112.145
+  },
+  {
+   "w": "Nobody",
+   "p": 37,
+   "start": 112.545,
+   "end": 113.002
+  },
+  {
+   "w": "has",
+   "p": 37,
+   "start": 113.002,
+   "end": 113.287
+  },
+  {
+   "w": "hugged",
+   "p": 37,
+   "start": 113.287,
+   "end": 113.743
+  },
+  {
+   "w": "me",
+   "p": 37,
+   "start": 113.743,
+   "end": 113.972
+  },
+  {
+   "w": "in",
+   "p": 37,
+   "start": 113.972,
+   "end": 114.2
+  },
+  {
+   "w": "years,",
+   "p": 37,
+   "start": 114.2,
+   "end": 114.599
+  },
+  {
+   "w": "Zoe.",
+   "p": 37,
+   "start": 114.599,
+   "end": 114.884
+  },
+  {
+   "w": "Now",
+   "p": 38,
+   "start": 115.384,
+   "end": 115.612
+  },
+  {
+   "w": "I",
+   "p": 38,
+   "start": 115.612,
+   "end": 115.748
+  },
+  {
+   "w": "know",
+   "p": 38,
+   "start": 115.748,
+   "end": 116.021
+  },
+  {
+   "w": "why",
+   "p": 38,
+   "start": 116.021,
+   "end": 116.249
+  },
+  {
+   "w": "he",
+   "p": 38,
+   "start": 116.249,
+   "end": 116.43
+  },
+  {
+   "w": "gave",
+   "p": 38,
+   "start": 116.43,
+   "end": 116.703
+  },
+  {
+   "w": "everything",
+   "p": 38,
+   "start": 116.703,
+   "end": 117.249
+  },
+  {
+   "w": "away.",
+   "p": 38,
+   "start": 117.249,
+   "end": 117.522
+  },
+  {
+   "w": "Would",
+   "p": 39,
+   "start": 117.972,
+   "end": 118.194
+  },
+  {
+   "w": "you",
+   "p": 39,
+   "start": 118.194,
+   "end": 118.352
+  },
+  {
+   "w": "have",
+   "p": 39,
+   "start": 118.352,
+   "end": 118.541
+  },
+  {
+   "w": "held",
+   "p": 39,
+   "start": 118.541,
+   "end": 118.731
+  },
+  {
+   "w": "the",
+   "p": 39,
+   "start": 118.731,
+   "end": 118.889
+  },
+  {
+   "w": "lever?",
+   "p": 39,
+   "start": 118.889,
+   "end": 119.111
+  },
+  {
+   "w": "My",
+   "p": 40,
+   "start": 119.561,
+   "end": 119.767
+  },
+  {
+   "w": "battery",
+   "p": 40,
+   "start": 119.767,
+   "end": 120.23
+  },
+  {
+   "w": "hit",
+   "p": 40,
+   "start": 120.23,
+   "end": 120.487
+  },
+  {
+   "w": "zero.",
+   "p": 40,
+   "start": 120.487,
+   "end": 120.796
+  },
+  {
+   "w": "And",
+   "p": 40,
+   "start": 120.796,
+   "end": 121.053
+  },
+  {
+   "w": "the",
+   "p": 40,
+   "start": 121.053,
+   "end": 121.311
+  },
+  {
+   "w": "whole",
+   "p": 40,
+   "start": 121.311,
+   "end": 121.671
+  },
+  {
+   "w": "town",
+   "p": 40,
+   "start": 121.671,
+   "end": 121.98
+  },
+  {
+   "w": "was",
+   "p": 40,
+   "start": 121.98,
+   "end": 122.237
+  },
+  {
+   "w": "holding",
+   "p": 40,
+   "start": 122.237,
+   "end": 122.7
+  },
+  {
+   "w": "me.",
+   "p": 40,
+   "start": 122.7,
+   "end": 122.906
+  }
+ ]
+}

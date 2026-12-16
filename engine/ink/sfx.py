@@ -145,7 +145,7 @@ elif name=='VEN':
     add(P(12)+0.1,ping(1100,0.9),0.5); add(P(13)+0.5,ping(700,1.4),0.5)
     add(P(14),pad(P(17)-P(14),[392,494,587,784],0.1),1)
     add(P(17)+0.1,ping(1320,1.0),0.6)
-elif name not in ('SPACE','WORDS'):
+elif name not in ('SPACE','WORDS','BEE','BATT'):
     bed(0,P(1),0.01,0.35); bed(P(3),P(23),0.01,0.35); crickets(P(4),P(14),0.6)
     add(0.2,ping(),0.6); add(P(3)+0.35,ping(1500),0.8); add(P(3)+0.3,boom(0.8,60),0.4)
     for tt in [2.3,P(1),P(4),P(6),P(13),P(23),P(26),P(30)]: add(tt-0.25,whoosh(0.5),0.35)
@@ -177,6 +177,27 @@ elif name=='WORDS':
     add(P(33),ping(1320,0.9),0.6); add(P(33)+0.3,ping(1760,1.0),0.5)
     for k in range(10): add(P(37)+k*0.2,pop(),0.35)
     add(P(40),pad(P(42)-P(40),[392,494,587,784],0.1),1); add(P(42)-0.1,boom(1.2,45),0.4)
+elif name=='BEE':
+    bed(0,D,0.02,0.5); bed(P(2),P(13),0.05,0.4)
+    for tt in [P(1),P(2),P(5),P(7),P(9),P(10),P(12),P(14),P(16)]: add(tt-0.25,whoosh(0.5),0.35)
+    add(0.1,boom(1.4,46),0.65)
+    for i in [2,5,7,9,11]: add(P(i)-0.02,boom(1.0,50),0.5)
+    for k in range(int((P(9)-P(5))/0.45)): add(P(5)+k*0.45,beat(),0.5)
+    for k in range(7): add(P(11)+0.3+k*0.3,click(),1)
+    add(P(12),boom(1.6,40),0.6)
+    add(P(13)+0.1,ping(1320,0.9),0.5); add(P(14)+0.2,ping(1760,0.8),0.4); add(P(16)+0.1,ping(1760,1.0),0.5)
+    add(P(17),pad(P(19)-P(17),[392,494,587,784],0.1),1)
+elif name=='BATT':
+    bed(0,D,0.012,0.45); bed(P(14),P(31),0.05,0.45)
+    add(0.1,boom(1.4,44),0.6)
+    for tt in [P(1),P(5),P(9),P(14),P(16),P(22),P(27),P(32),P(35)]: add(tt-0.25,whoosh(0.6),0.35)
+    for i in [3,14,19,22,30]: add(P(i)-0.02,boom(1.0,48),0.5)
+    for k in range(int((P(30)-P(22))/0.9)): add(P(22)+k*0.9,beat(),0.7)
+    for k in range(8): add(P(2)+0.2+k*0.25,pop(),0.35)
+    add(P(30),boom(1.8,40),0.7)
+    add(P(34)+0.1,ping(1320,1.0),0.6); add(P(34)+0.4,ping(1760,1.0),0.5); add(P(36)+0.2,ping(1100,1.2),0.5)
+    add(P(32),pad(P(34)-P(32),[392,494,587],0.09),1)
+    add(P(37),pad(P(40)-P(37),[392,494,587,784],0.1),1)
 out=out/ max(1e-6,np.abs(out).max())*0.5
 sf.write(f'{name}_sfx.wav',out,SR)
 print('ok',len(out)/SR)

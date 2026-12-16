@@ -1,0 +1,1327 @@
+{
+ "duration": 72.8605,
+ "phrases": [
+  {
+   "i": 0,
+   "text": "Never jump in the water when bees chase you.",
+   "start": 0.0,
+   "end": 2.853
+  },
+  {
+   "i": 1,
+   "text": "Here is what would really happen.",
+   "start": 3.253,
+   "end": 5.218
+  },
+  {
+   "i": 2,
+   "text": "You step on a nest. Within seconds, hundreds of bees fill the air.",
+   "start": 5.618,
+   "end": 9.69
+  },
+  {
+   "i": 3,
+   "text": "These are Africanized bees. They don't just defend the nest. They chase.",
+   "start": 10.14,
+   "end": 14.595
+  },
+  {
+   "i": 4,
+   "text": "They can follow you for four hundred meters. A quarter of a mile.",
+   "start": 15.045,
+   "end": 18.985
+  },
+  {
+   "i": 5,
+   "text": "Move one: run. In a straight line, as fast as you can.",
+   "start": 19.485,
+   "end": 23.037
+  },
+  {
+   "i": 6,
+   "text": "Don't wave your arms. Swatting only makes them more aggressive.",
+   "start": 23.437,
+   "end": 27.065
+  },
+  {
+   "i": 7,
+   "text": "Move two: cover your face. They go for your eyes, nose and mouth.",
+   "start": 27.565,
+   "end": 31.558
+  },
+  {
+   "i": 8,
+   "text": "Pull your shirt over your head and keep running.",
+   "start": 32.058,
+   "end": 34.717
+  },
+  {
+   "i": 9,
+   "text": "Move three: get inside. A building, or a car. Close every door and window.",
+   "start": 35.217,
+   "end": 39.888
+  },
+  {
+   "i": 10,
+   "text": "Now, the water. Everyone thinks: jump in the lake.",
+   "start": 40.388,
+   "end": 43.441
+  },
+  {
+   "i": 11,
+   "text": "But the bees will simply wait above the surface until you come up.",
+   "start": 43.841,
+   "end": 47.606
+  },
+  {
+   "i": 12,
+   "text": "More than a thousand stings can be deadly for an adult.",
+   "start": 48.106,
+   "end": 51.543
+  },
+  {
+   "i": 13,
+   "text": "But most people never get that far, because they run.",
+   "start": 51.993,
+   "end": 55.087
+  },
+  {
+   "i": 14,
+   "text": "Once you're safe, scrape the stingers off with a card. Don't squeeze them.",
+   "start": 55.587,
+   "end": 59.655
+  },
+  {
+   "i": 15,
+   "text": "And if you feel dizzy, or you can't breathe, call emergency services.",
+   "start": 60.105,
+   "end": 64.263
+  },
+  {
+   "i": 16,
+   "text": "Run. Cover your face. Get inside.",
+   "start": 64.763,
+   "end": 67.199
+  },
+  {
+   "i": 17,
+   "text": "Would you have made it?",
+   "start": 67.649,
+   "end": 68.906
+  },
+  {
+   "i": 18,
+   "text": "Tell me in the comments.",
+   "start": 69.306,
+   "end": 70.766
+  },
+  {
+   "i": 19,
+   "text": "Don't jump in the water...",
+   "start": 71.116,
+   "end": 72.861
+  }
+ ],
+ "words": [
+  {
+   "w": "Never",
+   "p": 0,
+   "start": 0.0,
+   "end": 0.377
+  },
+  {
+   "w": "jump",
+   "p": 0,
+   "start": 0.377,
+   "end": 0.7
+  },
+  {
+   "w": "in",
+   "p": 0,
+   "start": 0.7,
+   "end": 0.915
+  },
+  {
+   "w": "the",
+   "p": 0,
+   "start": 0.915,
+   "end": 1.184
+  },
+  {
+   "w": "water",
+   "p": 0,
+   "start": 1.184,
+   "end": 1.561
+  },
+  {
+   "w": "when",
+   "p": 0,
+   "start": 1.561,
+   "end": 1.884
+  },
+  {
+   "w": "bees",
+   "p": 0,
+   "start": 1.884,
+   "end": 2.207
+  },
+  {
+   "w": "chase",
+   "p": 0,
+   "start": 2.207,
+   "end": 2.584
+  },
+  {
+   "w": "you.",
+   "p": 0,
+   "start": 2.584,
+   "end": 2.853
+  },
+  {
+   "w": "Here",
+   "p": 1,
+   "start": 3.253,
+   "end": 3.556
+  },
+  {
+   "w": "is",
+   "p": 1,
+   "start": 3.556,
+   "end": 3.757
+  },
+  {
+   "w": "what",
+   "p": 1,
+   "start": 3.757,
+   "end": 4.06
+  },
+  {
+   "w": "would",
+   "p": 1,
+   "start": 4.06,
+   "end": 4.412
+  },
+  {
+   "w": "really",
+   "p": 1,
+   "start": 4.412,
+   "end": 4.815
+  },
+  {
+   "w": "happen.",
+   "p": 1,
+   "start": 4.815,
+   "end": 5.218
+  },
+  {
+   "w": "You",
+   "p": 2,
+   "start": 5.618,
+   "end": 5.883
+  },
+  {
+   "w": "step",
+   "p": 2,
+   "start": 5.883,
+   "end": 6.2
+  },
+  {
+   "w": "on",
+   "p": 2,
+   "start": 6.2,
+   "end": 6.412
+  },
+  {
+   "w": "a",
+   "p": 2,
+   "start": 6.412,
+   "end": 6.57
+  },
+  {
+   "w": "nest.",
+   "p": 2,
+   "start": 6.57,
+   "end": 6.888
+  },
+  {
+   "w": "Within",
+   "p": 2,
+   "start": 6.888,
+   "end": 7.311
+  },
+  {
+   "w": "seconds,",
+   "p": 2,
+   "start": 7.311,
+   "end": 7.786
+  },
+  {
+   "w": "hundreds",
+   "p": 2,
+   "start": 7.786,
+   "end": 8.315
+  },
+  {
+   "w": "of",
+   "p": 2,
+   "start": 8.315,
+   "end": 8.527
+  },
+  {
+   "w": "bees",
+   "p": 2,
+   "start": 8.527,
+   "end": 8.844
+  },
+  {
+   "w": "fill",
+   "p": 2,
+   "start": 8.844,
+   "end": 9.161
+  },
+  {
+   "w": "the",
+   "p": 2,
+   "start": 9.161,
+   "end": 9.426
+  },
+  {
+   "w": "air.",
+   "p": 2,
+   "start": 9.426,
+   "end": 9.69
+  },
+  {
+   "w": "These",
+   "p": 3,
+   "start": 10.14,
+   "end": 10.525
+  },
+  {
+   "w": "are",
+   "p": 3,
+   "start": 10.525,
+   "end": 10.8
+  },
+  {
+   "w": "Africanized",
+   "p": 3,
+   "start": 10.8,
+   "end": 11.515
+  },
+  {
+   "w": "bees.",
+   "p": 3,
+   "start": 11.515,
+   "end": 11.845
+  },
+  {
+   "w": "They",
+   "p": 3,
+   "start": 11.845,
+   "end": 12.175
+  },
+  {
+   "w": "don't",
+   "p": 3,
+   "start": 12.175,
+   "end": 12.505
+  },
+  {
+   "w": "just",
+   "p": 3,
+   "start": 12.505,
+   "end": 12.835
+  },
+  {
+   "w": "defend",
+   "p": 3,
+   "start": 12.835,
+   "end": 13.275
+  },
+  {
+   "w": "the",
+   "p": 3,
+   "start": 13.275,
+   "end": 13.55
+  },
+  {
+   "w": "nest.",
+   "p": 3,
+   "start": 13.55,
+   "end": 13.88
+  },
+  {
+   "w": "They",
+   "p": 3,
+   "start": 13.88,
+   "end": 14.21
+  },
+  {
+   "w": "chase.",
+   "p": 3,
+   "start": 14.21,
+   "end": 14.595
+  },
+  {
+   "w": "They",
+   "p": 4,
+   "start": 15.045,
+   "end": 15.352
+  },
+  {
+   "w": "can",
+   "p": 4,
+   "start": 15.352,
+   "end": 15.608
+  },
+  {
+   "w": "follow",
+   "p": 4,
+   "start": 15.608,
+   "end": 16.017
+  },
+  {
+   "w": "you",
+   "p": 4,
+   "start": 16.017,
+   "end": 16.273
+  },
+  {
+   "w": "for",
+   "p": 4,
+   "start": 16.273,
+   "end": 16.529
+  },
+  {
+   "w": "four",
+   "p": 4,
+   "start": 16.529,
+   "end": 16.836
+  },
+  {
+   "w": "hundred",
+   "p": 4,
+   "start": 16.836,
+   "end": 17.296
+  },
+  {
+   "w": "meters.",
+   "p": 4,
+   "start": 17.296,
+   "end": 17.705
+  },
+  {
+   "w": "A",
+   "p": 4,
+   "start": 17.705,
+   "end": 17.859
+  },
+  {
+   "w": "quarter",
+   "p": 4,
+   "start": 17.859,
+   "end": 18.319
+  },
+  {
+   "w": "of",
+   "p": 4,
+   "start": 18.319,
+   "end": 18.524
+  },
+  {
+   "w": "a",
+   "p": 4,
+   "start": 18.524,
+   "end": 18.678
+  },
+  {
+   "w": "mile.",
+   "p": 4,
+   "start": 18.678,
+   "end": 18.985
+  },
+  {
+   "w": "Move",
+   "p": 5,
+   "start": 19.485,
+   "end": 19.823
+  },
+  {
+   "w": "one:",
+   "p": 5,
+   "start": 19.823,
+   "end": 20.105
+  },
+  {
+   "w": "run.",
+   "p": 5,
+   "start": 20.105,
+   "end": 20.387
+  },
+  {
+   "w": "In",
+   "p": 5,
+   "start": 20.387,
+   "end": 20.612
+  },
+  {
+   "w": "a",
+   "p": 5,
+   "start": 20.612,
+   "end": 20.782
+  },
+  {
+   "w": "straight",
+   "p": 5,
+   "start": 20.782,
+   "end": 21.346
+  },
+  {
+   "w": "line,",
+   "p": 5,
+   "start": 21.346,
+   "end": 21.684
+  },
+  {
+   "w": "as",
+   "p": 5,
+   "start": 21.684,
+   "end": 21.909
+  },
+  {
+   "w": "fast",
+   "p": 5,
+   "start": 21.909,
+   "end": 22.248
+  },
+  {
+   "w": "as",
+   "p": 5,
+   "start": 22.248,
+   "end": 22.473
+  },
+  {
+   "w": "you",
+   "p": 5,
+   "start": 22.473,
+   "end": 22.755
+  },
+  {
+   "w": "can.",
+   "p": 5,
+   "start": 22.755,
+   "end": 23.037
+  },
+  {
+   "w": "Don't",
+   "p": 6,
+   "start": 23.437,
+   "end": 23.744
+  },
+  {
+   "w": "wave",
+   "p": 6,
+   "start": 23.744,
+   "end": 24.05
+  },
+  {
+   "w": "your",
+   "p": 6,
+   "start": 24.05,
+   "end": 24.357
+  },
+  {
+   "w": "arms.",
+   "p": 6,
+   "start": 24.357,
+   "end": 24.663
+  },
+  {
+   "w": "Swatting",
+   "p": 6,
+   "start": 24.663,
+   "end": 25.174
+  },
+  {
+   "w": "only",
+   "p": 6,
+   "start": 25.174,
+   "end": 25.481
+  },
+  {
+   "w": "makes",
+   "p": 6,
+   "start": 25.481,
+   "end": 25.839
+  },
+  {
+   "w": "them",
+   "p": 6,
+   "start": 25.839,
+   "end": 26.145
+  },
+  {
+   "w": "more",
+   "p": 6,
+   "start": 26.145,
+   "end": 26.452
+  },
+  {
+   "w": "aggressive.",
+   "p": 6,
+   "start": 26.452,
+   "end": 27.065
+  },
+  {
+   "w": "Move",
+   "p": 7,
+   "start": 27.565,
+   "end": 27.884
+  },
+  {
+   "w": "two:",
+   "p": 7,
+   "start": 27.884,
+   "end": 28.15
+  },
+  {
+   "w": "cover",
+   "p": 7,
+   "start": 28.15,
+   "end": 28.523
+  },
+  {
+   "w": "your",
+   "p": 7,
+   "start": 28.523,
+   "end": 28.843
+  },
+  {
+   "w": "face.",
+   "p": 7,
+   "start": 28.843,
+   "end": 29.162
+  },
+  {
+   "w": "They",
+   "p": 7,
+   "start": 29.162,
+   "end": 29.482
+  },
+  {
+   "w": "go",
+   "p": 7,
+   "start": 29.482,
+   "end": 29.695
+  },
+  {
+   "w": "for",
+   "p": 7,
+   "start": 29.695,
+   "end": 29.961
+  },
+  {
+   "w": "your",
+   "p": 7,
+   "start": 29.961,
+   "end": 30.28
+  },
+  {
+   "w": "eyes,",
+   "p": 7,
+   "start": 30.28,
+   "end": 30.6
+  },
+  {
+   "w": "nose",
+   "p": 7,
+   "start": 30.6,
+   "end": 30.919
+  },
+  {
+   "w": "and",
+   "p": 7,
+   "start": 30.919,
+   "end": 31.185
+  },
+  {
+   "w": "mouth.",
+   "p": 7,
+   "start": 31.185,
+   "end": 31.558
+  },
+  {
+   "w": "Pull",
+   "p": 8,
+   "start": 32.058,
+   "end": 32.338
+  },
+  {
+   "w": "your",
+   "p": 8,
+   "start": 32.338,
+   "end": 32.618
+  },
+  {
+   "w": "shirt",
+   "p": 8,
+   "start": 32.618,
+   "end": 32.945
+  },
+  {
+   "w": "over",
+   "p": 8,
+   "start": 32.945,
+   "end": 33.224
+  },
+  {
+   "w": "your",
+   "p": 8,
+   "start": 33.224,
+   "end": 33.504
+  },
+  {
+   "w": "head",
+   "p": 8,
+   "start": 33.504,
+   "end": 33.784
+  },
+  {
+   "w": "and",
+   "p": 8,
+   "start": 33.784,
+   "end": 34.018
+  },
+  {
+   "w": "keep",
+   "p": 8,
+   "start": 34.018,
+   "end": 34.297
+  },
+  {
+   "w": "running.",
+   "p": 8,
+   "start": 34.297,
+   "end": 34.717
+  },
+  {
+   "w": "Move",
+   "p": 9,
+   "start": 35.217,
+   "end": 35.551
+  },
+  {
+   "w": "three:",
+   "p": 9,
+   "start": 35.551,
+   "end": 35.94
+  },
+  {
+   "w": "get",
+   "p": 9,
+   "start": 35.94,
+   "end": 36.218
+  },
+  {
+   "w": "inside.",
+   "p": 9,
+   "start": 36.218,
+   "end": 36.663
+  },
+  {
+   "w": "A",
+   "p": 9,
+   "start": 36.663,
+   "end": 36.83
+  },
+  {
+   "w": "building,",
+   "p": 9,
+   "start": 36.83,
+   "end": 37.386
+  },
+  {
+   "w": "or",
+   "p": 9,
+   "start": 37.386,
+   "end": 37.608
+  },
+  {
+   "w": "a",
+   "p": 9,
+   "start": 37.608,
+   "end": 37.775
+  },
+  {
+   "w": "car.",
+   "p": 9,
+   "start": 37.775,
+   "end": 38.053
+  },
+  {
+   "w": "Close",
+   "p": 9,
+   "start": 38.053,
+   "end": 38.442
+  },
+  {
+   "w": "every",
+   "p": 9,
+   "start": 38.442,
+   "end": 38.831
+  },
+  {
+   "w": "door",
+   "p": 9,
+   "start": 38.831,
+   "end": 39.165
+  },
+  {
+   "w": "and",
+   "p": 9,
+   "start": 39.165,
+   "end": 39.443
+  },
+  {
+   "w": "window.",
+   "p": 9,
+   "start": 39.443,
+   "end": 39.888
+  },
+  {
+   "w": "Now,",
+   "p": 10,
+   "start": 40.388,
+   "end": 40.66
+  },
+  {
+   "w": "the",
+   "p": 10,
+   "start": 40.66,
+   "end": 40.933
+  },
+  {
+   "w": "water.",
+   "p": 10,
+   "start": 40.933,
+   "end": 41.315
+  },
+  {
+   "w": "Everyone",
+   "p": 10,
+   "start": 41.315,
+   "end": 41.86
+  },
+  {
+   "w": "thinks:",
+   "p": 10,
+   "start": 41.86,
+   "end": 42.296
+  },
+  {
+   "w": "jump",
+   "p": 10,
+   "start": 42.296,
+   "end": 42.624
+  },
+  {
+   "w": "in",
+   "p": 10,
+   "start": 42.624,
+   "end": 42.842
+  },
+  {
+   "w": "the",
+   "p": 10,
+   "start": 42.842,
+   "end": 43.114
+  },
+  {
+   "w": "lake.",
+   "p": 10,
+   "start": 43.114,
+   "end": 43.441
+  },
+  {
+   "w": "But",
+   "p": 11,
+   "start": 43.841,
+   "end": 44.08
+  },
+  {
+   "w": "the",
+   "p": 11,
+   "start": 44.08,
+   "end": 44.318
+  },
+  {
+   "w": "bees",
+   "p": 11,
+   "start": 44.318,
+   "end": 44.604
+  },
+  {
+   "w": "will",
+   "p": 11,
+   "start": 44.604,
+   "end": 44.89
+  },
+  {
+   "w": "simply",
+   "p": 11,
+   "start": 44.89,
+   "end": 45.271
+  },
+  {
+   "w": "wait",
+   "p": 11,
+   "start": 45.271,
+   "end": 45.557
+  },
+  {
+   "w": "above",
+   "p": 11,
+   "start": 45.557,
+   "end": 45.89
+  },
+  {
+   "w": "the",
+   "p": 11,
+   "start": 45.89,
+   "end": 46.129
+  },
+  {
+   "w": "surface",
+   "p": 11,
+   "start": 46.129,
+   "end": 46.557
+  },
+  {
+   "w": "until",
+   "p": 11,
+   "start": 46.557,
+   "end": 46.891
+  },
+  {
+   "w": "you",
+   "p": 11,
+   "start": 46.891,
+   "end": 47.129
+  },
+  {
+   "w": "come",
+   "p": 11,
+   "start": 47.129,
+   "end": 47.415
+  },
+  {
+   "w": "up.",
+   "p": 11,
+   "start": 47.415,
+   "end": 47.606
+  },
+  {
+   "w": "More",
+   "p": 12,
+   "start": 48.106,
+   "end": 48.418
+  },
+  {
+   "w": "than",
+   "p": 12,
+   "start": 48.418,
+   "end": 48.731
+  },
+  {
+   "w": "a",
+   "p": 12,
+   "start": 48.731,
+   "end": 48.887
+  },
+  {
+   "w": "thousand",
+   "p": 12,
+   "start": 48.887,
+   "end": 49.408
+  },
+  {
+   "w": "stings",
+   "p": 12,
+   "start": 49.408,
+   "end": 49.824
+  },
+  {
+   "w": "can",
+   "p": 12,
+   "start": 49.824,
+   "end": 50.085
+  },
+  {
+   "w": "be",
+   "p": 12,
+   "start": 50.085,
+   "end": 50.293
+  },
+  {
+   "w": "deadly",
+   "p": 12,
+   "start": 50.293,
+   "end": 50.71
+  },
+  {
+   "w": "for",
+   "p": 12,
+   "start": 50.71,
+   "end": 50.97
+  },
+  {
+   "w": "an",
+   "p": 12,
+   "start": 50.97,
+   "end": 51.179
+  },
+  {
+   "w": "adult.",
+   "p": 12,
+   "start": 51.179,
+   "end": 51.543
+  },
+  {
+   "w": "But",
+   "p": 13,
+   "start": 51.993,
+   "end": 52.243
+  },
+  {
+   "w": "most",
+   "p": 13,
+   "start": 52.243,
+   "end": 52.542
+  },
+  {
+   "w": "people",
+   "p": 13,
+   "start": 52.542,
+   "end": 52.941
+  },
+  {
+   "w": "never",
+   "p": 13,
+   "start": 52.941,
+   "end": 53.291
+  },
+  {
+   "w": "get",
+   "p": 13,
+   "start": 53.291,
+   "end": 53.54
+  },
+  {
+   "w": "that",
+   "p": 13,
+   "start": 53.54,
+   "end": 53.84
+  },
+  {
+   "w": "far,",
+   "p": 13,
+   "start": 53.84,
+   "end": 54.089
+  },
+  {
+   "w": "because",
+   "p": 13,
+   "start": 54.089,
+   "end": 54.538
+  },
+  {
+   "w": "they",
+   "p": 13,
+   "start": 54.538,
+   "end": 54.838
+  },
+  {
+   "w": "run.",
+   "p": 13,
+   "start": 54.838,
+   "end": 55.087
+  },
+  {
+   "w": "Once",
+   "p": 14,
+   "start": 55.587,
+   "end": 55.881
+  },
+  {
+   "w": "you're",
+   "p": 14,
+   "start": 55.881,
+   "end": 56.224
+  },
+  {
+   "w": "safe,",
+   "p": 14,
+   "start": 56.224,
+   "end": 56.518
+  },
+  {
+   "w": "scrape",
+   "p": 14,
+   "start": 56.518,
+   "end": 56.91
+  },
+  {
+   "w": "the",
+   "p": 14,
+   "start": 56.91,
+   "end": 57.155
+  },
+  {
+   "w": "stingers",
+   "p": 14,
+   "start": 57.155,
+   "end": 57.646
+  },
+  {
+   "w": "off",
+   "p": 14,
+   "start": 57.646,
+   "end": 57.891
+  },
+  {
+   "w": "with",
+   "p": 14,
+   "start": 57.891,
+   "end": 58.185
+  },
+  {
+   "w": "a",
+   "p": 14,
+   "start": 58.185,
+   "end": 58.332
+  },
+  {
+   "w": "card.",
+   "p": 14,
+   "start": 58.332,
+   "end": 58.626
+  },
+  {
+   "w": "Don't",
+   "p": 14,
+   "start": 58.626,
+   "end": 58.92
+  },
+  {
+   "w": "squeeze",
+   "p": 14,
+   "start": 58.92,
+   "end": 59.361
+  },
+  {
+   "w": "them.",
+   "p": 14,
+   "start": 59.361,
+   "end": 59.655
+  },
+  {
+   "w": "And",
+   "p": 15,
+   "start": 60.105,
+   "end": 60.371
+  },
+  {
+   "w": "if",
+   "p": 15,
+   "start": 60.371,
+   "end": 60.585
+  },
+  {
+   "w": "you",
+   "p": 15,
+   "start": 60.585,
+   "end": 60.851
+  },
+  {
+   "w": "feel",
+   "p": 15,
+   "start": 60.851,
+   "end": 61.171
+  },
+  {
+   "w": "dizzy,",
+   "p": 15,
+   "start": 61.171,
+   "end": 61.544
+  },
+  {
+   "w": "or",
+   "p": 15,
+   "start": 61.544,
+   "end": 61.757
+  },
+  {
+   "w": "you",
+   "p": 15,
+   "start": 61.757,
+   "end": 62.024
+  },
+  {
+   "w": "can't",
+   "p": 15,
+   "start": 62.024,
+   "end": 62.344
+  },
+  {
+   "w": "breathe,",
+   "p": 15,
+   "start": 62.344,
+   "end": 62.824
+  },
+  {
+   "w": "call",
+   "p": 15,
+   "start": 62.824,
+   "end": 63.143
+  },
+  {
+   "w": "emergency",
+   "p": 15,
+   "start": 63.143,
+   "end": 63.73
+  },
+  {
+   "w": "services.",
+   "p": 15,
+   "start": 63.73,
+   "end": 64.263
+  },
+  {
+   "w": "Run.",
+   "p": 16,
+   "start": 64.763,
+   "end": 65.092
+  },
+  {
+   "w": "Cover",
+   "p": 16,
+   "start": 65.092,
+   "end": 65.553
+  },
+  {
+   "w": "your",
+   "p": 16,
+   "start": 65.553,
+   "end": 65.948
+  },
+  {
+   "w": "face.",
+   "p": 16,
+   "start": 65.948,
+   "end": 66.343
+  },
+  {
+   "w": "Get",
+   "p": 16,
+   "start": 66.343,
+   "end": 66.672
+  },
+  {
+   "w": "inside.",
+   "p": 16,
+   "start": 66.672,
+   "end": 67.199
+  },
+  {
+   "w": "Would",
+   "p": 17,
+   "start": 67.649,
+   "end": 67.963
+  },
+  {
+   "w": "you",
+   "p": 17,
+   "start": 67.963,
+   "end": 68.188
+  },
+  {
+   "w": "have",
+   "p": 17,
+   "start": 68.188,
+   "end": 68.457
+  },
+  {
+   "w": "made",
+   "p": 17,
+   "start": 68.457,
+   "end": 68.726
+  },
+  {
+   "w": "it?",
+   "p": 17,
+   "start": 68.726,
+   "end": 68.906
+  },
+  {
+   "w": "Tell",
+   "p": 18,
+   "start": 69.306,
+   "end": 69.608
+  },
+  {
+   "w": "me",
+   "p": 18,
+   "start": 69.608,
+   "end": 69.809
+  },
+  {
+   "w": "in",
+   "p": 18,
+   "start": 69.809,
+   "end": 70.011
+  },
+  {
+   "w": "the",
+   "p": 18,
+   "start": 70.011,
+   "end": 70.262
+  },
+  {
+   "w": "comments.",
+   "p": 18,
+   "start": 70.262,
+   "end": 70.766
+  },
+  {
+   "w": "Don't",
+   "p": 19,
+   "start": 71.116,
+   "end": 71.489
+  },
+  {
+   "w": "jump",
+   "p": 19,
+   "start": 71.489,
+   "end": 71.863
+  },
+  {
+   "w": "in",
+   "p": 19,
+   "start": 71.863,
+   "end": 72.113
+  },
+  {
+   "w": "the",
+   "p": 19,
+   "start": 72.113,
+   "end": 72.424
+  },
+  {
+   "w": "water...",
+   "p": 19,
+   "start": 72.424,
+   "end": 72.861
+  }
+ ]
+}
