@@ -1,0 +1,2237 @@
+{
+ "duration": 104.66491666666667,
+ "phrases": [
+  {
+   "i": 0,
+   "text": "Ten hugs a year, and Grandpa's counter says zero.",
+   "start": 0.0,
+   "end": 2.731,
+   "voice": "af_heart"
+  },
+  {
+   "i": 1,
+   "text": "In this town, everyone gets ten. Every hug costs one.",
+   "start": 2.931,
+   "end": 5.946,
+   "voice": "af_heart"
+  },
+  {
+   "i": 2,
+   "text": "At zero, your arms freeze until New Year.",
+   "start": 6.096,
+   "end": 8.156,
+   "voice": "af_heart"
+  },
+  {
+   "i": 3,
+   "text": "Nora! Group hug!",
+   "start": 8.356,
+   "end": 9.386,
+   "voice": "am_liam"
+  },
+  {
+   "i": 4,
+   "text": "Can't. I'm saving my last two.",
+   "start": 9.536,
+   "end": 11.164,
+   "voice": "af_heart"
+  },
+  {
+   "i": 5,
+   "text": "But Grandpa was always empty. Even on January second.",
+   "start": 11.364,
+   "end": 14.575,
+   "voice": "af_heart"
+  },
+  {
+   "i": 6,
+   "text": "He never hugged me. He just patted my head.",
+   "start": 14.775,
+   "end": 16.934,
+   "voice": "af_heart"
+  },
+  {
+   "i": 7,
+   "text": "Be nice to him, sweetheart. He's trying.",
+   "start": 17.134,
+   "end": 20.393,
+   "voice": "af_nicole"
+  },
+  {
+   "i": 8,
+   "text": "Grandpa, why don't you ever hug me?",
+   "start": 20.543,
+   "end": 22.242,
+   "voice": "af_heart"
+  },
+  {
+   "i": 9,
+   "text": "Some things you save, kiddo.",
+   "start": 22.442,
+   "end": 24.117,
+   "voice": "bm_lewis"
+  },
+  {
+   "i": 10,
+   "text": "I thought he didn't care.",
+   "start": 24.317,
+   "end": 25.334,
+   "voice": "af_heart"
+  },
+  {
+   "i": 11,
+   "text": "And every January first, he slept until noon, like he'd run a marathon.",
+   "start": 25.484,
+   "end": 29.336,
+   "voice": "af_heart"
+  },
+  {
+   "i": 12,
+   "text": "Your grandpa's a robot, Nora. Zero hugs, zero feelings!",
+   "start": 29.536,
+   "end": 32.771,
+   "voice": "am_liam"
+  },
+  {
+   "i": 13,
+   "text": "Ha ha. Very funny.",
+   "start": 32.921,
+   "end": 33.99,
+   "voice": "af_heart"
+  },
+  {
+   "i": 14,
+   "text": "I laughed. But I stopped laughing that night.",
+   "start": 34.14,
+   "end": 36.149,
+   "voice": "af_heart"
+  },
+  {
+   "i": 15,
+   "text": "Because I remembered what I said when I was eight.",
+   "start": 36.349,
+   "end": 38.561,
+   "voice": "af_heart"
+  },
+  {
+   "i": 16,
+   "text": "Grandpa, stop! Hugs are embarrassing!",
+   "start": 38.761,
+   "end": 40.647,
+   "voice": "af_heart"
+  },
+  {
+   "i": 17,
+   "text": "Okay, kiddo. Whatever you want.",
+   "start": 40.847,
+   "end": 43.043,
+   "voice": "bm_lewis"
+  },
+  {
+   "i": 18,
+   "text": "He never tried again.",
+   "start": 43.243,
+   "end": 44.429,
+   "voice": "af_heart"
+  },
+  {
+   "i": 19,
+   "text": "So this New Year's Eve, I pretended to sleep. I had to know where he went.",
+   "start": 44.629,
+   "end": 48.27,
+   "voice": "af_heart"
+  },
+  {
+   "i": 20,
+   "text": "Midnight. Fireworks. And my door creaked.",
+   "start": 48.42,
+   "end": 50.618,
+   "voice": "af_heart"
+  },
+  {
+   "i": 21,
+   "text": "He sat beside my bed. His counter said ten.",
+   "start": 50.768,
+   "end": 53.212,
+   "voice": "af_heart"
+  },
+  {
+   "i": 22,
+   "text": "One.",
+   "start": 53.412,
+   "end": 54.017,
+   "voice": "bm_lewis"
+  },
+  {
+   "i": 23,
+   "text": "Two. Three. Four.",
+   "start": 54.217,
+   "end": 55.611,
+   "voice": "bm_lewis"
+  },
+  {
+   "i": 24,
+   "text": "My eyes burned. I kept them shut.",
+   "start": 55.811,
+   "end": 57.673,
+   "voice": "af_heart"
+  },
+  {
+   "i": 25,
+   "text": "Five. Six. Seven. Eight.",
+   "start": 57.823,
+   "end": 59.877,
+   "voice": "bm_lewis"
+  },
+  {
+   "i": 26,
+   "text": "Nine.",
+   "start": 60.077,
+   "end": 60.756,
+   "voice": "bm_lewis"
+  },
+  {
+   "i": 27,
+   "text": "Ten. That's all I get, kiddo.",
+   "start": 61.006,
+   "end": 62.884,
+   "voice": "bm_lewis"
+  },
+  {
+   "i": 28,
+   "text": "I can't do it awake. A promise is a promise.",
+   "start": 63.084,
+   "end": 66.403,
+   "voice": "bm_lewis"
+  },
+  {
+   "i": 29,
+   "text": "His counter hit zero. Six years of midnight hugs, and I'd slept through every one.",
+   "start": 66.603,
+   "end": 71.18,
+   "voice": "af_heart"
+  },
+  {
+   "i": 30,
+   "text": "I sat up. Grandpa froze. His arms were locked at his sides.",
+   "start": 71.38,
+   "end": 74.689,
+   "voice": "af_heart"
+  },
+  {
+   "i": 31,
+   "text": "Nora?! You're awake?",
+   "start": 74.839,
+   "end": 76.083,
+   "voice": "bm_lewis"
+  },
+  {
+   "i": 32,
+   "text": "You can't hug me back. So I'll do it for both of us.",
+   "start": 76.233,
+   "end": 78.705,
+   "voice": "af_heart"
+  },
+  {
+   "i": 33,
+   "text": "One. Two. Three.",
+   "start": 78.905,
+   "end": 79.76,
+   "voice": "af_heart"
+  },
+  {
+   "i": 34,
+   "text": "Four. Five. Six. Seven.",
+   "start": 79.91,
+   "end": 81.241,
+   "voice": "af_heart"
+  },
+  {
+   "i": 35,
+   "text": "Eight. Nine. Ten.",
+   "start": 81.391,
+   "end": 82.424,
+   "voice": "af_heart"
+  },
+  {
+   "i": 36,
+   "text": "Nora, you just spent your whole year!",
+   "start": 82.624,
+   "end": 84.607,
+   "voice": "af_nicole"
+  },
+  {
+   "i": 37,
+   "text": "Worth it, Mom.",
+   "start": 84.757,
+   "end": 85.643,
+   "voice": "af_heart"
+  },
+  {
+   "i": 38,
+   "text": "Both counters said zero. I'd never felt so rich.",
+   "start": 85.893,
+   "end": 88.78,
+   "voice": "af_heart"
+  },
+  {
+   "i": 39,
+   "text": "Grandpa's frozen arms were shaking. He was crying.",
+   "start": 88.98,
+   "end": 91.737,
+   "voice": "af_heart"
+  },
+  {
+   "i": 40,
+   "text": "I missed you, kiddo. Every single day.",
+   "start": 91.937,
+   "end": 94.6,
+   "voice": "bm_lewis"
+  },
+  {
+   "i": 41,
+   "text": "Now every New Year, I stay awake. And we count to twenty together.",
+   "start": 94.8,
+   "end": 98.194,
+   "voice": "af_heart"
+  },
+  {
+   "i": 42,
+   "text": "Ready, kiddo? One!",
+   "start": 98.344,
+   "end": 99.823,
+   "voice": "bm_lewis"
+  },
+  {
+   "i": 43,
+   "text": "Two!",
+   "start": 99.923,
+   "end": 100.288,
+   "voice": "af_heart"
+  },
+  {
+   "i": 44,
+   "text": "Who would you spend your ten on?",
+   "start": 100.538,
+   "end": 101.793,
+   "voice": "af_heart"
+  },
+  {
+   "i": 45,
+   "text": "Ten hugs a year, and Grandpa's counter says...",
+   "start": 102.043,
+   "end": 104.665,
+   "voice": "af_heart"
+  }
+ ],
+ "words": [
+  {
+   "w": "Ten",
+   "p": 0,
+   "start": 0.0,
+   "end": 0.244
+  },
+  {
+   "w": "hugs",
+   "p": 0,
+   "start": 0.244,
+   "end": 0.536
+  },
+  {
+   "w": "a",
+   "p": 0,
+   "start": 0.536,
+   "end": 0.683
+  },
+  {
+   "w": "year,",
+   "p": 0,
+   "start": 0.683,
+   "end": 0.975
+  },
+  {
+   "w": "and",
+   "p": 0,
+   "start": 0.975,
+   "end": 1.219
+  },
+  {
+   "w": "Grandpa's",
+   "p": 0,
+   "start": 1.219,
+   "end": 1.707
+  },
+  {
+   "w": "counter",
+   "p": 0,
+   "start": 1.707,
+   "end": 2.146
+  },
+  {
+   "w": "says",
+   "p": 0,
+   "start": 2.146,
+   "end": 2.439
+  },
+  {
+   "w": "zero.",
+   "p": 0,
+   "start": 2.439,
+   "end": 2.731
+  },
+  {
+   "w": "In",
+   "p": 1,
+   "start": 2.931,
+   "end": 3.129
+  },
+  {
+   "w": "this",
+   "p": 1,
+   "start": 3.129,
+   "end": 3.425
+  },
+  {
+   "w": "town,",
+   "p": 1,
+   "start": 3.425,
+   "end": 3.722
+  },
+  {
+   "w": "everyone",
+   "p": 1,
+   "start": 3.722,
+   "end": 4.216
+  },
+  {
+   "w": "gets",
+   "p": 1,
+   "start": 4.216,
+   "end": 4.513
+  },
+  {
+   "w": "ten.",
+   "p": 1,
+   "start": 4.513,
+   "end": 4.76
+  },
+  {
+   "w": "Every",
+   "p": 1,
+   "start": 4.76,
+   "end": 5.106
+  },
+  {
+   "w": "hug",
+   "p": 1,
+   "start": 5.106,
+   "end": 5.353
+  },
+  {
+   "w": "costs",
+   "p": 1,
+   "start": 5.353,
+   "end": 5.699
+  },
+  {
+   "w": "one.",
+   "p": 1,
+   "start": 5.699,
+   "end": 5.946
+  },
+  {
+   "w": "At",
+   "p": 2,
+   "start": 6.096,
+   "end": 6.268
+  },
+  {
+   "w": "zero,",
+   "p": 2,
+   "start": 6.268,
+   "end": 6.525
+  },
+  {
+   "w": "your",
+   "p": 2,
+   "start": 6.525,
+   "end": 6.783
+  },
+  {
+   "w": "arms",
+   "p": 2,
+   "start": 6.783,
+   "end": 7.04
+  },
+  {
+   "w": "freeze",
+   "p": 2,
+   "start": 7.04,
+   "end": 7.383
+  },
+  {
+   "w": "until",
+   "p": 2,
+   "start": 7.383,
+   "end": 7.684
+  },
+  {
+   "w": "New",
+   "p": 2,
+   "start": 7.684,
+   "end": 7.898
+  },
+  {
+   "w": "Year.",
+   "p": 2,
+   "start": 7.898,
+   "end": 8.156
+  },
+  {
+   "w": "Nora!",
+   "p": 3,
+   "start": 8.356,
+   "end": 8.699
+  },
+  {
+   "w": "Group",
+   "p": 3,
+   "start": 8.699,
+   "end": 9.1
+  },
+  {
+   "w": "hug!",
+   "p": 3,
+   "start": 9.1,
+   "end": 9.386
+  },
+  {
+   "w": "Can't.",
+   "p": 4,
+   "start": 9.536,
+   "end": 9.832
+  },
+  {
+   "w": "I'm",
+   "p": 4,
+   "start": 9.832,
+   "end": 10.029
+  },
+  {
+   "w": "saving",
+   "p": 4,
+   "start": 10.029,
+   "end": 10.424
+  },
+  {
+   "w": "my",
+   "p": 4,
+   "start": 10.424,
+   "end": 10.621
+  },
+  {
+   "w": "last",
+   "p": 4,
+   "start": 10.621,
+   "end": 10.917
+  },
+  {
+   "w": "two.",
+   "p": 4,
+   "start": 10.917,
+   "end": 11.164
+  },
+  {
+   "w": "But",
+   "p": 5,
+   "start": 11.364,
+   "end": 11.627
+  },
+  {
+   "w": "Grandpa",
+   "p": 5,
+   "start": 11.627,
+   "end": 12.101
+  },
+  {
+   "w": "was",
+   "p": 5,
+   "start": 12.101,
+   "end": 12.364
+  },
+  {
+   "w": "always",
+   "p": 5,
+   "start": 12.364,
+   "end": 12.785
+  },
+  {
+   "w": "empty.",
+   "p": 5,
+   "start": 12.785,
+   "end": 13.154
+  },
+  {
+   "w": "Even",
+   "p": 5,
+   "start": 13.154,
+   "end": 13.469
+  },
+  {
+   "w": "on",
+   "p": 5,
+   "start": 13.469,
+   "end": 13.68
+  },
+  {
+   "w": "January",
+   "p": 5,
+   "start": 13.68,
+   "end": 14.154
+  },
+  {
+   "w": "second.",
+   "p": 5,
+   "start": 14.154,
+   "end": 14.575
+  },
+  {
+   "w": "He",
+   "p": 6,
+   "start": 14.775,
+   "end": 14.944
+  },
+  {
+   "w": "never",
+   "p": 6,
+   "start": 14.944,
+   "end": 15.241
+  },
+  {
+   "w": "hugged",
+   "p": 6,
+   "start": 15.241,
+   "end": 15.579
+  },
+  {
+   "w": "me.",
+   "p": 6,
+   "start": 15.579,
+   "end": 15.749
+  },
+  {
+   "w": "He",
+   "p": 6,
+   "start": 15.749,
+   "end": 15.918
+  },
+  {
+   "w": "just",
+   "p": 6,
+   "start": 15.918,
+   "end": 16.172
+  },
+  {
+   "w": "patted",
+   "p": 6,
+   "start": 16.172,
+   "end": 16.511
+  },
+  {
+   "w": "my",
+   "p": 6,
+   "start": 16.511,
+   "end": 16.68
+  },
+  {
+   "w": "head.",
+   "p": 6,
+   "start": 16.68,
+   "end": 16.934
+  },
+  {
+   "w": "Be",
+   "p": 7,
+   "start": 17.134,
+   "end": 17.43
+  },
+  {
+   "w": "nice",
+   "p": 7,
+   "start": 17.43,
+   "end": 17.875
+  },
+  {
+   "w": "to",
+   "p": 7,
+   "start": 17.875,
+   "end": 18.171
+  },
+  {
+   "w": "him,",
+   "p": 7,
+   "start": 18.171,
+   "end": 18.541
+  },
+  {
+   "w": "sweetheart.",
+   "p": 7,
+   "start": 18.541,
+   "end": 19.43
+  },
+  {
+   "w": "He's",
+   "p": 7,
+   "start": 19.43,
+   "end": 19.801
+  },
+  {
+   "w": "trying.",
+   "p": 7,
+   "start": 19.801,
+   "end": 20.393
+  },
+  {
+   "w": "Grandpa,",
+   "p": 8,
+   "start": 20.543,
+   "end": 20.926
+  },
+  {
+   "w": "why",
+   "p": 8,
+   "start": 20.926,
+   "end": 21.138
+  },
+  {
+   "w": "don't",
+   "p": 8,
+   "start": 21.138,
+   "end": 21.393
+  },
+  {
+   "w": "you",
+   "p": 8,
+   "start": 21.393,
+   "end": 21.605
+  },
+  {
+   "w": "ever",
+   "p": 8,
+   "start": 21.605,
+   "end": 21.86
+  },
+  {
+   "w": "hug",
+   "p": 8,
+   "start": 21.86,
+   "end": 22.073
+  },
+  {
+   "w": "me?",
+   "p": 8,
+   "start": 22.073,
+   "end": 22.242
+  },
+  {
+   "w": "Some",
+   "p": 9,
+   "start": 22.442,
+   "end": 22.756
+  },
+  {
+   "w": "things",
+   "p": 9,
+   "start": 22.756,
+   "end": 23.175
+  },
+  {
+   "w": "you",
+   "p": 9,
+   "start": 23.175,
+   "end": 23.437
+  },
+  {
+   "w": "save,",
+   "p": 9,
+   "start": 23.437,
+   "end": 23.751
+  },
+  {
+   "w": "kiddo.",
+   "p": 9,
+   "start": 23.751,
+   "end": 24.117
+  },
+  {
+   "w": "I",
+   "p": 10,
+   "start": 24.317,
+   "end": 24.422
+  },
+  {
+   "w": "thought",
+   "p": 10,
+   "start": 24.422,
+   "end": 24.738
+  },
+  {
+   "w": "he",
+   "p": 10,
+   "start": 24.738,
+   "end": 24.878
+  },
+  {
+   "w": "didn't",
+   "p": 10,
+   "start": 24.878,
+   "end": 25.123
+  },
+  {
+   "w": "care.",
+   "p": 10,
+   "start": 25.123,
+   "end": 25.334
+  },
+  {
+   "w": "And",
+   "p": 11,
+   "start": 25.484,
+   "end": 25.722
+  },
+  {
+   "w": "every",
+   "p": 11,
+   "start": 25.722,
+   "end": 26.054
+  },
+  {
+   "w": "January",
+   "p": 11,
+   "start": 26.054,
+   "end": 26.482
+  },
+  {
+   "w": "first,",
+   "p": 11,
+   "start": 26.482,
+   "end": 26.815
+  },
+  {
+   "w": "he",
+   "p": 11,
+   "start": 26.815,
+   "end": 27.006
+  },
+  {
+   "w": "slept",
+   "p": 11,
+   "start": 27.006,
+   "end": 27.339
+  },
+  {
+   "w": "until",
+   "p": 11,
+   "start": 27.339,
+   "end": 27.671
+  },
+  {
+   "w": "noon,",
+   "p": 11,
+   "start": 27.671,
+   "end": 27.957
+  },
+  {
+   "w": "like",
+   "p": 11,
+   "start": 27.957,
+   "end": 28.242
+  },
+  {
+   "w": "he'd",
+   "p": 11,
+   "start": 28.242,
+   "end": 28.48
+  },
+  {
+   "w": "run",
+   "p": 11,
+   "start": 28.48,
+   "end": 28.718
+  },
+  {
+   "w": "a",
+   "p": 11,
+   "start": 28.718,
+   "end": 28.86
+  },
+  {
+   "w": "marathon.",
+   "p": 11,
+   "start": 28.86,
+   "end": 29.336
+  },
+  {
+   "w": "Your",
+   "p": 12,
+   "start": 29.536,
+   "end": 29.86
+  },
+  {
+   "w": "grandpa's",
+   "p": 12,
+   "start": 29.86,
+   "end": 30.399
+  },
+  {
+   "w": "a",
+   "p": 12,
+   "start": 30.399,
+   "end": 30.56
+  },
+  {
+   "w": "robot,",
+   "p": 12,
+   "start": 30.56,
+   "end": 30.938
+  },
+  {
+   "w": "Nora.",
+   "p": 12,
+   "start": 30.938,
+   "end": 31.261
+  },
+  {
+   "w": "Zero",
+   "p": 12,
+   "start": 31.261,
+   "end": 31.585
+  },
+  {
+   "w": "hugs,",
+   "p": 12,
+   "start": 31.585,
+   "end": 31.908
+  },
+  {
+   "w": "zero",
+   "p": 12,
+   "start": 31.908,
+   "end": 32.232
+  },
+  {
+   "w": "feelings!",
+   "p": 12,
+   "start": 32.232,
+   "end": 32.771
+  },
+  {
+   "w": "Ha",
+   "p": 13,
+   "start": 32.921,
+   "end": 33.124
+  },
+  {
+   "w": "ha.",
+   "p": 13,
+   "start": 33.124,
+   "end": 33.328
+  },
+  {
+   "w": "Very",
+   "p": 13,
+   "start": 33.328,
+   "end": 33.633
+  },
+  {
+   "w": "funny.",
+   "p": 13,
+   "start": 33.633,
+   "end": 33.99
+  },
+  {
+   "w": "I",
+   "p": 14,
+   "start": 34.14,
+   "end": 34.255
+  },
+  {
+   "w": "laughed.",
+   "p": 14,
+   "start": 34.255,
+   "end": 34.603
+  },
+  {
+   "w": "But",
+   "p": 14,
+   "start": 34.603,
+   "end": 34.796
+  },
+  {
+   "w": "I",
+   "p": 14,
+   "start": 34.796,
+   "end": 34.912
+  },
+  {
+   "w": "stopped",
+   "p": 14,
+   "start": 34.912,
+   "end": 35.26
+  },
+  {
+   "w": "laughing",
+   "p": 14,
+   "start": 35.26,
+   "end": 35.646
+  },
+  {
+   "w": "that",
+   "p": 14,
+   "start": 35.646,
+   "end": 35.878
+  },
+  {
+   "w": "night.",
+   "p": 14,
+   "start": 35.878,
+   "end": 36.149
+  },
+  {
+   "w": "Because",
+   "p": 15,
+   "start": 36.349,
+   "end": 36.681
+  },
+  {
+   "w": "I",
+   "p": 15,
+   "start": 36.681,
+   "end": 36.791
+  },
+  {
+   "w": "remembered",
+   "p": 15,
+   "start": 36.791,
+   "end": 37.234
+  },
+  {
+   "w": "what",
+   "p": 15,
+   "start": 37.234,
+   "end": 37.455
+  },
+  {
+   "w": "I",
+   "p": 15,
+   "start": 37.455,
+   "end": 37.566
+  },
+  {
+   "w": "said",
+   "p": 15,
+   "start": 37.566,
+   "end": 37.787
+  },
+  {
+   "w": "when",
+   "p": 15,
+   "start": 37.787,
+   "end": 38.008
+  },
+  {
+   "w": "I",
+   "p": 15,
+   "start": 38.008,
+   "end": 38.119
+  },
+  {
+   "w": "was",
+   "p": 15,
+   "start": 38.119,
+   "end": 38.303
+  },
+  {
+   "w": "eight.",
+   "p": 15,
+   "start": 38.303,
+   "end": 38.561
+  },
+  {
+   "w": "Grandpa,",
+   "p": 16,
+   "start": 38.761,
+   "end": 39.185
+  },
+  {
+   "w": "stop!",
+   "p": 16,
+   "start": 39.185,
+   "end": 39.468
+  },
+  {
+   "w": "Hugs",
+   "p": 16,
+   "start": 39.468,
+   "end": 39.751
+  },
+  {
+   "w": "are",
+   "p": 16,
+   "start": 39.751,
+   "end": 39.987
+  },
+  {
+   "w": "embarrassing!",
+   "p": 16,
+   "start": 39.987,
+   "end": 40.647
+  },
+  {
+   "w": "Okay,",
+   "p": 17,
+   "start": 40.847,
+   "end": 41.234
+  },
+  {
+   "w": "kiddo.",
+   "p": 17,
+   "start": 41.234,
+   "end": 41.686
+  },
+  {
+   "w": "Whatever",
+   "p": 17,
+   "start": 41.686,
+   "end": 42.332
+  },
+  {
+   "w": "you",
+   "p": 17,
+   "start": 42.332,
+   "end": 42.655
+  },
+  {
+   "w": "want.",
+   "p": 17,
+   "start": 42.655,
+   "end": 43.043
+  },
+  {
+   "w": "He",
+   "p": 18,
+   "start": 43.243,
+   "end": 43.433
+  },
+  {
+   "w": "never",
+   "p": 18,
+   "start": 43.433,
+   "end": 43.765
+  },
+  {
+   "w": "tried",
+   "p": 18,
+   "start": 43.765,
+   "end": 44.097
+  },
+  {
+   "w": "again.",
+   "p": 18,
+   "start": 44.097,
+   "end": 44.429
+  },
+  {
+   "w": "So",
+   "p": 19,
+   "start": 44.629,
+   "end": 44.796
+  },
+  {
+   "w": "this",
+   "p": 19,
+   "start": 44.796,
+   "end": 45.047
+  },
+  {
+   "w": "New",
+   "p": 19,
+   "start": 45.047,
+   "end": 45.257
+  },
+  {
+   "w": "Year's",
+   "p": 19,
+   "start": 45.257,
+   "end": 45.55
+  },
+  {
+   "w": "Eve,",
+   "p": 19,
+   "start": 45.55,
+   "end": 45.759
+  },
+  {
+   "w": "I",
+   "p": 19,
+   "start": 45.759,
+   "end": 45.885
+  },
+  {
+   "w": "pretended",
+   "p": 19,
+   "start": 45.885,
+   "end": 46.345
+  },
+  {
+   "w": "to",
+   "p": 19,
+   "start": 46.345,
+   "end": 46.512
+  },
+  {
+   "w": "sleep.",
+   "p": 19,
+   "start": 46.512,
+   "end": 46.805
+  },
+  {
+   "w": "I",
+   "p": 19,
+   "start": 46.805,
+   "end": 46.931
+  },
+  {
+   "w": "had",
+   "p": 19,
+   "start": 46.931,
+   "end": 47.14
+  },
+  {
+   "w": "to",
+   "p": 19,
+   "start": 47.14,
+   "end": 47.308
+  },
+  {
+   "w": "know",
+   "p": 19,
+   "start": 47.308,
+   "end": 47.559
+  },
+  {
+   "w": "where",
+   "p": 19,
+   "start": 47.559,
+   "end": 47.852
+  },
+  {
+   "w": "he",
+   "p": 19,
+   "start": 47.852,
+   "end": 48.019
+  },
+  {
+   "w": "went.",
+   "p": 19,
+   "start": 48.019,
+   "end": 48.27
+  },
+  {
+   "w": "Midnight.",
+   "p": 20,
+   "start": 48.42,
+   "end": 48.909
+  },
+  {
+   "w": "Fireworks.",
+   "p": 20,
+   "start": 48.909,
+   "end": 49.446
+  },
+  {
+   "w": "And",
+   "p": 20,
+   "start": 49.446,
+   "end": 49.69
+  },
+  {
+   "w": "my",
+   "p": 20,
+   "start": 49.69,
+   "end": 49.886
+  },
+  {
+   "w": "door",
+   "p": 20,
+   "start": 49.886,
+   "end": 50.179
+  },
+  {
+   "w": "creaked.",
+   "p": 20,
+   "start": 50.179,
+   "end": 50.618
+  },
+  {
+   "w": "He",
+   "p": 21,
+   "start": 50.768,
+   "end": 50.96
+  },
+  {
+   "w": "sat",
+   "p": 21,
+   "start": 50.96,
+   "end": 51.199
+  },
+  {
+   "w": "beside",
+   "p": 21,
+   "start": 51.199,
+   "end": 51.583
+  },
+  {
+   "w": "my",
+   "p": 21,
+   "start": 51.583,
+   "end": 51.774
+  },
+  {
+   "w": "bed.",
+   "p": 21,
+   "start": 51.774,
+   "end": 52.014
+  },
+  {
+   "w": "His",
+   "p": 21,
+   "start": 52.014,
+   "end": 52.254
+  },
+  {
+   "w": "counter",
+   "p": 21,
+   "start": 52.254,
+   "end": 52.685
+  },
+  {
+   "w": "said",
+   "p": 21,
+   "start": 52.685,
+   "end": 52.972
+  },
+  {
+   "w": "ten.",
+   "p": 21,
+   "start": 52.972,
+   "end": 53.212
+  },
+  {
+   "w": "One.",
+   "p": 22,
+   "start": 53.412,
+   "end": 54.017
+  },
+  {
+   "w": "Two.",
+   "p": 23,
+   "start": 54.217,
+   "end": 54.604
+  },
+  {
+   "w": "Three.",
+   "p": 23,
+   "start": 54.604,
+   "end": 55.146
+  },
+  {
+   "w": "Four.",
+   "p": 23,
+   "start": 55.146,
+   "end": 55.611
+  },
+  {
+   "w": "My",
+   "p": 24,
+   "start": 55.811,
+   "end": 56.002
+  },
+  {
+   "w": "eyes",
+   "p": 24,
+   "start": 56.002,
+   "end": 56.288
+  },
+  {
+   "w": "burned.",
+   "p": 24,
+   "start": 56.288,
+   "end": 56.67
+  },
+  {
+   "w": "I",
+   "p": 24,
+   "start": 56.67,
+   "end": 56.813
+  },
+  {
+   "w": "kept",
+   "p": 24,
+   "start": 56.813,
+   "end": 57.1
+  },
+  {
+   "w": "them",
+   "p": 24,
+   "start": 57.1,
+   "end": 57.386
+  },
+  {
+   "w": "shut.",
+   "p": 24,
+   "start": 57.386,
+   "end": 57.673
+  },
+  {
+   "w": "Five.",
+   "p": 25,
+   "start": 57.823,
+   "end": 58.316
+  },
+  {
+   "w": "Six.",
+   "p": 25,
+   "start": 58.316,
+   "end": 58.727
+  },
+  {
+   "w": "Seven.",
+   "p": 25,
+   "start": 58.727,
+   "end": 59.302
+  },
+  {
+   "w": "Eight.",
+   "p": 25,
+   "start": 59.302,
+   "end": 59.877
+  },
+  {
+   "w": "Nine.",
+   "p": 26,
+   "start": 60.077,
+   "end": 60.756
+  },
+  {
+   "w": "Ten.",
+   "p": 27,
+   "start": 61.006,
+   "end": 61.3
+  },
+  {
+   "w": "That's",
+   "p": 27,
+   "start": 61.3,
+   "end": 61.71
+  },
+  {
+   "w": "all",
+   "p": 27,
+   "start": 61.71,
+   "end": 62.004
+  },
+  {
+   "w": "I",
+   "p": 27,
+   "start": 62.004,
+   "end": 62.18
+  },
+  {
+   "w": "get,",
+   "p": 27,
+   "start": 62.18,
+   "end": 62.473
+  },
+  {
+   "w": "kiddo.",
+   "p": 27,
+   "start": 62.473,
+   "end": 62.884
+  },
+  {
+   "w": "I",
+   "p": 28,
+   "start": 63.084,
+   "end": 63.275
+  },
+  {
+   "w": "can't",
+   "p": 28,
+   "start": 63.275,
+   "end": 63.658
+  },
+  {
+   "w": "do",
+   "p": 28,
+   "start": 63.658,
+   "end": 63.914
+  },
+  {
+   "w": "it",
+   "p": 28,
+   "start": 63.914,
+   "end": 64.169
+  },
+  {
+   "w": "awake.",
+   "p": 28,
+   "start": 64.169,
+   "end": 64.616
+  },
+  {
+   "w": "A",
+   "p": 28,
+   "start": 64.616,
+   "end": 64.807
+  },
+  {
+   "w": "promise",
+   "p": 28,
+   "start": 64.807,
+   "end": 65.382
+  },
+  {
+   "w": "is",
+   "p": 28,
+   "start": 65.382,
+   "end": 65.637
+  },
+  {
+   "w": "a",
+   "p": 28,
+   "start": 65.637,
+   "end": 65.829
+  },
+  {
+   "w": "promise.",
+   "p": 28,
+   "start": 65.829,
+   "end": 66.403
+  },
+  {
+   "w": "His",
+   "p": 29,
+   "start": 66.603,
+   "end": 66.847
+  },
+  {
+   "w": "counter",
+   "p": 29,
+   "start": 66.847,
+   "end": 67.285
+  },
+  {
+   "w": "hit",
+   "p": 29,
+   "start": 67.285,
+   "end": 67.528
+  },
+  {
+   "w": "zero.",
+   "p": 29,
+   "start": 67.528,
+   "end": 67.82
+  },
+  {
+   "w": "Six",
+   "p": 29,
+   "start": 67.82,
+   "end": 68.064
+  },
+  {
+   "w": "years",
+   "p": 29,
+   "start": 68.064,
+   "end": 68.405
+  },
+  {
+   "w": "of",
+   "p": 29,
+   "start": 68.405,
+   "end": 68.599
+  },
+  {
+   "w": "midnight",
+   "p": 29,
+   "start": 68.599,
+   "end": 69.086
+  },
+  {
+   "w": "hugs,",
+   "p": 29,
+   "start": 69.086,
+   "end": 69.378
+  },
+  {
+   "w": "and",
+   "p": 29,
+   "start": 69.378,
+   "end": 69.622
+  },
+  {
+   "w": "I'd",
+   "p": 29,
+   "start": 69.622,
+   "end": 69.817
+  },
+  {
+   "w": "slept",
+   "p": 29,
+   "start": 69.817,
+   "end": 70.157
+  },
+  {
+   "w": "through",
+   "p": 29,
+   "start": 70.157,
+   "end": 70.596
+  },
+  {
+   "w": "every",
+   "p": 29,
+   "start": 70.596,
+   "end": 70.936
+  },
+  {
+   "w": "one.",
+   "p": 29,
+   "start": 70.936,
+   "end": 71.18
+  },
+  {
+   "w": "I",
+   "p": 30,
+   "start": 71.38,
+   "end": 71.524
+  },
+  {
+   "w": "sat",
+   "p": 30,
+   "start": 71.524,
+   "end": 71.764
+  },
+  {
+   "w": "up.",
+   "p": 30,
+   "start": 71.764,
+   "end": 71.955
+  },
+  {
+   "w": "Grandpa",
+   "p": 30,
+   "start": 71.955,
+   "end": 72.387
+  },
+  {
+   "w": "froze.",
+   "p": 30,
+   "start": 72.387,
+   "end": 72.723
+  },
+  {
+   "w": "His",
+   "p": 30,
+   "start": 72.723,
+   "end": 72.962
+  },
+  {
+   "w": "arms",
+   "p": 30,
+   "start": 72.962,
+   "end": 73.25
+  },
+  {
+   "w": "were",
+   "p": 30,
+   "start": 73.25,
+   "end": 73.538
+  },
+  {
+   "w": "locked",
+   "p": 30,
+   "start": 73.538,
+   "end": 73.922
+  },
+  {
+   "w": "at",
+   "p": 30,
+   "start": 73.922,
+   "end": 74.113
+  },
+  {
+   "w": "his",
+   "p": 30,
+   "start": 74.113,
+   "end": 74.353
+  },
+  {
+   "w": "sides.",
+   "p": 30,
+   "start": 74.353,
+   "end": 74.689
+  },
+  {
+   "w": "Nora?!",
+   "p": 31,
+   "start": 74.839,
+   "end": 75.212
+  },
+  {
+   "w": "You're",
+   "p": 31,
+   "start": 75.212,
+   "end": 75.647
+  },
+  {
+   "w": "awake?",
+   "p": 31,
+   "start": 75.647,
+   "end": 76.083
+  },
+  {
+   "w": "You",
+   "p": 32,
+   "start": 76.233,
+   "end": 76.432
+  },
+  {
+   "w": "can't",
+   "p": 32,
+   "start": 76.432,
+   "end": 76.671
+  },
+  {
+   "w": "hug",
+   "p": 32,
+   "start": 76.671,
+   "end": 76.871
+  },
+  {
+   "w": "me",
+   "p": 32,
+   "start": 76.871,
+   "end": 77.03
+  },
+  {
+   "w": "back.",
+   "p": 32,
+   "start": 77.03,
+   "end": 77.269
+  },
+  {
+   "w": "So",
+   "p": 32,
+   "start": 77.269,
+   "end": 77.429
+  },
+  {
+   "w": "I'll",
+   "p": 32,
+   "start": 77.429,
+   "end": 77.628
+  },
+  {
+   "w": "do",
+   "p": 32,
+   "start": 77.628,
+   "end": 77.788
+  },
+  {
+   "w": "it",
+   "p": 32,
+   "start": 77.788,
+   "end": 77.947
+  },
+  {
+   "w": "for",
+   "p": 32,
+   "start": 77.947,
+   "end": 78.147
+  },
+  {
+   "w": "both",
+   "p": 32,
+   "start": 78.147,
+   "end": 78.386
+  },
+  {
+   "w": "of",
+   "p": 32,
+   "start": 78.386,
+   "end": 78.545
+  },
+  {
+   "w": "us.",
+   "p": 32,
+   "start": 78.545,
+   "end": 78.705
+  },
+  {
+   "w": "One.",
+   "p": 33,
+   "start": 78.905,
+   "end": 79.156
+  },
+  {
+   "w": "Two.",
+   "p": 33,
+   "start": 79.156,
+   "end": 79.408
+  },
+  {
+   "w": "Three.",
+   "p": 33,
+   "start": 79.408,
+   "end": 79.76
+  },
+  {
+   "w": "Four.",
+   "p": 34,
+   "start": 79.91,
+   "end": 80.243
+  },
+  {
+   "w": "Five.",
+   "p": 34,
+   "start": 80.243,
+   "end": 80.575
+  },
+  {
+   "w": "Six.",
+   "p": 34,
+   "start": 80.575,
+   "end": 80.853
+  },
+  {
+   "w": "Seven.",
+   "p": 34,
+   "start": 80.853,
+   "end": 81.241
+  },
+  {
+   "w": "Eight.",
+   "p": 35,
+   "start": 81.391,
+   "end": 81.793
+  },
+  {
+   "w": "Nine.",
+   "p": 35,
+   "start": 81.793,
+   "end": 82.137
+  },
+  {
+   "w": "Ten.",
+   "p": 35,
+   "start": 82.137,
+   "end": 82.424
+  },
+  {
+   "w": "Nora,",
+   "p": 36,
+   "start": 82.624,
+   "end": 82.901
+  },
+  {
+   "w": "you",
+   "p": 36,
+   "start": 82.901,
+   "end": 83.132
+  },
+  {
+   "w": "just",
+   "p": 36,
+   "start": 83.132,
+   "end": 83.408
+  },
+  {
+   "w": "spent",
+   "p": 36,
+   "start": 83.408,
+   "end": 83.731
+  },
+  {
+   "w": "your",
+   "p": 36,
+   "start": 83.731,
+   "end": 84.008
+  },
+  {
+   "w": "whole",
+   "p": 36,
+   "start": 84.008,
+   "end": 84.33
+  },
+  {
+   "w": "year!",
+   "p": 36,
+   "start": 84.33,
+   "end": 84.607
+  },
+  {
+   "w": "Worth",
+   "p": 37,
+   "start": 84.757,
+   "end": 85.144
+  },
+  {
+   "w": "it,",
+   "p": 37,
+   "start": 85.144,
+   "end": 85.366
+  },
+  {
+   "w": "Mom.",
+   "p": 37,
+   "start": 85.366,
+   "end": 85.643
+  },
+  {
+   "w": "Both",
+   "p": 38,
+   "start": 85.893,
+   "end": 86.207
+  },
+  {
+   "w": "counters",
+   "p": 38,
+   "start": 86.207,
+   "end": 86.732
+  },
+  {
+   "w": "said",
+   "p": 38,
+   "start": 86.732,
+   "end": 87.047
+  },
+  {
+   "w": "zero.",
+   "p": 38,
+   "start": 87.047,
+   "end": 87.362
+  },
+  {
+   "w": "I'd",
+   "p": 38,
+   "start": 87.362,
+   "end": 87.572
+  },
+  {
+   "w": "never",
+   "p": 38,
+   "start": 87.572,
+   "end": 87.94
+  },
+  {
+   "w": "felt",
+   "p": 38,
+   "start": 87.94,
+   "end": 88.255
+  },
+  {
+   "w": "so",
+   "p": 38,
+   "start": 88.255,
+   "end": 88.465
+  },
+  {
+   "w": "rich.",
+   "p": 38,
+   "start": 88.465,
+   "end": 88.78
+  },
+  {
+   "w": "Grandpa's",
+   "p": 39,
+   "start": 88.98,
+   "end": 89.472
+  },
+  {
+   "w": "frozen",
+   "p": 39,
+   "start": 89.472,
+   "end": 89.866
+  },
+  {
+   "w": "arms",
+   "p": 39,
+   "start": 89.866,
+   "end": 90.161
+  },
+  {
+   "w": "were",
+   "p": 39,
+   "start": 90.161,
+   "end": 90.457
+  },
+  {
+   "w": "shaking.",
+   "p": 39,
+   "start": 90.457,
+   "end": 90.9
+  },
+  {
+   "w": "He",
+   "p": 39,
+   "start": 90.9,
+   "end": 91.097
+  },
+  {
+   "w": "was",
+   "p": 39,
+   "start": 91.097,
+   "end": 91.343
+  },
+  {
+   "w": "crying.",
+   "p": 39,
+   "start": 91.343,
+   "end": 91.737
+  },
+  {
+   "w": "I",
+   "p": 40,
+   "start": 91.937,
+   "end": 92.122
+  },
+  {
+   "w": "missed",
+   "p": 40,
+   "start": 92.122,
+   "end": 92.618
+  },
+  {
+   "w": "you,",
+   "p": 40,
+   "start": 92.618,
+   "end": 92.928
+  },
+  {
+   "w": "kiddo.",
+   "p": 40,
+   "start": 92.928,
+   "end": 93.361
+  },
+  {
+   "w": "Every",
+   "p": 40,
+   "start": 93.361,
+   "end": 93.795
+  },
+  {
+   "w": "single",
+   "p": 40,
+   "start": 93.795,
+   "end": 94.29
+  },
+  {
+   "w": "day.",
+   "p": 40,
+   "start": 94.29,
+   "end": 94.6
+  },
+  {
+   "w": "Now",
+   "p": 41,
+   "start": 94.8,
+   "end": 95.02
+  },
+  {
+   "w": "every",
+   "p": 41,
+   "start": 95.02,
+   "end": 95.329
+  },
+  {
+   "w": "New",
+   "p": 41,
+   "start": 95.329,
+   "end": 95.549
+  },
+  {
+   "w": "Year,",
+   "p": 41,
+   "start": 95.549,
+   "end": 95.814
+  },
+  {
+   "w": "I",
+   "p": 41,
+   "start": 95.814,
+   "end": 95.946
+  },
+  {
+   "w": "stay",
+   "p": 41,
+   "start": 95.946,
+   "end": 96.211
+  },
+  {
+   "w": "awake.",
+   "p": 41,
+   "start": 96.211,
+   "end": 96.519
+  },
+  {
+   "w": "And",
+   "p": 41,
+   "start": 96.519,
+   "end": 96.74
+  },
+  {
+   "w": "we",
+   "p": 41,
+   "start": 96.74,
+   "end": 96.916
+  },
+  {
+   "w": "count",
+   "p": 41,
+   "start": 96.916,
+   "end": 97.225
+  },
+  {
+   "w": "to",
+   "p": 41,
+   "start": 97.225,
+   "end": 97.401
+  },
+  {
+   "w": "twenty",
+   "p": 41,
+   "start": 97.401,
+   "end": 97.754
+  },
+  {
+   "w": "together.",
+   "p": 41,
+   "start": 97.754,
+   "end": 98.194
+  },
+  {
+   "w": "Ready,",
+   "p": 42,
+   "start": 98.344,
+   "end": 98.889
+  },
+  {
+   "w": "kiddo?",
+   "p": 42,
+   "start": 98.889,
+   "end": 99.434
+  },
+  {
+   "w": "One!",
+   "p": 42,
+   "start": 99.434,
+   "end": 99.823
+  },
+  {
+   "w": "Two!",
+   "p": 43,
+   "start": 99.923,
+   "end": 100.288
+  },
+  {
+   "w": "Who",
+   "p": 44,
+   "start": 100.538,
+   "end": 100.699
+  },
+  {
+   "w": "would",
+   "p": 44,
+   "start": 100.699,
+   "end": 100.925
+  },
+  {
+   "w": "you",
+   "p": 44,
+   "start": 100.925,
+   "end": 101.085
+  },
+  {
+   "w": "spend",
+   "p": 44,
+   "start": 101.085,
+   "end": 101.311
+  },
+  {
+   "w": "your",
+   "p": 44,
+   "start": 101.311,
+   "end": 101.504
+  },
+  {
+   "w": "ten",
+   "p": 44,
+   "start": 101.504,
+   "end": 101.665
+  },
+  {
+   "w": "on?",
+   "p": 44,
+   "start": 101.665,
+   "end": 101.793
+  },
+  {
+   "w": "Ten",
+   "p": 45,
+   "start": 102.043,
+   "end": 102.306
+  },
+  {
+   "w": "hugs",
+   "p": 45,
+   "start": 102.306,
+   "end": 102.62
+  },
+  {
+   "w": "a",
+   "p": 45,
+   "start": 102.62,
+   "end": 102.777
+  },
+  {
+   "w": "year,",
+   "p": 45,
+   "start": 102.777,
+   "end": 103.092
+  },
+  {
+   "w": "and",
+   "p": 45,
+   "start": 103.092,
+   "end": 103.354
+  },
+  {
+   "w": "Grandpa's",
+   "p": 45,
+   "start": 103.354,
+   "end": 103.878
+  },
+  {
+   "w": "counter",
+   "p": 45,
+   "start": 103.878,
+   "end": 104.35
+  },
+  {
+   "w": "says...",
+   "p": 45,
+   "start": 104.35,
+   "end": 104.665
+  }
+ ]
+}

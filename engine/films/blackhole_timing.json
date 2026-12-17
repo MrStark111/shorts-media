@@ -1,0 +1,1279 @@
+{
+ "duration": 70.81608333333334,
+ "phrases": [
+  {
+   "i": 0,
+   "text": "What would REALLY happen if you fell into a black hole?",
+   "start": 0.0,
+   "end": 2.97
+  },
+  {
+   "i": 1,
+   "text": "It depends on who's watching.",
+   "start": 3.09,
+   "end": 5.12
+  },
+  {
+   "i": 2,
+   "text": "You drift closer. Nothing feels strange.",
+   "start": 5.32,
+   "end": 7.93
+  },
+  {
+   "i": 3,
+   "text": "Then you cross the event horizon.",
+   "start": 8.13,
+   "end": 10.466
+  },
+  {
+   "i": 4,
+   "text": "It's not a wall. Just a point of no return.",
+   "start": 10.666,
+   "end": 13.645
+  },
+  {
+   "i": 5,
+   "text": "Inside, even light can't escape.",
+   "start": 13.845,
+   "end": 16.176
+  },
+  {
+   "i": 6,
+   "text": "Now watch from far away.",
+   "start": 16.396,
+   "end": 18.152
+  },
+  {
+   "i": 7,
+   "text": "To a friend outside, you start to slow down.",
+   "start": 18.352,
+   "end": 21.102
+  },
+  {
+   "i": 8,
+   "text": "Your clock ticks slower. Your light fades to red.",
+   "start": 21.302,
+   "end": 24.288
+  },
+  {
+   "i": 9,
+   "text": "You freeze at the edge, and never seem to cross.",
+   "start": 24.488,
+   "end": 27.287
+  },
+  {
+   "i": 10,
+   "text": "But for you, nothing stops.",
+   "start": 27.507,
+   "end": 29.463
+  },
+  {
+   "i": 11,
+   "text": "Your own watch ticks normally.",
+   "start": 29.663,
+   "end": 31.601
+  },
+  {
+   "i": 12,
+   "text": "The real problem is gravity.",
+   "start": 31.821,
+   "end": 33.975
+  },
+  {
+   "i": 13,
+   "text": "It pulls your feet harder than your head.",
+   "start": 34.175,
+   "end": 36.598
+  },
+  {
+   "i": 14,
+   "text": "You stretch. Longer. Thinner.",
+   "start": 36.798,
+   "end": 38.73
+  },
+  {
+   "i": 15,
+   "text": "Physicists call it spaghettification.",
+   "start": 38.93,
+   "end": 41.182
+  },
+  {
+   "i": 16,
+   "text": "But size changes everything.",
+   "start": 41.402,
+   "end": 43.49
+  },
+  {
+   "i": 17,
+   "text": "A small, stellar black hole tears you apart before the horizon.",
+   "start": 43.69,
+   "end": 47.557
+  },
+  {
+   "i": 18,
+   "text": "A supermassive one is gentler at the edge.",
+   "start": 47.757,
+   "end": 50.603
+  },
+  {
+   "i": 19,
+   "text": "You'd cross it alive, and never notice.",
+   "start": 50.803,
+   "end": 53.247
+  },
+  {
+   "i": 20,
+   "text": "Inside, the center isn't a place. It's a moment in your future.",
+   "start": 53.467,
+   "end": 57.569
+  },
+  {
+   "i": 21,
+   "text": "Then you hit the singularity, and physics breaks.",
+   "start": 57.789,
+   "end": 60.56
+  },
+  {
+   "i": 22,
+   "text": "So which story is true?",
+   "start": 60.78,
+   "end": 62.316
+  },
+  {
+   "i": 23,
+   "text": "Both. Your friend saw you freeze. You felt yourself fall.",
+   "start": 62.516,
+   "end": 65.902
+  },
+  {
+   "i": 24,
+   "text": "Would you have survived?",
+   "start": 66.122,
+   "end": 67.521
+  },
+  {
+   "i": 25,
+   "text": "Tell me in the comments.",
+   "start": 67.671,
+   "end": 69.175
+  },
+  {
+   "i": 26,
+   "text": "What would really happen...",
+   "start": 69.325,
+   "end": 70.816
+  }
+ ],
+ "words": [
+  {
+   "w": "What",
+   "p": 0,
+   "start": 0.0,
+   "end": 0.27
+  },
+  {
+   "w": "would",
+   "p": 0,
+   "start": 0.27,
+   "end": 0.585
+  },
+  {
+   "w": "REALLY",
+   "p": 0,
+   "start": 0.585,
+   "end": 0.945
+  },
+  {
+   "w": "happen",
+   "p": 0,
+   "start": 0.945,
+   "end": 1.305
+  },
+  {
+   "w": "if",
+   "p": 0,
+   "start": 1.305,
+   "end": 1.485
+  },
+  {
+   "w": "you",
+   "p": 0,
+   "start": 1.485,
+   "end": 1.71
+  },
+  {
+   "w": "fell",
+   "p": 0,
+   "start": 1.71,
+   "end": 1.98
+  },
+  {
+   "w": "into",
+   "p": 0,
+   "start": 1.98,
+   "end": 2.25
+  },
+  {
+   "w": "a",
+   "p": 0,
+   "start": 2.25,
+   "end": 2.385
+  },
+  {
+   "w": "black",
+   "p": 0,
+   "start": 2.385,
+   "end": 2.7
+  },
+  {
+   "w": "hole?",
+   "p": 0,
+   "start": 2.7,
+   "end": 2.97
+  },
+  {
+   "w": "It",
+   "p": 1,
+   "start": 3.09,
+   "end": 3.336
+  },
+  {
+   "w": "depends",
+   "p": 1,
+   "start": 3.336,
+   "end": 3.89
+  },
+  {
+   "w": "on",
+   "p": 1,
+   "start": 3.89,
+   "end": 4.136
+  },
+  {
+   "w": "who's",
+   "p": 1,
+   "start": 4.136,
+   "end": 4.505
+  },
+  {
+   "w": "watching.",
+   "p": 1,
+   "start": 4.505,
+   "end": 5.12
+  },
+  {
+   "w": "You",
+   "p": 2,
+   "start": 5.32,
+   "end": 5.61
+  },
+  {
+   "w": "drift",
+   "p": 2,
+   "start": 5.61,
+   "end": 6.016
+  },
+  {
+   "w": "closer.",
+   "p": 2,
+   "start": 6.016,
+   "end": 6.48
+  },
+  {
+   "w": "Nothing",
+   "p": 2,
+   "start": 6.48,
+   "end": 7.002
+  },
+  {
+   "w": "feels",
+   "p": 2,
+   "start": 7.002,
+   "end": 7.408
+  },
+  {
+   "w": "strange.",
+   "p": 2,
+   "start": 7.408,
+   "end": 7.93
+  },
+  {
+   "w": "Then",
+   "p": 3,
+   "start": 8.13,
+   "end": 8.489
+  },
+  {
+   "w": "you",
+   "p": 3,
+   "start": 8.489,
+   "end": 8.789
+  },
+  {
+   "w": "cross",
+   "p": 3,
+   "start": 8.789,
+   "end": 9.208
+  },
+  {
+   "w": "the",
+   "p": 3,
+   "start": 9.208,
+   "end": 9.508
+  },
+  {
+   "w": "event",
+   "p": 3,
+   "start": 9.508,
+   "end": 9.927
+  },
+  {
+   "w": "horizon.",
+   "p": 3,
+   "start": 9.927,
+   "end": 10.466
+  },
+  {
+   "w": "It's",
+   "p": 4,
+   "start": 10.666,
+   "end": 10.958
+  },
+  {
+   "w": "not",
+   "p": 4,
+   "start": 10.958,
+   "end": 11.25
+  },
+  {
+   "w": "a",
+   "p": 4,
+   "start": 11.25,
+   "end": 11.425
+  },
+  {
+   "w": "wall.",
+   "p": 4,
+   "start": 11.425,
+   "end": 11.776
+  },
+  {
+   "w": "Just",
+   "p": 4,
+   "start": 11.776,
+   "end": 12.126
+  },
+  {
+   "w": "a",
+   "p": 4,
+   "start": 12.126,
+   "end": 12.301
+  },
+  {
+   "w": "point",
+   "p": 4,
+   "start": 12.301,
+   "end": 12.71
+  },
+  {
+   "w": "of",
+   "p": 4,
+   "start": 12.71,
+   "end": 12.944
+  },
+  {
+   "w": "no",
+   "p": 4,
+   "start": 12.944,
+   "end": 13.177
+  },
+  {
+   "w": "return.",
+   "p": 4,
+   "start": 13.177,
+   "end": 13.645
+  },
+  {
+   "w": "Inside,",
+   "p": 5,
+   "start": 13.845,
+   "end": 14.378
+  },
+  {
+   "w": "even",
+   "p": 5,
+   "start": 14.378,
+   "end": 14.777
+  },
+  {
+   "w": "light",
+   "p": 5,
+   "start": 14.777,
+   "end": 15.244
+  },
+  {
+   "w": "can't",
+   "p": 5,
+   "start": 15.244,
+   "end": 15.643
+  },
+  {
+   "w": "escape.",
+   "p": 5,
+   "start": 15.643,
+   "end": 16.176
+  },
+  {
+   "w": "Now",
+   "p": 6,
+   "start": 16.396,
+   "end": 16.699
+  },
+  {
+   "w": "watch",
+   "p": 6,
+   "start": 16.699,
+   "end": 17.123
+  },
+  {
+   "w": "from",
+   "p": 6,
+   "start": 17.123,
+   "end": 17.486
+  },
+  {
+   "w": "far",
+   "p": 6,
+   "start": 17.486,
+   "end": 17.789
+  },
+  {
+   "w": "away.",
+   "p": 6,
+   "start": 17.789,
+   "end": 18.152
+  },
+  {
+   "w": "To",
+   "p": 7,
+   "start": 18.352,
+   "end": 18.564
+  },
+  {
+   "w": "a",
+   "p": 7,
+   "start": 18.564,
+   "end": 18.722
+  },
+  {
+   "w": "friend",
+   "p": 7,
+   "start": 18.722,
+   "end": 19.145
+  },
+  {
+   "w": "outside,",
+   "p": 7,
+   "start": 19.145,
+   "end": 19.621
+  },
+  {
+   "w": "you",
+   "p": 7,
+   "start": 19.621,
+   "end": 19.885
+  },
+  {
+   "w": "start",
+   "p": 7,
+   "start": 19.885,
+   "end": 20.256
+  },
+  {
+   "w": "to",
+   "p": 7,
+   "start": 20.256,
+   "end": 20.467
+  },
+  {
+   "w": "slow",
+   "p": 7,
+   "start": 20.467,
+   "end": 20.784
+  },
+  {
+   "w": "down.",
+   "p": 7,
+   "start": 20.784,
+   "end": 21.102
+  },
+  {
+   "w": "Your",
+   "p": 8,
+   "start": 21.302,
+   "end": 21.616
+  },
+  {
+   "w": "clock",
+   "p": 8,
+   "start": 21.616,
+   "end": 21.983
+  },
+  {
+   "w": "ticks",
+   "p": 8,
+   "start": 21.983,
+   "end": 22.35
+  },
+  {
+   "w": "slower.",
+   "p": 8,
+   "start": 22.35,
+   "end": 22.769
+  },
+  {
+   "w": "Your",
+   "p": 8,
+   "start": 22.769,
+   "end": 23.083
+  },
+  {
+   "w": "light",
+   "p": 8,
+   "start": 23.083,
+   "end": 23.45
+  },
+  {
+   "w": "fades",
+   "p": 8,
+   "start": 23.45,
+   "end": 23.817
+  },
+  {
+   "w": "to",
+   "p": 8,
+   "start": 23.817,
+   "end": 24.026
+  },
+  {
+   "w": "red.",
+   "p": 8,
+   "start": 24.026,
+   "end": 24.288
+  },
+  {
+   "w": "You",
+   "p": 9,
+   "start": 24.488,
+   "end": 24.734
+  },
+  {
+   "w": "freeze",
+   "p": 9,
+   "start": 24.734,
+   "end": 25.127
+  },
+  {
+   "w": "at",
+   "p": 9,
+   "start": 25.127,
+   "end": 25.323
+  },
+  {
+   "w": "the",
+   "p": 9,
+   "start": 25.323,
+   "end": 25.569
+  },
+  {
+   "w": "edge,",
+   "p": 9,
+   "start": 25.569,
+   "end": 25.863
+  },
+  {
+   "w": "and",
+   "p": 9,
+   "start": 25.863,
+   "end": 26.109
+  },
+  {
+   "w": "never",
+   "p": 9,
+   "start": 26.109,
+   "end": 26.452
+  },
+  {
+   "w": "seem",
+   "p": 9,
+   "start": 26.452,
+   "end": 26.747
+  },
+  {
+   "w": "to",
+   "p": 9,
+   "start": 26.747,
+   "end": 26.943
+  },
+  {
+   "w": "cross.",
+   "p": 9,
+   "start": 26.943,
+   "end": 27.287
+  },
+  {
+   "w": "But",
+   "p": 10,
+   "start": 27.507,
+   "end": 27.822
+  },
+  {
+   "w": "for",
+   "p": 10,
+   "start": 27.822,
+   "end": 28.138
+  },
+  {
+   "w": "you,",
+   "p": 10,
+   "start": 28.138,
+   "end": 28.453
+  },
+  {
+   "w": "nothing",
+   "p": 10,
+   "start": 28.453,
+   "end": 29.021
+  },
+  {
+   "w": "stops.",
+   "p": 10,
+   "start": 29.021,
+   "end": 29.463
+  },
+  {
+   "w": "Your",
+   "p": 11,
+   "start": 29.663,
+   "end": 29.995
+  },
+  {
+   "w": "own",
+   "p": 11,
+   "start": 29.995,
+   "end": 30.272
+  },
+  {
+   "w": "watch",
+   "p": 11,
+   "start": 30.272,
+   "end": 30.659
+  },
+  {
+   "w": "ticks",
+   "p": 11,
+   "start": 30.659,
+   "end": 31.047
+  },
+  {
+   "w": "normally.",
+   "p": 11,
+   "start": 31.047,
+   "end": 31.601
+  },
+  {
+   "w": "The",
+   "p": 12,
+   "start": 31.821,
+   "end": 32.147
+  },
+  {
+   "w": "real",
+   "p": 12,
+   "start": 32.147,
+   "end": 32.539
+  },
+  {
+   "w": "problem",
+   "p": 12,
+   "start": 32.539,
+   "end": 33.126
+  },
+  {
+   "w": "is",
+   "p": 12,
+   "start": 33.126,
+   "end": 33.387
+  },
+  {
+   "w": "gravity.",
+   "p": 12,
+   "start": 33.387,
+   "end": 33.975
+  },
+  {
+   "w": "It",
+   "p": 13,
+   "start": 34.175,
+   "end": 34.373
+  },
+  {
+   "w": "pulls",
+   "p": 13,
+   "start": 34.373,
+   "end": 34.719
+  },
+  {
+   "w": "your",
+   "p": 13,
+   "start": 34.719,
+   "end": 35.015
+  },
+  {
+   "w": "feet",
+   "p": 13,
+   "start": 35.015,
+   "end": 35.312
+  },
+  {
+   "w": "harder",
+   "p": 13,
+   "start": 35.312,
+   "end": 35.708
+  },
+  {
+   "w": "than",
+   "p": 13,
+   "start": 35.708,
+   "end": 36.004
+  },
+  {
+   "w": "your",
+   "p": 13,
+   "start": 36.004,
+   "end": 36.301
+  },
+  {
+   "w": "head.",
+   "p": 13,
+   "start": 36.301,
+   "end": 36.598
+  },
+  {
+   "w": "You",
+   "p": 14,
+   "start": 36.798,
+   "end": 37.109
+  },
+  {
+   "w": "stretch.",
+   "p": 14,
+   "start": 37.109,
+   "end": 37.67
+  },
+  {
+   "w": "Longer.",
+   "p": 14,
+   "start": 37.67,
+   "end": 38.169
+  },
+  {
+   "w": "Thinner.",
+   "p": 14,
+   "start": 38.169,
+   "end": 38.73
+  },
+  {
+   "w": "Physicists",
+   "p": 15,
+   "start": 38.93,
+   "end": 39.589
+  },
+  {
+   "w": "call",
+   "p": 15,
+   "start": 39.589,
+   "end": 39.919
+  },
+  {
+   "w": "it",
+   "p": 15,
+   "start": 39.919,
+   "end": 40.138
+  },
+  {
+   "w": "spaghettification.",
+   "p": 15,
+   "start": 40.138,
+   "end": 41.182
+  },
+  {
+   "w": "But",
+   "p": 16,
+   "start": 41.402,
+   "end": 41.728
+  },
+  {
+   "w": "size",
+   "p": 16,
+   "start": 41.728,
+   "end": 42.12
+  },
+  {
+   "w": "changes",
+   "p": 16,
+   "start": 42.12,
+   "end": 42.707
+  },
+  {
+   "w": "everything.",
+   "p": 16,
+   "start": 42.707,
+   "end": 43.49
+  },
+  {
+   "w": "A",
+   "p": 17,
+   "start": 43.69,
+   "end": 43.849
+  },
+  {
+   "w": "small,",
+   "p": 17,
+   "start": 43.849,
+   "end": 44.22
+  },
+  {
+   "w": "stellar",
+   "p": 17,
+   "start": 44.22,
+   "end": 44.696
+  },
+  {
+   "w": "black",
+   "p": 17,
+   "start": 44.696,
+   "end": 45.067
+  },
+  {
+   "w": "hole",
+   "p": 17,
+   "start": 45.067,
+   "end": 45.385
+  },
+  {
+   "w": "tears",
+   "p": 17,
+   "start": 45.385,
+   "end": 45.756
+  },
+  {
+   "w": "you",
+   "p": 17,
+   "start": 45.756,
+   "end": 46.02
+  },
+  {
+   "w": "apart",
+   "p": 17,
+   "start": 46.02,
+   "end": 46.391
+  },
+  {
+   "w": "before",
+   "p": 17,
+   "start": 46.391,
+   "end": 46.815
+  },
+  {
+   "w": "the",
+   "p": 17,
+   "start": 46.815,
+   "end": 47.08
+  },
+  {
+   "w": "horizon.",
+   "p": 17,
+   "start": 47.08,
+   "end": 47.557
+  },
+  {
+   "w": "A",
+   "p": 18,
+   "start": 47.757,
+   "end": 47.927
+  },
+  {
+   "w": "supermassive",
+   "p": 18,
+   "start": 47.927,
+   "end": 48.724
+  },
+  {
+   "w": "one",
+   "p": 18,
+   "start": 48.724,
+   "end": 49.009
+  },
+  {
+   "w": "is",
+   "p": 18,
+   "start": 49.009,
+   "end": 49.237
+  },
+  {
+   "w": "gentler",
+   "p": 18,
+   "start": 49.237,
+   "end": 49.749
+  },
+  {
+   "w": "at",
+   "p": 18,
+   "start": 49.749,
+   "end": 49.976
+  },
+  {
+   "w": "the",
+   "p": 18,
+   "start": 49.976,
+   "end": 50.261
+  },
+  {
+   "w": "edge.",
+   "p": 18,
+   "start": 50.261,
+   "end": 50.603
+  },
+  {
+   "w": "You'd",
+   "p": 19,
+   "start": 50.803,
+   "end": 51.136
+  },
+  {
+   "w": "cross",
+   "p": 19,
+   "start": 51.136,
+   "end": 51.525
+  },
+  {
+   "w": "it",
+   "p": 19,
+   "start": 51.525,
+   "end": 51.747
+  },
+  {
+   "w": "alive,",
+   "p": 19,
+   "start": 51.747,
+   "end": 52.136
+  },
+  {
+   "w": "and",
+   "p": 19,
+   "start": 52.136,
+   "end": 52.414
+  },
+  {
+   "w": "never",
+   "p": 19,
+   "start": 52.414,
+   "end": 52.803
+  },
+  {
+   "w": "notice.",
+   "p": 19,
+   "start": 52.803,
+   "end": 53.247
+  },
+  {
+   "w": "Inside,",
+   "p": 20,
+   "start": 53.467,
+   "end": 53.929
+  },
+  {
+   "w": "the",
+   "p": 20,
+   "start": 53.929,
+   "end": 54.218
+  },
+  {
+   "w": "center",
+   "p": 20,
+   "start": 54.218,
+   "end": 54.68
+  },
+  {
+   "w": "isn't",
+   "p": 20,
+   "start": 54.68,
+   "end": 55.027
+  },
+  {
+   "w": "a",
+   "p": 20,
+   "start": 55.027,
+   "end": 55.2
+  },
+  {
+   "w": "place.",
+   "p": 20,
+   "start": 55.2,
+   "end": 55.605
+  },
+  {
+   "w": "It's",
+   "p": 20,
+   "start": 55.605,
+   "end": 55.894
+  },
+  {
+   "w": "a",
+   "p": 20,
+   "start": 55.894,
+   "end": 56.067
+  },
+  {
+   "w": "moment",
+   "p": 20,
+   "start": 56.067,
+   "end": 56.529
+  },
+  {
+   "w": "in",
+   "p": 20,
+   "start": 56.529,
+   "end": 56.76
+  },
+  {
+   "w": "your",
+   "p": 20,
+   "start": 56.76,
+   "end": 57.107
+  },
+  {
+   "w": "future.",
+   "p": 20,
+   "start": 57.107,
+   "end": 57.569
+  },
+  {
+   "w": "Then",
+   "p": 21,
+   "start": 57.789,
+   "end": 58.086
+  },
+  {
+   "w": "you",
+   "p": 21,
+   "start": 58.086,
+   "end": 58.333
+  },
+  {
+   "w": "hit",
+   "p": 21,
+   "start": 58.333,
+   "end": 58.581
+  },
+  {
+   "w": "the",
+   "p": 21,
+   "start": 58.581,
+   "end": 58.828
+  },
+  {
+   "w": "singularity,",
+   "p": 21,
+   "start": 58.828,
+   "end": 59.471
+  },
+  {
+   "w": "and",
+   "p": 21,
+   "start": 59.471,
+   "end": 59.719
+  },
+  {
+   "w": "physics",
+   "p": 21,
+   "start": 59.719,
+   "end": 60.164
+  },
+  {
+   "w": "breaks.",
+   "p": 21,
+   "start": 60.164,
+   "end": 60.56
+  },
+  {
+   "w": "So",
+   "p": 22,
+   "start": 60.78,
+   "end": 60.999
+  },
+  {
+   "w": "which",
+   "p": 22,
+   "start": 60.999,
+   "end": 61.383
+  },
+  {
+   "w": "story",
+   "p": 22,
+   "start": 61.383,
+   "end": 61.768
+  },
+  {
+   "w": "is",
+   "p": 22,
+   "start": 61.768,
+   "end": 61.987
+  },
+  {
+   "w": "true?",
+   "p": 22,
+   "start": 61.987,
+   "end": 62.316
+  },
+  {
+   "w": "Both.",
+   "p": 23,
+   "start": 62.516,
+   "end": 62.829
+  },
+  {
+   "w": "Your",
+   "p": 23,
+   "start": 62.829,
+   "end": 63.141
+  },
+  {
+   "w": "friend",
+   "p": 23,
+   "start": 63.141,
+   "end": 63.558
+  },
+  {
+   "w": "saw",
+   "p": 23,
+   "start": 63.558,
+   "end": 63.818
+  },
+  {
+   "w": "you",
+   "p": 23,
+   "start": 63.818,
+   "end": 64.079
+  },
+  {
+   "w": "freeze.",
+   "p": 23,
+   "start": 64.079,
+   "end": 64.495
+  },
+  {
+   "w": "You",
+   "p": 23,
+   "start": 64.495,
+   "end": 64.756
+  },
+  {
+   "w": "felt",
+   "p": 23,
+   "start": 64.756,
+   "end": 65.068
+  },
+  {
+   "w": "yourself",
+   "p": 23,
+   "start": 65.068,
+   "end": 65.589
+  },
+  {
+   "w": "fall.",
+   "p": 23,
+   "start": 65.589,
+   "end": 65.902
+  },
+  {
+   "w": "Would",
+   "p": 24,
+   "start": 66.122,
+   "end": 66.472
+  },
+  {
+   "w": "you",
+   "p": 24,
+   "start": 66.472,
+   "end": 66.722
+  },
+  {
+   "w": "have",
+   "p": 24,
+   "start": 66.722,
+   "end": 67.022
+  },
+  {
+   "w": "survived?",
+   "p": 24,
+   "start": 67.022,
+   "end": 67.521
+  },
+  {
+   "w": "Tell",
+   "p": 25,
+   "start": 67.671,
+   "end": 67.982
+  },
+  {
+   "w": "me",
+   "p": 25,
+   "start": 67.982,
+   "end": 68.19
+  },
+  {
+   "w": "in",
+   "p": 25,
+   "start": 68.19,
+   "end": 68.397
+  },
+  {
+   "w": "the",
+   "p": 25,
+   "start": 68.397,
+   "end": 68.657
+  },
+  {
+   "w": "comments.",
+   "p": 25,
+   "start": 68.657,
+   "end": 69.175
+  },
+  {
+   "w": "What",
+   "p": 26,
+   "start": 69.325,
+   "end": 69.634
+  },
+  {
+   "w": "would",
+   "p": 26,
+   "start": 69.634,
+   "end": 69.993
+  },
+  {
+   "w": "really",
+   "p": 26,
+   "start": 69.993,
+   "end": 70.405
+  },
+  {
+   "w": "happen...",
+   "p": 26,
+   "start": 70.405,
+   "end": 70.816
+  }
+ ]
+}
