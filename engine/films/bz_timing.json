@@ -1,0 +1,1465 @@
+{
+ "duration": 76.97158333333333,
+ "phrases": [
+  {
+   "i": 0,
+   "text": "You're caught in a blizzard. Visibility: zero. What would REALLY happen?",
+   "start": 0.0,
+   "end": 4.181
+  },
+  {
+   "i": 1,
+   "text": "Not what the movies show.",
+   "start": 4.301,
+   "end": 5.836
+  },
+  {
+   "i": 2,
+   "text": "Remember one rule: stay put.",
+   "start": 6.016,
+   "end": 8.062
+  },
+  {
+   "i": 3,
+   "text": "In a whiteout, you can't see your own hand.",
+   "start": 8.242,
+   "end": 10.653
+  },
+  {
+   "i": 4,
+   "text": "And without landmarks, people walk in circles, even when they swear they're walking straight.",
+   "start": 10.853,
+   "end": 15.9
+  },
+  {
+   "i": 5,
+   "text": "Step one: never leave your car.",
+   "start": 16.1,
+   "end": 17.933
+  },
+  {
+   "i": 6,
+   "text": "Many people are found just yards from safety.",
+   "start": 18.133,
+   "end": 21.301
+  },
+  {
+   "i": 7,
+   "text": "Tie something bright to the antenna, and switch on your hazard lights.",
+   "start": 21.501,
+   "end": 25.153
+  },
+  {
+   "i": 8,
+   "text": "Step two: keep warm, carefully.",
+   "start": 25.353,
+   "end": 27.391
+  },
+  {
+   "i": 9,
+   "text": "Run the engine for about ten minutes every hour.",
+   "start": 27.571,
+   "end": 30.516
+  },
+  {
+   "i": 10,
+   "text": "But first, clear the tailpipe of snow. Exhaust can fill the car with carbon monoxide.",
+   "start": 30.716,
+   "end": 36.221
+  },
+  {
+   "i": 11,
+   "text": "And crack a window, just a little.",
+   "start": 36.421,
+   "end": 38.321
+  },
+  {
+   "i": 12,
+   "text": "Step three: stay dry.",
+   "start": 38.521,
+   "end": 40.075
+  },
+  {
+   "i": 13,
+   "text": "Wet clothes steal heat much faster than dry ones.",
+   "start": 40.255,
+   "end": 43.361
+  },
+  {
+   "i": 14,
+   "text": "Layers trap air. Wrap up in blankets, floor mats, anything you have.",
+   "start": 43.561,
+   "end": 47.793
+  },
+  {
+   "i": 15,
+   "text": "No car? Here's the surprise. Don't keep walking.",
+   "start": 47.993,
+   "end": 50.963
+  },
+  {
+   "i": 16,
+   "text": "Find a gap in the trees, or dig a shelter in the snow, out of the wind.",
+   "start": 51.163,
+   "end": 55.608
+  },
+  {
+   "i": 17,
+   "text": "Insulate from the ground, because the ground steals heat too.",
+   "start": 55.808,
+   "end": 59.21
+  },
+  {
+   "i": 18,
+   "text": "Don't eat snow. It chills you from the inside.",
+   "start": 59.41,
+   "end": 62.127
+  },
+  {
+   "i": 19,
+   "text": "Move your arms and legs a little, but don't work up a sweat.",
+   "start": 62.327,
+   "end": 65.773
+  },
+  {
+   "i": 20,
+   "text": "The warning sign: if the shivering stops, that's an emergency.",
+   "start": 65.973,
+   "end": 69.633
+  },
+  {
+   "i": 21,
+   "text": "So could you survive? Yes, if you stay put, stay dry, and stay visible.",
+   "start": 69.833,
+   "end": 74.236
+  },
+  {
+   "i": 22,
+   "text": "But the wind is rising. What's your move?",
+   "start": 74.436,
+   "end": 76.972
+  }
+ ],
+ "words": [
+  {
+   "w": "You're",
+   "p": 0,
+   "start": 0.0,
+   "end": 0.37
+  },
+  {
+   "w": "caught",
+   "p": 0,
+   "start": 0.37,
+   "end": 0.794
+  },
+  {
+   "w": "in",
+   "p": 0,
+   "start": 0.794,
+   "end": 1.006
+  },
+  {
+   "w": "a",
+   "p": 0,
+   "start": 1.006,
+   "end": 1.164
+  },
+  {
+   "w": "blizzard.",
+   "p": 0,
+   "start": 1.164,
+   "end": 1.694
+  },
+  {
+   "w": "Visibility:",
+   "p": 0,
+   "start": 1.694,
+   "end": 2.329
+  },
+  {
+   "w": "zero.",
+   "p": 0,
+   "start": 2.329,
+   "end": 2.646
+  },
+  {
+   "w": "What",
+   "p": 0,
+   "start": 2.646,
+   "end": 2.964
+  },
+  {
+   "w": "would",
+   "p": 0,
+   "start": 2.964,
+   "end": 3.334
+  },
+  {
+   "w": "REALLY",
+   "p": 0,
+   "start": 3.334,
+   "end": 3.758
+  },
+  {
+   "w": "happen?",
+   "p": 0,
+   "start": 3.758,
+   "end": 4.181
+  },
+  {
+   "w": "Not",
+   "p": 1,
+   "start": 4.301,
+   "end": 4.557
+  },
+  {
+   "w": "what",
+   "p": 1,
+   "start": 4.557,
+   "end": 4.864
+  },
+  {
+   "w": "the",
+   "p": 1,
+   "start": 4.864,
+   "end": 5.12
+  },
+  {
+   "w": "movies",
+   "p": 1,
+   "start": 5.12,
+   "end": 5.529
+  },
+  {
+   "w": "show.",
+   "p": 1,
+   "start": 5.529,
+   "end": 5.836
+  },
+  {
+   "w": "Remember",
+   "p": 2,
+   "start": 6.016,
+   "end": 6.655
+  },
+  {
+   "w": "one",
+   "p": 2,
+   "start": 6.655,
+   "end": 6.975
+  },
+  {
+   "w": "rule:",
+   "p": 2,
+   "start": 6.975,
+   "end": 7.359
+  },
+  {
+   "w": "stay",
+   "p": 2,
+   "start": 7.359,
+   "end": 7.742
+  },
+  {
+   "w": "put.",
+   "p": 2,
+   "start": 7.742,
+   "end": 8.062
+  },
+  {
+   "w": "In",
+   "p": 3,
+   "start": 8.242,
+   "end": 8.435
+  },
+  {
+   "w": "a",
+   "p": 3,
+   "start": 8.435,
+   "end": 8.579
+  },
+  {
+   "w": "whiteout,",
+   "p": 3,
+   "start": 8.579,
+   "end": 9.062
+  },
+  {
+   "w": "you",
+   "p": 3,
+   "start": 9.062,
+   "end": 9.303
+  },
+  {
+   "w": "can't",
+   "p": 3,
+   "start": 9.303,
+   "end": 9.592
+  },
+  {
+   "w": "see",
+   "p": 3,
+   "start": 9.592,
+   "end": 9.833
+  },
+  {
+   "w": "your",
+   "p": 3,
+   "start": 9.833,
+   "end": 10.123
+  },
+  {
+   "w": "own",
+   "p": 3,
+   "start": 10.123,
+   "end": 10.364
+  },
+  {
+   "w": "hand.",
+   "p": 3,
+   "start": 10.364,
+   "end": 10.653
+  },
+  {
+   "w": "And",
+   "p": 4,
+   "start": 10.853,
+   "end": 11.096
+  },
+  {
+   "w": "without",
+   "p": 4,
+   "start": 11.096,
+   "end": 11.532
+  },
+  {
+   "w": "landmarks,",
+   "p": 4,
+   "start": 11.532,
+   "end": 12.066
+  },
+  {
+   "w": "people",
+   "p": 4,
+   "start": 12.066,
+   "end": 12.455
+  },
+  {
+   "w": "walk",
+   "p": 4,
+   "start": 12.455,
+   "end": 12.746
+  },
+  {
+   "w": "in",
+   "p": 4,
+   "start": 12.746,
+   "end": 12.94
+  },
+  {
+   "w": "circles,",
+   "p": 4,
+   "start": 12.94,
+   "end": 13.377
+  },
+  {
+   "w": "even",
+   "p": 4,
+   "start": 13.377,
+   "end": 13.668
+  },
+  {
+   "w": "when",
+   "p": 4,
+   "start": 13.668,
+   "end": 13.959
+  },
+  {
+   "w": "they",
+   "p": 4,
+   "start": 13.959,
+   "end": 14.25
+  },
+  {
+   "w": "swear",
+   "p": 4,
+   "start": 14.25,
+   "end": 14.59
+  },
+  {
+   "w": "they're",
+   "p": 4,
+   "start": 14.59,
+   "end": 14.978
+  },
+  {
+   "w": "walking",
+   "p": 4,
+   "start": 14.978,
+   "end": 15.415
+  },
+  {
+   "w": "straight.",
+   "p": 4,
+   "start": 15.415,
+   "end": 15.9
+  },
+  {
+   "w": "Step",
+   "p": 5,
+   "start": 16.1,
+   "end": 16.406
+  },
+  {
+   "w": "one:",
+   "p": 5,
+   "start": 16.406,
+   "end": 16.66
+  },
+  {
+   "w": "never",
+   "p": 5,
+   "start": 16.66,
+   "end": 17.017
+  },
+  {
+   "w": "leave",
+   "p": 5,
+   "start": 17.017,
+   "end": 17.373
+  },
+  {
+   "w": "your",
+   "p": 5,
+   "start": 17.373,
+   "end": 17.678
+  },
+  {
+   "w": "car.",
+   "p": 5,
+   "start": 17.678,
+   "end": 17.933
+  },
+  {
+   "w": "Many",
+   "p": 6,
+   "start": 18.133,
+   "end": 18.491
+  },
+  {
+   "w": "people",
+   "p": 6,
+   "start": 18.491,
+   "end": 18.97
+  },
+  {
+   "w": "are",
+   "p": 6,
+   "start": 18.97,
+   "end": 19.269
+  },
+  {
+   "w": "found",
+   "p": 6,
+   "start": 19.269,
+   "end": 19.687
+  },
+  {
+   "w": "just",
+   "p": 6,
+   "start": 19.687,
+   "end": 20.046
+  },
+  {
+   "w": "yards",
+   "p": 6,
+   "start": 20.046,
+   "end": 20.464
+  },
+  {
+   "w": "from",
+   "p": 6,
+   "start": 20.464,
+   "end": 20.823
+  },
+  {
+   "w": "safety.",
+   "p": 6,
+   "start": 20.823,
+   "end": 21.301
+  },
+  {
+   "w": "Tie",
+   "p": 7,
+   "start": 21.501,
+   "end": 21.727
+  },
+  {
+   "w": "something",
+   "p": 7,
+   "start": 21.727,
+   "end": 22.222
+  },
+  {
+   "w": "bright",
+   "p": 7,
+   "start": 22.222,
+   "end": 22.583
+  },
+  {
+   "w": "to",
+   "p": 7,
+   "start": 22.583,
+   "end": 22.763
+  },
+  {
+   "w": "the",
+   "p": 7,
+   "start": 22.763,
+   "end": 22.989
+  },
+  {
+   "w": "antenna,",
+   "p": 7,
+   "start": 22.989,
+   "end": 23.395
+  },
+  {
+   "w": "and",
+   "p": 7,
+   "start": 23.395,
+   "end": 23.62
+  },
+  {
+   "w": "switch",
+   "p": 7,
+   "start": 23.62,
+   "end": 23.981
+  },
+  {
+   "w": "on",
+   "p": 7,
+   "start": 23.981,
+   "end": 24.161
+  },
+  {
+   "w": "your",
+   "p": 7,
+   "start": 24.161,
+   "end": 24.431
+  },
+  {
+   "w": "hazard",
+   "p": 7,
+   "start": 24.431,
+   "end": 24.792
+  },
+  {
+   "w": "lights.",
+   "p": 7,
+   "start": 24.792,
+   "end": 25.153
+  },
+  {
+   "w": "Step",
+   "p": 8,
+   "start": 25.353,
+   "end": 25.712
+  },
+  {
+   "w": "two:",
+   "p": 8,
+   "start": 25.712,
+   "end": 26.012
+  },
+  {
+   "w": "keep",
+   "p": 8,
+   "start": 26.012,
+   "end": 26.372
+  },
+  {
+   "w": "warm,",
+   "p": 8,
+   "start": 26.372,
+   "end": 26.731
+  },
+  {
+   "w": "carefully.",
+   "p": 8,
+   "start": 26.731,
+   "end": 27.391
+  },
+  {
+   "w": "Run",
+   "p": 9,
+   "start": 27.571,
+   "end": 27.829
+  },
+  {
+   "w": "the",
+   "p": 9,
+   "start": 27.829,
+   "end": 28.087
+  },
+  {
+   "w": "engine",
+   "p": 9,
+   "start": 28.087,
+   "end": 28.501
+  },
+  {
+   "w": "for",
+   "p": 9,
+   "start": 28.501,
+   "end": 28.759
+  },
+  {
+   "w": "about",
+   "p": 9,
+   "start": 28.759,
+   "end": 29.121
+  },
+  {
+   "w": "ten",
+   "p": 9,
+   "start": 29.121,
+   "end": 29.379
+  },
+  {
+   "w": "minutes",
+   "p": 9,
+   "start": 29.379,
+   "end": 29.844
+  },
+  {
+   "w": "every",
+   "p": 9,
+   "start": 29.844,
+   "end": 30.206
+  },
+  {
+   "w": "hour.",
+   "p": 9,
+   "start": 30.206,
+   "end": 30.516
+  },
+  {
+   "w": "But",
+   "p": 10,
+   "start": 30.716,
+   "end": 30.997
+  },
+  {
+   "w": "first,",
+   "p": 10,
+   "start": 30.997,
+   "end": 31.39
+  },
+  {
+   "w": "clear",
+   "p": 10,
+   "start": 31.39,
+   "end": 31.783
+  },
+  {
+   "w": "the",
+   "p": 10,
+   "start": 31.783,
+   "end": 32.064
+  },
+  {
+   "w": "tailpipe",
+   "p": 10,
+   "start": 32.064,
+   "end": 32.626
+  },
+  {
+   "w": "of",
+   "p": 10,
+   "start": 32.626,
+   "end": 32.85
+  },
+  {
+   "w": "snow.",
+   "p": 10,
+   "start": 32.85,
+   "end": 33.187
+  },
+  {
+   "w": "Exhaust",
+   "p": 10,
+   "start": 33.187,
+   "end": 33.693
+  },
+  {
+   "w": "can",
+   "p": 10,
+   "start": 33.693,
+   "end": 33.974
+  },
+  {
+   "w": "fill",
+   "p": 10,
+   "start": 33.974,
+   "end": 34.311
+  },
+  {
+   "w": "the",
+   "p": 10,
+   "start": 34.311,
+   "end": 34.592
+  },
+  {
+   "w": "car",
+   "p": 10,
+   "start": 34.592,
+   "end": 34.872
+  },
+  {
+   "w": "with",
+   "p": 10,
+   "start": 34.872,
+   "end": 35.209
+  },
+  {
+   "w": "carbon",
+   "p": 10,
+   "start": 35.209,
+   "end": 35.659
+  },
+  {
+   "w": "monoxide.",
+   "p": 10,
+   "start": 35.659,
+   "end": 36.221
+  },
+  {
+   "w": "And",
+   "p": 11,
+   "start": 36.421,
+   "end": 36.658
+  },
+  {
+   "w": "crack",
+   "p": 11,
+   "start": 36.658,
+   "end": 36.991
+  },
+  {
+   "w": "a",
+   "p": 11,
+   "start": 36.991,
+   "end": 37.133
+  },
+  {
+   "w": "window,",
+   "p": 11,
+   "start": 37.133,
+   "end": 37.513
+  },
+  {
+   "w": "just",
+   "p": 11,
+   "start": 37.513,
+   "end": 37.798
+  },
+  {
+   "w": "a",
+   "p": 11,
+   "start": 37.798,
+   "end": 37.941
+  },
+  {
+   "w": "little.",
+   "p": 11,
+   "start": 37.941,
+   "end": 38.321
+  },
+  {
+   "w": "Step",
+   "p": 12,
+   "start": 38.521,
+   "end": 38.91
+  },
+  {
+   "w": "three:",
+   "p": 12,
+   "start": 38.91,
+   "end": 39.363
+  },
+  {
+   "w": "stay",
+   "p": 12,
+   "start": 39.363,
+   "end": 39.751
+  },
+  {
+   "w": "dry.",
+   "p": 12,
+   "start": 39.751,
+   "end": 40.075
+  },
+  {
+   "w": "Wet",
+   "p": 13,
+   "start": 40.255,
+   "end": 40.523
+  },
+  {
+   "w": "clothes",
+   "p": 13,
+   "start": 40.523,
+   "end": 41.005
+  },
+  {
+   "w": "steal",
+   "p": 13,
+   "start": 41.005,
+   "end": 41.38
+  },
+  {
+   "w": "heat",
+   "p": 13,
+   "start": 41.38,
+   "end": 41.701
+  },
+  {
+   "w": "much",
+   "p": 13,
+   "start": 41.701,
+   "end": 42.022
+  },
+  {
+   "w": "faster",
+   "p": 13,
+   "start": 42.022,
+   "end": 42.451
+  },
+  {
+   "w": "than",
+   "p": 13,
+   "start": 42.451,
+   "end": 42.772
+  },
+  {
+   "w": "dry",
+   "p": 13,
+   "start": 42.772,
+   "end": 43.04
+  },
+  {
+   "w": "ones.",
+   "p": 13,
+   "start": 43.04,
+   "end": 43.361
+  },
+  {
+   "w": "Layers",
+   "p": 14,
+   "start": 43.561,
+   "end": 44.001
+  },
+  {
+   "w": "trap",
+   "p": 14,
+   "start": 44.001,
+   "end": 44.331
+  },
+  {
+   "w": "air.",
+   "p": 14,
+   "start": 44.331,
+   "end": 44.605
+  },
+  {
+   "w": "Wrap",
+   "p": 14,
+   "start": 44.605,
+   "end": 44.935
+  },
+  {
+   "w": "up",
+   "p": 14,
+   "start": 44.935,
+   "end": 45.155
+  },
+  {
+   "w": "in",
+   "p": 14,
+   "start": 45.155,
+   "end": 45.375
+  },
+  {
+   "w": "blankets,",
+   "p": 14,
+   "start": 45.375,
+   "end": 45.924
+  },
+  {
+   "w": "floor",
+   "p": 14,
+   "start": 45.924,
+   "end": 46.309
+  },
+  {
+   "w": "mats,",
+   "p": 14,
+   "start": 46.309,
+   "end": 46.639
+  },
+  {
+   "w": "anything",
+   "p": 14,
+   "start": 46.639,
+   "end": 47.188
+  },
+  {
+   "w": "you",
+   "p": 14,
+   "start": 47.188,
+   "end": 47.463
+  },
+  {
+   "w": "have.",
+   "p": 14,
+   "start": 47.463,
+   "end": 47.793
+  },
+  {
+   "w": "No",
+   "p": 15,
+   "start": 47.993,
+   "end": 48.221
+  },
+  {
+   "w": "car?",
+   "p": 15,
+   "start": 48.221,
+   "end": 48.507
+  },
+  {
+   "w": "Here's",
+   "p": 15,
+   "start": 48.507,
+   "end": 48.907
+  },
+  {
+   "w": "the",
+   "p": 15,
+   "start": 48.907,
+   "end": 49.192
+  },
+  {
+   "w": "surprise.",
+   "p": 15,
+   "start": 49.192,
+   "end": 49.763
+  },
+  {
+   "w": "Don't",
+   "p": 15,
+   "start": 49.763,
+   "end": 50.106
+  },
+  {
+   "w": "keep",
+   "p": 15,
+   "start": 50.106,
+   "end": 50.449
+  },
+  {
+   "w": "walking.",
+   "p": 15,
+   "start": 50.449,
+   "end": 50.963
+  },
+  {
+   "w": "Find",
+   "p": 16,
+   "start": 51.163,
+   "end": 51.473
+  },
+  {
+   "w": "a",
+   "p": 16,
+   "start": 51.473,
+   "end": 51.628
+  },
+  {
+   "w": "gap",
+   "p": 16,
+   "start": 51.628,
+   "end": 51.887
+  },
+  {
+   "w": "in",
+   "p": 16,
+   "start": 51.887,
+   "end": 52.093
+  },
+  {
+   "w": "the",
+   "p": 16,
+   "start": 52.093,
+   "end": 52.352
+  },
+  {
+   "w": "trees,",
+   "p": 16,
+   "start": 52.352,
+   "end": 52.714
+  },
+  {
+   "w": "or",
+   "p": 16,
+   "start": 52.714,
+   "end": 52.92
+  },
+  {
+   "w": "dig",
+   "p": 16,
+   "start": 52.92,
+   "end": 53.179
+  },
+  {
+   "w": "a",
+   "p": 16,
+   "start": 53.179,
+   "end": 53.334
+  },
+  {
+   "w": "shelter",
+   "p": 16,
+   "start": 53.334,
+   "end": 53.799
+  },
+  {
+   "w": "in",
+   "p": 16,
+   "start": 53.799,
+   "end": 54.006
+  },
+  {
+   "w": "the",
+   "p": 16,
+   "start": 54.006,
+   "end": 54.264
+  },
+  {
+   "w": "snow,",
+   "p": 16,
+   "start": 54.264,
+   "end": 54.574
+  },
+  {
+   "w": "out",
+   "p": 16,
+   "start": 54.574,
+   "end": 54.833
+  },
+  {
+   "w": "of",
+   "p": 16,
+   "start": 54.833,
+   "end": 55.04
+  },
+  {
+   "w": "the",
+   "p": 16,
+   "start": 55.04,
+   "end": 55.298
+  },
+  {
+   "w": "wind.",
+   "p": 16,
+   "start": 55.298,
+   "end": 55.608
+  },
+  {
+   "w": "Insulate",
+   "p": 17,
+   "start": 55.808,
+   "end": 56.294
+  },
+  {
+   "w": "from",
+   "p": 17,
+   "start": 56.294,
+   "end": 56.586
+  },
+  {
+   "w": "the",
+   "p": 17,
+   "start": 56.586,
+   "end": 56.829
+  },
+  {
+   "w": "ground,",
+   "p": 17,
+   "start": 56.829,
+   "end": 57.218
+  },
+  {
+   "w": "because",
+   "p": 17,
+   "start": 57.218,
+   "end": 57.655
+  },
+  {
+   "w": "the",
+   "p": 17,
+   "start": 57.655,
+   "end": 57.898
+  },
+  {
+   "w": "ground",
+   "p": 17,
+   "start": 57.898,
+   "end": 58.287
+  },
+  {
+   "w": "steals",
+   "p": 17,
+   "start": 58.287,
+   "end": 58.675
+  },
+  {
+   "w": "heat",
+   "p": 17,
+   "start": 58.675,
+   "end": 58.967
+  },
+  {
+   "w": "too.",
+   "p": 17,
+   "start": 58.967,
+   "end": 59.21
+  },
+  {
+   "w": "Don't",
+   "p": 18,
+   "start": 59.41,
+   "end": 59.718
+  },
+  {
+   "w": "eat",
+   "p": 18,
+   "start": 59.718,
+   "end": 59.974
+  },
+  {
+   "w": "snow.",
+   "p": 18,
+   "start": 59.974,
+   "end": 60.282
+  },
+  {
+   "w": "It",
+   "p": 18,
+   "start": 60.282,
+   "end": 60.487
+  },
+  {
+   "w": "chills",
+   "p": 18,
+   "start": 60.487,
+   "end": 60.897
+  },
+  {
+   "w": "you",
+   "p": 18,
+   "start": 60.897,
+   "end": 61.153
+  },
+  {
+   "w": "from",
+   "p": 18,
+   "start": 61.153,
+   "end": 61.461
+  },
+  {
+   "w": "the",
+   "p": 18,
+   "start": 61.461,
+   "end": 61.717
+  },
+  {
+   "w": "inside.",
+   "p": 18,
+   "start": 61.717,
+   "end": 62.127
+  },
+  {
+   "w": "Move",
+   "p": 19,
+   "start": 62.327,
+   "end": 62.618
+  },
+  {
+   "w": "your",
+   "p": 19,
+   "start": 62.618,
+   "end": 62.909
+  },
+  {
+   "w": "arms",
+   "p": 19,
+   "start": 62.909,
+   "end": 63.201
+  },
+  {
+   "w": "and",
+   "p": 19,
+   "start": 63.201,
+   "end": 63.443
+  },
+  {
+   "w": "legs",
+   "p": 19,
+   "start": 63.443,
+   "end": 63.734
+  },
+  {
+   "w": "a",
+   "p": 19,
+   "start": 63.734,
+   "end": 63.88
+  },
+  {
+   "w": "little,",
+   "p": 19,
+   "start": 63.88,
+   "end": 64.268
+  },
+  {
+   "w": "but",
+   "p": 19,
+   "start": 64.268,
+   "end": 64.511
+  },
+  {
+   "w": "don't",
+   "p": 19,
+   "start": 64.511,
+   "end": 64.802
+  },
+  {
+   "w": "work",
+   "p": 19,
+   "start": 64.802,
+   "end": 65.093
+  },
+  {
+   "w": "up",
+   "p": 19,
+   "start": 65.093,
+   "end": 65.287
+  },
+  {
+   "w": "a",
+   "p": 19,
+   "start": 65.287,
+   "end": 65.433
+  },
+  {
+   "w": "sweat.",
+   "p": 19,
+   "start": 65.433,
+   "end": 65.773
+  },
+  {
+   "w": "The",
+   "p": 20,
+   "start": 65.973,
+   "end": 66.238
+  },
+  {
+   "w": "warning",
+   "p": 20,
+   "start": 66.238,
+   "end": 66.715
+  },
+  {
+   "w": "sign:",
+   "p": 20,
+   "start": 66.715,
+   "end": 67.034
+  },
+  {
+   "w": "if",
+   "p": 20,
+   "start": 67.034,
+   "end": 67.246
+  },
+  {
+   "w": "the",
+   "p": 20,
+   "start": 67.246,
+   "end": 67.511
+  },
+  {
+   "w": "shivering",
+   "p": 20,
+   "start": 67.511,
+   "end": 68.095
+  },
+  {
+   "w": "stops,",
+   "p": 20,
+   "start": 68.095,
+   "end": 68.466
+  },
+  {
+   "w": "that's",
+   "p": 20,
+   "start": 68.466,
+   "end": 68.838
+  },
+  {
+   "w": "an",
+   "p": 20,
+   "start": 68.838,
+   "end": 69.05
+  },
+  {
+   "w": "emergency.",
+   "p": 20,
+   "start": 69.05,
+   "end": 69.633
+  },
+  {
+   "w": "So",
+   "p": 21,
+   "start": 69.833,
+   "end": 70.051
+  },
+  {
+   "w": "could",
+   "p": 21,
+   "start": 70.051,
+   "end": 70.431
+  },
+  {
+   "w": "you",
+   "p": 21,
+   "start": 70.431,
+   "end": 70.703
+  },
+  {
+   "w": "survive?",
+   "p": 21,
+   "start": 70.703,
+   "end": 71.192
+  },
+  {
+   "w": "Yes,",
+   "p": 21,
+   "start": 71.192,
+   "end": 71.464
+  },
+  {
+   "w": "if",
+   "p": 21,
+   "start": 71.464,
+   "end": 71.681
+  },
+  {
+   "w": "you",
+   "p": 21,
+   "start": 71.681,
+   "end": 71.953
+  },
+  {
+   "w": "stay",
+   "p": 21,
+   "start": 71.953,
+   "end": 72.279
+  },
+  {
+   "w": "put,",
+   "p": 21,
+   "start": 72.279,
+   "end": 72.551
+  },
+  {
+   "w": "stay",
+   "p": 21,
+   "start": 72.551,
+   "end": 72.877
+  },
+  {
+   "w": "dry,",
+   "p": 21,
+   "start": 72.877,
+   "end": 73.149
+  },
+  {
+   "w": "and",
+   "p": 21,
+   "start": 73.149,
+   "end": 73.421
+  },
+  {
+   "w": "stay",
+   "p": 21,
+   "start": 73.421,
+   "end": 73.747
+  },
+  {
+   "w": "visible.",
+   "p": 21,
+   "start": 73.747,
+   "end": 74.236
+  },
+  {
+   "w": "But",
+   "p": 22,
+   "start": 74.436,
+   "end": 74.706
+  },
+  {
+   "w": "the",
+   "p": 22,
+   "start": 74.706,
+   "end": 74.976
+  },
+  {
+   "w": "wind",
+   "p": 22,
+   "start": 74.976,
+   "end": 75.299
+  },
+  {
+   "w": "is",
+   "p": 22,
+   "start": 75.299,
+   "end": 75.515
+  },
+  {
+   "w": "rising.",
+   "p": 22,
+   "start": 75.515,
+   "end": 75.947
+  },
+  {
+   "w": "What's",
+   "p": 22,
+   "start": 75.947,
+   "end": 76.324
+  },
+  {
+   "w": "your",
+   "p": 22,
+   "start": 76.324,
+   "end": 76.648
+  },
+  {
+   "w": "move?",
+   "p": 22,
+   "start": 76.648,
+   "end": 76.972
+  }
+ ]
+}
