@@ -1,0 +1,1339 @@
+{
+ "duration": 71.86120833333334,
+ "phrases": [
+  {
+   "i": 0,
+   "text": "A wildfire is racing toward you. What would REALLY happen?",
+   "start": 0.0,
+   "end": 3.705
+  },
+  {
+   "i": 1,
+   "text": "Not what the movies show.",
+   "start": 3.825,
+   "end": 5.518
+  },
+  {
+   "i": 2,
+   "text": "Remember one word: black.",
+   "start": 5.698,
+   "end": 7.73
+  },
+  {
+   "i": 3,
+   "text": "First, the hard truth. You can't outrun it.",
+   "start": 7.91,
+   "end": 10.627
+  },
+  {
+   "i": 4,
+   "text": "A grass fire can move faster than you can run.",
+   "start": 10.827,
+   "end": 14.049
+  },
+  {
+   "i": 5,
+   "text": "And uphill? Fire sprints up slopes.",
+   "start": 14.249,
+   "end": 16.636
+  },
+  {
+   "i": 6,
+   "text": "Step one: leave early. Always.",
+   "start": 16.836,
+   "end": 19.137
+  },
+  {
+   "i": 7,
+   "text": "Embers can fly a mile ahead of the flames, and start new fires.",
+   "start": 19.337,
+   "end": 23.471
+  },
+  {
+   "i": 8,
+   "text": "So never wait until you can see it.",
+   "start": 23.671,
+   "end": 26.083
+  },
+  {
+   "i": 9,
+   "text": "But say you're trapped on foot.",
+   "start": 26.283,
+   "end": 28.031
+  },
+  {
+   "i": 10,
+   "text": "Step two: don't run uphill, and stay out of narrow canyons.",
+   "start": 28.211,
+   "end": 32.014
+  },
+  {
+   "i": 11,
+   "text": "They act like chimneys for fire.",
+   "start": 32.214,
+   "end": 34.362
+  },
+  {
+   "i": 12,
+   "text": "Step three: look for the black.",
+   "start": 34.562,
+   "end": 36.37
+  },
+  {
+   "i": 13,
+   "text": "Ground that already burned has nothing left to burn.",
+   "start": 36.55,
+   "end": 39.682
+  },
+  {
+   "i": 14,
+   "text": "A big bare clearing, or a lake, works too.",
+   "start": 39.882,
+   "end": 42.557
+  },
+  {
+   "i": 15,
+   "text": "Here's the surprise. Flames aren't the main killer.",
+   "start": 42.757,
+   "end": 45.892
+  },
+  {
+   "i": 16,
+   "text": "Heat and smoke are.",
+   "start": 46.092,
+   "end": 47.512
+  },
+  {
+   "i": 17,
+   "text": "So stay low, and cover your mouth with a wet cloth.",
+   "start": 47.712,
+   "end": 50.971
+  },
+  {
+   "i": 18,
+   "text": "Trapped in a car? Don't flee on foot.",
+   "start": 51.171,
+   "end": 53.547
+  },
+  {
+   "i": 19,
+   "text": "Park away from trees, windows up, vents closed.",
+   "start": 53.747,
+   "end": 57.101
+  },
+  {
+   "i": 20,
+   "text": "Lie on the floor under a blanket, while the front passes.",
+   "start": 57.301,
+   "end": 60.711
+  },
+  {
+   "i": 21,
+   "text": "It only lasts minutes. Radiant heat is what hurts.",
+   "start": 60.911,
+   "end": 64.462
+  },
+  {
+   "i": 22,
+   "text": "So could you survive? Maybe, if you leave early and head for the black.",
+   "start": 64.662,
+   "end": 68.89
+  },
+  {
+   "i": 23,
+   "text": "But the smoke is already here. What's your move?",
+   "start": 69.09,
+   "end": 71.861
+  }
+ ],
+ "words": [
+  {
+   "w": "A",
+   "p": 0,
+   "start": 0.0,
+   "end": 0.166
+  },
+  {
+   "w": "wildfire",
+   "p": 0,
+   "start": 0.166,
+   "end": 0.719
+  },
+  {
+   "w": "is",
+   "p": 0,
+   "start": 0.719,
+   "end": 0.94
+  },
+  {
+   "w": "racing",
+   "p": 0,
+   "start": 0.94,
+   "end": 1.383
+  },
+  {
+   "w": "toward",
+   "p": 0,
+   "start": 1.383,
+   "end": 1.825
+  },
+  {
+   "w": "you.",
+   "p": 0,
+   "start": 1.825,
+   "end": 2.102
+  },
+  {
+   "w": "What",
+   "p": 0,
+   "start": 2.102,
+   "end": 2.433
+  },
+  {
+   "w": "would",
+   "p": 0,
+   "start": 2.433,
+   "end": 2.821
+  },
+  {
+   "w": "REALLY",
+   "p": 0,
+   "start": 2.821,
+   "end": 3.263
+  },
+  {
+   "w": "happen?",
+   "p": 0,
+   "start": 3.263,
+   "end": 3.705
+  },
+  {
+   "w": "Not",
+   "p": 1,
+   "start": 3.825,
+   "end": 4.107
+  },
+  {
+   "w": "what",
+   "p": 1,
+   "start": 4.107,
+   "end": 4.446
+  },
+  {
+   "w": "the",
+   "p": 1,
+   "start": 4.446,
+   "end": 4.728
+  },
+  {
+   "w": "movies",
+   "p": 1,
+   "start": 4.728,
+   "end": 5.179
+  },
+  {
+   "w": "show.",
+   "p": 1,
+   "start": 5.179,
+   "end": 5.518
+  },
+  {
+   "w": "Remember",
+   "p": 2,
+   "start": 5.698,
+   "end": 6.423
+  },
+  {
+   "w": "one",
+   "p": 2,
+   "start": 6.423,
+   "end": 6.786
+  },
+  {
+   "w": "word:",
+   "p": 2,
+   "start": 6.786,
+   "end": 7.222
+  },
+  {
+   "w": "black.",
+   "p": 2,
+   "start": 7.222,
+   "end": 7.73
+  },
+  {
+   "w": "First,",
+   "p": 3,
+   "start": 7.91,
+   "end": 8.306
+  },
+  {
+   "w": "the",
+   "p": 3,
+   "start": 8.306,
+   "end": 8.589
+  },
+  {
+   "w": "hard",
+   "p": 3,
+   "start": 8.589,
+   "end": 8.929
+  },
+  {
+   "w": "truth.",
+   "p": 3,
+   "start": 8.929,
+   "end": 9.325
+  },
+  {
+   "w": "You",
+   "p": 3,
+   "start": 9.325,
+   "end": 9.608
+  },
+  {
+   "w": "can't",
+   "p": 3,
+   "start": 9.608,
+   "end": 9.947
+  },
+  {
+   "w": "outrun",
+   "p": 3,
+   "start": 9.947,
+   "end": 10.4
+  },
+  {
+   "w": "it.",
+   "p": 3,
+   "start": 10.4,
+   "end": 10.627
+  },
+  {
+   "w": "A",
+   "p": 4,
+   "start": 10.827,
+   "end": 10.999
+  },
+  {
+   "w": "grass",
+   "p": 4,
+   "start": 10.999,
+   "end": 11.402
+  },
+  {
+   "w": "fire",
+   "p": 4,
+   "start": 11.402,
+   "end": 11.747
+  },
+  {
+   "w": "can",
+   "p": 4,
+   "start": 11.747,
+   "end": 12.035
+  },
+  {
+   "w": "move",
+   "p": 4,
+   "start": 12.035,
+   "end": 12.38
+  },
+  {
+   "w": "faster",
+   "p": 4,
+   "start": 12.38,
+   "end": 12.84
+  },
+  {
+   "w": "than",
+   "p": 4,
+   "start": 12.84,
+   "end": 13.186
+  },
+  {
+   "w": "you",
+   "p": 4,
+   "start": 13.186,
+   "end": 13.473
+  },
+  {
+   "w": "can",
+   "p": 4,
+   "start": 13.473,
+   "end": 13.761
+  },
+  {
+   "w": "run.",
+   "p": 4,
+   "start": 13.761,
+   "end": 14.049
+  },
+  {
+   "w": "And",
+   "p": 5,
+   "start": 14.249,
+   "end": 14.547
+  },
+  {
+   "w": "uphill?",
+   "p": 5,
+   "start": 14.547,
+   "end": 15.025
+  },
+  {
+   "w": "Fire",
+   "p": 5,
+   "start": 15.025,
+   "end": 15.383
+  },
+  {
+   "w": "sprints",
+   "p": 5,
+   "start": 15.383,
+   "end": 15.92
+  },
+  {
+   "w": "up",
+   "p": 5,
+   "start": 15.92,
+   "end": 16.159
+  },
+  {
+   "w": "slopes.",
+   "p": 5,
+   "start": 16.159,
+   "end": 16.636
+  },
+  {
+   "w": "Step",
+   "p": 6,
+   "start": 16.836,
+   "end": 17.255
+  },
+  {
+   "w": "one:",
+   "p": 6,
+   "start": 17.255,
+   "end": 17.603
+  },
+  {
+   "w": "leave",
+   "p": 6,
+   "start": 17.603,
+   "end": 18.091
+  },
+  {
+   "w": "early.",
+   "p": 6,
+   "start": 18.091,
+   "end": 18.58
+  },
+  {
+   "w": "Always.",
+   "p": 6,
+   "start": 18.58,
+   "end": 19.137
+  },
+  {
+   "w": "Embers",
+   "p": 7,
+   "start": 19.337,
+   "end": 19.778
+  },
+  {
+   "w": "can",
+   "p": 7,
+   "start": 19.778,
+   "end": 20.054
+  },
+  {
+   "w": "fly",
+   "p": 7,
+   "start": 20.054,
+   "end": 20.33
+  },
+  {
+   "w": "a",
+   "p": 7,
+   "start": 20.33,
+   "end": 20.495
+  },
+  {
+   "w": "mile",
+   "p": 7,
+   "start": 20.495,
+   "end": 20.826
+  },
+  {
+   "w": "ahead",
+   "p": 7,
+   "start": 20.826,
+   "end": 21.211
+  },
+  {
+   "w": "of",
+   "p": 7,
+   "start": 21.211,
+   "end": 21.432
+  },
+  {
+   "w": "the",
+   "p": 7,
+   "start": 21.432,
+   "end": 21.707
+  },
+  {
+   "w": "flames,",
+   "p": 7,
+   "start": 21.707,
+   "end": 22.148
+  },
+  {
+   "w": "and",
+   "p": 7,
+   "start": 22.148,
+   "end": 22.424
+  },
+  {
+   "w": "start",
+   "p": 7,
+   "start": 22.424,
+   "end": 22.81
+  },
+  {
+   "w": "new",
+   "p": 7,
+   "start": 22.81,
+   "end": 23.085
+  },
+  {
+   "w": "fires.",
+   "p": 7,
+   "start": 23.085,
+   "end": 23.471
+  },
+  {
+   "w": "So",
+   "p": 8,
+   "start": 23.671,
+   "end": 23.896
+  },
+  {
+   "w": "never",
+   "p": 8,
+   "start": 23.896,
+   "end": 24.288
+  },
+  {
+   "w": "wait",
+   "p": 8,
+   "start": 24.288,
+   "end": 24.625
+  },
+  {
+   "w": "until",
+   "p": 8,
+   "start": 24.625,
+   "end": 25.017
+  },
+  {
+   "w": "you",
+   "p": 8,
+   "start": 25.017,
+   "end": 25.298
+  },
+  {
+   "w": "can",
+   "p": 8,
+   "start": 25.298,
+   "end": 25.578
+  },
+  {
+   "w": "see",
+   "p": 8,
+   "start": 25.578,
+   "end": 25.859
+  },
+  {
+   "w": "it.",
+   "p": 8,
+   "start": 25.859,
+   "end": 26.083
+  },
+  {
+   "w": "But",
+   "p": 9,
+   "start": 26.283,
+   "end": 26.526
+  },
+  {
+   "w": "say",
+   "p": 9,
+   "start": 26.526,
+   "end": 26.768
+  },
+  {
+   "w": "you're",
+   "p": 9,
+   "start": 26.768,
+   "end": 27.108
+  },
+  {
+   "w": "trapped",
+   "p": 9,
+   "start": 27.108,
+   "end": 27.545
+  },
+  {
+   "w": "on",
+   "p": 9,
+   "start": 27.545,
+   "end": 27.74
+  },
+  {
+   "w": "foot.",
+   "p": 9,
+   "start": 27.74,
+   "end": 28.031
+  },
+  {
+   "w": "Step",
+   "p": 10,
+   "start": 28.211,
+   "end": 28.552
+  },
+  {
+   "w": "two:",
+   "p": 10,
+   "start": 28.552,
+   "end": 28.835
+  },
+  {
+   "w": "don't",
+   "p": 10,
+   "start": 28.835,
+   "end": 29.176
+  },
+  {
+   "w": "run",
+   "p": 10,
+   "start": 29.176,
+   "end": 29.46
+  },
+  {
+   "w": "uphill,",
+   "p": 10,
+   "start": 29.46,
+   "end": 29.914
+  },
+  {
+   "w": "and",
+   "p": 10,
+   "start": 29.914,
+   "end": 30.198
+  },
+  {
+   "w": "stay",
+   "p": 10,
+   "start": 30.198,
+   "end": 30.538
+  },
+  {
+   "w": "out",
+   "p": 10,
+   "start": 30.538,
+   "end": 30.822
+  },
+  {
+   "w": "of",
+   "p": 10,
+   "start": 30.822,
+   "end": 31.049
+  },
+  {
+   "w": "narrow",
+   "p": 10,
+   "start": 31.049,
+   "end": 31.503
+  },
+  {
+   "w": "canyons.",
+   "p": 10,
+   "start": 31.503,
+   "end": 32.014
+  },
+  {
+   "w": "They",
+   "p": 11,
+   "start": 32.214,
+   "end": 32.553
+  },
+  {
+   "w": "act",
+   "p": 11,
+   "start": 32.553,
+   "end": 32.836
+  },
+  {
+   "w": "like",
+   "p": 11,
+   "start": 32.836,
+   "end": 33.175
+  },
+  {
+   "w": "chimneys",
+   "p": 11,
+   "start": 33.175,
+   "end": 33.74
+  },
+  {
+   "w": "for",
+   "p": 11,
+   "start": 33.74,
+   "end": 34.023
+  },
+  {
+   "w": "fire.",
+   "p": 11,
+   "start": 34.023,
+   "end": 34.362
+  },
+  {
+   "w": "Step",
+   "p": 12,
+   "start": 34.562,
+   "end": 34.863
+  },
+  {
+   "w": "three:",
+   "p": 12,
+   "start": 34.863,
+   "end": 35.215
+  },
+  {
+   "w": "look",
+   "p": 12,
+   "start": 35.215,
+   "end": 35.516
+  },
+  {
+   "w": "for",
+   "p": 12,
+   "start": 35.516,
+   "end": 35.767
+  },
+  {
+   "w": "the",
+   "p": 12,
+   "start": 35.767,
+   "end": 36.019
+  },
+  {
+   "w": "black.",
+   "p": 12,
+   "start": 36.019,
+   "end": 36.37
+  },
+  {
+   "w": "Ground",
+   "p": 13,
+   "start": 36.55,
+   "end": 36.961
+  },
+  {
+   "w": "that",
+   "p": 13,
+   "start": 36.961,
+   "end": 37.269
+  },
+  {
+   "w": "already",
+   "p": 13,
+   "start": 37.269,
+   "end": 37.731
+  },
+  {
+   "w": "burned",
+   "p": 13,
+   "start": 37.731,
+   "end": 38.142
+  },
+  {
+   "w": "has",
+   "p": 13,
+   "start": 38.142,
+   "end": 38.398
+  },
+  {
+   "w": "nothing",
+   "p": 13,
+   "start": 38.398,
+   "end": 38.86
+  },
+  {
+   "w": "left",
+   "p": 13,
+   "start": 38.86,
+   "end": 39.168
+  },
+  {
+   "w": "to",
+   "p": 13,
+   "start": 39.168,
+   "end": 39.374
+  },
+  {
+   "w": "burn.",
+   "p": 13,
+   "start": 39.374,
+   "end": 39.682
+  },
+  {
+   "w": "A",
+   "p": 14,
+   "start": 39.882,
+   "end": 40.045
+  },
+  {
+   "w": "big",
+   "p": 14,
+   "start": 40.045,
+   "end": 40.318
+  },
+  {
+   "w": "bare",
+   "p": 14,
+   "start": 40.318,
+   "end": 40.646
+  },
+  {
+   "w": "clearing,",
+   "p": 14,
+   "start": 40.646,
+   "end": 41.192
+  },
+  {
+   "w": "or",
+   "p": 14,
+   "start": 41.192,
+   "end": 41.41
+  },
+  {
+   "w": "a",
+   "p": 14,
+   "start": 41.41,
+   "end": 41.574
+  },
+  {
+   "w": "lake,",
+   "p": 14,
+   "start": 41.574,
+   "end": 41.902
+  },
+  {
+   "w": "works",
+   "p": 14,
+   "start": 41.902,
+   "end": 42.284
+  },
+  {
+   "w": "too.",
+   "p": 14,
+   "start": 42.284,
+   "end": 42.557
+  },
+  {
+   "w": "Here's",
+   "p": 15,
+   "start": 42.757,
+   "end": 43.149
+  },
+  {
+   "w": "the",
+   "p": 15,
+   "start": 43.149,
+   "end": 43.428
+  },
+  {
+   "w": "surprise.",
+   "p": 15,
+   "start": 43.428,
+   "end": 43.988
+  },
+  {
+   "w": "Flames",
+   "p": 15,
+   "start": 43.988,
+   "end": 44.436
+  },
+  {
+   "w": "aren't",
+   "p": 15,
+   "start": 44.436,
+   "end": 44.828
+  },
+  {
+   "w": "the",
+   "p": 15,
+   "start": 44.828,
+   "end": 45.108
+  },
+  {
+   "w": "main",
+   "p": 15,
+   "start": 45.108,
+   "end": 45.444
+  },
+  {
+   "w": "killer.",
+   "p": 15,
+   "start": 45.444,
+   "end": 45.892
+  },
+  {
+   "w": "Heat",
+   "p": 16,
+   "start": 46.092,
+   "end": 46.463
+  },
+  {
+   "w": "and",
+   "p": 16,
+   "start": 46.463,
+   "end": 46.771
+  },
+  {
+   "w": "smoke",
+   "p": 16,
+   "start": 46.771,
+   "end": 47.204
+  },
+  {
+   "w": "are.",
+   "p": 16,
+   "start": 47.204,
+   "end": 47.512
+  },
+  {
+   "w": "So",
+   "p": 17,
+   "start": 47.712,
+   "end": 47.926
+  },
+  {
+   "w": "stay",
+   "p": 17,
+   "start": 47.926,
+   "end": 48.247
+  },
+  {
+   "w": "low,",
+   "p": 17,
+   "start": 48.247,
+   "end": 48.514
+  },
+  {
+   "w": "and",
+   "p": 17,
+   "start": 48.514,
+   "end": 48.781
+  },
+  {
+   "w": "cover",
+   "p": 17,
+   "start": 48.781,
+   "end": 49.155
+  },
+  {
+   "w": "your",
+   "p": 17,
+   "start": 49.155,
+   "end": 49.475
+  },
+  {
+   "w": "mouth",
+   "p": 17,
+   "start": 49.475,
+   "end": 49.849
+  },
+  {
+   "w": "with",
+   "p": 17,
+   "start": 49.849,
+   "end": 50.17
+  },
+  {
+   "w": "a",
+   "p": 17,
+   "start": 50.17,
+   "end": 50.33
+  },
+  {
+   "w": "wet",
+   "p": 17,
+   "start": 50.33,
+   "end": 50.597
+  },
+  {
+   "w": "cloth.",
+   "p": 17,
+   "start": 50.597,
+   "end": 50.971
+  },
+  {
+   "w": "Trapped",
+   "p": 18,
+   "start": 51.171,
+   "end": 51.668
+  },
+  {
+   "w": "in",
+   "p": 18,
+   "start": 51.668,
+   "end": 51.889
+  },
+  {
+   "w": "a",
+   "p": 18,
+   "start": 51.889,
+   "end": 52.055
+  },
+  {
+   "w": "car?",
+   "p": 18,
+   "start": 52.055,
+   "end": 52.331
+  },
+  {
+   "w": "Don't",
+   "p": 18,
+   "start": 52.331,
+   "end": 52.663
+  },
+  {
+   "w": "flee",
+   "p": 18,
+   "start": 52.663,
+   "end": 52.994
+  },
+  {
+   "w": "on",
+   "p": 18,
+   "start": 52.994,
+   "end": 53.215
+  },
+  {
+   "w": "foot.",
+   "p": 18,
+   "start": 53.215,
+   "end": 53.547
+  },
+  {
+   "w": "Park",
+   "p": 19,
+   "start": 53.747,
+   "end": 54.127
+  },
+  {
+   "w": "away",
+   "p": 19,
+   "start": 54.127,
+   "end": 54.506
+  },
+  {
+   "w": "from",
+   "p": 19,
+   "start": 54.506,
+   "end": 54.886
+  },
+  {
+   "w": "trees,",
+   "p": 19,
+   "start": 54.886,
+   "end": 55.329
+  },
+  {
+   "w": "windows",
+   "p": 19,
+   "start": 55.329,
+   "end": 55.899
+  },
+  {
+   "w": "up,",
+   "p": 19,
+   "start": 55.899,
+   "end": 56.152
+  },
+  {
+   "w": "vents",
+   "p": 19,
+   "start": 56.152,
+   "end": 56.595
+  },
+  {
+   "w": "closed.",
+   "p": 19,
+   "start": 56.595,
+   "end": 57.101
+  },
+  {
+   "w": "Lie",
+   "p": 20,
+   "start": 57.301,
+   "end": 57.556
+  },
+  {
+   "w": "on",
+   "p": 20,
+   "start": 57.556,
+   "end": 57.759
+  },
+  {
+   "w": "the",
+   "p": 20,
+   "start": 57.759,
+   "end": 58.014
+  },
+  {
+   "w": "floor",
+   "p": 20,
+   "start": 58.014,
+   "end": 58.37
+  },
+  {
+   "w": "under",
+   "p": 20,
+   "start": 58.37,
+   "end": 58.726
+  },
+  {
+   "w": "a",
+   "p": 20,
+   "start": 58.726,
+   "end": 58.879
+  },
+  {
+   "w": "blanket,",
+   "p": 20,
+   "start": 58.879,
+   "end": 59.337
+  },
+  {
+   "w": "while",
+   "p": 20,
+   "start": 59.337,
+   "end": 59.693
+  },
+  {
+   "w": "the",
+   "p": 20,
+   "start": 59.693,
+   "end": 59.947
+  },
+  {
+   "w": "front",
+   "p": 20,
+   "start": 59.947,
+   "end": 60.304
+  },
+  {
+   "w": "passes.",
+   "p": 20,
+   "start": 60.304,
+   "end": 60.711
+  },
+  {
+   "w": "It",
+   "p": 21,
+   "start": 60.911,
+   "end": 61.156
+  },
+  {
+   "w": "only",
+   "p": 21,
+   "start": 61.156,
+   "end": 61.523
+  },
+  {
+   "w": "lasts",
+   "p": 21,
+   "start": 61.523,
+   "end": 61.952
+  },
+  {
+   "w": "minutes.",
+   "p": 21,
+   "start": 61.952,
+   "end": 62.503
+  },
+  {
+   "w": "Radiant",
+   "p": 21,
+   "start": 62.503,
+   "end": 63.054
+  },
+  {
+   "w": "heat",
+   "p": 21,
+   "start": 63.054,
+   "end": 63.421
+  },
+  {
+   "w": "is",
+   "p": 21,
+   "start": 63.421,
+   "end": 63.666
+  },
+  {
+   "w": "what",
+   "p": 21,
+   "start": 63.666,
+   "end": 64.034
+  },
+  {
+   "w": "hurts.",
+   "p": 21,
+   "start": 64.034,
+   "end": 64.462
+  },
+  {
+   "w": "So",
+   "p": 22,
+   "start": 64.662,
+   "end": 64.866
+  },
+  {
+   "w": "could",
+   "p": 22,
+   "start": 64.866,
+   "end": 65.223
+  },
+  {
+   "w": "you",
+   "p": 22,
+   "start": 65.223,
+   "end": 65.477
+  },
+  {
+   "w": "survive?",
+   "p": 22,
+   "start": 65.477,
+   "end": 65.936
+  },
+  {
+   "w": "Maybe,",
+   "p": 22,
+   "start": 65.936,
+   "end": 66.292
+  },
+  {
+   "w": "if",
+   "p": 22,
+   "start": 66.292,
+   "end": 66.496
+  },
+  {
+   "w": "you",
+   "p": 22,
+   "start": 66.496,
+   "end": 66.751
+  },
+  {
+   "w": "leave",
+   "p": 22,
+   "start": 66.751,
+   "end": 67.107
+  },
+  {
+   "w": "early",
+   "p": 22,
+   "start": 67.107,
+   "end": 67.464
+  },
+  {
+   "w": "and",
+   "p": 22,
+   "start": 67.464,
+   "end": 67.718
+  },
+  {
+   "w": "head",
+   "p": 22,
+   "start": 67.718,
+   "end": 68.024
+  },
+  {
+   "w": "for",
+   "p": 22,
+   "start": 68.024,
+   "end": 68.279
+  },
+  {
+   "w": "the",
+   "p": 22,
+   "start": 68.279,
+   "end": 68.533
+  },
+  {
+   "w": "black.",
+   "p": 22,
+   "start": 68.533,
+   "end": 68.89
+  },
+  {
+   "w": "But",
+   "p": 23,
+   "start": 69.09,
+   "end": 69.342
+  },
+  {
+   "w": "the",
+   "p": 23,
+   "start": 69.342,
+   "end": 69.594
+  },
+  {
+   "w": "smoke",
+   "p": 23,
+   "start": 69.594,
+   "end": 69.947
+  },
+  {
+   "w": "is",
+   "p": 23,
+   "start": 69.947,
+   "end": 70.148
+  },
+  {
+   "w": "already",
+   "p": 23,
+   "start": 70.148,
+   "end": 70.602
+  },
+  {
+   "w": "here.",
+   "p": 23,
+   "start": 70.602,
+   "end": 70.904
+  },
+  {
+   "w": "What's",
+   "p": 23,
+   "start": 70.904,
+   "end": 71.257
+  },
+  {
+   "w": "your",
+   "p": 23,
+   "start": 71.257,
+   "end": 71.559
+  },
+  {
+   "w": "move?",
+   "p": 23,
+   "start": 71.559,
+   "end": 71.861
+  }
+ ]
+}
