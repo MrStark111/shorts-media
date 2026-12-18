@@ -1,0 +1,2485 @@
+{
+ "duration": 104.99858333333333,
+ "phrases": [
+  {
+   "i": 0,
+   "text": "In this town, every door opens a hundred times. Then it locks forever. Except mine.",
+   "start": 0.0,
+   "end": 3.923,
+   "voice": "am_liam",
+   "dlg": 0
+  },
+  {
+   "i": 1,
+   "text": "Every house has a number plate. Ninety-nine. Ninety-eight. Counting down.",
+   "start": 4.023,
+   "end": 7.27,
+   "voice": "am_liam",
+   "dlg": 0
+  },
+  {
+   "i": 2,
+   "text": "Ours is blank. So I use our door all day. In. Out. In. Out.",
+   "start": 7.37,
+   "end": 10.261,
+   "voice": "am_liam",
+   "dlg": 0
+  },
+  {
+   "i": 3,
+   "text": "Leo! Doors don't grow back!",
+   "start": 10.361,
+   "end": 11.824,
+   "voice": "am_adam",
+   "dlg": 1
+  },
+  {
+   "i": 4,
+   "text": "Mine never counts, Mr. Pike!",
+   "start": 11.944,
+   "end": 13.488,
+   "voice": "am_liam",
+   "dlg": 1
+  },
+  {
+   "i": 5,
+   "text": "Mr. Pike's plate says three. So he eats on his porch, and he never visits his sister.",
+   "start": 13.588,
+   "end": 17.64,
+   "voice": "am_liam",
+   "dlg": 0
+  },
+  {
+   "i": 6,
+   "text": "Mom gets home after midnight. Always through the kitchen window. She says it's faster.",
+   "start": 17.76,
+   "end": 21.631,
+   "voice": "am_liam",
+   "dlg": 0
+  },
+  {
+   "i": 7,
+   "text": "Her key ring has one tiny brass tag. I asked about it once.",
+   "start": 21.751,
+   "end": 24.986,
+   "voice": "am_liam",
+   "dlg": 0
+  },
+  {
+   "i": 8,
+   "text": "Doors are for people who need them, Leo.",
+   "start": 25.086,
+   "end": 27.892,
+   "voice": "af_nicole",
+   "dlg": 1
+  },
+  {
+   "i": 9,
+   "text": "Then Maya's plate hit one. We watched her family come home. Click. Locked. Forever.",
+   "start": 28.092,
+   "end": 31.752,
+   "voice": "am_liam",
+   "dlg": 0
+  },
+  {
+   "i": 10,
+   "text": "Suitcases on the sidewalk. Windows painted shut. Town rule.",
+   "start": 31.872,
+   "end": 34.924,
+   "voice": "am_liam",
+   "dlg": 0
+  },
+  {
+   "i": 11,
+   "text": "Leo, can we stay at yours? Just tonight?",
+   "start": 35.044,
+   "end": 37.301,
+   "voice": "af_sarah",
+   "dlg": 1
+  },
+  {
+   "i": 12,
+   "text": "Try number one. Everyone pushed Maya's door. Nothing.",
+   "start": 37.451,
+   "end": 39.918,
+   "voice": "am_liam",
+   "dlg": 0
+  },
+  {
+   "i": 13,
+   "text": "Try number two. Mr. Pike's tiny key. Nothing.",
+   "start": 40.018,
+   "end": 42.317,
+   "voice": "am_liam",
+   "dlg": 0
+  },
+  {
+   "i": 14,
+   "text": "Try number three. I begged our mayor. He said, Rules are rules, kid.",
+   "start": 42.417,
+   "end": 45.595,
+   "voice": "am_liam",
+   "dlg": 0
+  },
+  {
+   "i": 15,
+   "text": "So I ran home. Our door. Our blank plate. Maybe it could take them.",
+   "start": 45.715,
+   "end": 48.642,
+   "voice": "am_liam",
+   "dlg": 0
+  },
+  {
+   "i": 16,
+   "text": "I peeled the paint off the plate.",
+   "start": 48.762,
+   "end": 50.369,
+   "voice": "am_liam",
+   "dlg": 0
+  },
+  {
+   "i": 17,
+   "text": "Underneath, it said zero.",
+   "start": 50.569,
+   "end": 52.272,
+   "voice": "am_liam",
+   "dlg": 0
+  },
+  {
+   "i": 18,
+   "text": "Zero?! But I open it every day!",
+   "start": 52.672,
+   "end": 54.361,
+   "voice": "am_liam",
+   "dlg": 1
+  },
+  {
+   "i": 19,
+   "text": "I turned the knob. It opened. Because Mom's key was in the lock, glowing.",
+   "start": 54.461,
+   "end": 57.878,
+   "voice": "am_liam",
+   "dlg": 0
+  },
+  {
+   "i": 20,
+   "text": "A door can borrow openings from another door. Mom's bakery door gave ours its hundred. Every single morning.",
+   "start": 58.028,
+   "end": 63.553,
+   "voice": "am_liam",
+   "dlg": 0
+  },
+  {
+   "i": 21,
+   "text": "Until the bakery door hit zero too. That was nine years ago.",
+   "start": 63.673,
+   "end": 66.921,
+   "voice": "am_liam",
+   "dlg": 0
+  },
+  {
+   "i": 22,
+   "text": "Mom had been climbing through the window ever since.",
+   "start": 67.071,
+   "end": 69.451,
+   "voice": "am_liam",
+   "dlg": 0
+  },
+  {
+   "i": 23,
+   "text": "She didn't want me to count.",
+   "start": 69.651,
+   "end": 71.056,
+   "voice": "am_liam",
+   "dlg": 0
+  },
+  {
+   "i": 24,
+   "text": "Midnight. The window creaked. Mom stepped in, and found us all in the hall.",
+   "start": 71.456,
+   "end": 74.716,
+   "voice": "am_liam",
+   "dlg": 0
+  },
+  {
+   "i": 25,
+   "text": "Leo. You weren't supposed to see that.",
+   "start": 74.836,
+   "end": 77.214,
+   "voice": "af_nicole",
+   "dlg": 1
+  },
+  {
+   "i": 26,
+   "text": "Mom, why didn't you tell me?",
+   "start": 77.464,
+   "end": 78.838,
+   "voice": "am_liam",
+   "dlg": 1
+  },
+  {
+   "i": 27,
+   "text": "Doors are for people who need them, Leo. You needed one.",
+   "start": 79.038,
+   "end": 83.681,
+   "voice": "af_nicole",
+   "dlg": 1
+  },
+  {
+   "i": 28,
+   "text": "I took her screwdriver. And I took our door off its hinges.",
+   "start": 83.981,
+   "end": 86.684,
+   "voice": "am_liam",
+   "dlg": 0
+  },
+  {
+   "i": 29,
+   "text": "One. Two. Three screws. Thump.",
+   "start": 86.834,
+   "end": 88.457,
+   "voice": "am_liam",
+   "dlg": 0
+  },
+  {
+   "i": 30,
+   "text": "No door. Nothing left to count.",
+   "start": 88.707,
+   "end": 90.451,
+   "voice": "am_liam",
+   "dlg": 0
+  },
+  {
+   "i": 31,
+   "text": "Maya's family walked in. Then Mr. Pike. Then the whole street.",
+   "start": 90.651,
+   "end": 93.397,
+   "voice": "am_liam",
+   "dlg": 0
+  },
+  {
+   "i": 32,
+   "text": "Mom hung the brass tag on the empty frame.",
+   "start": 93.517,
+   "end": 95.719,
+   "voice": "am_liam",
+   "dlg": 0
+  },
+  {
+   "i": 33,
+   "text": "Now our house has no door. It has a doorway that never locks.",
+   "start": 95.869,
+   "end": 99.056,
+   "voice": "am_liam",
+   "dlg": 0
+  },
+  {
+   "i": 34,
+   "text": "Who would you hold the door for?",
+   "start": 99.256,
+   "end": 100.722,
+   "voice": "am_liam",
+   "dlg": 0
+  },
+  {
+   "i": 35,
+   "text": "In this town, every door opens a hundred times. Ours opens forever.",
+   "start": 100.922,
+   "end": 104.999,
+   "voice": "am_liam",
+   "dlg": 0
+  }
+ ],
+ "words": [
+  {
+   "w": "In",
+   "p": 0,
+   "start": 0.0,
+   "end": 0.165
+  },
+  {
+   "w": "this",
+   "p": 0,
+   "start": 0.165,
+   "end": 0.413
+  },
+  {
+   "w": "town,",
+   "p": 0,
+   "start": 0.413,
+   "end": 0.661
+  },
+  {
+   "w": "every",
+   "p": 0,
+   "start": 0.661,
+   "end": 0.95
+  },
+  {
+   "w": "door",
+   "p": 0,
+   "start": 0.95,
+   "end": 1.197
+  },
+  {
+   "w": "opens",
+   "p": 0,
+   "start": 1.197,
+   "end": 1.487
+  },
+  {
+   "w": "a",
+   "p": 0,
+   "start": 1.487,
+   "end": 1.61
+  },
+  {
+   "w": "hundred",
+   "p": 0,
+   "start": 1.61,
+   "end": 1.982
+  },
+  {
+   "w": "times.",
+   "p": 0,
+   "start": 1.982,
+   "end": 2.271
+  },
+  {
+   "w": "Then",
+   "p": 0,
+   "start": 2.271,
+   "end": 2.519
+  },
+  {
+   "w": "it",
+   "p": 0,
+   "start": 2.519,
+   "end": 2.684
+  },
+  {
+   "w": "locks",
+   "p": 0,
+   "start": 2.684,
+   "end": 2.973
+  },
+  {
+   "w": "forever.",
+   "p": 0,
+   "start": 2.973,
+   "end": 3.345
+  },
+  {
+   "w": "Except",
+   "p": 0,
+   "start": 3.345,
+   "end": 3.675
+  },
+  {
+   "w": "mine.",
+   "p": 0,
+   "start": 3.675,
+   "end": 3.923
+  },
+  {
+   "w": "Every",
+   "p": 1,
+   "start": 4.023,
+   "end": 4.314
+  },
+  {
+   "w": "house",
+   "p": 1,
+   "start": 4.314,
+   "end": 4.606
+  },
+  {
+   "w": "has",
+   "p": 1,
+   "start": 4.606,
+   "end": 4.814
+  },
+  {
+   "w": "a",
+   "p": 1,
+   "start": 4.814,
+   "end": 4.939
+  },
+  {
+   "w": "number",
+   "p": 1,
+   "start": 4.939,
+   "end": 5.272
+  },
+  {
+   "w": "plate.",
+   "p": 1,
+   "start": 5.272,
+   "end": 5.563
+  },
+  {
+   "w": "Ninety-nine.",
+   "p": 1,
+   "start": 5.563,
+   "end": 6.062
+  },
+  {
+   "w": "Ninety-eight.",
+   "p": 1,
+   "start": 6.062,
+   "end": 6.604
+  },
+  {
+   "w": "Counting",
+   "p": 1,
+   "start": 6.604,
+   "end": 7.02
+  },
+  {
+   "w": "down.",
+   "p": 1,
+   "start": 7.02,
+   "end": 7.27
+  },
+  {
+   "w": "Ours",
+   "p": 2,
+   "start": 7.37,
+   "end": 7.625
+  },
+  {
+   "w": "is",
+   "p": 2,
+   "start": 7.625,
+   "end": 7.795
+  },
+  {
+   "w": "blank.",
+   "p": 2,
+   "start": 7.795,
+   "end": 8.092
+  },
+  {
+   "w": "So",
+   "p": 2,
+   "start": 8.092,
+   "end": 8.262
+  },
+  {
+   "w": "I",
+   "p": 2,
+   "start": 8.262,
+   "end": 8.39
+  },
+  {
+   "w": "use",
+   "p": 2,
+   "start": 8.39,
+   "end": 8.602
+  },
+  {
+   "w": "our",
+   "p": 2,
+   "start": 8.602,
+   "end": 8.815
+  },
+  {
+   "w": "door",
+   "p": 2,
+   "start": 8.815,
+   "end": 9.07
+  },
+  {
+   "w": "all",
+   "p": 2,
+   "start": 9.07,
+   "end": 9.283
+  },
+  {
+   "w": "day.",
+   "p": 2,
+   "start": 9.283,
+   "end": 9.495
+  },
+  {
+   "w": "In.",
+   "p": 2,
+   "start": 9.495,
+   "end": 9.665
+  },
+  {
+   "w": "Out.",
+   "p": 2,
+   "start": 9.665,
+   "end": 9.878
+  },
+  {
+   "w": "In.",
+   "p": 2,
+   "start": 9.878,
+   "end": 10.048
+  },
+  {
+   "w": "Out.",
+   "p": 2,
+   "start": 10.048,
+   "end": 10.26
+  },
+  {
+   "w": "Leo!",
+   "p": 3,
+   "start": 10.361,
+   "end": 10.604
+  },
+  {
+   "w": "Doors",
+   "p": 3,
+   "start": 10.604,
+   "end": 10.946
+  },
+  {
+   "w": "don't",
+   "p": 3,
+   "start": 10.946,
+   "end": 11.239
+  },
+  {
+   "w": "grow",
+   "p": 3,
+   "start": 11.239,
+   "end": 11.531
+  },
+  {
+   "w": "back!",
+   "p": 3,
+   "start": 11.531,
+   "end": 11.824
+  },
+  {
+   "w": "Mine",
+   "p": 4,
+   "start": 11.944,
+   "end": 12.243
+  },
+  {
+   "w": "never",
+   "p": 4,
+   "start": 12.243,
+   "end": 12.591
+  },
+  {
+   "w": "counts,",
+   "p": 4,
+   "start": 12.591,
+   "end": 12.99
+  },
+  {
+   "w": "Mr.",
+   "p": 4,
+   "start": 12.99,
+   "end": 13.189
+  },
+  {
+   "w": "Pike!",
+   "p": 4,
+   "start": 13.189,
+   "end": 13.488
+  },
+  {
+   "w": "Mr.",
+   "p": 5,
+   "start": 13.588,
+   "end": 13.753
+  },
+  {
+   "w": "Pike's",
+   "p": 5,
+   "start": 13.753,
+   "end": 14.043
+  },
+  {
+   "w": "plate",
+   "p": 5,
+   "start": 14.043,
+   "end": 14.332
+  },
+  {
+   "w": "says",
+   "p": 5,
+   "start": 14.332,
+   "end": 14.58
+  },
+  {
+   "w": "three.",
+   "p": 5,
+   "start": 14.58,
+   "end": 14.87
+  },
+  {
+   "w": "So",
+   "p": 5,
+   "start": 14.87,
+   "end": 15.035
+  },
+  {
+   "w": "he",
+   "p": 5,
+   "start": 15.035,
+   "end": 15.2
+  },
+  {
+   "w": "eats",
+   "p": 5,
+   "start": 15.2,
+   "end": 15.448
+  },
+  {
+   "w": "on",
+   "p": 5,
+   "start": 15.448,
+   "end": 15.614
+  },
+  {
+   "w": "his",
+   "p": 5,
+   "start": 15.614,
+   "end": 15.821
+  },
+  {
+   "w": "porch,",
+   "p": 5,
+   "start": 15.821,
+   "end": 16.11
+  },
+  {
+   "w": "and",
+   "p": 5,
+   "start": 16.11,
+   "end": 16.317
+  },
+  {
+   "w": "he",
+   "p": 5,
+   "start": 16.317,
+   "end": 16.482
+  },
+  {
+   "w": "never",
+   "p": 5,
+   "start": 16.482,
+   "end": 16.771
+  },
+  {
+   "w": "visits",
+   "p": 5,
+   "start": 16.771,
+   "end": 17.102
+  },
+  {
+   "w": "his",
+   "p": 5,
+   "start": 17.102,
+   "end": 17.309
+  },
+  {
+   "w": "sister.",
+   "p": 5,
+   "start": 17.309,
+   "end": 17.64
+  },
+  {
+   "w": "Mom",
+   "p": 6,
+   "start": 17.76,
+   "end": 17.959
+  },
+  {
+   "w": "gets",
+   "p": 6,
+   "start": 17.959,
+   "end": 18.199
+  },
+  {
+   "w": "home",
+   "p": 6,
+   "start": 18.199,
+   "end": 18.438
+  },
+  {
+   "w": "after",
+   "p": 6,
+   "start": 18.438,
+   "end": 18.718
+  },
+  {
+   "w": "midnight.",
+   "p": 6,
+   "start": 18.718,
+   "end": 19.117
+  },
+  {
+   "w": "Always",
+   "p": 6,
+   "start": 19.117,
+   "end": 19.436
+  },
+  {
+   "w": "through",
+   "p": 6,
+   "start": 19.436,
+   "end": 19.795
+  },
+  {
+   "w": "the",
+   "p": 6,
+   "start": 19.795,
+   "end": 19.995
+  },
+  {
+   "w": "kitchen",
+   "p": 6,
+   "start": 19.995,
+   "end": 20.354
+  },
+  {
+   "w": "window.",
+   "p": 6,
+   "start": 20.354,
+   "end": 20.673
+  },
+  {
+   "w": "She",
+   "p": 6,
+   "start": 20.673,
+   "end": 20.872
+  },
+  {
+   "w": "says",
+   "p": 6,
+   "start": 20.872,
+   "end": 21.112
+  },
+  {
+   "w": "it's",
+   "p": 6,
+   "start": 21.112,
+   "end": 21.311
+  },
+  {
+   "w": "faster.",
+   "p": 6,
+   "start": 21.311,
+   "end": 21.631
+  },
+  {
+   "w": "Her",
+   "p": 7,
+   "start": 21.751,
+   "end": 21.979
+  },
+  {
+   "w": "key",
+   "p": 7,
+   "start": 21.979,
+   "end": 22.206
+  },
+  {
+   "w": "ring",
+   "p": 7,
+   "start": 22.206,
+   "end": 22.48
+  },
+  {
+   "w": "has",
+   "p": 7,
+   "start": 22.48,
+   "end": 22.708
+  },
+  {
+   "w": "one",
+   "p": 7,
+   "start": 22.708,
+   "end": 22.935
+  },
+  {
+   "w": "tiny",
+   "p": 7,
+   "start": 22.935,
+   "end": 23.209
+  },
+  {
+   "w": "brass",
+   "p": 7,
+   "start": 23.209,
+   "end": 23.528
+  },
+  {
+   "w": "tag.",
+   "p": 7,
+   "start": 23.528,
+   "end": 23.755
+  },
+  {
+   "w": "I",
+   "p": 7,
+   "start": 23.755,
+   "end": 23.892
+  },
+  {
+   "w": "asked",
+   "p": 7,
+   "start": 23.892,
+   "end": 24.211
+  },
+  {
+   "w": "about",
+   "p": 7,
+   "start": 24.211,
+   "end": 24.53
+  },
+  {
+   "w": "it",
+   "p": 7,
+   "start": 24.53,
+   "end": 24.712
+  },
+  {
+   "w": "once.",
+   "p": 7,
+   "start": 24.712,
+   "end": 24.986
+  },
+  {
+   "w": "Doors",
+   "p": 8,
+   "start": 25.086,
+   "end": 25.504
+  },
+  {
+   "w": "are",
+   "p": 8,
+   "start": 25.504,
+   "end": 25.802
+  },
+  {
+   "w": "for",
+   "p": 8,
+   "start": 25.802,
+   "end": 26.101
+  },
+  {
+   "w": "people",
+   "p": 8,
+   "start": 26.101,
+   "end": 26.578
+  },
+  {
+   "w": "who",
+   "p": 8,
+   "start": 26.578,
+   "end": 26.877
+  },
+  {
+   "w": "need",
+   "p": 8,
+   "start": 26.877,
+   "end": 27.235
+  },
+  {
+   "w": "them,",
+   "p": 8,
+   "start": 27.235,
+   "end": 27.593
+  },
+  {
+   "w": "Leo.",
+   "p": 8,
+   "start": 27.593,
+   "end": 27.892
+  },
+  {
+   "w": "Then",
+   "p": 9,
+   "start": 28.092,
+   "end": 28.331
+  },
+  {
+   "w": "Maya's",
+   "p": 9,
+   "start": 28.331,
+   "end": 28.609
+  },
+  {
+   "w": "plate",
+   "p": 9,
+   "start": 28.609,
+   "end": 28.888
+  },
+  {
+   "w": "hit",
+   "p": 9,
+   "start": 28.888,
+   "end": 29.087
+  },
+  {
+   "w": "one.",
+   "p": 9,
+   "start": 29.087,
+   "end": 29.286
+  },
+  {
+   "w": "We",
+   "p": 9,
+   "start": 29.286,
+   "end": 29.445
+  },
+  {
+   "w": "watched",
+   "p": 9,
+   "start": 29.445,
+   "end": 29.803
+  },
+  {
+   "w": "her",
+   "p": 9,
+   "start": 29.803,
+   "end": 30.002
+  },
+  {
+   "w": "family",
+   "p": 9,
+   "start": 30.002,
+   "end": 30.32
+  },
+  {
+   "w": "come",
+   "p": 9,
+   "start": 30.32,
+   "end": 30.559
+  },
+  {
+   "w": "home.",
+   "p": 9,
+   "start": 30.559,
+   "end": 30.797
+  },
+  {
+   "w": "Click.",
+   "p": 9,
+   "start": 30.797,
+   "end": 31.076
+  },
+  {
+   "w": "Locked.",
+   "p": 9,
+   "start": 31.076,
+   "end": 31.394
+  },
+  {
+   "w": "Forever.",
+   "p": 9,
+   "start": 31.394,
+   "end": 31.752
+  },
+  {
+   "w": "Suitcases",
+   "p": 10,
+   "start": 31.872,
+   "end": 32.381
+  },
+  {
+   "w": "on",
+   "p": 10,
+   "start": 32.381,
+   "end": 32.566
+  },
+  {
+   "w": "the",
+   "p": 10,
+   "start": 32.566,
+   "end": 32.797
+  },
+  {
+   "w": "sidewalk.",
+   "p": 10,
+   "start": 32.797,
+   "end": 33.259
+  },
+  {
+   "w": "Windows",
+   "p": 10,
+   "start": 33.259,
+   "end": 33.676
+  },
+  {
+   "w": "painted",
+   "p": 10,
+   "start": 33.676,
+   "end": 34.092
+  },
+  {
+   "w": "shut.",
+   "p": 10,
+   "start": 34.092,
+   "end": 34.369
+  },
+  {
+   "w": "Town",
+   "p": 10,
+   "start": 34.369,
+   "end": 34.647
+  },
+  {
+   "w": "rule.",
+   "p": 10,
+   "start": 34.647,
+   "end": 34.924
+  },
+  {
+   "w": "Leo,",
+   "p": 11,
+   "start": 35.044,
+   "end": 35.289
+  },
+  {
+   "w": "can",
+   "p": 11,
+   "start": 35.289,
+   "end": 35.535
+  },
+  {
+   "w": "we",
+   "p": 11,
+   "start": 35.535,
+   "end": 35.731
+  },
+  {
+   "w": "stay",
+   "p": 11,
+   "start": 35.731,
+   "end": 36.025
+  },
+  {
+   "w": "at",
+   "p": 11,
+   "start": 36.025,
+   "end": 36.222
+  },
+  {
+   "w": "yours?",
+   "p": 11,
+   "start": 36.222,
+   "end": 36.565
+  },
+  {
+   "w": "Just",
+   "p": 11,
+   "start": 36.565,
+   "end": 36.859
+  },
+  {
+   "w": "tonight?",
+   "p": 11,
+   "start": 36.859,
+   "end": 37.301
+  },
+  {
+   "w": "Try",
+   "p": 12,
+   "start": 37.451,
+   "end": 37.664
+  },
+  {
+   "w": "number",
+   "p": 12,
+   "start": 37.664,
+   "end": 38.004
+  },
+  {
+   "w": "one.",
+   "p": 12,
+   "start": 38.004,
+   "end": 38.216
+  },
+  {
+   "w": "Everyone",
+   "p": 12,
+   "start": 38.216,
+   "end": 38.642
+  },
+  {
+   "w": "pushed",
+   "p": 12,
+   "start": 38.642,
+   "end": 38.982
+  },
+  {
+   "w": "Maya's",
+   "p": 12,
+   "start": 38.982,
+   "end": 39.28
+  },
+  {
+   "w": "door.",
+   "p": 12,
+   "start": 39.28,
+   "end": 39.535
+  },
+  {
+   "w": "Nothing.",
+   "p": 12,
+   "start": 39.535,
+   "end": 39.918
+  },
+  {
+   "w": "Try",
+   "p": 13,
+   "start": 40.018,
+   "end": 40.252
+  },
+  {
+   "w": "number",
+   "p": 13,
+   "start": 40.252,
+   "end": 40.628
+  },
+  {
+   "w": "two.",
+   "p": 13,
+   "start": 40.628,
+   "end": 40.862
+  },
+  {
+   "w": "Mr.",
+   "p": 13,
+   "start": 40.862,
+   "end": 41.05
+  },
+  {
+   "w": "Pike's",
+   "p": 13,
+   "start": 41.05,
+   "end": 41.378
+  },
+  {
+   "w": "tiny",
+   "p": 13,
+   "start": 41.378,
+   "end": 41.66
+  },
+  {
+   "w": "key.",
+   "p": 13,
+   "start": 41.66,
+   "end": 41.894
+  },
+  {
+   "w": "Nothing.",
+   "p": 13,
+   "start": 41.894,
+   "end": 42.317
+  },
+  {
+   "w": "Try",
+   "p": 14,
+   "start": 42.417,
+   "end": 42.623
+  },
+  {
+   "w": "number",
+   "p": 14,
+   "start": 42.623,
+   "end": 42.953
+  },
+  {
+   "w": "three.",
+   "p": 14,
+   "start": 42.953,
+   "end": 43.242
+  },
+  {
+   "w": "I",
+   "p": 14,
+   "start": 43.242,
+   "end": 43.366
+  },
+  {
+   "w": "begged",
+   "p": 14,
+   "start": 43.366,
+   "end": 43.696
+  },
+  {
+   "w": "our",
+   "p": 14,
+   "start": 43.696,
+   "end": 43.902
+  },
+  {
+   "w": "mayor.",
+   "p": 14,
+   "start": 43.902,
+   "end": 44.191
+  },
+  {
+   "w": "He",
+   "p": 14,
+   "start": 44.191,
+   "end": 44.356
+  },
+  {
+   "w": "said,",
+   "p": 14,
+   "start": 44.356,
+   "end": 44.604
+  },
+  {
+   "w": "Rules",
+   "p": 14,
+   "start": 44.604,
+   "end": 44.893
+  },
+  {
+   "w": "are",
+   "p": 14,
+   "start": 44.893,
+   "end": 45.099
+  },
+  {
+   "w": "rules,",
+   "p": 14,
+   "start": 45.099,
+   "end": 45.388
+  },
+  {
+   "w": "kid.",
+   "p": 14,
+   "start": 45.388,
+   "end": 45.595
+  },
+  {
+   "w": "So",
+   "p": 15,
+   "start": 45.715,
+   "end": 45.865
+  },
+  {
+   "w": "I",
+   "p": 15,
+   "start": 45.865,
+   "end": 45.977
+  },
+  {
+   "w": "ran",
+   "p": 15,
+   "start": 45.977,
+   "end": 46.165
+  },
+  {
+   "w": "home.",
+   "p": 15,
+   "start": 46.165,
+   "end": 46.39
+  },
+  {
+   "w": "Our",
+   "p": 15,
+   "start": 46.39,
+   "end": 46.578
+  },
+  {
+   "w": "door.",
+   "p": 15,
+   "start": 46.578,
+   "end": 46.803
+  },
+  {
+   "w": "Our",
+   "p": 15,
+   "start": 46.803,
+   "end": 46.991
+  },
+  {
+   "w": "blank",
+   "p": 15,
+   "start": 46.991,
+   "end": 47.253
+  },
+  {
+   "w": "plate.",
+   "p": 15,
+   "start": 47.253,
+   "end": 47.516
+  },
+  {
+   "w": "Maybe",
+   "p": 15,
+   "start": 47.516,
+   "end": 47.779
+  },
+  {
+   "w": "it",
+   "p": 15,
+   "start": 47.779,
+   "end": 47.929
+  },
+  {
+   "w": "could",
+   "p": 15,
+   "start": 47.929,
+   "end": 48.191
+  },
+  {
+   "w": "take",
+   "p": 15,
+   "start": 48.191,
+   "end": 48.417
+  },
+  {
+   "w": "them.",
+   "p": 15,
+   "start": 48.417,
+   "end": 48.642
+  },
+  {
+   "w": "I",
+   "p": 16,
+   "start": 48.762,
+   "end": 48.882
+  },
+  {
+   "w": "peeled",
+   "p": 16,
+   "start": 48.882,
+   "end": 49.204
+  },
+  {
+   "w": "the",
+   "p": 16,
+   "start": 49.204,
+   "end": 49.405
+  },
+  {
+   "w": "paint",
+   "p": 16,
+   "start": 49.405,
+   "end": 49.686
+  },
+  {
+   "w": "off",
+   "p": 16,
+   "start": 49.686,
+   "end": 49.887
+  },
+  {
+   "w": "the",
+   "p": 16,
+   "start": 49.887,
+   "end": 50.088
+  },
+  {
+   "w": "plate.",
+   "p": 16,
+   "start": 50.088,
+   "end": 50.369
+  },
+  {
+   "w": "Underneath,",
+   "p": 17,
+   "start": 50.569,
+   "end": 51.299
+  },
+  {
+   "w": "it",
+   "p": 17,
+   "start": 51.299,
+   "end": 51.542
+  },
+  {
+   "w": "said",
+   "p": 17,
+   "start": 51.542,
+   "end": 51.907
+  },
+  {
+   "w": "zero.",
+   "p": 17,
+   "start": 51.907,
+   "end": 52.272
+  },
+  {
+   "w": "Zero?!",
+   "p": 18,
+   "start": 52.672,
+   "end": 52.954
+  },
+  {
+   "w": "But",
+   "p": 18,
+   "start": 52.954,
+   "end": 53.188
+  },
+  {
+   "w": "I",
+   "p": 18,
+   "start": 53.188,
+   "end": 53.329
+  },
+  {
+   "w": "open",
+   "p": 18,
+   "start": 53.329,
+   "end": 53.61
+  },
+  {
+   "w": "it",
+   "p": 18,
+   "start": 53.61,
+   "end": 53.798
+  },
+  {
+   "w": "every",
+   "p": 18,
+   "start": 53.798,
+   "end": 54.126
+  },
+  {
+   "w": "day!",
+   "p": 18,
+   "start": 54.126,
+   "end": 54.361
+  },
+  {
+   "w": "I",
+   "p": 19,
+   "start": 54.461,
+   "end": 54.585
+  },
+  {
+   "w": "turned",
+   "p": 19,
+   "start": 54.585,
+   "end": 54.914
+  },
+  {
+   "w": "the",
+   "p": 19,
+   "start": 54.914,
+   "end": 55.12
+  },
+  {
+   "w": "knob.",
+   "p": 19,
+   "start": 55.12,
+   "end": 55.367
+  },
+  {
+   "w": "It",
+   "p": 19,
+   "start": 55.367,
+   "end": 55.531
+  },
+  {
+   "w": "opened.",
+   "p": 19,
+   "start": 55.531,
+   "end": 55.861
+  },
+  {
+   "w": "Because",
+   "p": 19,
+   "start": 55.861,
+   "end": 56.231
+  },
+  {
+   "w": "Mom's",
+   "p": 19,
+   "start": 56.231,
+   "end": 56.478
+  },
+  {
+   "w": "key",
+   "p": 19,
+   "start": 56.478,
+   "end": 56.684
+  },
+  {
+   "w": "was",
+   "p": 19,
+   "start": 56.684,
+   "end": 56.89
+  },
+  {
+   "w": "in",
+   "p": 19,
+   "start": 56.89,
+   "end": 57.055
+  },
+  {
+   "w": "the",
+   "p": 19,
+   "start": 57.055,
+   "end": 57.26
+  },
+  {
+   "w": "lock,",
+   "p": 19,
+   "start": 57.26,
+   "end": 57.507
+  },
+  {
+   "w": "glowing.",
+   "p": 19,
+   "start": 57.507,
+   "end": 57.878
+  },
+  {
+   "w": "A",
+   "p": 20,
+   "start": 58.028,
+   "end": 58.163
+  },
+  {
+   "w": "door",
+   "p": 20,
+   "start": 58.163,
+   "end": 58.432
+  },
+  {
+   "w": "can",
+   "p": 20,
+   "start": 58.432,
+   "end": 58.657
+  },
+  {
+   "w": "borrow",
+   "p": 20,
+   "start": 58.657,
+   "end": 59.016
+  },
+  {
+   "w": "openings",
+   "p": 20,
+   "start": 59.016,
+   "end": 59.465
+  },
+  {
+   "w": "from",
+   "p": 20,
+   "start": 59.465,
+   "end": 59.735
+  },
+  {
+   "w": "another",
+   "p": 20,
+   "start": 59.735,
+   "end": 60.139
+  },
+  {
+   "w": "door.",
+   "p": 20,
+   "start": 60.139,
+   "end": 60.409
+  },
+  {
+   "w": "Mom's",
+   "p": 20,
+   "start": 60.409,
+   "end": 60.678
+  },
+  {
+   "w": "bakery",
+   "p": 20,
+   "start": 60.678,
+   "end": 61.038
+  },
+  {
+   "w": "door",
+   "p": 20,
+   "start": 61.038,
+   "end": 61.307
+  },
+  {
+   "w": "gave",
+   "p": 20,
+   "start": 61.307,
+   "end": 61.577
+  },
+  {
+   "w": "ours",
+   "p": 20,
+   "start": 61.577,
+   "end": 61.846
+  },
+  {
+   "w": "its",
+   "p": 20,
+   "start": 61.846,
+   "end": 62.071
+  },
+  {
+   "w": "hundred.",
+   "p": 20,
+   "start": 62.071,
+   "end": 62.475
+  },
+  {
+   "w": "Every",
+   "p": 20,
+   "start": 62.475,
+   "end": 62.79
+  },
+  {
+   "w": "single",
+   "p": 20,
+   "start": 62.79,
+   "end": 63.149
+  },
+  {
+   "w": "morning.",
+   "p": 20,
+   "start": 63.149,
+   "end": 63.553
+  },
+  {
+   "w": "Until",
+   "p": 21,
+   "start": 63.673,
+   "end": 63.994
+  },
+  {
+   "w": "the",
+   "p": 21,
+   "start": 63.994,
+   "end": 64.222
+  },
+  {
+   "w": "bakery",
+   "p": 21,
+   "start": 64.222,
+   "end": 64.588
+  },
+  {
+   "w": "door",
+   "p": 21,
+   "start": 64.588,
+   "end": 64.863
+  },
+  {
+   "w": "hit",
+   "p": 21,
+   "start": 64.863,
+   "end": 65.091
+  },
+  {
+   "w": "zero",
+   "p": 21,
+   "start": 65.091,
+   "end": 65.366
+  },
+  {
+   "w": "too.",
+   "p": 21,
+   "start": 65.366,
+   "end": 65.595
+  },
+  {
+   "w": "That",
+   "p": 21,
+   "start": 65.595,
+   "end": 65.869
+  },
+  {
+   "w": "was",
+   "p": 21,
+   "start": 65.869,
+   "end": 66.098
+  },
+  {
+   "w": "nine",
+   "p": 21,
+   "start": 66.098,
+   "end": 66.372
+  },
+  {
+   "w": "years",
+   "p": 21,
+   "start": 66.372,
+   "end": 66.692
+  },
+  {
+   "w": "ago.",
+   "p": 21,
+   "start": 66.692,
+   "end": 66.921
+  },
+  {
+   "w": "Mom",
+   "p": 22,
+   "start": 67.071,
+   "end": 67.266
+  },
+  {
+   "w": "had",
+   "p": 22,
+   "start": 67.266,
+   "end": 67.461
+  },
+  {
+   "w": "been",
+   "p": 22,
+   "start": 67.461,
+   "end": 67.695
+  },
+  {
+   "w": "climbing",
+   "p": 22,
+   "start": 67.695,
+   "end": 68.086
+  },
+  {
+   "w": "through",
+   "p": 22,
+   "start": 68.086,
+   "end": 68.437
+  },
+  {
+   "w": "the",
+   "p": 22,
+   "start": 68.437,
+   "end": 68.632
+  },
+  {
+   "w": "window",
+   "p": 22,
+   "start": 68.632,
+   "end": 68.944
+  },
+  {
+   "w": "ever",
+   "p": 22,
+   "start": 68.944,
+   "end": 69.178
+  },
+  {
+   "w": "since.",
+   "p": 22,
+   "start": 69.178,
+   "end": 69.451
+  },
+  {
+   "w": "She",
+   "p": 23,
+   "start": 69.651,
+   "end": 69.864
+  },
+  {
+   "w": "didn't",
+   "p": 23,
+   "start": 69.864,
+   "end": 70.162
+  },
+  {
+   "w": "want",
+   "p": 23,
+   "start": 70.162,
+   "end": 70.418
+  },
+  {
+   "w": "me",
+   "p": 23,
+   "start": 70.418,
+   "end": 70.588
+  },
+  {
+   "w": "to",
+   "p": 23,
+   "start": 70.588,
+   "end": 70.758
+  },
+  {
+   "w": "count.",
+   "p": 23,
+   "start": 70.758,
+   "end": 71.056
+  },
+  {
+   "w": "Midnight.",
+   "p": 24,
+   "start": 71.456,
+   "end": 71.835
+  },
+  {
+   "w": "The",
+   "p": 24,
+   "start": 71.835,
+   "end": 72.025
+  },
+  {
+   "w": "window",
+   "p": 24,
+   "start": 72.025,
+   "end": 72.328
+  },
+  {
+   "w": "creaked.",
+   "p": 24,
+   "start": 72.328,
+   "end": 72.669
+  },
+  {
+   "w": "Mom",
+   "p": 24,
+   "start": 72.669,
+   "end": 72.859
+  },
+  {
+   "w": "stepped",
+   "p": 24,
+   "start": 72.859,
+   "end": 73.2
+  },
+  {
+   "w": "in,",
+   "p": 24,
+   "start": 73.2,
+   "end": 73.352
+  },
+  {
+   "w": "and",
+   "p": 24,
+   "start": 73.352,
+   "end": 73.541
+  },
+  {
+   "w": "found",
+   "p": 24,
+   "start": 73.541,
+   "end": 73.807
+  },
+  {
+   "w": "us",
+   "p": 24,
+   "start": 73.807,
+   "end": 73.958
+  },
+  {
+   "w": "all",
+   "p": 24,
+   "start": 73.958,
+   "end": 74.148
+  },
+  {
+   "w": "in",
+   "p": 24,
+   "start": 74.148,
+   "end": 74.299
+  },
+  {
+   "w": "the",
+   "p": 24,
+   "start": 74.299,
+   "end": 74.489
+  },
+  {
+   "w": "hall.",
+   "p": 24,
+   "start": 74.489,
+   "end": 74.716
+  },
+  {
+   "w": "Leo.",
+   "p": 25,
+   "start": 74.836,
+   "end": 75.113
+  },
+  {
+   "w": "You",
+   "p": 25,
+   "start": 75.113,
+   "end": 75.389
+  },
+  {
+   "w": "weren't",
+   "p": 25,
+   "start": 75.389,
+   "end": 75.832
+  },
+  {
+   "w": "supposed",
+   "p": 25,
+   "start": 75.832,
+   "end": 76.385
+  },
+  {
+   "w": "to",
+   "p": 25,
+   "start": 76.385,
+   "end": 76.606
+  },
+  {
+   "w": "see",
+   "p": 25,
+   "start": 76.606,
+   "end": 76.883
+  },
+  {
+   "w": "that.",
+   "p": 25,
+   "start": 76.883,
+   "end": 77.214
+  },
+  {
+   "w": "Mom,",
+   "p": 26,
+   "start": 77.464,
+   "end": 77.679
+  },
+  {
+   "w": "why",
+   "p": 26,
+   "start": 77.679,
+   "end": 77.894
+  },
+  {
+   "w": "didn't",
+   "p": 26,
+   "start": 77.894,
+   "end": 78.194
+  },
+  {
+   "w": "you",
+   "p": 26,
+   "start": 78.194,
+   "end": 78.409
+  },
+  {
+   "w": "tell",
+   "p": 26,
+   "start": 78.409,
+   "end": 78.667
+  },
+  {
+   "w": "me?",
+   "p": 26,
+   "start": 78.667,
+   "end": 78.838
+  },
+  {
+   "w": "Doors",
+   "p": 27,
+   "start": 79.038,
+   "end": 79.538
+  },
+  {
+   "w": "are",
+   "p": 27,
+   "start": 79.538,
+   "end": 79.895
+  },
+  {
+   "w": "for",
+   "p": 27,
+   "start": 79.895,
+   "end": 80.252
+  },
+  {
+   "w": "people",
+   "p": 27,
+   "start": 80.252,
+   "end": 80.824
+  },
+  {
+   "w": "who",
+   "p": 27,
+   "start": 80.824,
+   "end": 81.181
+  },
+  {
+   "w": "need",
+   "p": 27,
+   "start": 81.181,
+   "end": 81.609
+  },
+  {
+   "w": "them,",
+   "p": 27,
+   "start": 81.609,
+   "end": 82.038
+  },
+  {
+   "w": "Leo.",
+   "p": 27,
+   "start": 82.038,
+   "end": 82.395
+  },
+  {
+   "w": "You",
+   "p": 27,
+   "start": 82.395,
+   "end": 82.752
+  },
+  {
+   "w": "needed",
+   "p": 27,
+   "start": 82.752,
+   "end": 83.324
+  },
+  {
+   "w": "one.",
+   "p": 27,
+   "start": 83.324,
+   "end": 83.681
+  },
+  {
+   "w": "I",
+   "p": 28,
+   "start": 83.981,
+   "end": 84.097
+  },
+  {
+   "w": "took",
+   "p": 28,
+   "start": 84.097,
+   "end": 84.328
+  },
+  {
+   "w": "her",
+   "p": 28,
+   "start": 84.328,
+   "end": 84.521
+  },
+  {
+   "w": "screwdriver.",
+   "p": 28,
+   "start": 84.521,
+   "end": 85.023
+  },
+  {
+   "w": "And",
+   "p": 28,
+   "start": 85.023,
+   "end": 85.217
+  },
+  {
+   "w": "I",
+   "p": 28,
+   "start": 85.217,
+   "end": 85.332
+  },
+  {
+   "w": "took",
+   "p": 28,
+   "start": 85.332,
+   "end": 85.564
+  },
+  {
+   "w": "our",
+   "p": 28,
+   "start": 85.564,
+   "end": 85.757
+  },
+  {
+   "w": "door",
+   "p": 28,
+   "start": 85.757,
+   "end": 85.989
+  },
+  {
+   "w": "off",
+   "p": 28,
+   "start": 85.989,
+   "end": 86.182
+  },
+  {
+   "w": "its",
+   "p": 28,
+   "start": 86.182,
+   "end": 86.375
+  },
+  {
+   "w": "hinges.",
+   "p": 28,
+   "start": 86.375,
+   "end": 86.684
+  },
+  {
+   "w": "One.",
+   "p": 29,
+   "start": 86.834,
+   "end": 87.088
+  },
+  {
+   "w": "Two.",
+   "p": 29,
+   "start": 87.088,
+   "end": 87.341
+  },
+  {
+   "w": "Three",
+   "p": 29,
+   "start": 87.341,
+   "end": 87.696
+  },
+  {
+   "w": "screws.",
+   "p": 29,
+   "start": 87.696,
+   "end": 88.102
+  },
+  {
+   "w": "Thump.",
+   "p": 29,
+   "start": 88.102,
+   "end": 88.457
+  },
+  {
+   "w": "No",
+   "p": 30,
+   "start": 88.707,
+   "end": 88.9
+  },
+  {
+   "w": "door.",
+   "p": 30,
+   "start": 88.9,
+   "end": 89.191
+  },
+  {
+   "w": "Nothing",
+   "p": 30,
+   "start": 89.191,
+   "end": 89.627
+  },
+  {
+   "w": "left",
+   "p": 30,
+   "start": 89.627,
+   "end": 89.918
+  },
+  {
+   "w": "to",
+   "p": 30,
+   "start": 89.918,
+   "end": 90.112
+  },
+  {
+   "w": "count.",
+   "p": 30,
+   "start": 90.112,
+   "end": 90.451
+  },
+  {
+   "w": "Maya's",
+   "p": 31,
+   "start": 90.651,
+   "end": 90.929
+  },
+  {
+   "w": "family",
+   "p": 31,
+   "start": 90.929,
+   "end": 91.248
+  },
+  {
+   "w": "walked",
+   "p": 31,
+   "start": 91.248,
+   "end": 91.566
+  },
+  {
+   "w": "in.",
+   "p": 31,
+   "start": 91.566,
+   "end": 91.725
+  },
+  {
+   "w": "Then",
+   "p": 31,
+   "start": 91.725,
+   "end": 91.964
+  },
+  {
+   "w": "Mr.",
+   "p": 31,
+   "start": 91.964,
+   "end": 92.123
+  },
+  {
+   "w": "Pike.",
+   "p": 31,
+   "start": 92.123,
+   "end": 92.362
+  },
+  {
+   "w": "Then",
+   "p": 31,
+   "start": 92.362,
+   "end": 92.601
+  },
+  {
+   "w": "the",
+   "p": 31,
+   "start": 92.601,
+   "end": 92.8
+  },
+  {
+   "w": "whole",
+   "p": 31,
+   "start": 92.8,
+   "end": 93.078
+  },
+  {
+   "w": "street.",
+   "p": 31,
+   "start": 93.078,
+   "end": 93.397
+  },
+  {
+   "w": "Mom",
+   "p": 32,
+   "start": 93.517,
+   "end": 93.732
+  },
+  {
+   "w": "hung",
+   "p": 32,
+   "start": 93.732,
+   "end": 93.992
+  },
+  {
+   "w": "the",
+   "p": 32,
+   "start": 93.992,
+   "end": 94.208
+  },
+  {
+   "w": "brass",
+   "p": 32,
+   "start": 94.208,
+   "end": 94.51
+  },
+  {
+   "w": "tag",
+   "p": 32,
+   "start": 94.51,
+   "end": 94.726
+  },
+  {
+   "w": "on",
+   "p": 32,
+   "start": 94.726,
+   "end": 94.899
+  },
+  {
+   "w": "the",
+   "p": 32,
+   "start": 94.899,
+   "end": 95.115
+  },
+  {
+   "w": "empty",
+   "p": 32,
+   "start": 95.115,
+   "end": 95.417
+  },
+  {
+   "w": "frame.",
+   "p": 32,
+   "start": 95.417,
+   "end": 95.719
+  },
+  {
+   "w": "Now",
+   "p": 33,
+   "start": 95.869,
+   "end": 96.088
+  },
+  {
+   "w": "our",
+   "p": 33,
+   "start": 96.088,
+   "end": 96.306
+  },
+  {
+   "w": "house",
+   "p": 33,
+   "start": 96.306,
+   "end": 96.611
+  },
+  {
+   "w": "has",
+   "p": 33,
+   "start": 96.611,
+   "end": 96.83
+  },
+  {
+   "w": "no",
+   "p": 33,
+   "start": 96.83,
+   "end": 97.004
+  },
+  {
+   "w": "door.",
+   "p": 33,
+   "start": 97.004,
+   "end": 97.266
+  },
+  {
+   "w": "It",
+   "p": 33,
+   "start": 97.266,
+   "end": 97.441
+  },
+  {
+   "w": "has",
+   "p": 33,
+   "start": 97.441,
+   "end": 97.659
+  },
+  {
+   "w": "a",
+   "p": 33,
+   "start": 97.659,
+   "end": 97.79
+  },
+  {
+   "w": "doorway",
+   "p": 33,
+   "start": 97.79,
+   "end": 98.183
+  },
+  {
+   "w": "that",
+   "p": 33,
+   "start": 98.183,
+   "end": 98.445
+  },
+  {
+   "w": "never",
+   "p": 33,
+   "start": 98.445,
+   "end": 98.751
+  },
+  {
+   "w": "locks.",
+   "p": 33,
+   "start": 98.751,
+   "end": 99.056
+  },
+  {
+   "w": "Who",
+   "p": 34,
+   "start": 99.256,
+   "end": 99.444
+  },
+  {
+   "w": "would",
+   "p": 34,
+   "start": 99.444,
+   "end": 99.707
+  },
+  {
+   "w": "you",
+   "p": 34,
+   "start": 99.707,
+   "end": 99.895
+  },
+  {
+   "w": "hold",
+   "p": 34,
+   "start": 99.895,
+   "end": 100.121
+  },
+  {
+   "w": "the",
+   "p": 34,
+   "start": 100.121,
+   "end": 100.309
+  },
+  {
+   "w": "door",
+   "p": 34,
+   "start": 100.309,
+   "end": 100.534
+  },
+  {
+   "w": "for?",
+   "p": 34,
+   "start": 100.534,
+   "end": 100.722
+  },
+  {
+   "w": "In",
+   "p": 35,
+   "start": 100.922,
+   "end": 101.134
+  },
+  {
+   "w": "this",
+   "p": 35,
+   "start": 101.134,
+   "end": 101.451
+  },
+  {
+   "w": "town,",
+   "p": 35,
+   "start": 101.451,
+   "end": 101.769
+  },
+  {
+   "w": "every",
+   "p": 35,
+   "start": 101.769,
+   "end": 102.14
+  },
+  {
+   "w": "door",
+   "p": 35,
+   "start": 102.14,
+   "end": 102.457
+  },
+  {
+   "w": "opens",
+   "p": 35,
+   "start": 102.457,
+   "end": 102.828
+  },
+  {
+   "w": "a",
+   "p": 35,
+   "start": 102.828,
+   "end": 102.987
+  },
+  {
+   "w": "hundred",
+   "p": 35,
+   "start": 102.987,
+   "end": 103.463
+  },
+  {
+   "w": "times.",
+   "p": 35,
+   "start": 103.463,
+   "end": 103.834
+  },
+  {
+   "w": "Ours",
+   "p": 35,
+   "start": 103.834,
+   "end": 104.152
+  },
+  {
+   "w": "opens",
+   "p": 35,
+   "start": 104.152,
+   "end": 104.522
+  },
+  {
+   "w": "forever.",
+   "p": 35,
+   "start": 104.522,
+   "end": 104.999
+  }
+ ]
+}
