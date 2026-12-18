@@ -1,0 +1,1279 @@
+{
+ "duration": 68.469875,
+ "phrases": [
+  {
+   "i": 0,
+   "text": "A shark is circling you. What REALLY happens?",
+   "start": 0.0,
+   "end": 2.778
+  },
+  {
+   "i": 1,
+   "text": "Not what the movies show.",
+   "start": 2.898,
+   "end": 4.495
+  },
+  {
+   "i": 2,
+   "text": "Remember one word: calm.",
+   "start": 4.675,
+   "end": 6.616
+  },
+  {
+   "i": 3,
+   "text": "First, the good news. You are not on the menu.",
+   "start": 6.796,
+   "end": 9.497
+  },
+  {
+   "i": 4,
+   "text": "Most sharks that circle are just curious.",
+   "start": 9.697,
+   "end": 12.243
+  },
+  {
+   "i": 5,
+   "text": "But how do they even find you?",
+   "start": 12.443,
+   "end": 14.238
+  },
+  {
+   "i": 6,
+   "text": "They smell tiny traces in the water.",
+   "start": 14.438,
+   "end": 16.962
+  },
+  {
+   "i": 7,
+   "text": "And they feel electricity.",
+   "start": 17.142,
+   "end": 18.926
+  },
+  {
+   "i": 8,
+   "text": "Tiny pores called ampullae of Lorenzini pick up your body's faint electric signals.",
+   "start": 19.106,
+   "end": 24.522
+  },
+  {
+   "i": 9,
+   "text": "So hiding is useless. It already knows you're there.",
+   "start": 24.722,
+   "end": 27.788
+  },
+  {
+   "i": 10,
+   "text": "Step one: don't panic.",
+   "start": 27.988,
+   "end": 29.466
+  },
+  {
+   "i": 11,
+   "text": "Wild splashing looks like a struggling fish.",
+   "start": 29.646,
+   "end": 32.243
+  },
+  {
+   "i": 12,
+   "text": "Step two: keep your eyes on the shark.",
+   "start": 32.443,
+   "end": 34.68
+  },
+  {
+   "i": 13,
+   "text": "Sharks like surprise. Being watched takes that away.",
+   "start": 34.88,
+   "end": 38.031
+  },
+  {
+   "i": 14,
+   "text": "Step three: back away slowly, toward a reef, a boat, or a wall.",
+   "start": 38.231,
+   "end": 42.242
+  },
+  {
+   "i": 15,
+   "text": "Never turn your back, and never kick wildly.",
+   "start": 42.442,
+   "end": 45.19
+  },
+  {
+   "i": 16,
+   "text": "Now, the movie trick: punch the nose.",
+   "start": 45.39,
+   "end": 47.791
+  },
+  {
+   "i": 17,
+   "text": "It's a myth. Aim for the eyes and gills instead.",
+   "start": 47.991,
+   "end": 50.878
+  },
+  {
+   "i": 18,
+   "text": "But that's only if it actually bites.",
+   "start": 51.078,
+   "end": 53.49
+  },
+  {
+   "i": 19,
+   "text": "And that almost never happens.",
+   "start": 53.69,
+   "end": 55.637
+  },
+  {
+   "i": 20,
+   "text": "Worldwide, sharks cause only a few deaths a year.",
+   "start": 55.817,
+   "end": 58.952
+  },
+  {
+   "i": 21,
+   "text": "Most circling ends with the shark simply leaving.",
+   "start": 59.152,
+   "end": 62.117
+  },
+  {
+   "i": 22,
+   "text": "So could you survive? Very likely, if you stay calm.",
+   "start": 62.317,
+   "end": 65.553
+  },
+  {
+   "i": 23,
+   "text": "But the fin is still circling. What do you do?",
+   "start": 65.753,
+   "end": 68.47
+  }
+ ],
+ "words": [
+  {
+   "w": "A",
+   "p": 0,
+   "start": 0.0,
+   "end": 0.16
+  },
+  {
+   "w": "shark",
+   "p": 0,
+   "start": 0.16,
+   "end": 0.534
+  },
+  {
+   "w": "is",
+   "p": 0,
+   "start": 0.534,
+   "end": 0.748
+  },
+  {
+   "w": "circling",
+   "p": 0,
+   "start": 0.748,
+   "end": 1.282
+  },
+  {
+   "w": "you.",
+   "p": 0,
+   "start": 1.282,
+   "end": 1.549
+  },
+  {
+   "w": "What",
+   "p": 0,
+   "start": 1.549,
+   "end": 1.87
+  },
+  {
+   "w": "REALLY",
+   "p": 0,
+   "start": 1.87,
+   "end": 2.297
+  },
+  {
+   "w": "happens?",
+   "p": 0,
+   "start": 2.297,
+   "end": 2.778
+  },
+  {
+   "w": "Not",
+   "p": 1,
+   "start": 2.898,
+   "end": 3.164
+  },
+  {
+   "w": "what",
+   "p": 1,
+   "start": 3.164,
+   "end": 3.484
+  },
+  {
+   "w": "the",
+   "p": 1,
+   "start": 3.484,
+   "end": 3.75
+  },
+  {
+   "w": "movies",
+   "p": 1,
+   "start": 3.75,
+   "end": 4.176
+  },
+  {
+   "w": "show.",
+   "p": 1,
+   "start": 4.176,
+   "end": 4.495
+  },
+  {
+   "w": "Remember",
+   "p": 2,
+   "start": 4.675,
+   "end": 5.394
+  },
+  {
+   "w": "one",
+   "p": 2,
+   "start": 5.394,
+   "end": 5.753
+  },
+  {
+   "w": "word:",
+   "p": 2,
+   "start": 5.753,
+   "end": 6.185
+  },
+  {
+   "w": "calm.",
+   "p": 2,
+   "start": 6.185,
+   "end": 6.616
+  },
+  {
+   "w": "First,",
+   "p": 3,
+   "start": 6.796,
+   "end": 7.146
+  },
+  {
+   "w": "the",
+   "p": 3,
+   "start": 7.146,
+   "end": 7.396
+  },
+  {
+   "w": "good",
+   "p": 3,
+   "start": 7.396,
+   "end": 7.696
+  },
+  {
+   "w": "news.",
+   "p": 3,
+   "start": 7.696,
+   "end": 7.996
+  },
+  {
+   "w": "You",
+   "p": 3,
+   "start": 7.996,
+   "end": 8.246
+  },
+  {
+   "w": "are",
+   "p": 3,
+   "start": 8.246,
+   "end": 8.497
+  },
+  {
+   "w": "not",
+   "p": 3,
+   "start": 8.497,
+   "end": 8.747
+  },
+  {
+   "w": "on",
+   "p": 3,
+   "start": 8.747,
+   "end": 8.947
+  },
+  {
+   "w": "the",
+   "p": 3,
+   "start": 8.947,
+   "end": 9.197
+  },
+  {
+   "w": "menu.",
+   "p": 3,
+   "start": 9.197,
+   "end": 9.497
+  },
+  {
+   "w": "Most",
+   "p": 4,
+   "start": 9.697,
+   "end": 10.015
+  },
+  {
+   "w": "sharks",
+   "p": 4,
+   "start": 10.015,
+   "end": 10.44
+  },
+  {
+   "w": "that",
+   "p": 4,
+   "start": 10.44,
+   "end": 10.758
+  },
+  {
+   "w": "circle",
+   "p": 4,
+   "start": 10.758,
+   "end": 11.182
+  },
+  {
+   "w": "are",
+   "p": 4,
+   "start": 11.182,
+   "end": 11.448
+  },
+  {
+   "w": "just",
+   "p": 4,
+   "start": 11.448,
+   "end": 11.766
+  },
+  {
+   "w": "curious.",
+   "p": 4,
+   "start": 11.766,
+   "end": 12.243
+  },
+  {
+   "w": "But",
+   "p": 5,
+   "start": 12.443,
+   "end": 12.686
+  },
+  {
+   "w": "how",
+   "p": 5,
+   "start": 12.686,
+   "end": 12.928
+  },
+  {
+   "w": "do",
+   "p": 5,
+   "start": 12.928,
+   "end": 13.122
+  },
+  {
+   "w": "they",
+   "p": 5,
+   "start": 13.122,
+   "end": 13.413
+  },
+  {
+   "w": "even",
+   "p": 5,
+   "start": 13.413,
+   "end": 13.704
+  },
+  {
+   "w": "find",
+   "p": 5,
+   "start": 13.704,
+   "end": 13.995
+  },
+  {
+   "w": "you?",
+   "p": 5,
+   "start": 13.995,
+   "end": 14.238
+  },
+  {
+   "w": "They",
+   "p": 6,
+   "start": 14.438,
+   "end": 14.79
+  },
+  {
+   "w": "smell",
+   "p": 6,
+   "start": 14.79,
+   "end": 15.201
+  },
+  {
+   "w": "tiny",
+   "p": 6,
+   "start": 15.201,
+   "end": 15.553
+  },
+  {
+   "w": "traces",
+   "p": 6,
+   "start": 15.553,
+   "end": 16.023
+  },
+  {
+   "w": "in",
+   "p": 6,
+   "start": 16.023,
+   "end": 16.257
+  },
+  {
+   "w": "the",
+   "p": 6,
+   "start": 16.257,
+   "end": 16.551
+  },
+  {
+   "w": "water.",
+   "p": 6,
+   "start": 16.551,
+   "end": 16.962
+  },
+  {
+   "w": "And",
+   "p": 7,
+   "start": 17.142,
+   "end": 17.439
+  },
+  {
+   "w": "they",
+   "p": 7,
+   "start": 17.439,
+   "end": 17.796
+  },
+  {
+   "w": "feel",
+   "p": 7,
+   "start": 17.796,
+   "end": 18.153
+  },
+  {
+   "w": "electricity.",
+   "p": 7,
+   "start": 18.153,
+   "end": 18.926
+  },
+  {
+   "w": "Tiny",
+   "p": 8,
+   "start": 19.106,
+   "end": 19.448
+  },
+  {
+   "w": "pores",
+   "p": 8,
+   "start": 19.448,
+   "end": 19.847
+  },
+  {
+   "w": "called",
+   "p": 8,
+   "start": 19.847,
+   "end": 20.303
+  },
+  {
+   "w": "ampullae",
+   "p": 8,
+   "start": 20.303,
+   "end": 20.873
+  },
+  {
+   "w": "of",
+   "p": 8,
+   "start": 20.873,
+   "end": 21.102
+  },
+  {
+   "w": "Lorenzini",
+   "p": 8,
+   "start": 21.102,
+   "end": 21.729
+  },
+  {
+   "w": "pick",
+   "p": 8,
+   "start": 21.729,
+   "end": 22.071
+  },
+  {
+   "w": "up",
+   "p": 8,
+   "start": 22.071,
+   "end": 22.299
+  },
+  {
+   "w": "your",
+   "p": 8,
+   "start": 22.299,
+   "end": 22.641
+  },
+  {
+   "w": "body's",
+   "p": 8,
+   "start": 22.641,
+   "end": 23.04
+  },
+  {
+   "w": "faint",
+   "p": 8,
+   "start": 23.04,
+   "end": 23.439
+  },
+  {
+   "w": "electric",
+   "p": 8,
+   "start": 23.439,
+   "end": 24.009
+  },
+  {
+   "w": "signals.",
+   "p": 8,
+   "start": 24.009,
+   "end": 24.522
+  },
+  {
+   "w": "So",
+   "p": 9,
+   "start": 24.722,
+   "end": 24.93
+  },
+  {
+   "w": "hiding",
+   "p": 9,
+   "start": 24.93,
+   "end": 25.346
+  },
+  {
+   "w": "is",
+   "p": 9,
+   "start": 25.346,
+   "end": 25.554
+  },
+  {
+   "w": "useless.",
+   "p": 9,
+   "start": 25.554,
+   "end": 26.022
+  },
+  {
+   "w": "It",
+   "p": 9,
+   "start": 26.022,
+   "end": 26.229
+  },
+  {
+   "w": "already",
+   "p": 9,
+   "start": 26.229,
+   "end": 26.697
+  },
+  {
+   "w": "knows",
+   "p": 9,
+   "start": 26.697,
+   "end": 27.061
+  },
+  {
+   "w": "you're",
+   "p": 9,
+   "start": 27.061,
+   "end": 27.425
+  },
+  {
+   "w": "there.",
+   "p": 9,
+   "start": 27.425,
+   "end": 27.788
+  },
+  {
+   "w": "Step",
+   "p": 10,
+   "start": 27.988,
+   "end": 28.358
+  },
+  {
+   "w": "one:",
+   "p": 10,
+   "start": 28.358,
+   "end": 28.665
+  },
+  {
+   "w": "don't",
+   "p": 10,
+   "start": 28.665,
+   "end": 29.035
+  },
+  {
+   "w": "panic.",
+   "p": 10,
+   "start": 29.035,
+   "end": 29.466
+  },
+  {
+   "w": "Wild",
+   "p": 11,
+   "start": 29.646,
+   "end": 29.951
+  },
+  {
+   "w": "splashing",
+   "p": 11,
+   "start": 29.951,
+   "end": 30.511
+  },
+  {
+   "w": "looks",
+   "p": 11,
+   "start": 30.511,
+   "end": 30.868
+  },
+  {
+   "w": "like",
+   "p": 11,
+   "start": 30.868,
+   "end": 31.174
+  },
+  {
+   "w": "a",
+   "p": 11,
+   "start": 31.174,
+   "end": 31.326
+  },
+  {
+   "w": "struggling",
+   "p": 11,
+   "start": 31.326,
+   "end": 31.938
+  },
+  {
+   "w": "fish.",
+   "p": 11,
+   "start": 31.938,
+   "end": 32.243
+  },
+  {
+   "w": "Step",
+   "p": 12,
+   "start": 32.443,
+   "end": 32.741
+  },
+  {
+   "w": "two:",
+   "p": 12,
+   "start": 32.741,
+   "end": 32.99
+  },
+  {
+   "w": "keep",
+   "p": 12,
+   "start": 32.99,
+   "end": 33.288
+  },
+  {
+   "w": "your",
+   "p": 12,
+   "start": 33.288,
+   "end": 33.586
+  },
+  {
+   "w": "eyes",
+   "p": 12,
+   "start": 33.586,
+   "end": 33.885
+  },
+  {
+   "w": "on",
+   "p": 12,
+   "start": 33.885,
+   "end": 34.084
+  },
+  {
+   "w": "the",
+   "p": 12,
+   "start": 34.084,
+   "end": 34.332
+  },
+  {
+   "w": "shark.",
+   "p": 12,
+   "start": 34.332,
+   "end": 34.68
+  },
+  {
+   "w": "Sharks",
+   "p": 13,
+   "start": 34.88,
+   "end": 35.307
+  },
+  {
+   "w": "like",
+   "p": 13,
+   "start": 35.307,
+   "end": 35.628
+  },
+  {
+   "w": "surprise.",
+   "p": 13,
+   "start": 35.628,
+   "end": 36.162
+  },
+  {
+   "w": "Being",
+   "p": 13,
+   "start": 36.162,
+   "end": 36.535
+  },
+  {
+   "w": "watched",
+   "p": 13,
+   "start": 36.535,
+   "end": 37.016
+  },
+  {
+   "w": "takes",
+   "p": 13,
+   "start": 37.016,
+   "end": 37.39
+  },
+  {
+   "w": "that",
+   "p": 13,
+   "start": 37.39,
+   "end": 37.71
+  },
+  {
+   "w": "away.",
+   "p": 13,
+   "start": 37.71,
+   "end": 38.031
+  },
+  {
+   "w": "Step",
+   "p": 14,
+   "start": 38.231,
+   "end": 38.565
+  },
+  {
+   "w": "three:",
+   "p": 14,
+   "start": 38.565,
+   "end": 38.955
+  },
+  {
+   "w": "back",
+   "p": 14,
+   "start": 38.955,
+   "end": 39.289
+  },
+  {
+   "w": "away",
+   "p": 14,
+   "start": 39.289,
+   "end": 39.623
+  },
+  {
+   "w": "slowly,",
+   "p": 14,
+   "start": 39.623,
+   "end": 40.069
+  },
+  {
+   "w": "toward",
+   "p": 14,
+   "start": 40.069,
+   "end": 40.515
+  },
+  {
+   "w": "a",
+   "p": 14,
+   "start": 40.515,
+   "end": 40.682
+  },
+  {
+   "w": "reef,",
+   "p": 14,
+   "start": 40.682,
+   "end": 41.016
+  },
+  {
+   "w": "a",
+   "p": 14,
+   "start": 41.016,
+   "end": 41.183
+  },
+  {
+   "w": "boat,",
+   "p": 14,
+   "start": 41.183,
+   "end": 41.517
+  },
+  {
+   "w": "or",
+   "p": 14,
+   "start": 41.517,
+   "end": 41.74
+  },
+  {
+   "w": "a",
+   "p": 14,
+   "start": 41.74,
+   "end": 41.907
+  },
+  {
+   "w": "wall.",
+   "p": 14,
+   "start": 41.907,
+   "end": 42.242
+  },
+  {
+   "w": "Never",
+   "p": 15,
+   "start": 42.442,
+   "end": 42.819
+  },
+  {
+   "w": "turn",
+   "p": 15,
+   "start": 42.819,
+   "end": 43.142
+  },
+  {
+   "w": "your",
+   "p": 15,
+   "start": 43.142,
+   "end": 43.465
+  },
+  {
+   "w": "back,",
+   "p": 15,
+   "start": 43.465,
+   "end": 43.789
+  },
+  {
+   "w": "and",
+   "p": 15,
+   "start": 43.789,
+   "end": 44.058
+  },
+  {
+   "w": "never",
+   "p": 15,
+   "start": 44.058,
+   "end": 44.435
+  },
+  {
+   "w": "kick",
+   "p": 15,
+   "start": 44.435,
+   "end": 44.759
+  },
+  {
+   "w": "wildly.",
+   "p": 15,
+   "start": 44.759,
+   "end": 45.19
+  },
+  {
+   "w": "Now,",
+   "p": 16,
+   "start": 45.39,
+   "end": 45.676
+  },
+  {
+   "w": "the",
+   "p": 16,
+   "start": 45.676,
+   "end": 45.962
+  },
+  {
+   "w": "movie",
+   "p": 16,
+   "start": 45.962,
+   "end": 46.362
+  },
+  {
+   "w": "trick:",
+   "p": 16,
+   "start": 46.362,
+   "end": 46.762
+  },
+  {
+   "w": "punch",
+   "p": 16,
+   "start": 46.762,
+   "end": 47.162
+  },
+  {
+   "w": "the",
+   "p": 16,
+   "start": 47.162,
+   "end": 47.448
+  },
+  {
+   "w": "nose.",
+   "p": 16,
+   "start": 47.448,
+   "end": 47.791
+  },
+  {
+   "w": "It's",
+   "p": 17,
+   "start": 47.991,
+   "end": 48.249
+  },
+  {
+   "w": "a",
+   "p": 17,
+   "start": 48.249,
+   "end": 48.404
+  },
+  {
+   "w": "myth.",
+   "p": 17,
+   "start": 48.404,
+   "end": 48.713
+  },
+  {
+   "w": "Aim",
+   "p": 17,
+   "start": 48.713,
+   "end": 48.971
+  },
+  {
+   "w": "for",
+   "p": 17,
+   "start": 48.971,
+   "end": 49.228
+  },
+  {
+   "w": "the",
+   "p": 17,
+   "start": 49.228,
+   "end": 49.486
+  },
+  {
+   "w": "eyes",
+   "p": 17,
+   "start": 49.486,
+   "end": 49.795
+  },
+  {
+   "w": "and",
+   "p": 17,
+   "start": 49.795,
+   "end": 50.053
+  },
+  {
+   "w": "gills",
+   "p": 17,
+   "start": 50.053,
+   "end": 50.414
+  },
+  {
+   "w": "instead.",
+   "p": 17,
+   "start": 50.414,
+   "end": 50.878
+  },
+  {
+   "w": "But",
+   "p": 18,
+   "start": 51.078,
+   "end": 51.358
+  },
+  {
+   "w": "that's",
+   "p": 18,
+   "start": 51.358,
+   "end": 51.751
+  },
+  {
+   "w": "only",
+   "p": 18,
+   "start": 51.751,
+   "end": 52.088
+  },
+  {
+   "w": "if",
+   "p": 18,
+   "start": 52.088,
+   "end": 52.312
+  },
+  {
+   "w": "it",
+   "p": 18,
+   "start": 52.312,
+   "end": 52.536
+  },
+  {
+   "w": "actually",
+   "p": 18,
+   "start": 52.536,
+   "end": 53.098
+  },
+  {
+   "w": "bites.",
+   "p": 18,
+   "start": 53.098,
+   "end": 53.49
+  },
+  {
+   "w": "And",
+   "p": 19,
+   "start": 53.69,
+   "end": 53.969
+  },
+  {
+   "w": "that",
+   "p": 19,
+   "start": 53.969,
+   "end": 54.302
+  },
+  {
+   "w": "almost",
+   "p": 19,
+   "start": 54.302,
+   "end": 54.747
+  },
+  {
+   "w": "never",
+   "p": 19,
+   "start": 54.747,
+   "end": 55.136
+  },
+  {
+   "w": "happens.",
+   "p": 19,
+   "start": 55.136,
+   "end": 55.637
+  },
+  {
+   "w": "Worldwide,",
+   "p": 20,
+   "start": 55.817,
+   "end": 56.422
+  },
+  {
+   "w": "sharks",
+   "p": 20,
+   "start": 56.422,
+   "end": 56.862
+  },
+  {
+   "w": "cause",
+   "p": 20,
+   "start": 56.862,
+   "end": 57.247
+  },
+  {
+   "w": "only",
+   "p": 20,
+   "start": 57.247,
+   "end": 57.577
+  },
+  {
+   "w": "a",
+   "p": 20,
+   "start": 57.577,
+   "end": 57.742
+  },
+  {
+   "w": "few",
+   "p": 20,
+   "start": 57.742,
+   "end": 58.017
+  },
+  {
+   "w": "deaths",
+   "p": 20,
+   "start": 58.017,
+   "end": 58.457
+  },
+  {
+   "w": "a",
+   "p": 20,
+   "start": 58.457,
+   "end": 58.622
+  },
+  {
+   "w": "year.",
+   "p": 20,
+   "start": 58.622,
+   "end": 58.952
+  },
+  {
+   "w": "Most",
+   "p": 21,
+   "start": 59.152,
+   "end": 59.464
+  },
+  {
+   "w": "circling",
+   "p": 21,
+   "start": 59.464,
+   "end": 59.984
+  },
+  {
+   "w": "ends",
+   "p": 21,
+   "start": 59.984,
+   "end": 60.297
+  },
+  {
+   "w": "with",
+   "p": 21,
+   "start": 60.297,
+   "end": 60.609
+  },
+  {
+   "w": "the",
+   "p": 21,
+   "start": 60.609,
+   "end": 60.869
+  },
+  {
+   "w": "shark",
+   "p": 21,
+   "start": 60.869,
+   "end": 61.233
+  },
+  {
+   "w": "simply",
+   "p": 21,
+   "start": 61.233,
+   "end": 61.649
+  },
+  {
+   "w": "leaving.",
+   "p": 21,
+   "start": 61.649,
+   "end": 62.117
+  },
+  {
+   "w": "So",
+   "p": 22,
+   "start": 62.317,
+   "end": 62.533
+  },
+  {
+   "w": "could",
+   "p": 22,
+   "start": 62.533,
+   "end": 62.91
+  },
+  {
+   "w": "you",
+   "p": 22,
+   "start": 62.91,
+   "end": 63.18
+  },
+  {
+   "w": "survive?",
+   "p": 22,
+   "start": 63.18,
+   "end": 63.666
+  },
+  {
+   "w": "Very",
+   "p": 22,
+   "start": 63.666,
+   "end": 63.989
+  },
+  {
+   "w": "likely,",
+   "p": 22,
+   "start": 63.989,
+   "end": 64.421
+  },
+  {
+   "w": "if",
+   "p": 22,
+   "start": 64.421,
+   "end": 64.636
+  },
+  {
+   "w": "you",
+   "p": 22,
+   "start": 64.636,
+   "end": 64.906
+  },
+  {
+   "w": "stay",
+   "p": 22,
+   "start": 64.906,
+   "end": 65.23
+  },
+  {
+   "w": "calm.",
+   "p": 22,
+   "start": 65.23,
+   "end": 65.553
+  },
+  {
+   "w": "But",
+   "p": 23,
+   "start": 65.753,
+   "end": 66.0
+  },
+  {
+   "w": "the",
+   "p": 23,
+   "start": 66.0,
+   "end": 66.247
+  },
+  {
+   "w": "fin",
+   "p": 23,
+   "start": 66.247,
+   "end": 66.494
+  },
+  {
+   "w": "is",
+   "p": 23,
+   "start": 66.494,
+   "end": 66.692
+  },
+  {
+   "w": "still",
+   "p": 23,
+   "start": 66.692,
+   "end": 67.038
+  },
+  {
+   "w": "circling.",
+   "p": 23,
+   "start": 67.038,
+   "end": 67.531
+  },
+  {
+   "w": "What",
+   "p": 23,
+   "start": 67.531,
+   "end": 67.828
+  },
+  {
+   "w": "do",
+   "p": 23,
+   "start": 67.828,
+   "end": 68.025
+  },
+  {
+   "w": "you",
+   "p": 23,
+   "start": 68.025,
+   "end": 68.272
+  },
+  {
+   "w": "do?",
+   "p": 23,
+   "start": 68.272,
+   "end": 68.47
+  }
+ ]
+}
