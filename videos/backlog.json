@@ -181,7 +181,7 @@
    "file": "videos/roblox_18_remembered.mp4",
    "compte": "roblox",
    "status": "reserved",
-   "note": "TikTok Buffer 6b2230657015302f33229521 2026-12-19 22:00 Paris. YouTube = a faire en direct Windsor (quota 1/jour atteint le 16/12): privacy private + publish_at 2026-12-19T22:00+01:00 au prochain passage apres 09:00 Paris.",
+   "note": "TikTok Buffer 6b2230657015302f33229521 2026-12-19 22:00 Paris. YouTube = a faire en direct Windsor (quota 1/jour atteint le 16/12): privacy private + publish_at 2026-12-19T22:00+01:00 au prochain passage apres 09:00 Paris. | 19/12 07:30 Paris: quota Windsor YT utilise le 18/12 (reset 09:00), upload au passage de 13:30.",
    "tiktok_text": "My number said three. Three people in this whole town remembered me 👻 wait for the umbrella ☂️ #roblox #robloxstory #inthistown #storytime #fyp",
    "youtube_title": "Remembered By 3 👻",
    "youtube_text": "In this town, a number floats over your head: how many people remember you. Mine said three. Then the rain came. #roblox #robloxstory #inthistown #shorts"
@@ -272,9 +272,9 @@
   {
    "file": "videos/wys_17_wildfire.mp4",
    "compte": "wys",
-   "status": "pending",
+   "status": "scheduled",
    "duree": 71.9,
-   "note": "made by Jarvis 18/12 (wildfire, 71.9 s, -14.6 LUFS). Roblox video du cycle: reportee (Buffer plein, backlog court terme couvert)",
+   "note": "made by Jarvis 18/12 (wildfire, 71.9 s, -14.6 LUFS). Roblox video du cycle: reportee (Buffer plein, backlog court terme couvert) | TikTok Buffer 6b2624e84d1fecd24a8eda9a 2026-12-19 22:30 Paris (AI label ok). YouTube = A FAIRE en direct Windsor (quota 1/jour, reset 09:00 Paris): private + publish_at 2026-12-19T22:30+01:00, apres remembered.",
    "tiktok_text": "A wildfire is racing toward you. Don't run uphill. Head for the black 🔥 Would you survive? #wouldyousurvive #survival #wildfire #whatif #fyp",
    "youtube_title": "Caught in a Wildfire: Never Run Uphill 🔥",
    "youtube_text": "What would REALLY happen if a wildfire races toward you? You can't outrun it. Leave early, avoid uphill and canyons, and head for ground that already burned. Would you survive? #wouldyousurvive #survival #shorts"
@@ -283,7 +283,7 @@
    "file": "(todo)",
    "compte": "roblox",
    "status": "note",
-   "note": "18/12 14:00 Paris: Buffer plein (10/10 apres roblox_22 + wys_16). wys_17_wildfire pending: a programmer des qu'une place se libere (apres envoi des posts 18/12 22:00 et 22:30). Prochain cycle: creer 1 Roblox Story (histoire complete type laSenu) + 1 WYS. Stats 18/12: 'phone call' TikTok 635 vues, 14.7 s moyen (meilleur recent); 'talent tag' 10.5 s -> hook faible. Upload Buffer: uploads.buffer.com bloque (403 proxy); utiliser upload_asset avec url raw.githubusercontent.com (depot public)."
+   "note": "18/12 14:00 Paris: Buffer plein (10/10 apres roblox_22 + wys_16). wys_17_wildfire pending: a programmer des qu'une place se libere (apres envoi des posts 18/12 22:00 et 22:30). Prochain cycle: creer 1 Roblox Story (histoire complete type laSenu) + 1 WYS. Stats 18/12: 'phone call' TikTok 635 vues, 14.7 s moyen (meilleur recent); 'talent tag' 10.5 s -> hook faible. Upload Buffer: uploads.buffer.com bloque (403 proxy); utiliser upload_asset avec url raw.githubusercontent.com (depot public). | 19/12 07:30: Buffer 10/10 apres wildfire. Pending: roblox_23_the_door, wys_18_blizzard -> programmer apres envoi des posts 19/12 13:00/13:30 (libere 3 places). File YT direct: remembered(19/12 22:00), sorries(20/12 13:00), hugs, bees, wildfire + 3 en erreur: 1/jour seulement."
   },
   {
    "file": "videos/roblox_23_the_door.mp4",
