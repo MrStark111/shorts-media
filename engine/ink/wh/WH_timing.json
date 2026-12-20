@@ -1,0 +1,1423 @@
+{
+ "duration": 74.6745,
+ "phrases": [
+  {
+   "i": 0,
+   "text": "A whale swallows you whole. What would REALLY happen?",
+   "start": 0.0,
+   "end": 3.024
+  },
+  {
+   "i": 1,
+   "text": "Good news first. The biggest whales physically can't.",
+   "start": 3.144,
+   "end": 6.361
+  },
+  {
+   "i": 2,
+   "text": "A blue whale is the largest animal ever. But its throat is only about the size of a grapefruit.",
+   "start": 6.541,
+   "end": 12.688
+  },
+  {
+   "i": 3,
+   "text": "These giants eat tiny krill, strained through bristles called baleen.",
+   "start": 12.888,
+   "end": 16.994
+  },
+  {
+   "i": 4,
+   "text": "So if one scoops you up, it's an accident. Not a meal.",
+   "start": 17.194,
+   "end": 20.637
+  },
+  {
+   "i": 5,
+   "text": "In 2021, a lobster diver off Cape Cod was caught in a humpback's mouth for about thirty seconds.",
+   "start": 20.837,
+   "end": 28.096
+  },
+  {
+   "i": 6,
+   "text": "Then the whale spat him out. He survived.",
+   "start": 28.296,
+   "end": 30.719
+  },
+  {
+   "i": 7,
+   "text": "Now the one people fear: the sperm whale.",
+   "start": 30.939,
+   "end": 33.709
+  },
+  {
+   "i": 8,
+   "text": "Its throat is wider, and it hunts giant squid in the deep.",
+   "start": 33.909,
+   "end": 37.423
+  },
+  {
+   "i": 9,
+   "text": "In theory, it could swallow a person. But there is no confirmed case, ever.",
+   "start": 37.623,
+   "end": 42.207
+  },
+  {
+   "i": 10,
+   "text": "And the famous stories of men surviving inside one? Myths.",
+   "start": 42.407,
+   "end": 46.214
+  },
+  {
+   "i": 11,
+   "text": "Inside a whale's stomach there is no air, and powerful digestive acid.",
+   "start": 46.414,
+   "end": 51.097
+  },
+  {
+   "i": 12,
+   "text": "So why don't whales hunt us? We're not on the menu. They eat fish, krill and squid.",
+   "start": 51.297,
+   "end": 56.116
+  },
+  {
+   "i": 13,
+   "text": "If a whale surfaces near your boat, stay calm.",
+   "start": 56.316,
+   "end": 59.286
+  },
+  {
+   "i": 14,
+   "text": "Cut the engine, don't swim toward it, and let it pass.",
+   "start": 59.486,
+   "end": 62.678
+  },
+  {
+   "i": 15,
+   "text": "In the US, the rule is to stay at least a hundred yards away.",
+   "start": 62.878,
+   "end": 66.662
+  },
+  {
+   "i": 16,
+   "text": "So could you survive being swallowed? You'd almost never be in that spot.",
+   "start": 66.862,
+   "end": 70.988
+  },
+  {
+   "i": 17,
+   "text": "But which giant would you most want to meet? Tell me in the comments.",
+   "start": 71.188,
+   "end": 74.675
+  }
+ ],
+ "words": [
+  {
+   "w": "A",
+   "p": 0,
+   "start": 0.0,
+   "end": 0.149
+  },
+  {
+   "w": "whale",
+   "p": 0,
+   "start": 0.149,
+   "end": 0.496
+  },
+  {
+   "w": "swallows",
+   "p": 0,
+   "start": 0.496,
+   "end": 0.991
+  },
+  {
+   "w": "you",
+   "p": 0,
+   "start": 0.991,
+   "end": 1.239
+  },
+  {
+   "w": "whole.",
+   "p": 0,
+   "start": 1.239,
+   "end": 1.586
+  },
+  {
+   "w": "What",
+   "p": 0,
+   "start": 1.586,
+   "end": 1.884
+  },
+  {
+   "w": "would",
+   "p": 0,
+   "start": 1.884,
+   "end": 2.231
+  },
+  {
+   "w": "REALLY",
+   "p": 0,
+   "start": 2.231,
+   "end": 2.627
+  },
+  {
+   "w": "happen?",
+   "p": 0,
+   "start": 2.627,
+   "end": 3.024
+  },
+  {
+   "w": "Good",
+   "p": 1,
+   "start": 3.144,
+   "end": 3.471
+  },
+  {
+   "w": "news",
+   "p": 1,
+   "start": 3.471,
+   "end": 3.798
+  },
+  {
+   "w": "first.",
+   "p": 1,
+   "start": 3.798,
+   "end": 4.18
+  },
+  {
+   "w": "The",
+   "p": 1,
+   "start": 4.18,
+   "end": 4.453
+  },
+  {
+   "w": "biggest",
+   "p": 1,
+   "start": 4.453,
+   "end": 4.943
+  },
+  {
+   "w": "whales",
+   "p": 1,
+   "start": 4.943,
+   "end": 5.38
+  },
+  {
+   "w": "physically",
+   "p": 1,
+   "start": 5.38,
+   "end": 6.034
+  },
+  {
+   "w": "can't.",
+   "p": 1,
+   "start": 6.034,
+   "end": 6.361
+  },
+  {
+   "w": "A",
+   "p": 2,
+   "start": 6.541,
+   "end": 6.704
+  },
+  {
+   "w": "blue",
+   "p": 2,
+   "start": 6.704,
+   "end": 7.031
+  },
+  {
+   "w": "whale",
+   "p": 2,
+   "start": 7.031,
+   "end": 7.412
+  },
+  {
+   "w": "is",
+   "p": 2,
+   "start": 7.412,
+   "end": 7.629
+  },
+  {
+   "w": "the",
+   "p": 2,
+   "start": 7.629,
+   "end": 7.901
+  },
+  {
+   "w": "largest",
+   "p": 2,
+   "start": 7.901,
+   "end": 8.391
+  },
+  {
+   "w": "animal",
+   "p": 2,
+   "start": 8.391,
+   "end": 8.826
+  },
+  {
+   "w": "ever.",
+   "p": 2,
+   "start": 8.826,
+   "end": 9.152
+  },
+  {
+   "w": "But",
+   "p": 2,
+   "start": 9.152,
+   "end": 9.424
+  },
+  {
+   "w": "its",
+   "p": 2,
+   "start": 9.424,
+   "end": 9.696
+  },
+  {
+   "w": "throat",
+   "p": 2,
+   "start": 9.696,
+   "end": 10.131
+  },
+  {
+   "w": "is",
+   "p": 2,
+   "start": 10.131,
+   "end": 10.349
+  },
+  {
+   "w": "only",
+   "p": 2,
+   "start": 10.349,
+   "end": 10.675
+  },
+  {
+   "w": "about",
+   "p": 2,
+   "start": 10.675,
+   "end": 11.056
+  },
+  {
+   "w": "the",
+   "p": 2,
+   "start": 11.056,
+   "end": 11.328
+  },
+  {
+   "w": "size",
+   "p": 2,
+   "start": 11.328,
+   "end": 11.655
+  },
+  {
+   "w": "of",
+   "p": 2,
+   "start": 11.655,
+   "end": 11.872
+  },
+  {
+   "w": "a",
+   "p": 2,
+   "start": 11.872,
+   "end": 12.035
+  },
+  {
+   "w": "grapefruit.",
+   "p": 2,
+   "start": 12.035,
+   "end": 12.688
+  },
+  {
+   "w": "These",
+   "p": 3,
+   "start": 12.888,
+   "end": 13.257
+  },
+  {
+   "w": "giants",
+   "p": 3,
+   "start": 13.257,
+   "end": 13.678
+  },
+  {
+   "w": "eat",
+   "p": 3,
+   "start": 13.678,
+   "end": 13.941
+  },
+  {
+   "w": "tiny",
+   "p": 3,
+   "start": 13.941,
+   "end": 14.257
+  },
+  {
+   "w": "krill,",
+   "p": 3,
+   "start": 14.257,
+   "end": 14.625
+  },
+  {
+   "w": "strained",
+   "p": 3,
+   "start": 14.625,
+   "end": 15.152
+  },
+  {
+   "w": "through",
+   "p": 3,
+   "start": 15.152,
+   "end": 15.626
+  },
+  {
+   "w": "bristles",
+   "p": 3,
+   "start": 15.626,
+   "end": 16.152
+  },
+  {
+   "w": "called",
+   "p": 3,
+   "start": 16.152,
+   "end": 16.573
+  },
+  {
+   "w": "baleen.",
+   "p": 3,
+   "start": 16.573,
+   "end": 16.994
+  },
+  {
+   "w": "So",
+   "p": 4,
+   "start": 17.194,
+   "end": 17.413
+  },
+  {
+   "w": "if",
+   "p": 4,
+   "start": 17.413,
+   "end": 17.632
+  },
+  {
+   "w": "one",
+   "p": 4,
+   "start": 17.632,
+   "end": 17.905
+  },
+  {
+   "w": "scoops",
+   "p": 4,
+   "start": 17.905,
+   "end": 18.342
+  },
+  {
+   "w": "you",
+   "p": 4,
+   "start": 18.342,
+   "end": 18.615
+  },
+  {
+   "w": "up,",
+   "p": 4,
+   "start": 18.615,
+   "end": 18.834
+  },
+  {
+   "w": "it's",
+   "p": 4,
+   "start": 18.834,
+   "end": 19.107
+  },
+  {
+   "w": "an",
+   "p": 4,
+   "start": 19.107,
+   "end": 19.325
+  },
+  {
+   "w": "accident.",
+   "p": 4,
+   "start": 19.325,
+   "end": 19.872
+  },
+  {
+   "w": "Not",
+   "p": 4,
+   "start": 19.872,
+   "end": 20.145
+  },
+  {
+   "w": "a",
+   "p": 4,
+   "start": 20.145,
+   "end": 20.309
+  },
+  {
+   "w": "meal.",
+   "p": 4,
+   "start": 20.309,
+   "end": 20.637
+  },
+  {
+   "w": "In",
+   "p": 5,
+   "start": 20.837,
+   "end": 21.106
+  },
+  {
+   "w": "2021,",
+   "p": 5,
+   "start": 21.106,
+   "end": 21.24
+  },
+  {
+   "w": "a",
+   "p": 5,
+   "start": 21.24,
+   "end": 21.442
+  },
+  {
+   "w": "lobster",
+   "p": 5,
+   "start": 21.442,
+   "end": 22.047
+  },
+  {
+   "w": "diver",
+   "p": 5,
+   "start": 22.047,
+   "end": 22.517
+  },
+  {
+   "w": "off",
+   "p": 5,
+   "start": 22.517,
+   "end": 22.853
+  },
+  {
+   "w": "Cape",
+   "p": 5,
+   "start": 22.853,
+   "end": 23.256
+  },
+  {
+   "w": "Cod",
+   "p": 5,
+   "start": 23.256,
+   "end": 23.593
+  },
+  {
+   "w": "was",
+   "p": 5,
+   "start": 23.593,
+   "end": 23.929
+  },
+  {
+   "w": "caught",
+   "p": 5,
+   "start": 23.929,
+   "end": 24.466
+  },
+  {
+   "w": "in",
+   "p": 5,
+   "start": 24.466,
+   "end": 24.735
+  },
+  {
+   "w": "a",
+   "p": 5,
+   "start": 24.735,
+   "end": 24.937
+  },
+  {
+   "w": "humpback's",
+   "p": 5,
+   "start": 24.937,
+   "end": 25.676
+  },
+  {
+   "w": "mouth",
+   "p": 5,
+   "start": 25.676,
+   "end": 26.147
+  },
+  {
+   "w": "for",
+   "p": 5,
+   "start": 26.147,
+   "end": 26.483
+  },
+  {
+   "w": "about",
+   "p": 5,
+   "start": 26.483,
+   "end": 26.953
+  },
+  {
+   "w": "thirty",
+   "p": 5,
+   "start": 26.953,
+   "end": 27.491
+  },
+  {
+   "w": "seconds.",
+   "p": 5,
+   "start": 27.491,
+   "end": 28.096
+  },
+  {
+   "w": "Then",
+   "p": 6,
+   "start": 28.296,
+   "end": 28.599
+  },
+  {
+   "w": "the",
+   "p": 6,
+   "start": 28.599,
+   "end": 28.851
+  },
+  {
+   "w": "whale",
+   "p": 6,
+   "start": 28.851,
+   "end": 29.204
+  },
+  {
+   "w": "spat",
+   "p": 6,
+   "start": 29.204,
+   "end": 29.507
+  },
+  {
+   "w": "him",
+   "p": 6,
+   "start": 29.507,
+   "end": 29.76
+  },
+  {
+   "w": "out.",
+   "p": 6,
+   "start": 29.76,
+   "end": 30.012
+  },
+  {
+   "w": "He",
+   "p": 6,
+   "start": 30.012,
+   "end": 30.214
+  },
+  {
+   "w": "survived.",
+   "p": 6,
+   "start": 30.214,
+   "end": 30.719
+  },
+  {
+   "w": "Now",
+   "p": 7,
+   "start": 30.939,
+   "end": 31.228
+  },
+  {
+   "w": "the",
+   "p": 7,
+   "start": 31.228,
+   "end": 31.516
+  },
+  {
+   "w": "one",
+   "p": 7,
+   "start": 31.516,
+   "end": 31.805
+  },
+  {
+   "w": "people",
+   "p": 7,
+   "start": 31.805,
+   "end": 32.266
+  },
+  {
+   "w": "fear:",
+   "p": 7,
+   "start": 32.266,
+   "end": 32.613
+  },
+  {
+   "w": "the",
+   "p": 7,
+   "start": 32.613,
+   "end": 32.901
+  },
+  {
+   "w": "sperm",
+   "p": 7,
+   "start": 32.901,
+   "end": 33.305
+  },
+  {
+   "w": "whale.",
+   "p": 7,
+   "start": 33.305,
+   "end": 33.709
+  },
+  {
+   "w": "Its",
+   "p": 8,
+   "start": 33.909,
+   "end": 34.164
+  },
+  {
+   "w": "throat",
+   "p": 8,
+   "start": 34.164,
+   "end": 34.571
+  },
+  {
+   "w": "is",
+   "p": 8,
+   "start": 34.571,
+   "end": 34.775
+  },
+  {
+   "w": "wider,",
+   "p": 8,
+   "start": 34.775,
+   "end": 35.131
+  },
+  {
+   "w": "and",
+   "p": 8,
+   "start": 35.131,
+   "end": 35.386
+  },
+  {
+   "w": "it",
+   "p": 8,
+   "start": 35.386,
+   "end": 35.589
+  },
+  {
+   "w": "hunts",
+   "p": 8,
+   "start": 35.589,
+   "end": 35.946
+  },
+  {
+   "w": "giant",
+   "p": 8,
+   "start": 35.946,
+   "end": 36.302
+  },
+  {
+   "w": "squid",
+   "p": 8,
+   "start": 36.302,
+   "end": 36.659
+  },
+  {
+   "w": "in",
+   "p": 8,
+   "start": 36.659,
+   "end": 36.862
+  },
+  {
+   "w": "the",
+   "p": 8,
+   "start": 36.862,
+   "end": 37.117
+  },
+  {
+   "w": "deep.",
+   "p": 8,
+   "start": 37.117,
+   "end": 37.423
+  },
+  {
+   "w": "In",
+   "p": 9,
+   "start": 37.623,
+   "end": 37.836
+  },
+  {
+   "w": "theory,",
+   "p": 9,
+   "start": 37.836,
+   "end": 38.262
+  },
+  {
+   "w": "it",
+   "p": 9,
+   "start": 38.262,
+   "end": 38.475
+  },
+  {
+   "w": "could",
+   "p": 9,
+   "start": 38.475,
+   "end": 38.849
+  },
+  {
+   "w": "swallow",
+   "p": 9,
+   "start": 38.849,
+   "end": 39.328
+  },
+  {
+   "w": "a",
+   "p": 9,
+   "start": 39.328,
+   "end": 39.488
+  },
+  {
+   "w": "person.",
+   "p": 9,
+   "start": 39.488,
+   "end": 39.915
+  },
+  {
+   "w": "But",
+   "p": 9,
+   "start": 39.915,
+   "end": 40.181
+  },
+  {
+   "w": "there",
+   "p": 9,
+   "start": 40.181,
+   "end": 40.554
+  },
+  {
+   "w": "is",
+   "p": 9,
+   "start": 40.554,
+   "end": 40.767
+  },
+  {
+   "w": "no",
+   "p": 9,
+   "start": 40.767,
+   "end": 40.981
+  },
+  {
+   "w": "confirmed",
+   "p": 9,
+   "start": 40.981,
+   "end": 41.567
+  },
+  {
+   "w": "case,",
+   "p": 9,
+   "start": 41.567,
+   "end": 41.887
+  },
+  {
+   "w": "ever.",
+   "p": 9,
+   "start": 41.887,
+   "end": 42.207
+  },
+  {
+   "w": "And",
+   "p": 10,
+   "start": 42.407,
+   "end": 42.691
+  },
+  {
+   "w": "the",
+   "p": 10,
+   "start": 42.691,
+   "end": 42.975
+  },
+  {
+   "w": "famous",
+   "p": 10,
+   "start": 42.975,
+   "end": 43.43
+  },
+  {
+   "w": "stories",
+   "p": 10,
+   "start": 43.43,
+   "end": 43.941
+  },
+  {
+   "w": "of",
+   "p": 10,
+   "start": 43.941,
+   "end": 44.168
+  },
+  {
+   "w": "men",
+   "p": 10,
+   "start": 44.168,
+   "end": 44.453
+  },
+  {
+   "w": "surviving",
+   "p": 10,
+   "start": 44.453,
+   "end": 45.078
+  },
+  {
+   "w": "inside",
+   "p": 10,
+   "start": 45.078,
+   "end": 45.532
+  },
+  {
+   "w": "one?",
+   "p": 10,
+   "start": 45.532,
+   "end": 45.816
+  },
+  {
+   "w": "Myths.",
+   "p": 10,
+   "start": 45.816,
+   "end": 46.214
+  },
+  {
+   "w": "Inside",
+   "p": 11,
+   "start": 46.414,
+   "end": 46.883
+  },
+  {
+   "w": "a",
+   "p": 11,
+   "start": 46.883,
+   "end": 47.058
+  },
+  {
+   "w": "whale's",
+   "p": 11,
+   "start": 47.058,
+   "end": 47.526
+  },
+  {
+   "w": "stomach",
+   "p": 11,
+   "start": 47.526,
+   "end": 48.053
+  },
+  {
+   "w": "there",
+   "p": 11,
+   "start": 48.053,
+   "end": 48.463
+  },
+  {
+   "w": "is",
+   "p": 11,
+   "start": 48.463,
+   "end": 48.697
+  },
+  {
+   "w": "no",
+   "p": 11,
+   "start": 48.697,
+   "end": 48.931
+  },
+  {
+   "w": "air,",
+   "p": 11,
+   "start": 48.931,
+   "end": 49.224
+  },
+  {
+   "w": "and",
+   "p": 11,
+   "start": 49.224,
+   "end": 49.516
+  },
+  {
+   "w": "powerful",
+   "p": 11,
+   "start": 49.516,
+   "end": 50.102
+  },
+  {
+   "w": "digestive",
+   "p": 11,
+   "start": 50.102,
+   "end": 50.745
+  },
+  {
+   "w": "acid.",
+   "p": 11,
+   "start": 50.745,
+   "end": 51.097
+  },
+  {
+   "w": "So",
+   "p": 12,
+   "start": 51.297,
+   "end": 51.5
+  },
+  {
+   "w": "why",
+   "p": 12,
+   "start": 51.5,
+   "end": 51.753
+  },
+  {
+   "w": "don't",
+   "p": 12,
+   "start": 51.753,
+   "end": 52.058
+  },
+  {
+   "w": "whales",
+   "p": 12,
+   "start": 52.058,
+   "end": 52.463
+  },
+  {
+   "w": "hunt",
+   "p": 12,
+   "start": 52.463,
+   "end": 52.768
+  },
+  {
+   "w": "us?",
+   "p": 12,
+   "start": 52.768,
+   "end": 52.971
+  },
+  {
+   "w": "We're",
+   "p": 12,
+   "start": 52.971,
+   "end": 53.275
+  },
+  {
+   "w": "not",
+   "p": 12,
+   "start": 53.275,
+   "end": 53.529
+  },
+  {
+   "w": "on",
+   "p": 12,
+   "start": 53.529,
+   "end": 53.732
+  },
+  {
+   "w": "the",
+   "p": 12,
+   "start": 53.732,
+   "end": 53.985
+  },
+  {
+   "w": "menu.",
+   "p": 12,
+   "start": 53.985,
+   "end": 54.29
+  },
+  {
+   "w": "They",
+   "p": 12,
+   "start": 54.29,
+   "end": 54.594
+  },
+  {
+   "w": "eat",
+   "p": 12,
+   "start": 54.594,
+   "end": 54.848
+  },
+  {
+   "w": "fish,",
+   "p": 12,
+   "start": 54.848,
+   "end": 55.152
+  },
+  {
+   "w": "krill",
+   "p": 12,
+   "start": 55.152,
+   "end": 55.507
+  },
+  {
+   "w": "and",
+   "p": 12,
+   "start": 55.507,
+   "end": 55.761
+  },
+  {
+   "w": "squid.",
+   "p": 12,
+   "start": 55.761,
+   "end": 56.116
+  },
+  {
+   "w": "If",
+   "p": 13,
+   "start": 56.316,
+   "end": 56.536
+  },
+  {
+   "w": "a",
+   "p": 13,
+   "start": 56.536,
+   "end": 56.701
+  },
+  {
+   "w": "whale",
+   "p": 13,
+   "start": 56.701,
+   "end": 57.086
+  },
+  {
+   "w": "surfaces",
+   "p": 13,
+   "start": 57.086,
+   "end": 57.636
+  },
+  {
+   "w": "near",
+   "p": 13,
+   "start": 57.636,
+   "end": 57.966
+  },
+  {
+   "w": "your",
+   "p": 13,
+   "start": 57.966,
+   "end": 58.296
+  },
+  {
+   "w": "boat,",
+   "p": 13,
+   "start": 58.296,
+   "end": 58.626
+  },
+  {
+   "w": "stay",
+   "p": 13,
+   "start": 58.626,
+   "end": 58.956
+  },
+  {
+   "w": "calm.",
+   "p": 13,
+   "start": 58.956,
+   "end": 59.286
+  },
+  {
+   "w": "Cut",
+   "p": 14,
+   "start": 59.486,
+   "end": 59.743
+  },
+  {
+   "w": "the",
+   "p": 14,
+   "start": 59.743,
+   "end": 60.001
+  },
+  {
+   "w": "engine,",
+   "p": 14,
+   "start": 60.001,
+   "end": 60.413
+  },
+  {
+   "w": "don't",
+   "p": 14,
+   "start": 60.413,
+   "end": 60.722
+  },
+  {
+   "w": "swim",
+   "p": 14,
+   "start": 60.722,
+   "end": 61.03
+  },
+  {
+   "w": "toward",
+   "p": 14,
+   "start": 61.03,
+   "end": 61.442
+  },
+  {
+   "w": "it,",
+   "p": 14,
+   "start": 61.442,
+   "end": 61.648
+  },
+  {
+   "w": "and",
+   "p": 14,
+   "start": 61.648,
+   "end": 61.906
+  },
+  {
+   "w": "let",
+   "p": 14,
+   "start": 61.906,
+   "end": 62.163
+  },
+  {
+   "w": "it",
+   "p": 14,
+   "start": 62.163,
+   "end": 62.369
+  },
+  {
+   "w": "pass.",
+   "p": 14,
+   "start": 62.369,
+   "end": 62.678
+  },
+  {
+   "w": "In",
+   "p": 15,
+   "start": 62.878,
+   "end": 63.083
+  },
+  {
+   "w": "the",
+   "p": 15,
+   "start": 63.083,
+   "end": 63.338
+  },
+  {
+   "w": "US,",
+   "p": 15,
+   "start": 63.338,
+   "end": 63.543
+  },
+  {
+   "w": "the",
+   "p": 15,
+   "start": 63.543,
+   "end": 63.798
+  },
+  {
+   "w": "rule",
+   "p": 15,
+   "start": 63.798,
+   "end": 64.105
+  },
+  {
+   "w": "is",
+   "p": 15,
+   "start": 64.105,
+   "end": 64.31
+  },
+  {
+   "w": "to",
+   "p": 15,
+   "start": 64.31,
+   "end": 64.514
+  },
+  {
+   "w": "stay",
+   "p": 15,
+   "start": 64.514,
+   "end": 64.821
+  },
+  {
+   "w": "at",
+   "p": 15,
+   "start": 64.821,
+   "end": 65.026
+  },
+  {
+   "w": "least",
+   "p": 15,
+   "start": 65.026,
+   "end": 65.384
+  },
+  {
+   "w": "a",
+   "p": 15,
+   "start": 65.384,
+   "end": 65.537
+  },
+  {
+   "w": "hundred",
+   "p": 15,
+   "start": 65.537,
+   "end": 65.997
+  },
+  {
+   "w": "yards",
+   "p": 15,
+   "start": 65.997,
+   "end": 66.355
+  },
+  {
+   "w": "away.",
+   "p": 15,
+   "start": 66.355,
+   "end": 66.662
+  },
+  {
+   "w": "So",
+   "p": 16,
+   "start": 66.862,
+   "end": 67.058
+  },
+  {
+   "w": "could",
+   "p": 16,
+   "start": 67.058,
+   "end": 67.402
+  },
+  {
+   "w": "you",
+   "p": 16,
+   "start": 67.402,
+   "end": 67.648
+  },
+  {
+   "w": "survive",
+   "p": 16,
+   "start": 67.648,
+   "end": 68.09
+  },
+  {
+   "w": "being",
+   "p": 16,
+   "start": 68.09,
+   "end": 68.434
+  },
+  {
+   "w": "swallowed?",
+   "p": 16,
+   "start": 68.434,
+   "end": 68.974
+  },
+  {
+   "w": "You'd",
+   "p": 16,
+   "start": 68.974,
+   "end": 69.269
+  },
+  {
+   "w": "almost",
+   "p": 16,
+   "start": 69.269,
+   "end": 69.661
+  },
+  {
+   "w": "never",
+   "p": 16,
+   "start": 69.661,
+   "end": 70.005
+  },
+  {
+   "w": "be",
+   "p": 16,
+   "start": 70.005,
+   "end": 70.202
+  },
+  {
+   "w": "in",
+   "p": 16,
+   "start": 70.202,
+   "end": 70.398
+  },
+  {
+   "w": "that",
+   "p": 16,
+   "start": 70.398,
+   "end": 70.693
+  },
+  {
+   "w": "spot.",
+   "p": 16,
+   "start": 70.693,
+   "end": 70.988
+  },
+  {
+   "w": "But",
+   "p": 17,
+   "start": 71.188,
+   "end": 71.4
+  },
+  {
+   "w": "which",
+   "p": 17,
+   "start": 71.4,
+   "end": 71.698
+  },
+  {
+   "w": "giant",
+   "p": 17,
+   "start": 71.698,
+   "end": 71.995
+  },
+  {
+   "w": "would",
+   "p": 17,
+   "start": 71.995,
+   "end": 72.293
+  },
+  {
+   "w": "you",
+   "p": 17,
+   "start": 72.293,
+   "end": 72.506
+  },
+  {
+   "w": "most",
+   "p": 17,
+   "start": 72.506,
+   "end": 72.761
+  },
+  {
+   "w": "want",
+   "p": 17,
+   "start": 72.761,
+   "end": 73.016
+  },
+  {
+   "w": "to",
+   "p": 17,
+   "start": 73.016,
+   "end": 73.186
+  },
+  {
+   "w": "meet?",
+   "p": 17,
+   "start": 73.186,
+   "end": 73.441
+  },
+  {
+   "w": "Tell",
+   "p": 17,
+   "start": 73.441,
+   "end": 73.696
+  },
+  {
+   "w": "me",
+   "p": 17,
+   "start": 73.696,
+   "end": 73.867
+  },
+  {
+   "w": "in",
+   "p": 17,
+   "start": 73.867,
+   "end": 74.037
+  },
+  {
+   "w": "the",
+   "p": 17,
+   "start": 74.037,
+   "end": 74.249
+  },
+  {
+   "w": "comments.",
+   "p": 17,
+   "start": 74.249,
+   "end": 74.674
+  }
+ ]
+}
