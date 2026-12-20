@@ -1,0 +1,2573 @@
+{
+ "duration": 109.70583333333333,
+ "phrases": [
+  {
+   "i": 0,
+   "text": "Everyone here gets five lies. Ever. I got zero.",
+   "start": 0.0,
+   "end": 2.371,
+   "voice": "am_liam",
+   "dlg": 0
+  },
+  {
+   "i": 1,
+   "text": "Every lie rings a bell over your head. Ding. Everybody hears it. Then your number drops.",
+   "start": 2.471,
+   "end": 6.011,
+   "voice": "am_liam",
+   "dlg": 0
+  },
+  {
+   "i": 2,
+   "text": "Zoe has one left. Mr. Bell has three. Grandma Ruth still has all five.",
+   "start": 6.111,
+   "end": 9.722,
+   "voice": "am_liam",
+   "dlg": 0
+  },
+  {
+   "i": 3,
+   "text": "Milo! Do you like my new hat?",
+   "start": 9.822,
+   "end": 11.309,
+   "voice": "af_sarah",
+   "dlg": 1
+  },
+  {
+   "i": 4,
+   "text": "It looks like a pancake.",
+   "start": 11.409,
+   "end": 12.597,
+   "voice": "am_liam",
+   "dlg": 1
+  },
+  {
+   "i": 5,
+   "text": "Honest. Rude. Thanks.",
+   "start": 12.747,
+   "end": 13.909,
+   "voice": "af_sarah",
+   "dlg": 1
+  },
+  {
+   "i": 6,
+   "text": "How is my singing, kid?",
+   "start": 14.009,
+   "end": 15.209,
+   "voice": "am_adam",
+   "dlg": 1
+  },
+  {
+   "i": 7,
+   "text": "Awful, Mr. Bell.",
+   "start": 15.309,
+   "end": 16.452,
+   "voice": "am_liam",
+   "dlg": 1
+  },
+  {
+   "i": 8,
+   "text": "I can't lie. So nobody asks me anything twice. Except Grandma Ruth.",
+   "start": 16.572,
+   "end": 19.899,
+   "voice": "am_liam",
+   "dlg": 0
+  },
+  {
+   "i": 9,
+   "text": "Zero lies means nobody has to wonder, Milo.",
+   "start": 20.019,
+   "end": 23.907,
+   "voice": "af_nicole",
+   "dlg": 1
+  },
+  {
+   "i": 10,
+   "text": "Her bakery opens at six. Her clock has been stuck on six since before I was born.",
+   "start": 24.107,
+   "end": 27.815,
+   "voice": "am_liam",
+   "dlg": 0
+  },
+  {
+   "i": 11,
+   "text": "Then one night, the oven caught fire.",
+   "start": 27.935,
+   "end": 29.692,
+   "voice": "am_liam",
+   "dlg": 0
+  },
+  {
+   "i": 12,
+   "text": "The bakery turned to ash. Grandma Ruth breathed in too much smoke.",
+   "start": 29.892,
+   "end": 32.934,
+   "voice": "am_liam",
+   "dlg": 0
+  },
+  {
+   "i": 13,
+   "text": "Midnight. The hospital. She could barely whisper.",
+   "start": 33.084,
+   "end": 35.06,
+   "voice": "am_liam",
+   "dlg": 0
+  },
+  {
+   "i": 14,
+   "text": "Tell me the truth. Is my bakery okay?",
+   "start": 35.21,
+   "end": 38.798,
+   "voice": "af_nicole",
+   "dlg": 1
+  },
+  {
+   "i": 15,
+   "text": "Everyone wanted to lie. Try number one. Mr. Bell.",
+   "start": 39.098,
+   "end": 41.343,
+   "voice": "am_liam",
+   "dlg": 0
+  },
+  {
+   "i": 16,
+   "text": "It's fine, Ruth! Barely a scratch!",
+   "start": 41.443,
+   "end": 43.175,
+   "voice": "am_adam",
+   "dlg": 1
+  },
+  {
+   "i": 17,
+   "text": "Ding. His three became two. Grandma just closed her eyes.",
+   "start": 43.275,
+   "end": 45.96,
+   "voice": "am_liam",
+   "dlg": 0
+  },
+  {
+   "i": 18,
+   "text": "Try number two. Zoe.",
+   "start": 46.08,
+   "end": 47.243,
+   "voice": "am_liam",
+   "dlg": 0
+  },
+  {
+   "i": 19,
+   "text": "It's perfect, Mrs. Ruth! Better than ever!",
+   "start": 47.343,
+   "end": 49.508,
+   "voice": "af_sarah",
+   "dlg": 1
+  },
+  {
+   "i": 20,
+   "text": "Ding. Zoe hit zero. She could never lie again.",
+   "start": 49.608,
+   "end": 51.565,
+   "voice": "am_liam",
+   "dlg": 0
+  },
+  {
+   "i": 21,
+   "text": "Try number three. The whole waiting room, at once.",
+   "start": 51.685,
+   "end": 53.751,
+   "voice": "am_liam",
+   "dlg": 0
+  },
+  {
+   "i": 22,
+   "text": "It's fine! It's great! It's a scratch!",
+   "start": 53.851,
+   "end": 55.598,
+   "voice": "am_michael",
+   "dlg": 1
+  },
+  {
+   "i": 23,
+   "text": "Ding. Ding. Ding. Nobody believed a single bell.",
+   "start": 55.698,
+   "end": 57.782,
+   "voice": "am_liam",
+   "dlg": 0
+  },
+  {
+   "i": 24,
+   "text": "Only one person in this town can't lie. So tell me, Milo.",
+   "start": 57.982,
+   "end": 63.522,
+   "voice": "af_nicole",
+   "dlg": 1
+  },
+  {
+   "i": 25,
+   "text": "I can't say it's fine, Grandma.",
+   "start": 63.772,
+   "end": 65.434,
+   "voice": "am_liam",
+   "dlg": 1
+  },
+  {
+   "i": 26,
+   "text": "But I can say this. Be here at six.",
+   "start": 65.634,
+   "end": 67.582,
+   "voice": "am_liam",
+   "dlg": 1
+  },
+  {
+   "i": 27,
+   "text": "Then I ran into the street and told everyone the truth. Out loud.",
+   "start": 67.932,
+   "end": 70.96,
+   "voice": "am_liam",
+   "dlg": 0
+  },
+  {
+   "i": 28,
+   "text": "Grandma Ruth lost her bakery. She asked me for the truth. Please help.",
+   "start": 71.08,
+   "end": 74.291,
+   "voice": "am_liam",
+   "dlg": 1
+  },
+  {
+   "i": 29,
+   "text": "Milo, what do we do?",
+   "start": 74.441,
+   "end": 75.511,
+   "voice": "af_sarah",
+   "dlg": 1
+  },
+  {
+   "i": 30,
+   "text": "We bring every hammer in town!",
+   "start": 75.611,
+   "end": 77.143,
+   "voice": "am_liam",
+   "dlg": 1
+  },
+  {
+   "i": 31,
+   "text": "A hundred and twelve people showed up. Hammers. Bricks. Lanterns.",
+   "start": 77.263,
+   "end": 80.054,
+   "voice": "am_liam",
+   "dlg": 0
+  },
+  {
+   "i": 32,
+   "text": "Where do the bricks go, kid?",
+   "start": 80.174,
+   "end": 81.477,
+   "voice": "am_adam",
+   "dlg": 1
+  },
+  {
+   "i": 33,
+   "text": "Everywhere!",
+   "start": 81.577,
+   "end": 82.208,
+   "voice": "am_liam",
+   "dlg": 1
+  },
+  {
+   "i": 34,
+   "text": "Mr. Bell sang while he hammered.",
+   "start": 82.308,
+   "end": 83.699,
+   "voice": "am_liam",
+   "dlg": 0
+  },
+  {
+   "i": 35,
+   "text": "How does it sound?",
+   "start": 83.799,
+   "end": 84.683,
+   "voice": "am_adam",
+   "dlg": 1
+  },
+  {
+   "i": 36,
+   "text": "Terrible!",
+   "start": 84.783,
+   "end": 85.296,
+   "voice": "af_sarah",
+   "dlg": 1
+  },
+  {
+   "i": 37,
+   "text": "Nobody lied.",
+   "start": 85.396,
+   "end": 86.35,
+   "voice": "am_liam",
+   "dlg": 0
+  },
+  {
+   "i": 38,
+   "text": "At 5:59, the last brick. The old clock, stuck on six, went back on the wall.",
+   "start": 86.5,
+   "end": 90.218,
+   "voice": "am_liam",
+   "dlg": 0
+  },
+  {
+   "i": 39,
+   "text": "I wheeled her to the door.",
+   "start": 90.368,
+   "end": 91.66,
+   "voice": "am_liam",
+   "dlg": 0
+  },
+  {
+   "i": 40,
+   "text": "Milo... is it okay?",
+   "start": 91.96,
+   "end": 93.371,
+   "voice": "af_nicole",
+   "dlg": 1
+  },
+  {
+   "i": 41,
+   "text": "It's open, Grandma.",
+   "start": 93.671,
+   "end": 95.138,
+   "voice": "am_liam",
+   "dlg": 1
+  },
+  {
+   "i": 42,
+   "text": "No ding. Not one.",
+   "start": 95.638,
+   "end": 97.016,
+   "voice": "am_liam",
+   "dlg": 0
+  },
+  {
+   "i": 43,
+   "text": "Zero lies. The only voice I could ever trust.",
+   "start": 97.516,
+   "end": 101.966,
+   "voice": "af_nicole",
+   "dlg": 1
+  },
+  {
+   "i": 44,
+   "text": "I used to think zero was the worst number in town.",
+   "start": 102.366,
+   "end": 104.716,
+   "voice": "am_liam",
+   "dlg": 0
+  },
+  {
+   "i": 45,
+   "text": "How many of your five lies are left?",
+   "start": 104.916,
+   "end": 106.762,
+   "voice": "am_liam",
+   "dlg": 0
+  },
+  {
+   "i": 46,
+   "text": "Everyone here gets five lies. I got zero.",
+   "start": 107.062,
+   "end": 109.706,
+   "voice": "am_liam",
+   "dlg": 0
+  }
+ ],
+ "words": [
+  {
+   "w": "Everyone",
+   "p": 0,
+   "start": 0.0,
+   "end": 0.439
+  },
+  {
+   "w": "here",
+   "p": 0,
+   "start": 0.439,
+   "end": 0.703
+  },
+  {
+   "w": "gets",
+   "p": 0,
+   "start": 0.703,
+   "end": 0.966
+  },
+  {
+   "w": "five",
+   "p": 0,
+   "start": 0.966,
+   "end": 1.229
+  },
+  {
+   "w": "lies.",
+   "p": 0,
+   "start": 1.229,
+   "end": 1.493
+  },
+  {
+   "w": "Ever.",
+   "p": 0,
+   "start": 1.493,
+   "end": 1.756
+  },
+  {
+   "w": "I",
+   "p": 0,
+   "start": 1.756,
+   "end": 1.888
+  },
+  {
+   "w": "got",
+   "p": 0,
+   "start": 1.888,
+   "end": 2.108
+  },
+  {
+   "w": "zero.",
+   "p": 0,
+   "start": 2.108,
+   "end": 2.371
+  },
+  {
+   "w": "Every",
+   "p": 1,
+   "start": 2.471,
+   "end": 2.716
+  },
+  {
+   "w": "lie",
+   "p": 1,
+   "start": 2.716,
+   "end": 2.892
+  },
+  {
+   "w": "rings",
+   "p": 1,
+   "start": 2.892,
+   "end": 3.137
+  },
+  {
+   "w": "a",
+   "p": 1,
+   "start": 3.137,
+   "end": 3.242
+  },
+  {
+   "w": "bell",
+   "p": 1,
+   "start": 3.242,
+   "end": 3.452
+  },
+  {
+   "w": "over",
+   "p": 1,
+   "start": 3.452,
+   "end": 3.663
+  },
+  {
+   "w": "your",
+   "p": 1,
+   "start": 3.663,
+   "end": 3.873
+  },
+  {
+   "w": "head.",
+   "p": 1,
+   "start": 3.873,
+   "end": 4.083
+  },
+  {
+   "w": "Ding.",
+   "p": 1,
+   "start": 4.083,
+   "end": 4.293
+  },
+  {
+   "w": "Everybody",
+   "p": 1,
+   "start": 4.293,
+   "end": 4.679
+  },
+  {
+   "w": "hears",
+   "p": 1,
+   "start": 4.679,
+   "end": 4.924
+  },
+  {
+   "w": "it.",
+   "p": 1,
+   "start": 4.924,
+   "end": 5.064
+  },
+  {
+   "w": "Then",
+   "p": 1,
+   "start": 5.064,
+   "end": 5.275
+  },
+  {
+   "w": "your",
+   "p": 1,
+   "start": 5.275,
+   "end": 5.485
+  },
+  {
+   "w": "number",
+   "p": 1,
+   "start": 5.485,
+   "end": 5.765
+  },
+  {
+   "w": "drops.",
+   "p": 1,
+   "start": 5.765,
+   "end": 6.011
+  },
+  {
+   "w": "Zoe",
+   "p": 2,
+   "start": 6.111,
+   "end": 6.334
+  },
+  {
+   "w": "has",
+   "p": 2,
+   "start": 6.334,
+   "end": 6.556
+  },
+  {
+   "w": "one",
+   "p": 2,
+   "start": 6.556,
+   "end": 6.779
+  },
+  {
+   "w": "left.",
+   "p": 2,
+   "start": 6.779,
+   "end": 7.047
+  },
+  {
+   "w": "Mr.",
+   "p": 2,
+   "start": 7.047,
+   "end": 7.225
+  },
+  {
+   "w": "Bell",
+   "p": 2,
+   "start": 7.225,
+   "end": 7.493
+  },
+  {
+   "w": "has",
+   "p": 2,
+   "start": 7.493,
+   "end": 7.716
+  },
+  {
+   "w": "three.",
+   "p": 2,
+   "start": 7.716,
+   "end": 8.028
+  },
+  {
+   "w": "Grandma",
+   "p": 2,
+   "start": 8.028,
+   "end": 8.429
+  },
+  {
+   "w": "Ruth",
+   "p": 2,
+   "start": 8.429,
+   "end": 8.696
+  },
+  {
+   "w": "still",
+   "p": 2,
+   "start": 8.696,
+   "end": 9.008
+  },
+  {
+   "w": "has",
+   "p": 2,
+   "start": 9.008,
+   "end": 9.231
+  },
+  {
+   "w": "all",
+   "p": 2,
+   "start": 9.231,
+   "end": 9.454
+  },
+  {
+   "w": "five.",
+   "p": 2,
+   "start": 9.454,
+   "end": 9.722
+  },
+  {
+   "w": "Milo!",
+   "p": 3,
+   "start": 9.822,
+   "end": 10.077
+  },
+  {
+   "w": "Do",
+   "p": 3,
+   "start": 10.077,
+   "end": 10.247
+  },
+  {
+   "w": "you",
+   "p": 3,
+   "start": 10.247,
+   "end": 10.459
+  },
+  {
+   "w": "like",
+   "p": 3,
+   "start": 10.459,
+   "end": 10.714
+  },
+  {
+   "w": "my",
+   "p": 3,
+   "start": 10.714,
+   "end": 10.884
+  },
+  {
+   "w": "new",
+   "p": 3,
+   "start": 10.884,
+   "end": 11.096
+  },
+  {
+   "w": "hat?",
+   "p": 3,
+   "start": 11.096,
+   "end": 11.309
+  },
+  {
+   "w": "It",
+   "p": 4,
+   "start": 11.409,
+   "end": 11.572
+  },
+  {
+   "w": "looks",
+   "p": 4,
+   "start": 11.572,
+   "end": 11.859
+  },
+  {
+   "w": "like",
+   "p": 4,
+   "start": 11.859,
+   "end": 12.105
+  },
+  {
+   "w": "a",
+   "p": 4,
+   "start": 12.105,
+   "end": 12.228
+  },
+  {
+   "w": "pancake.",
+   "p": 4,
+   "start": 12.228,
+   "end": 12.597
+  },
+  {
+   "w": "Honest.",
+   "p": 5,
+   "start": 12.747,
+   "end": 13.169
+  },
+  {
+   "w": "Rude.",
+   "p": 5,
+   "start": 13.169,
+   "end": 13.486
+  },
+  {
+   "w": "Thanks.",
+   "p": 5,
+   "start": 13.486,
+   "end": 13.909
+  },
+  {
+   "w": "How",
+   "p": 6,
+   "start": 14.009,
+   "end": 14.231
+  },
+  {
+   "w": "is",
+   "p": 6,
+   "start": 14.231,
+   "end": 14.409
+  },
+  {
+   "w": "my",
+   "p": 6,
+   "start": 14.409,
+   "end": 14.587
+  },
+  {
+   "w": "singing,",
+   "p": 6,
+   "start": 14.587,
+   "end": 14.987
+  },
+  {
+   "w": "kid?",
+   "p": 6,
+   "start": 14.987,
+   "end": 15.209
+  },
+  {
+   "w": "Awful,",
+   "p": 7,
+   "start": 15.309,
+   "end": 15.78
+  },
+  {
+   "w": "Mr.",
+   "p": 7,
+   "start": 15.78,
+   "end": 16.049
+  },
+  {
+   "w": "Bell.",
+   "p": 7,
+   "start": 16.049,
+   "end": 16.452
+  },
+  {
+   "w": "I",
+   "p": 8,
+   "start": 16.572,
+   "end": 16.703
+  },
+  {
+   "w": "can't",
+   "p": 8,
+   "start": 16.703,
+   "end": 16.966
+  },
+  {
+   "w": "lie.",
+   "p": 8,
+   "start": 16.966,
+   "end": 17.185
+  },
+  {
+   "w": "So",
+   "p": 8,
+   "start": 17.185,
+   "end": 17.36
+  },
+  {
+   "w": "nobody",
+   "p": 8,
+   "start": 17.36,
+   "end": 17.71
+  },
+  {
+   "w": "asks",
+   "p": 8,
+   "start": 17.71,
+   "end": 17.973
+  },
+  {
+   "w": "me",
+   "p": 8,
+   "start": 17.973,
+   "end": 18.148
+  },
+  {
+   "w": "anything",
+   "p": 8,
+   "start": 18.148,
+   "end": 18.586
+  },
+  {
+   "w": "twice.",
+   "p": 8,
+   "start": 18.586,
+   "end": 18.892
+  },
+  {
+   "w": "Except",
+   "p": 8,
+   "start": 18.892,
+   "end": 19.242
+  },
+  {
+   "w": "Grandma",
+   "p": 8,
+   "start": 19.242,
+   "end": 19.636
+  },
+  {
+   "w": "Ruth.",
+   "p": 8,
+   "start": 19.636,
+   "end": 19.899
+  },
+  {
+   "w": "Zero",
+   "p": 9,
+   "start": 20.019,
+   "end": 20.485
+  },
+  {
+   "w": "lies",
+   "p": 9,
+   "start": 20.485,
+   "end": 20.952
+  },
+  {
+   "w": "means",
+   "p": 9,
+   "start": 20.952,
+   "end": 21.496
+  },
+  {
+   "w": "nobody",
+   "p": 9,
+   "start": 21.496,
+   "end": 22.119
+  },
+  {
+   "w": "has",
+   "p": 9,
+   "start": 22.119,
+   "end": 22.507
+  },
+  {
+   "w": "to",
+   "p": 9,
+   "start": 22.507,
+   "end": 22.818
+  },
+  {
+   "w": "wonder,",
+   "p": 9,
+   "start": 22.818,
+   "end": 23.441
+  },
+  {
+   "w": "Milo.",
+   "p": 9,
+   "start": 23.441,
+   "end": 23.907
+  },
+  {
+   "w": "Her",
+   "p": 10,
+   "start": 24.107,
+   "end": 24.298
+  },
+  {
+   "w": "bakery",
+   "p": 10,
+   "start": 24.298,
+   "end": 24.604
+  },
+  {
+   "w": "opens",
+   "p": 10,
+   "start": 24.604,
+   "end": 24.872
+  },
+  {
+   "w": "at",
+   "p": 10,
+   "start": 24.872,
+   "end": 25.025
+  },
+  {
+   "w": "six.",
+   "p": 10,
+   "start": 25.025,
+   "end": 25.216
+  },
+  {
+   "w": "Her",
+   "p": 10,
+   "start": 25.216,
+   "end": 25.407
+  },
+  {
+   "w": "clock",
+   "p": 10,
+   "start": 25.407,
+   "end": 25.675
+  },
+  {
+   "w": "has",
+   "p": 10,
+   "start": 25.675,
+   "end": 25.866
+  },
+  {
+   "w": "been",
+   "p": 10,
+   "start": 25.866,
+   "end": 26.095
+  },
+  {
+   "w": "stuck",
+   "p": 10,
+   "start": 26.095,
+   "end": 26.363
+  },
+  {
+   "w": "on",
+   "p": 10,
+   "start": 26.363,
+   "end": 26.516
+  },
+  {
+   "w": "six",
+   "p": 10,
+   "start": 26.516,
+   "end": 26.707
+  },
+  {
+   "w": "since",
+   "p": 10,
+   "start": 26.707,
+   "end": 26.974
+  },
+  {
+   "w": "before",
+   "p": 10,
+   "start": 26.974,
+   "end": 27.28
+  },
+  {
+   "w": "I",
+   "p": 10,
+   "start": 27.28,
+   "end": 27.395
+  },
+  {
+   "w": "was",
+   "p": 10,
+   "start": 27.395,
+   "end": 27.586
+  },
+  {
+   "w": "born.",
+   "p": 10,
+   "start": 27.586,
+   "end": 27.815
+  },
+  {
+   "w": "Then",
+   "p": 11,
+   "start": 27.935,
+   "end": 28.18
+  },
+  {
+   "w": "one",
+   "p": 11,
+   "start": 28.18,
+   "end": 28.385
+  },
+  {
+   "w": "night,",
+   "p": 11,
+   "start": 28.385,
+   "end": 28.671
+  },
+  {
+   "w": "the",
+   "p": 11,
+   "start": 28.671,
+   "end": 28.875
+  },
+  {
+   "w": "oven",
+   "p": 11,
+   "start": 28.875,
+   "end": 29.12
+  },
+  {
+   "w": "caught",
+   "p": 11,
+   "start": 29.12,
+   "end": 29.447
+  },
+  {
+   "w": "fire.",
+   "p": 11,
+   "start": 29.447,
+   "end": 29.692
+  },
+  {
+   "w": "The",
+   "p": 12,
+   "start": 29.892,
+   "end": 30.09
+  },
+  {
+   "w": "bakery",
+   "p": 12,
+   "start": 30.09,
+   "end": 30.406
+  },
+  {
+   "w": "turned",
+   "p": 12,
+   "start": 30.406,
+   "end": 30.722
+  },
+  {
+   "w": "to",
+   "p": 12,
+   "start": 30.722,
+   "end": 30.88
+  },
+  {
+   "w": "ash.",
+   "p": 12,
+   "start": 30.88,
+   "end": 31.077
+  },
+  {
+   "w": "Grandma",
+   "p": 12,
+   "start": 31.077,
+   "end": 31.433
+  },
+  {
+   "w": "Ruth",
+   "p": 12,
+   "start": 31.433,
+   "end": 31.67
+  },
+  {
+   "w": "breathed",
+   "p": 12,
+   "start": 31.67,
+   "end": 32.065
+  },
+  {
+   "w": "in",
+   "p": 12,
+   "start": 32.065,
+   "end": 32.223
+  },
+  {
+   "w": "too",
+   "p": 12,
+   "start": 32.223,
+   "end": 32.42
+  },
+  {
+   "w": "much",
+   "p": 12,
+   "start": 32.42,
+   "end": 32.657
+  },
+  {
+   "w": "smoke.",
+   "p": 12,
+   "start": 32.657,
+   "end": 32.934
+  },
+  {
+   "w": "Midnight.",
+   "p": 13,
+   "start": 33.084,
+   "end": 33.45
+  },
+  {
+   "w": "The",
+   "p": 13,
+   "start": 33.45,
+   "end": 33.633
+  },
+  {
+   "w": "hospital.",
+   "p": 13,
+   "start": 33.633,
+   "end": 33.999
+  },
+  {
+   "w": "She",
+   "p": 13,
+   "start": 33.999,
+   "end": 34.182
+  },
+  {
+   "w": "could",
+   "p": 13,
+   "start": 34.182,
+   "end": 34.438
+  },
+  {
+   "w": "barely",
+   "p": 13,
+   "start": 34.438,
+   "end": 34.73
+  },
+  {
+   "w": "whisper.",
+   "p": 13,
+   "start": 34.73,
+   "end": 35.06
+  },
+  {
+   "w": "Tell",
+   "p": 14,
+   "start": 35.21,
+   "end": 35.699
+  },
+  {
+   "w": "me",
+   "p": 14,
+   "start": 35.699,
+   "end": 36.025
+  },
+  {
+   "w": "the",
+   "p": 14,
+   "start": 36.025,
+   "end": 36.433
+  },
+  {
+   "w": "truth.",
+   "p": 14,
+   "start": 36.433,
+   "end": 37.004
+  },
+  {
+   "w": "Is",
+   "p": 14,
+   "start": 37.004,
+   "end": 37.33
+  },
+  {
+   "w": "my",
+   "p": 14,
+   "start": 37.33,
+   "end": 37.656
+  },
+  {
+   "w": "bakery",
+   "p": 14,
+   "start": 37.656,
+   "end": 38.308
+  },
+  {
+   "w": "okay?",
+   "p": 14,
+   "start": 38.308,
+   "end": 38.798
+  },
+  {
+   "w": "Everyone",
+   "p": 15,
+   "start": 39.098,
+   "end": 39.506
+  },
+  {
+   "w": "wanted",
+   "p": 15,
+   "start": 39.506,
+   "end": 39.832
+  },
+  {
+   "w": "to",
+   "p": 15,
+   "start": 39.832,
+   "end": 39.996
+  },
+  {
+   "w": "lie.",
+   "p": 15,
+   "start": 39.996,
+   "end": 40.2
+  },
+  {
+   "w": "Try",
+   "p": 15,
+   "start": 40.2,
+   "end": 40.404
+  },
+  {
+   "w": "number",
+   "p": 15,
+   "start": 40.404,
+   "end": 40.73
+  },
+  {
+   "w": "one.",
+   "p": 15,
+   "start": 40.73,
+   "end": 40.935
+  },
+  {
+   "w": "Mr.",
+   "p": 15,
+   "start": 40.935,
+   "end": 41.098
+  },
+  {
+   "w": "Bell.",
+   "p": 15,
+   "start": 41.098,
+   "end": 41.343
+  },
+  {
+   "w": "It's",
+   "p": 16,
+   "start": 41.443,
+   "end": 41.677
+  },
+  {
+   "w": "fine,",
+   "p": 16,
+   "start": 41.677,
+   "end": 41.958
+  },
+  {
+   "w": "Ruth!",
+   "p": 16,
+   "start": 41.958,
+   "end": 42.239
+  },
+  {
+   "w": "Barely",
+   "p": 16,
+   "start": 42.239,
+   "end": 42.613
+  },
+  {
+   "w": "a",
+   "p": 16,
+   "start": 42.613,
+   "end": 42.754
+  },
+  {
+   "w": "scratch!",
+   "p": 16,
+   "start": 42.754,
+   "end": 43.175
+  },
+  {
+   "w": "Ding.",
+   "p": 17,
+   "start": 43.275,
+   "end": 43.523
+  },
+  {
+   "w": "His",
+   "p": 17,
+   "start": 43.523,
+   "end": 43.729
+  },
+  {
+   "w": "three",
+   "p": 17,
+   "start": 43.729,
+   "end": 44.019
+  },
+  {
+   "w": "became",
+   "p": 17,
+   "start": 44.019,
+   "end": 44.349
+  },
+  {
+   "w": "two.",
+   "p": 17,
+   "start": 44.349,
+   "end": 44.556
+  },
+  {
+   "w": "Grandma",
+   "p": 17,
+   "start": 44.556,
+   "end": 44.927
+  },
+  {
+   "w": "just",
+   "p": 17,
+   "start": 44.927,
+   "end": 45.175
+  },
+  {
+   "w": "closed",
+   "p": 17,
+   "start": 45.175,
+   "end": 45.506
+  },
+  {
+   "w": "her",
+   "p": 17,
+   "start": 45.506,
+   "end": 45.712
+  },
+  {
+   "w": "eyes.",
+   "p": 17,
+   "start": 45.712,
+   "end": 45.96
+  },
+  {
+   "w": "Try",
+   "p": 18,
+   "start": 46.08,
+   "end": 46.333
+  },
+  {
+   "w": "number",
+   "p": 18,
+   "start": 46.333,
+   "end": 46.737
+  },
+  {
+   "w": "two.",
+   "p": 18,
+   "start": 46.737,
+   "end": 46.99
+  },
+  {
+   "w": "Zoe.",
+   "p": 18,
+   "start": 46.99,
+   "end": 47.243
+  },
+  {
+   "w": "It's",
+   "p": 19,
+   "start": 47.343,
+   "end": 47.583
+  },
+  {
+   "w": "perfect,",
+   "p": 19,
+   "start": 47.583,
+   "end": 48.016
+  },
+  {
+   "w": "Mrs.",
+   "p": 19,
+   "start": 48.016,
+   "end": 48.257
+  },
+  {
+   "w": "Ruth!",
+   "p": 19,
+   "start": 48.257,
+   "end": 48.546
+  },
+  {
+   "w": "Better",
+   "p": 19,
+   "start": 48.546,
+   "end": 48.931
+  },
+  {
+   "w": "than",
+   "p": 19,
+   "start": 48.931,
+   "end": 49.219
+  },
+  {
+   "w": "ever!",
+   "p": 19,
+   "start": 49.219,
+   "end": 49.508
+  },
+  {
+   "w": "Ding.",
+   "p": 20,
+   "start": 49.608,
+   "end": 49.83
+  },
+  {
+   "w": "Zoe",
+   "p": 20,
+   "start": 49.83,
+   "end": 50.014
+  },
+  {
+   "w": "hit",
+   "p": 20,
+   "start": 50.014,
+   "end": 50.199
+  },
+  {
+   "w": "zero.",
+   "p": 20,
+   "start": 50.199,
+   "end": 50.42
+  },
+  {
+   "w": "She",
+   "p": 20,
+   "start": 50.42,
+   "end": 50.605
+  },
+  {
+   "w": "could",
+   "p": 20,
+   "start": 50.605,
+   "end": 50.864
+  },
+  {
+   "w": "never",
+   "p": 20,
+   "start": 50.864,
+   "end": 51.122
+  },
+  {
+   "w": "lie",
+   "p": 20,
+   "start": 51.122,
+   "end": 51.307
+  },
+  {
+   "w": "again.",
+   "p": 20,
+   "start": 51.307,
+   "end": 51.565
+  },
+  {
+   "w": "Try",
+   "p": 21,
+   "start": 51.685,
+   "end": 51.867
+  },
+  {
+   "w": "number",
+   "p": 21,
+   "start": 51.867,
+   "end": 52.157
+  },
+  {
+   "w": "three.",
+   "p": 21,
+   "start": 52.157,
+   "end": 52.41
+  },
+  {
+   "w": "The",
+   "p": 21,
+   "start": 52.41,
+   "end": 52.591
+  },
+  {
+   "w": "whole",
+   "p": 21,
+   "start": 52.591,
+   "end": 52.845
+  },
+  {
+   "w": "waiting",
+   "p": 21,
+   "start": 52.845,
+   "end": 53.171
+  },
+  {
+   "w": "room,",
+   "p": 21,
+   "start": 53.171,
+   "end": 53.389
+  },
+  {
+   "w": "at",
+   "p": 21,
+   "start": 53.389,
+   "end": 53.534
+  },
+  {
+   "w": "once.",
+   "p": 21,
+   "start": 53.534,
+   "end": 53.751
+  },
+  {
+   "w": "It's",
+   "p": 22,
+   "start": 53.851,
+   "end": 54.07
+  },
+  {
+   "w": "fine!",
+   "p": 22,
+   "start": 54.07,
+   "end": 54.332
+  },
+  {
+   "w": "It's",
+   "p": 22,
+   "start": 54.332,
+   "end": 54.55
+  },
+  {
+   "w": "great!",
+   "p": 22,
+   "start": 54.55,
+   "end": 54.856
+  },
+  {
+   "w": "It's",
+   "p": 22,
+   "start": 54.856,
+   "end": 55.074
+  },
+  {
+   "w": "a",
+   "p": 22,
+   "start": 55.074,
+   "end": 55.205
+  },
+  {
+   "w": "scratch!",
+   "p": 22,
+   "start": 55.205,
+   "end": 55.598
+  },
+  {
+   "w": "Ding.",
+   "p": 23,
+   "start": 55.698,
+   "end": 55.934
+  },
+  {
+   "w": "Ding.",
+   "p": 23,
+   "start": 55.934,
+   "end": 56.17
+  },
+  {
+   "w": "Ding.",
+   "p": 23,
+   "start": 56.17,
+   "end": 56.406
+  },
+  {
+   "w": "Nobody",
+   "p": 23,
+   "start": 56.406,
+   "end": 56.72
+  },
+  {
+   "w": "believed",
+   "p": 23,
+   "start": 56.72,
+   "end": 57.114
+  },
+  {
+   "w": "a",
+   "p": 23,
+   "start": 57.114,
+   "end": 57.232
+  },
+  {
+   "w": "single",
+   "p": 23,
+   "start": 57.232,
+   "end": 57.546
+  },
+  {
+   "w": "bell.",
+   "p": 23,
+   "start": 57.546,
+   "end": 57.782
+  },
+  {
+   "w": "Only",
+   "p": 24,
+   "start": 57.982,
+   "end": 58.486
+  },
+  {
+   "w": "one",
+   "p": 24,
+   "start": 58.486,
+   "end": 58.905
+  },
+  {
+   "w": "person",
+   "p": 24,
+   "start": 58.905,
+   "end": 59.577
+  },
+  {
+   "w": "in",
+   "p": 24,
+   "start": 59.577,
+   "end": 59.913
+  },
+  {
+   "w": "this",
+   "p": 24,
+   "start": 59.913,
+   "end": 60.416
+  },
+  {
+   "w": "town",
+   "p": 24,
+   "start": 60.416,
+   "end": 60.92
+  },
+  {
+   "w": "can't",
+   "p": 24,
+   "start": 60.92,
+   "end": 61.424
+  },
+  {
+   "w": "lie.",
+   "p": 24,
+   "start": 61.424,
+   "end": 61.843
+  },
+  {
+   "w": "So",
+   "p": 24,
+   "start": 61.843,
+   "end": 62.179
+  },
+  {
+   "w": "tell",
+   "p": 24,
+   "start": 62.179,
+   "end": 62.683
+  },
+  {
+   "w": "me,",
+   "p": 24,
+   "start": 62.683,
+   "end": 63.018
+  },
+  {
+   "w": "Milo.",
+   "p": 24,
+   "start": 63.018,
+   "end": 63.522
+  },
+  {
+   "w": "I",
+   "p": 25,
+   "start": 63.772,
+   "end": 63.919
+  },
+  {
+   "w": "can't",
+   "p": 25,
+   "start": 63.919,
+   "end": 64.212
+  },
+  {
+   "w": "say",
+   "p": 25,
+   "start": 64.212,
+   "end": 64.456
+  },
+  {
+   "w": "it's",
+   "p": 25,
+   "start": 64.456,
+   "end": 64.701
+  },
+  {
+   "w": "fine,",
+   "p": 25,
+   "start": 64.701,
+   "end": 64.994
+  },
+  {
+   "w": "Grandma.",
+   "p": 25,
+   "start": 64.994,
+   "end": 65.434
+  },
+  {
+   "w": "But",
+   "p": 26,
+   "start": 65.634,
+   "end": 65.861
+  },
+  {
+   "w": "I",
+   "p": 26,
+   "start": 65.861,
+   "end": 65.996
+  },
+  {
+   "w": "can",
+   "p": 26,
+   "start": 65.996,
+   "end": 66.223
+  },
+  {
+   "w": "say",
+   "p": 26,
+   "start": 66.223,
+   "end": 66.449
+  },
+  {
+   "w": "this.",
+   "p": 26,
+   "start": 66.449,
+   "end": 66.721
+  },
+  {
+   "w": "Be",
+   "p": 26,
+   "start": 66.721,
+   "end": 66.902
+  },
+  {
+   "w": "here",
+   "p": 26,
+   "start": 66.902,
+   "end": 67.174
+  },
+  {
+   "w": "at",
+   "p": 26,
+   "start": 67.174,
+   "end": 67.355
+  },
+  {
+   "w": "six.",
+   "p": 26,
+   "start": 67.355,
+   "end": 67.582
+  },
+  {
+   "w": "Then",
+   "p": 27,
+   "start": 67.932,
+   "end": 68.168
+  },
+  {
+   "w": "I",
+   "p": 27,
+   "start": 68.168,
+   "end": 68.286
+  },
+  {
+   "w": "ran",
+   "p": 27,
+   "start": 68.286,
+   "end": 68.482
+  },
+  {
+   "w": "into",
+   "p": 27,
+   "start": 68.482,
+   "end": 68.718
+  },
+  {
+   "w": "the",
+   "p": 27,
+   "start": 68.718,
+   "end": 68.915
+  },
+  {
+   "w": "street",
+   "p": 27,
+   "start": 68.915,
+   "end": 69.23
+  },
+  {
+   "w": "and",
+   "p": 27,
+   "start": 69.23,
+   "end": 69.426
+  },
+  {
+   "w": "told",
+   "p": 27,
+   "start": 69.426,
+   "end": 69.662
+  },
+  {
+   "w": "everyone",
+   "p": 27,
+   "start": 69.662,
+   "end": 70.056
+  },
+  {
+   "w": "the",
+   "p": 27,
+   "start": 70.056,
+   "end": 70.252
+  },
+  {
+   "w": "truth.",
+   "p": 27,
+   "start": 70.252,
+   "end": 70.528
+  },
+  {
+   "w": "Out",
+   "p": 27,
+   "start": 70.528,
+   "end": 70.724
+  },
+  {
+   "w": "loud.",
+   "p": 27,
+   "start": 70.724,
+   "end": 70.96
+  },
+  {
+   "w": "Grandma",
+   "p": 28,
+   "start": 71.08,
+   "end": 71.437
+  },
+  {
+   "w": "Ruth",
+   "p": 28,
+   "start": 71.437,
+   "end": 71.675
+  },
+  {
+   "w": "lost",
+   "p": 28,
+   "start": 71.675,
+   "end": 71.913
+  },
+  {
+   "w": "her",
+   "p": 28,
+   "start": 71.913,
+   "end": 72.111
+  },
+  {
+   "w": "bakery.",
+   "p": 28,
+   "start": 72.111,
+   "end": 72.428
+  },
+  {
+   "w": "She",
+   "p": 28,
+   "start": 72.428,
+   "end": 72.626
+  },
+  {
+   "w": "asked",
+   "p": 28,
+   "start": 72.626,
+   "end": 72.904
+  },
+  {
+   "w": "me",
+   "p": 28,
+   "start": 72.904,
+   "end": 73.062
+  },
+  {
+   "w": "for",
+   "p": 28,
+   "start": 73.062,
+   "end": 73.26
+  },
+  {
+   "w": "the",
+   "p": 28,
+   "start": 73.26,
+   "end": 73.459
+  },
+  {
+   "w": "truth.",
+   "p": 28,
+   "start": 73.459,
+   "end": 73.736
+  },
+  {
+   "w": "Please",
+   "p": 28,
+   "start": 73.736,
+   "end": 74.053
+  },
+  {
+   "w": "help.",
+   "p": 28,
+   "start": 74.053,
+   "end": 74.291
+  },
+  {
+   "w": "Milo,",
+   "p": 29,
+   "start": 74.441,
+   "end": 74.709
+  },
+  {
+   "w": "what",
+   "p": 29,
+   "start": 74.709,
+   "end": 74.976
+  },
+  {
+   "w": "do",
+   "p": 29,
+   "start": 74.976,
+   "end": 75.154
+  },
+  {
+   "w": "we",
+   "p": 29,
+   "start": 75.154,
+   "end": 75.333
+  },
+  {
+   "w": "do?",
+   "p": 29,
+   "start": 75.333,
+   "end": 75.511
+  },
+  {
+   "w": "We",
+   "p": 30,
+   "start": 75.611,
+   "end": 75.781
+  },
+  {
+   "w": "bring",
+   "p": 30,
+   "start": 75.781,
+   "end": 76.079
+  },
+  {
+   "w": "every",
+   "p": 30,
+   "start": 76.079,
+   "end": 76.377
+  },
+  {
+   "w": "hammer",
+   "p": 30,
+   "start": 76.377,
+   "end": 76.718
+  },
+  {
+   "w": "in",
+   "p": 30,
+   "start": 76.718,
+   "end": 76.888
+  },
+  {
+   "w": "town!",
+   "p": 30,
+   "start": 76.888,
+   "end": 77.143
+  },
+  {
+   "w": "A",
+   "p": 31,
+   "start": 77.263,
+   "end": 77.38
+  },
+  {
+   "w": "hundred",
+   "p": 31,
+   "start": 77.38,
+   "end": 77.729
+  },
+  {
+   "w": "and",
+   "p": 31,
+   "start": 77.729,
+   "end": 77.922
+  },
+  {
+   "w": "twelve",
+   "p": 31,
+   "start": 77.922,
+   "end": 78.233
+  },
+  {
+   "w": "people",
+   "p": 31,
+   "start": 78.233,
+   "end": 78.543
+  },
+  {
+   "w": "showed",
+   "p": 31,
+   "start": 78.543,
+   "end": 78.853
+  },
+  {
+   "w": "up.",
+   "p": 31,
+   "start": 78.853,
+   "end": 79.008
+  },
+  {
+   "w": "Hammers.",
+   "p": 31,
+   "start": 79.008,
+   "end": 79.357
+  },
+  {
+   "w": "Bricks.",
+   "p": 31,
+   "start": 79.357,
+   "end": 79.667
+  },
+  {
+   "w": "Lanterns.",
+   "p": 31,
+   "start": 79.667,
+   "end": 80.054
+  },
+  {
+   "w": "Where",
+   "p": 32,
+   "start": 80.174,
+   "end": 80.451
+  },
+  {
+   "w": "do",
+   "p": 32,
+   "start": 80.451,
+   "end": 80.609
+  },
+  {
+   "w": "the",
+   "p": 32,
+   "start": 80.609,
+   "end": 80.806
+  },
+  {
+   "w": "bricks",
+   "p": 32,
+   "start": 80.806,
+   "end": 81.122
+  },
+  {
+   "w": "go,",
+   "p": 32,
+   "start": 81.122,
+   "end": 81.279
+  },
+  {
+   "w": "kid?",
+   "p": 32,
+   "start": 81.279,
+   "end": 81.477
+  },
+  {
+   "w": "Everywhere!",
+   "p": 33,
+   "start": 81.577,
+   "end": 82.208
+  },
+  {
+   "w": "Mr.",
+   "p": 34,
+   "start": 82.308,
+   "end": 82.458
+  },
+  {
+   "w": "Bell",
+   "p": 34,
+   "start": 82.458,
+   "end": 82.684
+  },
+  {
+   "w": "sang",
+   "p": 34,
+   "start": 82.684,
+   "end": 82.91
+  },
+  {
+   "w": "while",
+   "p": 34,
+   "start": 82.91,
+   "end": 83.173
+  },
+  {
+   "w": "he",
+   "p": 34,
+   "start": 83.173,
+   "end": 83.323
+  },
+  {
+   "w": "hammered.",
+   "p": 34,
+   "start": 83.323,
+   "end": 83.699
+  },
+  {
+   "w": "How",
+   "p": 35,
+   "start": 83.799,
+   "end": 84.0
+  },
+  {
+   "w": "does",
+   "p": 35,
+   "start": 84.0,
+   "end": 84.241
+  },
+  {
+   "w": "it",
+   "p": 35,
+   "start": 84.241,
+   "end": 84.402
+  },
+  {
+   "w": "sound?",
+   "p": 35,
+   "start": 84.402,
+   "end": 84.683
+  },
+  {
+   "w": "Terrible!",
+   "p": 36,
+   "start": 84.783,
+   "end": 85.296
+  },
+  {
+   "w": "Nobody",
+   "p": 37,
+   "start": 85.396,
+   "end": 85.942
+  },
+  {
+   "w": "lied.",
+   "p": 37,
+   "start": 85.942,
+   "end": 86.35
+  },
+  {
+   "w": "At",
+   "p": 38,
+   "start": 86.5,
+   "end": 86.677
+  },
+  {
+   "w": "5:59,",
+   "p": 38,
+   "start": 86.677,
+   "end": 86.766
+  },
+  {
+   "w": "the",
+   "p": 38,
+   "start": 86.766,
+   "end": 86.987
+  },
+  {
+   "w": "last",
+   "p": 38,
+   "start": 86.987,
+   "end": 87.253
+  },
+  {
+   "w": "brick.",
+   "p": 38,
+   "start": 87.253,
+   "end": 87.563
+  },
+  {
+   "w": "The",
+   "p": 38,
+   "start": 87.563,
+   "end": 87.784
+  },
+  {
+   "w": "old",
+   "p": 38,
+   "start": 87.784,
+   "end": 88.005
+  },
+  {
+   "w": "clock,",
+   "p": 38,
+   "start": 88.005,
+   "end": 88.315
+  },
+  {
+   "w": "stuck",
+   "p": 38,
+   "start": 88.315,
+   "end": 88.625
+  },
+  {
+   "w": "on",
+   "p": 38,
+   "start": 88.625,
+   "end": 88.802
+  },
+  {
+   "w": "six,",
+   "p": 38,
+   "start": 88.802,
+   "end": 89.023
+  },
+  {
+   "w": "went",
+   "p": 38,
+   "start": 89.023,
+   "end": 89.289
+  },
+  {
+   "w": "back",
+   "p": 38,
+   "start": 89.289,
+   "end": 89.554
+  },
+  {
+   "w": "on",
+   "p": 38,
+   "start": 89.554,
+   "end": 89.731
+  },
+  {
+   "w": "the",
+   "p": 38,
+   "start": 89.731,
+   "end": 89.953
+  },
+  {
+   "w": "wall.",
+   "p": 38,
+   "start": 89.953,
+   "end": 90.218
+  },
+  {
+   "w": "I",
+   "p": 39,
+   "start": 90.368,
+   "end": 90.489
+  },
+  {
+   "w": "wheeled",
+   "p": 39,
+   "start": 90.489,
+   "end": 90.853
+  },
+  {
+   "w": "her",
+   "p": 39,
+   "start": 90.853,
+   "end": 91.055
+  },
+  {
+   "w": "to",
+   "p": 39,
+   "start": 91.055,
+   "end": 91.216
+  },
+  {
+   "w": "the",
+   "p": 39,
+   "start": 91.216,
+   "end": 91.418
+  },
+  {
+   "w": "door.",
+   "p": 39,
+   "start": 91.418,
+   "end": 91.66
+  },
+  {
+   "w": "Milo...",
+   "p": 40,
+   "start": 91.96,
+   "end": 92.384
+  },
+  {
+   "w": "is",
+   "p": 40,
+   "start": 92.384,
+   "end": 92.666
+  },
+  {
+   "w": "it",
+   "p": 40,
+   "start": 92.666,
+   "end": 92.948
+  },
+  {
+   "w": "okay?",
+   "p": 40,
+   "start": 92.948,
+   "end": 93.371
+  },
+  {
+   "w": "It's",
+   "p": 41,
+   "start": 93.671,
+   "end": 94.038
+  },
+  {
+   "w": "open,",
+   "p": 41,
+   "start": 94.038,
+   "end": 94.478
+  },
+  {
+   "w": "Grandma.",
+   "p": 41,
+   "start": 94.478,
+   "end": 95.138
+  },
+  {
+   "w": "No",
+   "p": 42,
+   "start": 95.638,
+   "end": 95.914
+  },
+  {
+   "w": "ding.",
+   "p": 42,
+   "start": 95.914,
+   "end": 96.327
+  },
+  {
+   "w": "Not",
+   "p": 42,
+   "start": 96.327,
+   "end": 96.672
+  },
+  {
+   "w": "one.",
+   "p": 42,
+   "start": 96.672,
+   "end": 97.016
+  },
+  {
+   "w": "Zero",
+   "p": 43,
+   "start": 97.516,
+   "end": 98.02
+  },
+  {
+   "w": "lies.",
+   "p": 43,
+   "start": 98.02,
+   "end": 98.524
+  },
+  {
+   "w": "The",
+   "p": 43,
+   "start": 98.524,
+   "end": 98.944
+  },
+  {
+   "w": "only",
+   "p": 43,
+   "start": 98.944,
+   "end": 99.447
+  },
+  {
+   "w": "voice",
+   "p": 43,
+   "start": 99.447,
+   "end": 100.035
+  },
+  {
+   "w": "I",
+   "p": 43,
+   "start": 100.035,
+   "end": 100.287
+  },
+  {
+   "w": "could",
+   "p": 43,
+   "start": 100.287,
+   "end": 100.875
+  },
+  {
+   "w": "ever",
+   "p": 43,
+   "start": 100.875,
+   "end": 101.378
+  },
+  {
+   "w": "trust.",
+   "p": 43,
+   "start": 101.378,
+   "end": 101.966
+  },
+  {
+   "w": "I",
+   "p": 44,
+   "start": 102.366,
+   "end": 102.481
+  },
+  {
+   "w": "used",
+   "p": 44,
+   "start": 102.481,
+   "end": 102.713
+  },
+  {
+   "w": "to",
+   "p": 44,
+   "start": 102.713,
+   "end": 102.867
+  },
+  {
+   "w": "think",
+   "p": 44,
+   "start": 102.867,
+   "end": 103.137
+  },
+  {
+   "w": "zero",
+   "p": 44,
+   "start": 103.137,
+   "end": 103.368
+  },
+  {
+   "w": "was",
+   "p": 44,
+   "start": 103.368,
+   "end": 103.56
+  },
+  {
+   "w": "the",
+   "p": 44,
+   "start": 103.56,
+   "end": 103.753
+  },
+  {
+   "w": "worst",
+   "p": 44,
+   "start": 103.753,
+   "end": 104.023
+  },
+  {
+   "w": "number",
+   "p": 44,
+   "start": 104.023,
+   "end": 104.331
+  },
+  {
+   "w": "in",
+   "p": 44,
+   "start": 104.331,
+   "end": 104.485
+  },
+  {
+   "w": "town.",
+   "p": 44,
+   "start": 104.485,
+   "end": 104.716
+  },
+  {
+   "w": "How",
+   "p": 45,
+   "start": 104.916,
+   "end": 105.126
+  },
+  {
+   "w": "many",
+   "p": 45,
+   "start": 105.126,
+   "end": 105.378
+  },
+  {
+   "w": "of",
+   "p": 45,
+   "start": 105.378,
+   "end": 105.546
+  },
+  {
+   "w": "your",
+   "p": 45,
+   "start": 105.546,
+   "end": 105.797
+  },
+  {
+   "w": "five",
+   "p": 45,
+   "start": 105.797,
+   "end": 106.049
+  },
+  {
+   "w": "lies",
+   "p": 45,
+   "start": 106.049,
+   "end": 106.301
+  },
+  {
+   "w": "are",
+   "p": 45,
+   "start": 106.301,
+   "end": 106.511
+  },
+  {
+   "w": "left?",
+   "p": 45,
+   "start": 106.511,
+   "end": 106.762
+  },
+  {
+   "w": "Everyone",
+   "p": 46,
+   "start": 107.062,
+   "end": 107.613
+  },
+  {
+   "w": "here",
+   "p": 46,
+   "start": 107.613,
+   "end": 107.943
+  },
+  {
+   "w": "gets",
+   "p": 46,
+   "start": 107.943,
+   "end": 108.274
+  },
+  {
+   "w": "five",
+   "p": 46,
+   "start": 108.274,
+   "end": 108.604
+  },
+  {
+   "w": "lies.",
+   "p": 46,
+   "start": 108.604,
+   "end": 108.935
+  },
+  {
+   "w": "I",
+   "p": 46,
+   "start": 108.935,
+   "end": 109.1
+  },
+  {
+   "w": "got",
+   "p": 46,
+   "start": 109.1,
+   "end": 109.375
+  },
+  {
+   "w": "zero.",
+   "p": 46,
+   "start": 109.375,
+   "end": 109.706
+  }
+ ]
+}
