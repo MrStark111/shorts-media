@@ -330,6 +330,26 @@
    "compte": "all",
    "status": "note",
    "note": "19/12 13:35 Paris: Buffer 10/10. Buffer YouTube = max 1 post/jour (erreur de creation 2e post). wys_15_black_hole YouTube Buffer en ERREUR (limite quotidienne 19/12 13:30) -> a refaire en direct Windsor. File YT direct (1/jour): remembered, black_hole, sorries, hugs, bees, wildfire, blizzard + 3 en erreur anciens. Stats: battery 24.4 s/123 s (meilleur), hugs 18.6 s/105 s, thin_ice 6.7 s (hook faible). Creation reportee: file couvre jusqu'au 22/12, Buffer plein."
+  },
+  {
+   "file": "videos/roblox_25_twelve_rewinds.mp4",
+   "compte": "roblox",
+   "status": "pending",
+   "duree": 105.0,
+   "note": "made by Jarvis 20/12 (105.0 s, -14.8 LUFS, dialogue ~37%). Hook 'Everyone here gets one Rewind a year... I never used mine' (x12 vs x1). Plant: 3rd plank squeaks + red kite -> payoff. 12 rewinds x10 s.",
+   "tiktok_text": "Everyone here gets one Rewind a year. I never used mine… I have twelve ⏪ wait for the bridge #roblox #robloxstory #inthistown #storytime #fyp",
+   "youtube_title": "I Saved 12 Rewinds ⏪",
+   "youtube_text": "In this town, everyone gets one Rewind a year. Ten seconds back. I never used mine, until my little brother ran onto the old bridge. What would you save yours for? #roblox #robloxstory #inthistown #shorts"
+  },
+  {
+   "file": "videos/wys_20_seawater.mp4",
+   "compte": "wys",
+   "status": "pending",
+   "duree": 68.9,
+   "note": "made by Jarvis 20/12 (adrift at sea / seawater, 68.9 s, -14.6 LUFS, 190 words). Hooks: 1 'Adrift on a raft. One sip of seawater could kill you faster.' (kept) / 2 'Water everywhere, and drinking it kills you.' / 3 'Why you can never drink the ocean.'",
+   "tiktok_text": "You're adrift on a raft. One sip of seawater could kill you FASTER 🌊 What would REALLY happen? Would you wait for the rain? #wouldyousurvive #survival #whatif #fyp",
+   "youtube_title": "Adrift at Sea: Never Drink the Water 🌊",
+   "youtube_text": "What would REALLY happen if you drank seawater on a raft? Why salt makes you thirstier, how Poon Lim survived 133 days, and the 4 rules: shade, catch rain, ration, signal. #wouldyousurvive #survival #shorts"
   }
  ]
 }

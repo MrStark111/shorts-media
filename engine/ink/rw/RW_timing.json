@@ -1,0 +1,2445 @@
+{
+ "duration": 104.976875,
+ "phrases": [
+  {
+   "i": 0,
+   "text": "Everyone here gets one Rewind a year. Ten seconds. I never used mine.",
+   "start": 0.0,
+   "end": 3.826,
+   "voice": "af_heart",
+   "dlg": 0
+  },
+  {
+   "i": 1,
+   "text": "Dot rewound her toast. Twice. Mayor Pip rewound a sneeze.",
+   "start": 3.926,
+   "end": 6.975,
+   "voice": "af_heart",
+   "dlg": 0
+  },
+  {
+   "i": 2,
+   "text": "Rewind! I did not mean to say that!",
+   "start": 7.075,
+   "end": 8.819,
+   "voice": "am_adam",
+   "dlg": 1
+  },
+  {
+   "i": 3,
+   "text": "Whoosh. Ten seconds, gone. And their number drops.",
+   "start": 8.919,
+   "end": 11.258,
+   "voice": "af_heart",
+   "dlg": 0
+  },
+  {
+   "i": 4,
+   "text": "Dot has zero. Pip has zero. My brother Theo has zero. Mine says twelve.",
+   "start": 11.358,
+   "end": 15.125,
+   "voice": "af_heart",
+   "dlg": 0
+  },
+  {
+   "i": 5,
+   "text": "Ivy, you're wasting them! Use one on your birthday cake!",
+   "start": 15.245,
+   "end": 19.517,
+   "voice": "af_nicole",
+   "dlg": 1
+  },
+  {
+   "i": 6,
+   "text": "I'm saving them.",
+   "start": 19.617,
+   "end": 20.421,
+   "voice": "af_heart",
+   "dlg": 1
+  },
+  {
+   "i": 7,
+   "text": "For what, kid?",
+   "start": 20.521,
+   "end": 21.302,
+   "voice": "am_adam",
+   "dlg": 1
+  },
+  {
+   "i": 8,
+   "text": "I don't know yet.",
+   "start": 21.402,
+   "end": 22.262,
+   "voice": "af_heart",
+   "dlg": 1
+  },
+  {
+   "i": 9,
+   "text": "Theo's red kite was his whole world. And Grandpa Gus always said one thing.",
+   "start": 22.462,
+   "end": 26.145,
+   "voice": "af_heart",
+   "dlg": 0
+  },
+  {
+   "i": 10,
+   "text": "Never step on the third plank of the old bridge. It squeaks.",
+   "start": 26.265,
+   "end": 30.206,
+   "voice": "bm_george",
+   "dlg": 1
+  },
+  {
+   "i": 11,
+   "text": "Then the storm came. Theo's kite snapped free.",
+   "start": 30.406,
+   "end": 32.68,
+   "voice": "af_heart",
+   "dlg": 0
+  },
+  {
+   "i": 12,
+   "text": "My kite! MY KITE!",
+   "start": 32.83,
+   "end": 33.964,
+   "voice": "am_liam",
+   "dlg": 1
+  },
+  {
+   "i": 13,
+   "text": "Theo, no! Let it go!",
+   "start": 34.064,
+   "end": 35.222,
+   "voice": "af_heart",
+   "dlg": 1
+  },
+  {
+   "i": 14,
+   "text": "He ran onto the old bridge. Squeak. The third plank.",
+   "start": 35.322,
+   "end": 37.96,
+   "voice": "af_heart",
+   "dlg": 0
+  },
+  {
+   "i": 15,
+   "text": "Crack. Theo dropped, and grabbed the broken rail above the river.",
+   "start": 38.11,
+   "end": 41.107,
+   "voice": "af_heart",
+   "dlg": 0
+  },
+  {
+   "i": 16,
+   "text": "Ivy! Help!",
+   "start": 41.257,
+   "end": 42.132,
+   "voice": "am_liam",
+   "dlg": 1
+  },
+  {
+   "i": 17,
+   "text": "I whispered it. Rewind. Twelve became eleven. Ten seconds back.",
+   "start": 42.332,
+   "end": 45.541,
+   "voice": "af_heart",
+   "dlg": 0
+  },
+  {
+   "i": 18,
+   "text": "Try one. I ran onto the bridge. It couldn't hold two of us. Crack.",
+   "start": 45.661,
+   "end": 48.799,
+   "voice": "af_heart",
+   "dlg": 0
+  },
+  {
+   "i": 19,
+   "text": "Rewind. Ten. Try two. I threw a rope. Too short.",
+   "start": 48.919,
+   "end": 51.098,
+   "voice": "af_heart",
+   "dlg": 0
+  },
+  {
+   "i": 20,
+   "text": "I can't reach it!",
+   "start": 51.218,
+   "end": 52.227,
+   "voice": "am_liam",
+   "dlg": 1
+  },
+  {
+   "i": 21,
+   "text": "Rewind. Nine. Try three. Grandpa Gus brought his boat.",
+   "start": 52.327,
+   "end": 55.181,
+   "voice": "af_heart",
+   "dlg": 0
+  },
+  {
+   "i": 22,
+   "text": "Hold on, boy! I'm coming!",
+   "start": 55.301,
+   "end": 57.124,
+   "voice": "bm_george",
+   "dlg": 1
+  },
+  {
+   "i": 23,
+   "text": "The river was too fast. Every try, I was ten seconds too late.",
+   "start": 57.224,
+   "end": 60.229,
+   "voice": "af_heart",
+   "dlg": 0
+  },
+  {
+   "i": 24,
+   "text": "Nine left. Ivy, ten seconds is nothing!",
+   "start": 60.429,
+   "end": 62.587,
+   "voice": "am_adam",
+   "dlg": 1
+  },
+  {
+   "i": 25,
+   "text": "Then I stopped. Nine times ten is ninety. And Theo left the porch ninety seconds ago.",
+   "start": 62.737,
+   "end": 67.298,
+   "voice": "af_heart",
+   "dlg": 0
+  },
+  {
+   "i": 26,
+   "text": "Gus. Everyone. Watch my number.",
+   "start": 67.448,
+   "end": 69.248,
+   "voice": "af_heart",
+   "dlg": 1
+  },
+  {
+   "i": 27,
+   "text": "Rewind. Rewind. Rewind.",
+   "start": 69.498,
+   "end": 71.135,
+   "voice": "af_heart",
+   "dlg": 1
+  },
+  {
+   "i": 28,
+   "text": "Nine. Eight. Seven. All the way down to zero.",
+   "start": 71.235,
+   "end": 73.465,
+   "voice": "af_heart",
+   "dlg": 0
+  },
+  {
+   "i": 29,
+   "text": "The whole town watched my twelve melt into nothing.",
+   "start": 73.585,
+   "end": 75.724,
+   "voice": "af_heart",
+   "dlg": 0
+  },
+  {
+   "i": 30,
+   "text": "Ninety seconds back. The porch. The sun. Theo holding the red kite string.",
+   "start": 75.924,
+   "end": 79.821,
+   "voice": "af_heart",
+   "dlg": 0
+  },
+  {
+   "i": 31,
+   "text": "Theo! Wait! Don't chase it.",
+   "start": 79.971,
+   "end": 81.368,
+   "voice": "af_heart",
+   "dlg": 1
+  },
+  {
+   "i": 32,
+   "text": "But it's my kite!",
+   "start": 81.488,
+   "end": 82.553,
+   "voice": "am_liam",
+   "dlg": 1
+  },
+  {
+   "i": 33,
+   "text": "Then we fly it together. From the hill.",
+   "start": 82.653,
+   "end": 84.438,
+   "voice": "af_heart",
+   "dlg": 1
+  },
+  {
+   "i": 34,
+   "text": "Okay, Ivy.",
+   "start": 84.638,
+   "end": 85.729,
+   "voice": "am_liam",
+   "dlg": 1
+  },
+  {
+   "i": 35,
+   "text": "The storm took the bridge anyway. Nobody was on it.",
+   "start": 86.029,
+   "end": 88.536,
+   "voice": "af_heart",
+   "dlg": 0
+  },
+  {
+   "i": 36,
+   "text": "Ivy, where did your twelve go?",
+   "start": 88.736,
+   "end": 90.154,
+   "voice": "am_adam",
+   "dlg": 1
+  },
+  {
+   "i": 37,
+   "text": "Gone. All of them.",
+   "start": 90.274,
+   "end": 91.278,
+   "voice": "af_heart",
+   "dlg": 1
+  },
+  {
+   "i": 38,
+   "text": "On one boy?",
+   "start": 91.428,
+   "end": 92.305,
+   "voice": "af_nicole",
+   "dlg": 1
+  },
+  {
+   "i": 39,
+   "text": "I wasn't wasting them. I was saving them.",
+   "start": 92.405,
+   "end": 94.47,
+   "voice": "af_heart",
+   "dlg": 1
+  },
+  {
+   "i": 40,
+   "text": "Never saw a girl spend a whole life of Rewinds on one afternoon.",
+   "start": 94.77,
+   "end": 99.01,
+   "voice": "bm_george",
+   "dlg": 1
+  },
+  {
+   "i": 41,
+   "text": "Zero. The best number I ever had.",
+   "start": 99.26,
+   "end": 101.149,
+   "voice": "af_heart",
+   "dlg": 0
+  },
+  {
+   "i": 42,
+   "text": "Everyone here gets one Rewind a year. What would you save yours for?",
+   "start": 101.449,
+   "end": 104.977,
+   "voice": "af_heart",
+   "dlg": 0
+  }
+ ],
+ "words": [
+  {
+   "w": "Everyone",
+   "p": 0,
+   "start": 0.0,
+   "end": 0.478
+  },
+  {
+   "w": "here",
+   "p": 0,
+   "start": 0.478,
+   "end": 0.765
+  },
+  {
+   "w": "gets",
+   "p": 0,
+   "start": 0.765,
+   "end": 1.052
+  },
+  {
+   "w": "one",
+   "p": 0,
+   "start": 1.052,
+   "end": 1.291
+  },
+  {
+   "w": "Rewind",
+   "p": 0,
+   "start": 1.291,
+   "end": 1.674
+  },
+  {
+   "w": "a",
+   "p": 0,
+   "start": 1.674,
+   "end": 1.817
+  },
+  {
+   "w": "year.",
+   "p": 0,
+   "start": 1.817,
+   "end": 2.104
+  },
+  {
+   "w": "Ten",
+   "p": 0,
+   "start": 2.104,
+   "end": 2.343
+  },
+  {
+   "w": "seconds.",
+   "p": 0,
+   "start": 2.343,
+   "end": 2.774
+  },
+  {
+   "w": "I",
+   "p": 0,
+   "start": 2.774,
+   "end": 2.917
+  },
+  {
+   "w": "never",
+   "p": 0,
+   "start": 2.917,
+   "end": 3.252
+  },
+  {
+   "w": "used",
+   "p": 0,
+   "start": 3.252,
+   "end": 3.539
+  },
+  {
+   "w": "mine.",
+   "p": 0,
+   "start": 3.539,
+   "end": 3.826
+  },
+  {
+   "w": "Dot",
+   "p": 1,
+   "start": 3.926,
+   "end": 4.16
+  },
+  {
+   "w": "rewound",
+   "p": 1,
+   "start": 4.16,
+   "end": 4.583
+  },
+  {
+   "w": "her",
+   "p": 1,
+   "start": 4.583,
+   "end": 4.817
+  },
+  {
+   "w": "toast.",
+   "p": 1,
+   "start": 4.817,
+   "end": 5.146
+  },
+  {
+   "w": "Twice.",
+   "p": 1,
+   "start": 5.146,
+   "end": 5.474
+  },
+  {
+   "w": "Mayor",
+   "p": 1,
+   "start": 5.474,
+   "end": 5.802
+  },
+  {
+   "w": "Pip",
+   "p": 1,
+   "start": 5.802,
+   "end": 6.037
+  },
+  {
+   "w": "rewound",
+   "p": 1,
+   "start": 6.037,
+   "end": 6.459
+  },
+  {
+   "w": "a",
+   "p": 1,
+   "start": 6.459,
+   "end": 6.6
+  },
+  {
+   "w": "sneeze.",
+   "p": 1,
+   "start": 6.6,
+   "end": 6.975
+  },
+  {
+   "w": "Rewind!",
+   "p": 2,
+   "start": 7.075,
+   "end": 7.407
+  },
+  {
+   "w": "I",
+   "p": 2,
+   "start": 7.407,
+   "end": 7.532
+  },
+  {
+   "w": "did",
+   "p": 2,
+   "start": 7.532,
+   "end": 7.74
+  },
+  {
+   "w": "not",
+   "p": 2,
+   "start": 7.74,
+   "end": 7.947
+  },
+  {
+   "w": "mean",
+   "p": 2,
+   "start": 7.947,
+   "end": 8.196
+  },
+  {
+   "w": "to",
+   "p": 2,
+   "start": 8.196,
+   "end": 8.363
+  },
+  {
+   "w": "say",
+   "p": 2,
+   "start": 8.363,
+   "end": 8.57
+  },
+  {
+   "w": "that!",
+   "p": 2,
+   "start": 8.57,
+   "end": 8.819
+  },
+  {
+   "w": "Whoosh.",
+   "p": 3,
+   "start": 8.919,
+   "end": 9.26
+  },
+  {
+   "w": "Ten",
+   "p": 3,
+   "start": 9.26,
+   "end": 9.472
+  },
+  {
+   "w": "seconds,",
+   "p": 3,
+   "start": 9.472,
+   "end": 9.855
+  },
+  {
+   "w": "gone.",
+   "p": 3,
+   "start": 9.855,
+   "end": 10.11
+  },
+  {
+   "w": "And",
+   "p": 3,
+   "start": 10.11,
+   "end": 10.322
+  },
+  {
+   "w": "their",
+   "p": 3,
+   "start": 10.322,
+   "end": 10.62
+  },
+  {
+   "w": "number",
+   "p": 3,
+   "start": 10.62,
+   "end": 10.96
+  },
+  {
+   "w": "drops.",
+   "p": 3,
+   "start": 10.96,
+   "end": 11.258
+  },
+  {
+   "w": "Dot",
+   "p": 4,
+   "start": 11.358,
+   "end": 11.587
+  },
+  {
+   "w": "has",
+   "p": 4,
+   "start": 11.587,
+   "end": 11.817
+  },
+  {
+   "w": "zero.",
+   "p": 4,
+   "start": 11.817,
+   "end": 12.093
+  },
+  {
+   "w": "Pip",
+   "p": 4,
+   "start": 12.093,
+   "end": 12.322
+  },
+  {
+   "w": "has",
+   "p": 4,
+   "start": 12.322,
+   "end": 12.552
+  },
+  {
+   "w": "zero.",
+   "p": 4,
+   "start": 12.552,
+   "end": 12.828
+  },
+  {
+   "w": "My",
+   "p": 4,
+   "start": 12.828,
+   "end": 13.011
+  },
+  {
+   "w": "brother",
+   "p": 4,
+   "start": 13.011,
+   "end": 13.425
+  },
+  {
+   "w": "Theo",
+   "p": 4,
+   "start": 13.425,
+   "end": 13.701
+  },
+  {
+   "w": "has",
+   "p": 4,
+   "start": 13.701,
+   "end": 13.93
+  },
+  {
+   "w": "zero.",
+   "p": 4,
+   "start": 13.93,
+   "end": 14.206
+  },
+  {
+   "w": "Mine",
+   "p": 4,
+   "start": 14.206,
+   "end": 14.482
+  },
+  {
+   "w": "says",
+   "p": 4,
+   "start": 14.482,
+   "end": 14.757
+  },
+  {
+   "w": "twelve.",
+   "p": 4,
+   "start": 14.757,
+   "end": 15.125
+  },
+  {
+   "w": "Ivy,",
+   "p": 5,
+   "start": 15.245,
+   "end": 15.584
+  },
+  {
+   "w": "you're",
+   "p": 5,
+   "start": 15.584,
+   "end": 16.059
+  },
+  {
+   "w": "wasting",
+   "p": 5,
+   "start": 16.059,
+   "end": 16.669
+  },
+  {
+   "w": "them!",
+   "p": 5,
+   "start": 16.669,
+   "end": 17.076
+  },
+  {
+   "w": "Use",
+   "p": 5,
+   "start": 17.076,
+   "end": 17.415
+  },
+  {
+   "w": "one",
+   "p": 5,
+   "start": 17.415,
+   "end": 17.754
+  },
+  {
+   "w": "on",
+   "p": 5,
+   "start": 17.754,
+   "end": 18.025
+  },
+  {
+   "w": "your",
+   "p": 5,
+   "start": 18.025,
+   "end": 18.432
+  },
+  {
+   "w": "birthday",
+   "p": 5,
+   "start": 18.432,
+   "end": 19.11
+  },
+  {
+   "w": "cake!",
+   "p": 5,
+   "start": 19.11,
+   "end": 19.517
+  },
+  {
+   "w": "I'm",
+   "p": 6,
+   "start": 19.617,
+   "end": 19.796
+  },
+  {
+   "w": "saving",
+   "p": 6,
+   "start": 19.796,
+   "end": 20.153
+  },
+  {
+   "w": "them.",
+   "p": 6,
+   "start": 20.153,
+   "end": 20.421
+  },
+  {
+   "w": "For",
+   "p": 7,
+   "start": 20.521,
+   "end": 20.765
+  },
+  {
+   "w": "what,",
+   "p": 7,
+   "start": 20.765,
+   "end": 21.058
+  },
+  {
+   "w": "kid?",
+   "p": 7,
+   "start": 21.058,
+   "end": 21.301
+  },
+  {
+   "w": "I",
+   "p": 8,
+   "start": 21.402,
+   "end": 21.531
+  },
+  {
+   "w": "don't",
+   "p": 8,
+   "start": 21.531,
+   "end": 21.789
+  },
+  {
+   "w": "know",
+   "p": 8,
+   "start": 21.789,
+   "end": 22.047
+  },
+  {
+   "w": "yet.",
+   "p": 8,
+   "start": 22.047,
+   "end": 22.262
+  },
+  {
+   "w": "Theo's",
+   "p": 9,
+   "start": 22.462,
+   "end": 22.758
+  },
+  {
+   "w": "red",
+   "p": 9,
+   "start": 22.758,
+   "end": 22.97
+  },
+  {
+   "w": "kite",
+   "p": 9,
+   "start": 22.97,
+   "end": 23.224
+  },
+  {
+   "w": "was",
+   "p": 9,
+   "start": 23.224,
+   "end": 23.436
+  },
+  {
+   "w": "his",
+   "p": 9,
+   "start": 23.436,
+   "end": 23.647
+  },
+  {
+   "w": "whole",
+   "p": 9,
+   "start": 23.647,
+   "end": 23.944
+  },
+  {
+   "w": "world.",
+   "p": 9,
+   "start": 23.944,
+   "end": 24.24
+  },
+  {
+   "w": "And",
+   "p": 9,
+   "start": 24.24,
+   "end": 24.451
+  },
+  {
+   "w": "Grandpa",
+   "p": 9,
+   "start": 24.451,
+   "end": 24.832
+  },
+  {
+   "w": "Gus",
+   "p": 9,
+   "start": 24.832,
+   "end": 25.044
+  },
+  {
+   "w": "always",
+   "p": 9,
+   "start": 25.044,
+   "end": 25.383
+  },
+  {
+   "w": "said",
+   "p": 9,
+   "start": 25.383,
+   "end": 25.637
+  },
+  {
+   "w": "one",
+   "p": 9,
+   "start": 25.637,
+   "end": 25.848
+  },
+  {
+   "w": "thing.",
+   "p": 9,
+   "start": 25.848,
+   "end": 26.145
+  },
+  {
+   "w": "Never",
+   "p": 10,
+   "start": 26.265,
+   "end": 26.653
+  },
+  {
+   "w": "step",
+   "p": 10,
+   "start": 26.653,
+   "end": 26.986
+  },
+  {
+   "w": "on",
+   "p": 10,
+   "start": 26.986,
+   "end": 27.208
+  },
+  {
+   "w": "the",
+   "p": 10,
+   "start": 27.208,
+   "end": 27.486
+  },
+  {
+   "w": "third",
+   "p": 10,
+   "start": 27.486,
+   "end": 27.874
+  },
+  {
+   "w": "plank",
+   "p": 10,
+   "start": 27.874,
+   "end": 28.263
+  },
+  {
+   "w": "of",
+   "p": 10,
+   "start": 28.263,
+   "end": 28.485
+  },
+  {
+   "w": "the",
+   "p": 10,
+   "start": 28.485,
+   "end": 28.763
+  },
+  {
+   "w": "old",
+   "p": 10,
+   "start": 28.763,
+   "end": 29.04
+  },
+  {
+   "w": "bridge.",
+   "p": 10,
+   "start": 29.04,
+   "end": 29.484
+  },
+  {
+   "w": "It",
+   "p": 10,
+   "start": 29.484,
+   "end": 29.706
+  },
+  {
+   "w": "squeaks.",
+   "p": 10,
+   "start": 29.706,
+   "end": 30.206
+  },
+  {
+   "w": "Then",
+   "p": 11,
+   "start": 30.406,
+   "end": 30.668
+  },
+  {
+   "w": "the",
+   "p": 11,
+   "start": 30.668,
+   "end": 30.887
+  },
+  {
+   "w": "storm",
+   "p": 11,
+   "start": 30.887,
+   "end": 31.193
+  },
+  {
+   "w": "came.",
+   "p": 11,
+   "start": 31.193,
+   "end": 31.456
+  },
+  {
+   "w": "Theo's",
+   "p": 11,
+   "start": 31.456,
+   "end": 31.762
+  },
+  {
+   "w": "kite",
+   "p": 11,
+   "start": 31.762,
+   "end": 32.024
+  },
+  {
+   "w": "snapped",
+   "p": 11,
+   "start": 32.024,
+   "end": 32.418
+  },
+  {
+   "w": "free.",
+   "p": 11,
+   "start": 32.418,
+   "end": 32.68
+  },
+  {
+   "w": "My",
+   "p": 12,
+   "start": 32.83,
+   "end": 33.057
+  },
+  {
+   "w": "kite!",
+   "p": 12,
+   "start": 33.057,
+   "end": 33.397
+  },
+  {
+   "w": "MY",
+   "p": 12,
+   "start": 33.397,
+   "end": 33.624
+  },
+  {
+   "w": "KITE!",
+   "p": 12,
+   "start": 33.624,
+   "end": 33.964
+  },
+  {
+   "w": "Theo,",
+   "p": 13,
+   "start": 34.064,
+   "end": 34.366
+  },
+  {
+   "w": "no!",
+   "p": 13,
+   "start": 34.366,
+   "end": 34.567
+  },
+  {
+   "w": "Let",
+   "p": 13,
+   "start": 34.567,
+   "end": 34.819
+  },
+  {
+   "w": "it",
+   "p": 13,
+   "start": 34.819,
+   "end": 35.02
+  },
+  {
+   "w": "go!",
+   "p": 13,
+   "start": 35.02,
+   "end": 35.222
+  },
+  {
+   "w": "He",
+   "p": 14,
+   "start": 35.322,
+   "end": 35.498
+  },
+  {
+   "w": "ran",
+   "p": 14,
+   "start": 35.498,
+   "end": 35.717
+  },
+  {
+   "w": "onto",
+   "p": 14,
+   "start": 35.717,
+   "end": 35.981
+  },
+  {
+   "w": "the",
+   "p": 14,
+   "start": 35.981,
+   "end": 36.201
+  },
+  {
+   "w": "old",
+   "p": 14,
+   "start": 36.201,
+   "end": 36.421
+  },
+  {
+   "w": "bridge.",
+   "p": 14,
+   "start": 36.421,
+   "end": 36.773
+  },
+  {
+   "w": "Squeak.",
+   "p": 14,
+   "start": 36.773,
+   "end": 37.125
+  },
+  {
+   "w": "The",
+   "p": 14,
+   "start": 37.125,
+   "end": 37.344
+  },
+  {
+   "w": "third",
+   "p": 14,
+   "start": 37.344,
+   "end": 37.652
+  },
+  {
+   "w": "plank.",
+   "p": 14,
+   "start": 37.652,
+   "end": 37.96
+  },
+  {
+   "w": "Crack.",
+   "p": 15,
+   "start": 38.11,
+   "end": 38.394
+  },
+  {
+   "w": "Theo",
+   "p": 15,
+   "start": 38.394,
+   "end": 38.637
+  },
+  {
+   "w": "dropped,",
+   "p": 15,
+   "start": 38.637,
+   "end": 39.001
+  },
+  {
+   "w": "and",
+   "p": 15,
+   "start": 39.001,
+   "end": 39.204
+  },
+  {
+   "w": "grabbed",
+   "p": 15,
+   "start": 39.204,
+   "end": 39.568
+  },
+  {
+   "w": "the",
+   "p": 15,
+   "start": 39.568,
+   "end": 39.771
+  },
+  {
+   "w": "broken",
+   "p": 15,
+   "start": 39.771,
+   "end": 40.095
+  },
+  {
+   "w": "rail",
+   "p": 15,
+   "start": 40.095,
+   "end": 40.338
+  },
+  {
+   "w": "above",
+   "p": 15,
+   "start": 40.338,
+   "end": 40.621
+  },
+  {
+   "w": "the",
+   "p": 15,
+   "start": 40.621,
+   "end": 40.824
+  },
+  {
+   "w": "river.",
+   "p": 15,
+   "start": 40.824,
+   "end": 41.107
+  },
+  {
+   "w": "Ivy!",
+   "p": 16,
+   "start": 41.257,
+   "end": 41.655
+  },
+  {
+   "w": "Help!",
+   "p": 16,
+   "start": 41.655,
+   "end": 42.132
+  },
+  {
+   "w": "I",
+   "p": 17,
+   "start": 42.332,
+   "end": 42.469
+  },
+  {
+   "w": "whispered",
+   "p": 17,
+   "start": 42.469,
+   "end": 42.974
+  },
+  {
+   "w": "it.",
+   "p": 17,
+   "start": 42.974,
+   "end": 43.157
+  },
+  {
+   "w": "Rewind.",
+   "p": 17,
+   "start": 43.157,
+   "end": 43.524
+  },
+  {
+   "w": "Twelve",
+   "p": 17,
+   "start": 43.524,
+   "end": 43.89
+  },
+  {
+   "w": "became",
+   "p": 17,
+   "start": 43.89,
+   "end": 44.257
+  },
+  {
+   "w": "eleven.",
+   "p": 17,
+   "start": 44.257,
+   "end": 44.624
+  },
+  {
+   "w": "Ten",
+   "p": 17,
+   "start": 44.624,
+   "end": 44.853
+  },
+  {
+   "w": "seconds",
+   "p": 17,
+   "start": 44.853,
+   "end": 45.266
+  },
+  {
+   "w": "back.",
+   "p": 17,
+   "start": 45.266,
+   "end": 45.541
+  },
+  {
+   "w": "Try",
+   "p": 18,
+   "start": 45.661,
+   "end": 45.867
+  },
+  {
+   "w": "one.",
+   "p": 18,
+   "start": 45.867,
+   "end": 46.074
+  },
+  {
+   "w": "I",
+   "p": 18,
+   "start": 46.074,
+   "end": 46.198
+  },
+  {
+   "w": "ran",
+   "p": 18,
+   "start": 46.198,
+   "end": 46.404
+  },
+  {
+   "w": "onto",
+   "p": 18,
+   "start": 46.404,
+   "end": 46.652
+  },
+  {
+   "w": "the",
+   "p": 18,
+   "start": 46.652,
+   "end": 46.858
+  },
+  {
+   "w": "bridge.",
+   "p": 18,
+   "start": 46.858,
+   "end": 47.189
+  },
+  {
+   "w": "It",
+   "p": 18,
+   "start": 47.189,
+   "end": 47.354
+  },
+  {
+   "w": "couldn't",
+   "p": 18,
+   "start": 47.354,
+   "end": 47.726
+  },
+  {
+   "w": "hold",
+   "p": 18,
+   "start": 47.726,
+   "end": 47.973
+  },
+  {
+   "w": "two",
+   "p": 18,
+   "start": 47.973,
+   "end": 48.18
+  },
+  {
+   "w": "of",
+   "p": 18,
+   "start": 48.18,
+   "end": 48.345
+  },
+  {
+   "w": "us.",
+   "p": 18,
+   "start": 48.345,
+   "end": 48.51
+  },
+  {
+   "w": "Crack.",
+   "p": 18,
+   "start": 48.51,
+   "end": 48.799
+  },
+  {
+   "w": "Rewind.",
+   "p": 19,
+   "start": 48.919,
+   "end": 49.242
+  },
+  {
+   "w": "Ten.",
+   "p": 19,
+   "start": 49.242,
+   "end": 49.444
+  },
+  {
+   "w": "Try",
+   "p": 19,
+   "start": 49.444,
+   "end": 49.645
+  },
+  {
+   "w": "two.",
+   "p": 19,
+   "start": 49.645,
+   "end": 49.847
+  },
+  {
+   "w": "I",
+   "p": 19,
+   "start": 49.847,
+   "end": 49.968
+  },
+  {
+   "w": "threw",
+   "p": 19,
+   "start": 49.968,
+   "end": 50.25
+  },
+  {
+   "w": "a",
+   "p": 19,
+   "start": 50.25,
+   "end": 50.371
+  },
+  {
+   "w": "rope.",
+   "p": 19,
+   "start": 50.371,
+   "end": 50.613
+  },
+  {
+   "w": "Too",
+   "p": 19,
+   "start": 50.613,
+   "end": 50.815
+  },
+  {
+   "w": "short.",
+   "p": 19,
+   "start": 50.815,
+   "end": 51.097
+  },
+  {
+   "w": "I",
+   "p": 20,
+   "start": 51.218,
+   "end": 51.369
+  },
+  {
+   "w": "can't",
+   "p": 20,
+   "start": 51.369,
+   "end": 51.672
+  },
+  {
+   "w": "reach",
+   "p": 20,
+   "start": 51.672,
+   "end": 52.025
+  },
+  {
+   "w": "it!",
+   "p": 20,
+   "start": 52.025,
+   "end": 52.227
+  },
+  {
+   "w": "Rewind.",
+   "p": 21,
+   "start": 52.327,
+   "end": 52.708
+  },
+  {
+   "w": "Nine.",
+   "p": 21,
+   "start": 52.708,
+   "end": 52.993
+  },
+  {
+   "w": "Try",
+   "p": 21,
+   "start": 52.993,
+   "end": 53.231
+  },
+  {
+   "w": "three.",
+   "p": 21,
+   "start": 53.231,
+   "end": 53.564
+  },
+  {
+   "w": "Grandpa",
+   "p": 21,
+   "start": 53.564,
+   "end": 53.992
+  },
+  {
+   "w": "Gus",
+   "p": 21,
+   "start": 53.992,
+   "end": 54.23
+  },
+  {
+   "w": "brought",
+   "p": 21,
+   "start": 54.23,
+   "end": 54.658
+  },
+  {
+   "w": "his",
+   "p": 21,
+   "start": 54.658,
+   "end": 54.895
+  },
+  {
+   "w": "boat.",
+   "p": 21,
+   "start": 54.895,
+   "end": 55.181
+  },
+  {
+   "w": "Hold",
+   "p": 22,
+   "start": 55.301,
+   "end": 55.706
+  },
+  {
+   "w": "on,",
+   "p": 22,
+   "start": 55.706,
+   "end": 55.976
+  },
+  {
+   "w": "boy!",
+   "p": 22,
+   "start": 55.976,
+   "end": 56.314
+  },
+  {
+   "w": "I'm",
+   "p": 22,
+   "start": 56.314,
+   "end": 56.584
+  },
+  {
+   "w": "coming!",
+   "p": 22,
+   "start": 56.584,
+   "end": 57.124
+  },
+  {
+   "w": "The",
+   "p": 23,
+   "start": 57.224,
+   "end": 57.43
+  },
+  {
+   "w": "river",
+   "p": 23,
+   "start": 57.43,
+   "end": 57.718
+  },
+  {
+   "w": "was",
+   "p": 23,
+   "start": 57.718,
+   "end": 57.924
+  },
+  {
+   "w": "too",
+   "p": 23,
+   "start": 57.924,
+   "end": 58.13
+  },
+  {
+   "w": "fast.",
+   "p": 23,
+   "start": 58.13,
+   "end": 58.377
+  },
+  {
+   "w": "Every",
+   "p": 23,
+   "start": 58.377,
+   "end": 58.665
+  },
+  {
+   "w": "try,",
+   "p": 23,
+   "start": 58.665,
+   "end": 58.871
+  },
+  {
+   "w": "I",
+   "p": 23,
+   "start": 58.871,
+   "end": 58.994
+  },
+  {
+   "w": "was",
+   "p": 23,
+   "start": 58.994,
+   "end": 59.2
+  },
+  {
+   "w": "ten",
+   "p": 23,
+   "start": 59.2,
+   "end": 59.406
+  },
+  {
+   "w": "seconds",
+   "p": 23,
+   "start": 59.406,
+   "end": 59.777
+  },
+  {
+   "w": "too",
+   "p": 23,
+   "start": 59.777,
+   "end": 59.982
+  },
+  {
+   "w": "late.",
+   "p": 23,
+   "start": 59.982,
+   "end": 60.229
+  },
+  {
+   "w": "Nine",
+   "p": 24,
+   "start": 60.429,
+   "end": 60.724
+  },
+  {
+   "w": "left.",
+   "p": 24,
+   "start": 60.724,
+   "end": 61.018
+  },
+  {
+   "w": "Ivy,",
+   "p": 24,
+   "start": 61.018,
+   "end": 61.263
+  },
+  {
+   "w": "ten",
+   "p": 24,
+   "start": 61.263,
+   "end": 61.508
+  },
+  {
+   "w": "seconds",
+   "p": 24,
+   "start": 61.508,
+   "end": 61.95
+  },
+  {
+   "w": "is",
+   "p": 24,
+   "start": 61.95,
+   "end": 62.146
+  },
+  {
+   "w": "nothing!",
+   "p": 24,
+   "start": 62.146,
+   "end": 62.587
+  },
+  {
+   "w": "Then",
+   "p": 25,
+   "start": 62.737,
+   "end": 63.014
+  },
+  {
+   "w": "I",
+   "p": 25,
+   "start": 63.014,
+   "end": 63.152
+  },
+  {
+   "w": "stopped.",
+   "p": 25,
+   "start": 63.152,
+   "end": 63.566
+  },
+  {
+   "w": "Nine",
+   "p": 25,
+   "start": 63.566,
+   "end": 63.843
+  },
+  {
+   "w": "times",
+   "p": 25,
+   "start": 63.843,
+   "end": 64.165
+  },
+  {
+   "w": "ten",
+   "p": 25,
+   "start": 64.165,
+   "end": 64.396
+  },
+  {
+   "w": "is",
+   "p": 25,
+   "start": 64.396,
+   "end": 64.58
+  },
+  {
+   "w": "ninety.",
+   "p": 25,
+   "start": 64.58,
+   "end": 64.948
+  },
+  {
+   "w": "And",
+   "p": 25,
+   "start": 64.948,
+   "end": 65.179
+  },
+  {
+   "w": "Theo",
+   "p": 25,
+   "start": 65.179,
+   "end": 65.455
+  },
+  {
+   "w": "left",
+   "p": 25,
+   "start": 65.455,
+   "end": 65.732
+  },
+  {
+   "w": "the",
+   "p": 25,
+   "start": 65.732,
+   "end": 65.962
+  },
+  {
+   "w": "porch",
+   "p": 25,
+   "start": 65.962,
+   "end": 66.284
+  },
+  {
+   "w": "ninety",
+   "p": 25,
+   "start": 66.284,
+   "end": 66.653
+  },
+  {
+   "w": "seconds",
+   "p": 25,
+   "start": 66.653,
+   "end": 67.067
+  },
+  {
+   "w": "ago.",
+   "p": 25,
+   "start": 67.067,
+   "end": 67.298
+  },
+  {
+   "w": "Gus.",
+   "p": 26,
+   "start": 67.448,
+   "end": 67.713
+  },
+  {
+   "w": "Everyone.",
+   "p": 26,
+   "start": 67.713,
+   "end": 68.242
+  },
+  {
+   "w": "Watch",
+   "p": 26,
+   "start": 68.242,
+   "end": 68.613
+  },
+  {
+   "w": "my",
+   "p": 26,
+   "start": 68.613,
+   "end": 68.825
+  },
+  {
+   "w": "number.",
+   "p": 26,
+   "start": 68.825,
+   "end": 69.248
+  },
+  {
+   "w": "Rewind.",
+   "p": 27,
+   "start": 69.498,
+   "end": 70.044
+  },
+  {
+   "w": "Rewind.",
+   "p": 27,
+   "start": 70.044,
+   "end": 70.589
+  },
+  {
+   "w": "Rewind.",
+   "p": 27,
+   "start": 70.589,
+   "end": 71.135
+  },
+  {
+   "w": "Nine.",
+   "p": 28,
+   "start": 71.235,
+   "end": 71.497
+  },
+  {
+   "w": "Eight.",
+   "p": 28,
+   "start": 71.497,
+   "end": 71.803
+  },
+  {
+   "w": "Seven.",
+   "p": 28,
+   "start": 71.803,
+   "end": 72.11
+  },
+  {
+   "w": "All",
+   "p": 28,
+   "start": 72.11,
+   "end": 72.328
+  },
+  {
+   "w": "the",
+   "p": 28,
+   "start": 72.328,
+   "end": 72.547
+  },
+  {
+   "w": "way",
+   "p": 28,
+   "start": 72.547,
+   "end": 72.766
+  },
+  {
+   "w": "down",
+   "p": 28,
+   "start": 72.766,
+   "end": 73.028
+  },
+  {
+   "w": "to",
+   "p": 28,
+   "start": 73.028,
+   "end": 73.203
+  },
+  {
+   "w": "zero.",
+   "p": 28,
+   "start": 73.203,
+   "end": 73.465
+  },
+  {
+   "w": "The",
+   "p": 29,
+   "start": 73.585,
+   "end": 73.764
+  },
+  {
+   "w": "whole",
+   "p": 29,
+   "start": 73.764,
+   "end": 74.013
+  },
+  {
+   "w": "town",
+   "p": 29,
+   "start": 74.013,
+   "end": 74.227
+  },
+  {
+   "w": "watched",
+   "p": 29,
+   "start": 74.227,
+   "end": 74.548
+  },
+  {
+   "w": "my",
+   "p": 29,
+   "start": 74.548,
+   "end": 74.69
+  },
+  {
+   "w": "twelve",
+   "p": 29,
+   "start": 74.69,
+   "end": 74.975
+  },
+  {
+   "w": "melt",
+   "p": 29,
+   "start": 74.975,
+   "end": 75.189
+  },
+  {
+   "w": "into",
+   "p": 29,
+   "start": 75.189,
+   "end": 75.403
+  },
+  {
+   "w": "nothing.",
+   "p": 29,
+   "start": 75.403,
+   "end": 75.724
+  },
+  {
+   "w": "Ninety",
+   "p": 30,
+   "start": 75.924,
+   "end": 76.295
+  },
+  {
+   "w": "seconds",
+   "p": 30,
+   "start": 76.295,
+   "end": 76.713
+  },
+  {
+   "w": "back.",
+   "p": 30,
+   "start": 76.713,
+   "end": 76.991
+  },
+  {
+   "w": "The",
+   "p": 30,
+   "start": 76.991,
+   "end": 77.223
+  },
+  {
+   "w": "porch.",
+   "p": 30,
+   "start": 77.223,
+   "end": 77.548
+  },
+  {
+   "w": "The",
+   "p": 30,
+   "start": 77.548,
+   "end": 77.78
+  },
+  {
+   "w": "sun.",
+   "p": 30,
+   "start": 77.78,
+   "end": 78.012
+  },
+  {
+   "w": "Theo",
+   "p": 30,
+   "start": 78.012,
+   "end": 78.29
+  },
+  {
+   "w": "holding",
+   "p": 30,
+   "start": 78.29,
+   "end": 78.708
+  },
+  {
+   "w": "the",
+   "p": 30,
+   "start": 78.708,
+   "end": 78.94
+  },
+  {
+   "w": "red",
+   "p": 30,
+   "start": 78.94,
+   "end": 79.172
+  },
+  {
+   "w": "kite",
+   "p": 30,
+   "start": 79.172,
+   "end": 79.45
+  },
+  {
+   "w": "string.",
+   "p": 30,
+   "start": 79.45,
+   "end": 79.821
+  },
+  {
+   "w": "Theo!",
+   "p": 31,
+   "start": 79.971,
+   "end": 80.26
+  },
+  {
+   "w": "Wait!",
+   "p": 31,
+   "start": 80.26,
+   "end": 80.549
+  },
+  {
+   "w": "Don't",
+   "p": 31,
+   "start": 80.549,
+   "end": 80.838
+  },
+  {
+   "w": "chase",
+   "p": 31,
+   "start": 80.838,
+   "end": 81.175
+  },
+  {
+   "w": "it.",
+   "p": 31,
+   "start": 81.175,
+   "end": 81.367
+  },
+  {
+   "w": "But",
+   "p": 32,
+   "start": 81.488,
+   "end": 81.754
+  },
+  {
+   "w": "it's",
+   "p": 32,
+   "start": 81.754,
+   "end": 82.02
+  },
+  {
+   "w": "my",
+   "p": 32,
+   "start": 82.02,
+   "end": 82.233
+  },
+  {
+   "w": "kite!",
+   "p": 32,
+   "start": 82.233,
+   "end": 82.553
+  },
+  {
+   "w": "Then",
+   "p": 33,
+   "start": 82.653,
+   "end": 82.886
+  },
+  {
+   "w": "we",
+   "p": 33,
+   "start": 82.886,
+   "end": 83.041
+  },
+  {
+   "w": "fly",
+   "p": 33,
+   "start": 83.041,
+   "end": 83.235
+  },
+  {
+   "w": "it",
+   "p": 33,
+   "start": 83.235,
+   "end": 83.39
+  },
+  {
+   "w": "together.",
+   "p": 33,
+   "start": 83.39,
+   "end": 83.778
+  },
+  {
+   "w": "From",
+   "p": 33,
+   "start": 83.778,
+   "end": 84.011
+  },
+  {
+   "w": "the",
+   "p": 33,
+   "start": 84.011,
+   "end": 84.205
+  },
+  {
+   "w": "hill.",
+   "p": 33,
+   "start": 84.205,
+   "end": 84.438
+  },
+  {
+   "w": "Okay,",
+   "p": 34,
+   "start": 84.638,
+   "end": 85.233
+  },
+  {
+   "w": "Ivy.",
+   "p": 34,
+   "start": 85.233,
+   "end": 85.729
+  },
+  {
+   "w": "The",
+   "p": 35,
+   "start": 86.029,
+   "end": 86.238
+  },
+  {
+   "w": "storm",
+   "p": 35,
+   "start": 86.238,
+   "end": 86.531
+  },
+  {
+   "w": "took",
+   "p": 35,
+   "start": 86.531,
+   "end": 86.781
+  },
+  {
+   "w": "the",
+   "p": 35,
+   "start": 86.781,
+   "end": 86.99
+  },
+  {
+   "w": "bridge",
+   "p": 35,
+   "start": 86.99,
+   "end": 87.324
+  },
+  {
+   "w": "anyway.",
+   "p": 35,
+   "start": 87.324,
+   "end": 87.659
+  },
+  {
+   "w": "Nobody",
+   "p": 35,
+   "start": 87.659,
+   "end": 87.993
+  },
+  {
+   "w": "was",
+   "p": 35,
+   "start": 87.993,
+   "end": 88.202
+  },
+  {
+   "w": "on",
+   "p": 35,
+   "start": 88.202,
+   "end": 88.369
+  },
+  {
+   "w": "it.",
+   "p": 35,
+   "start": 88.369,
+   "end": 88.536
+  },
+  {
+   "w": "Ivy,",
+   "p": 36,
+   "start": 88.736,
+   "end": 88.938
+  },
+  {
+   "w": "where",
+   "p": 36,
+   "start": 88.938,
+   "end": 89.222
+  },
+  {
+   "w": "did",
+   "p": 36,
+   "start": 89.222,
+   "end": 89.425
+  },
+  {
+   "w": "your",
+   "p": 36,
+   "start": 89.425,
+   "end": 89.668
+  },
+  {
+   "w": "twelve",
+   "p": 36,
+   "start": 89.668,
+   "end": 89.992
+  },
+  {
+   "w": "go?",
+   "p": 36,
+   "start": 89.992,
+   "end": 90.154
+  },
+  {
+   "w": "Gone.",
+   "p": 37,
+   "start": 90.274,
+   "end": 90.561
+  },
+  {
+   "w": "All",
+   "p": 37,
+   "start": 90.561,
+   "end": 90.8
+  },
+  {
+   "w": "of",
+   "p": 37,
+   "start": 90.8,
+   "end": 90.991
+  },
+  {
+   "w": "them.",
+   "p": 37,
+   "start": 90.991,
+   "end": 91.278
+  },
+  {
+   "w": "On",
+   "p": 38,
+   "start": 91.428,
+   "end": 91.679
+  },
+  {
+   "w": "one",
+   "p": 38,
+   "start": 91.679,
+   "end": 91.992
+  },
+  {
+   "w": "boy?",
+   "p": 38,
+   "start": 91.992,
+   "end": 92.305
+  },
+  {
+   "w": "I",
+   "p": 39,
+   "start": 92.405,
+   "end": 92.537
+  },
+  {
+   "w": "wasn't",
+   "p": 39,
+   "start": 92.537,
+   "end": 92.844
+  },
+  {
+   "w": "wasting",
+   "p": 39,
+   "start": 92.844,
+   "end": 93.24
+  },
+  {
+   "w": "them.",
+   "p": 39,
+   "start": 93.24,
+   "end": 93.503
+  },
+  {
+   "w": "I",
+   "p": 39,
+   "start": 93.503,
+   "end": 93.635
+  },
+  {
+   "w": "was",
+   "p": 39,
+   "start": 93.635,
+   "end": 93.855
+  },
+  {
+   "w": "saving",
+   "p": 39,
+   "start": 93.855,
+   "end": 94.206
+  },
+  {
+   "w": "them.",
+   "p": 39,
+   "start": 94.206,
+   "end": 94.47
+  },
+  {
+   "w": "Never",
+   "p": 40,
+   "start": 94.77,
+   "end": 95.156
+  },
+  {
+   "w": "saw",
+   "p": 40,
+   "start": 95.156,
+   "end": 95.431
+  },
+  {
+   "w": "a",
+   "p": 40,
+   "start": 95.431,
+   "end": 95.596
+  },
+  {
+   "w": "girl",
+   "p": 40,
+   "start": 95.596,
+   "end": 95.926
+  },
+  {
+   "w": "spend",
+   "p": 40,
+   "start": 95.926,
+   "end": 96.312
+  },
+  {
+   "w": "a",
+   "p": 40,
+   "start": 96.312,
+   "end": 96.477
+  },
+  {
+   "w": "whole",
+   "p": 40,
+   "start": 96.477,
+   "end": 96.862
+  },
+  {
+   "w": "life",
+   "p": 40,
+   "start": 96.862,
+   "end": 97.193
+  },
+  {
+   "w": "of",
+   "p": 40,
+   "start": 97.193,
+   "end": 97.413
+  },
+  {
+   "w": "Rewinds",
+   "p": 40,
+   "start": 97.413,
+   "end": 97.909
+  },
+  {
+   "w": "on",
+   "p": 40,
+   "start": 97.909,
+   "end": 98.129
+  },
+  {
+   "w": "one",
+   "p": 40,
+   "start": 98.129,
+   "end": 98.404
+  },
+  {
+   "w": "afternoon.",
+   "p": 40,
+   "start": 98.404,
+   "end": 99.01
+  },
+  {
+   "w": "Zero.",
+   "p": 41,
+   "start": 99.26,
+   "end": 99.551
+  },
+  {
+   "w": "The",
+   "p": 41,
+   "start": 99.551,
+   "end": 99.793
+  },
+  {
+   "w": "best",
+   "p": 41,
+   "start": 99.793,
+   "end": 100.083
+  },
+  {
+   "w": "number",
+   "p": 41,
+   "start": 100.083,
+   "end": 100.471
+  },
+  {
+   "w": "I",
+   "p": 41,
+   "start": 100.471,
+   "end": 100.616
+  },
+  {
+   "w": "ever",
+   "p": 41,
+   "start": 100.616,
+   "end": 100.907
+  },
+  {
+   "w": "had.",
+   "p": 41,
+   "start": 100.907,
+   "end": 101.149
+  },
+  {
+   "w": "Everyone",
+   "p": 42,
+   "start": 101.449,
+   "end": 101.89
+  },
+  {
+   "w": "here",
+   "p": 42,
+   "start": 101.89,
+   "end": 102.155
+  },
+  {
+   "w": "gets",
+   "p": 42,
+   "start": 102.155,
+   "end": 102.419
+  },
+  {
+   "w": "one",
+   "p": 42,
+   "start": 102.419,
+   "end": 102.64
+  },
+  {
+   "w": "Rewind",
+   "p": 42,
+   "start": 102.64,
+   "end": 102.993
+  },
+  {
+   "w": "a",
+   "p": 42,
+   "start": 102.993,
+   "end": 103.125
+  },
+  {
+   "w": "year.",
+   "p": 42,
+   "start": 103.125,
+   "end": 103.389
+  },
+  {
+   "w": "What",
+   "p": 42,
+   "start": 103.389,
+   "end": 103.654
+  },
+  {
+   "w": "would",
+   "p": 42,
+   "start": 103.654,
+   "end": 103.963
+  },
+  {
+   "w": "you",
+   "p": 42,
+   "start": 103.963,
+   "end": 104.183
+  },
+  {
+   "w": "save",
+   "p": 42,
+   "start": 104.183,
+   "end": 104.448
+  },
+  {
+   "w": "yours",
+   "p": 42,
+   "start": 104.448,
+   "end": 104.756
+  },
+  {
+   "w": "for?",
+   "p": 42,
+   "start": 104.756,
+   "end": 104.977
+  }
+ ]
+}

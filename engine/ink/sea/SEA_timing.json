@@ -1,0 +1,1249 @@
+{
+ "duration": 68.90633333333334,
+ "phrases": [
+  {
+   "i": 0,
+   "text": "Adrift on a raft. One sip of seawater could kill you faster.",
+   "start": 0.0,
+   "end": 4.108
+  },
+  {
+   "i": 1,
+   "text": "Why? Wait for the trap. It starts before you're even thirsty.",
+   "start": 4.228,
+   "end": 7.913
+  },
+  {
+   "i": 2,
+   "text": "Seawater is about three and a half percent salt.",
+   "start": 8.093,
+   "end": 10.926
+  },
+  {
+   "i": 3,
+   "text": "Your kidneys can only make urine less salty than that.",
+   "start": 11.106,
+   "end": 14.805
+  },
+  {
+   "i": 4,
+   "text": "So to flush the salt, your body burns more water than you drank.",
+   "start": 15.005,
+   "end": 18.971
+  },
+  {
+   "i": 5,
+   "text": "Every sip leaves you thirstier. Then come cramps, and confusion.",
+   "start": 19.171,
+   "end": 23.336
+  },
+  {
+   "i": 6,
+   "text": "So how does anyone survive out there?",
+   "start": 23.556,
+   "end": 26.156
+  },
+  {
+   "i": 7,
+   "text": "In 1942, sailor Poon Lim drifted alone for a hundred and thirty three days.",
+   "start": 26.356,
+   "end": 32.451
+  },
+  {
+   "i": 8,
+   "text": "He never drank the sea. He caught rain, and he caught fish.",
+   "start": 32.651,
+   "end": 36.26
+  },
+  {
+   "i": 9,
+   "text": "Rule one: never drink seawater. Not even a little.",
+   "start": 36.48,
+   "end": 39.49
+  },
+  {
+   "i": 10,
+   "text": "Rule two: stay in the shade. Sweat is water you can't replace.",
+   "start": 39.69,
+   "end": 43.771
+  },
+  {
+   "i": 11,
+   "text": "Rule three: catch rain and morning dew with any cloth or container.",
+   "start": 43.971,
+   "end": 47.991
+  },
+  {
+   "i": 12,
+   "text": "Ration your fresh water. Small sips, never all at once.",
+   "start": 48.191,
+   "end": 51.972
+  },
+  {
+   "i": 13,
+   "text": "Rule four: stay with the raft. It's far easier to spot than a swimmer.",
+   "start": 52.172,
+   "end": 56.728
+  },
+  {
+   "i": 14,
+   "text": "And signal. A mirror, a bright cloth, a whistle. Anything that catches the sun.",
+   "start": 56.928,
+   "end": 61.985
+  },
+  {
+   "i": 15,
+   "text": "Seawater isn't poison. Your body just can't use it.",
+   "start": 62.185,
+   "end": 65.706
+  },
+  {
+   "i": 16,
+   "text": "So would you wait for the rain? Tell me in the comments.",
+   "start": 65.926,
+   "end": 68.906
+  }
+ ],
+ "words": [
+  {
+   "w": "Adrift",
+   "p": 0,
+   "start": 0.0,
+   "end": 0.463
+  },
+  {
+   "w": "on",
+   "p": 0,
+   "start": 0.463,
+   "end": 0.694
+  },
+  {
+   "w": "a",
+   "p": 0,
+   "start": 0.694,
+   "end": 0.868
+  },
+  {
+   "w": "raft.",
+   "p": 0,
+   "start": 0.868,
+   "end": 1.215
+  },
+  {
+   "w": "One",
+   "p": 0,
+   "start": 1.215,
+   "end": 1.504
+  },
+  {
+   "w": "sip",
+   "p": 0,
+   "start": 1.504,
+   "end": 1.793
+  },
+  {
+   "w": "of",
+   "p": 0,
+   "start": 1.793,
+   "end": 2.025
+  },
+  {
+   "w": "seawater",
+   "p": 0,
+   "start": 2.025,
+   "end": 2.603
+  },
+  {
+   "w": "could",
+   "p": 0,
+   "start": 2.603,
+   "end": 3.008
+  },
+  {
+   "w": "kill",
+   "p": 0,
+   "start": 3.008,
+   "end": 3.356
+  },
+  {
+   "w": "you",
+   "p": 0,
+   "start": 3.356,
+   "end": 3.645
+  },
+  {
+   "w": "faster.",
+   "p": 0,
+   "start": 3.645,
+   "end": 4.108
+  },
+  {
+   "w": "Why?",
+   "p": 1,
+   "start": 4.228,
+   "end": 4.495
+  },
+  {
+   "w": "Wait",
+   "p": 1,
+   "start": 4.495,
+   "end": 4.815
+  },
+  {
+   "w": "for",
+   "p": 1,
+   "start": 4.815,
+   "end": 5.082
+  },
+  {
+   "w": "the",
+   "p": 1,
+   "start": 5.082,
+   "end": 5.349
+  },
+  {
+   "w": "trap.",
+   "p": 1,
+   "start": 5.349,
+   "end": 5.67
+  },
+  {
+   "w": "It",
+   "p": 1,
+   "start": 5.67,
+   "end": 5.883
+  },
+  {
+   "w": "starts",
+   "p": 1,
+   "start": 5.883,
+   "end": 6.311
+  },
+  {
+   "w": "before",
+   "p": 1,
+   "start": 6.311,
+   "end": 6.738
+  },
+  {
+   "w": "you're",
+   "p": 1,
+   "start": 6.738,
+   "end": 7.112
+  },
+  {
+   "w": "even",
+   "p": 1,
+   "start": 7.112,
+   "end": 7.432
+  },
+  {
+   "w": "thirsty.",
+   "p": 1,
+   "start": 7.432,
+   "end": 7.913
+  },
+  {
+   "w": "Seawater",
+   "p": 2,
+   "start": 8.093,
+   "end": 8.59
+  },
+  {
+   "w": "is",
+   "p": 2,
+   "start": 8.59,
+   "end": 8.789
+  },
+  {
+   "w": "about",
+   "p": 2,
+   "start": 8.789,
+   "end": 9.137
+  },
+  {
+   "w": "three",
+   "p": 2,
+   "start": 9.137,
+   "end": 9.485
+  },
+  {
+   "w": "and",
+   "p": 2,
+   "start": 9.485,
+   "end": 9.733
+  },
+  {
+   "w": "a",
+   "p": 2,
+   "start": 9.733,
+   "end": 9.882
+  },
+  {
+   "w": "half",
+   "p": 2,
+   "start": 9.882,
+   "end": 10.18
+  },
+  {
+   "w": "percent",
+   "p": 2,
+   "start": 10.18,
+   "end": 10.628
+  },
+  {
+   "w": "salt.",
+   "p": 2,
+   "start": 10.628,
+   "end": 10.926
+  },
+  {
+   "w": "Your",
+   "p": 3,
+   "start": 11.106,
+   "end": 11.453
+  },
+  {
+   "w": "kidneys",
+   "p": 3,
+   "start": 11.453,
+   "end": 11.973
+  },
+  {
+   "w": "can",
+   "p": 3,
+   "start": 11.973,
+   "end": 12.262
+  },
+  {
+   "w": "only",
+   "p": 3,
+   "start": 12.262,
+   "end": 12.609
+  },
+  {
+   "w": "make",
+   "p": 3,
+   "start": 12.609,
+   "end": 12.956
+  },
+  {
+   "w": "urine",
+   "p": 3,
+   "start": 12.956,
+   "end": 13.36
+  },
+  {
+   "w": "less",
+   "p": 3,
+   "start": 13.36,
+   "end": 13.707
+  },
+  {
+   "w": "salty",
+   "p": 3,
+   "start": 13.707,
+   "end": 14.112
+  },
+  {
+   "w": "than",
+   "p": 3,
+   "start": 14.112,
+   "end": 14.458
+  },
+  {
+   "w": "that.",
+   "p": 3,
+   "start": 14.458,
+   "end": 14.805
+  },
+  {
+   "w": "So",
+   "p": 4,
+   "start": 15.005,
+   "end": 15.214
+  },
+  {
+   "w": "to",
+   "p": 4,
+   "start": 15.214,
+   "end": 15.423
+  },
+  {
+   "w": "flush",
+   "p": 4,
+   "start": 15.423,
+   "end": 15.788
+  },
+  {
+   "w": "the",
+   "p": 4,
+   "start": 15.788,
+   "end": 16.049
+  },
+  {
+   "w": "salt,",
+   "p": 4,
+   "start": 16.049,
+   "end": 16.362
+  },
+  {
+   "w": "your",
+   "p": 4,
+   "start": 16.362,
+   "end": 16.675
+  },
+  {
+   "w": "body",
+   "p": 4,
+   "start": 16.675,
+   "end": 16.988
+  },
+  {
+   "w": "burns",
+   "p": 4,
+   "start": 16.988,
+   "end": 17.353
+  },
+  {
+   "w": "more",
+   "p": 4,
+   "start": 17.353,
+   "end": 17.667
+  },
+  {
+   "w": "water",
+   "p": 4,
+   "start": 17.667,
+   "end": 18.032
+  },
+  {
+   "w": "than",
+   "p": 4,
+   "start": 18.032,
+   "end": 18.345
+  },
+  {
+   "w": "you",
+   "p": 4,
+   "start": 18.345,
+   "end": 18.606
+  },
+  {
+   "w": "drank.",
+   "p": 4,
+   "start": 18.606,
+   "end": 18.971
+  },
+  {
+   "w": "Every",
+   "p": 5,
+   "start": 19.171,
+   "end": 19.576
+  },
+  {
+   "w": "sip",
+   "p": 5,
+   "start": 19.576,
+   "end": 19.865
+  },
+  {
+   "w": "leaves",
+   "p": 5,
+   "start": 19.865,
+   "end": 20.328
+  },
+  {
+   "w": "you",
+   "p": 5,
+   "start": 20.328,
+   "end": 20.617
+  },
+  {
+   "w": "thirstier.",
+   "p": 5,
+   "start": 20.617,
+   "end": 21.254
+  },
+  {
+   "w": "Then",
+   "p": 5,
+   "start": 21.254,
+   "end": 21.601
+  },
+  {
+   "w": "come",
+   "p": 5,
+   "start": 21.601,
+   "end": 21.948
+  },
+  {
+   "w": "cramps,",
+   "p": 5,
+   "start": 21.948,
+   "end": 22.411
+  },
+  {
+   "w": "and",
+   "p": 5,
+   "start": 22.411,
+   "end": 22.7
+  },
+  {
+   "w": "confusion.",
+   "p": 5,
+   "start": 22.7,
+   "end": 23.336
+  },
+  {
+   "w": "So",
+   "p": 6,
+   "start": 23.556,
+   "end": 23.793
+  },
+  {
+   "w": "how",
+   "p": 6,
+   "start": 23.793,
+   "end": 24.088
+  },
+  {
+   "w": "does",
+   "p": 6,
+   "start": 24.088,
+   "end": 24.443
+  },
+  {
+   "w": "anyone",
+   "p": 6,
+   "start": 24.443,
+   "end": 24.916
+  },
+  {
+   "w": "survive",
+   "p": 6,
+   "start": 24.916,
+   "end": 25.447
+  },
+  {
+   "w": "out",
+   "p": 6,
+   "start": 25.447,
+   "end": 25.743
+  },
+  {
+   "w": "there?",
+   "p": 6,
+   "start": 25.743,
+   "end": 26.156
+  },
+  {
+   "w": "In",
+   "p": 7,
+   "start": 26.356,
+   "end": 26.647
+  },
+  {
+   "w": "1942,",
+   "p": 7,
+   "start": 26.647,
+   "end": 26.792
+  },
+  {
+   "w": "sailor",
+   "p": 7,
+   "start": 26.792,
+   "end": 27.372
+  },
+  {
+   "w": "Poon",
+   "p": 7,
+   "start": 27.372,
+   "end": 27.808
+  },
+  {
+   "w": "Lim",
+   "p": 7,
+   "start": 27.808,
+   "end": 28.17
+  },
+  {
+   "w": "drifted",
+   "p": 7,
+   "start": 28.17,
+   "end": 28.823
+  },
+  {
+   "w": "alone",
+   "p": 7,
+   "start": 28.823,
+   "end": 29.331
+  },
+  {
+   "w": "for",
+   "p": 7,
+   "start": 29.331,
+   "end": 29.694
+  },
+  {
+   "w": "a",
+   "p": 7,
+   "start": 29.694,
+   "end": 29.912
+  },
+  {
+   "w": "hundred",
+   "p": 7,
+   "start": 29.912,
+   "end": 30.565
+  },
+  {
+   "w": "and",
+   "p": 7,
+   "start": 30.565,
+   "end": 30.928
+  },
+  {
+   "w": "thirty",
+   "p": 7,
+   "start": 30.928,
+   "end": 31.508
+  },
+  {
+   "w": "three",
+   "p": 7,
+   "start": 31.508,
+   "end": 32.016
+  },
+  {
+   "w": "days.",
+   "p": 7,
+   "start": 32.016,
+   "end": 32.451
+  },
+  {
+   "w": "He",
+   "p": 8,
+   "start": 32.651,
+   "end": 32.861
+  },
+  {
+   "w": "never",
+   "p": 8,
+   "start": 32.861,
+   "end": 33.227
+  },
+  {
+   "w": "drank",
+   "p": 8,
+   "start": 33.227,
+   "end": 33.593
+  },
+  {
+   "w": "the",
+   "p": 8,
+   "start": 33.593,
+   "end": 33.854
+  },
+  {
+   "w": "sea.",
+   "p": 8,
+   "start": 33.854,
+   "end": 34.116
+  },
+  {
+   "w": "He",
+   "p": 8,
+   "start": 34.116,
+   "end": 34.325
+  },
+  {
+   "w": "caught",
+   "p": 8,
+   "start": 34.325,
+   "end": 34.743
+  },
+  {
+   "w": "rain,",
+   "p": 8,
+   "start": 34.743,
+   "end": 35.057
+  },
+  {
+   "w": "and",
+   "p": 8,
+   "start": 35.057,
+   "end": 35.319
+  },
+  {
+   "w": "he",
+   "p": 8,
+   "start": 35.319,
+   "end": 35.528
+  },
+  {
+   "w": "caught",
+   "p": 8,
+   "start": 35.528,
+   "end": 35.946
+  },
+  {
+   "w": "fish.",
+   "p": 8,
+   "start": 35.946,
+   "end": 36.26
+  },
+  {
+   "w": "Rule",
+   "p": 9,
+   "start": 36.48,
+   "end": 36.797
+  },
+  {
+   "w": "one:",
+   "p": 9,
+   "start": 36.797,
+   "end": 37.061
+  },
+  {
+   "w": "never",
+   "p": 9,
+   "start": 37.061,
+   "end": 37.431
+  },
+  {
+   "w": "drink",
+   "p": 9,
+   "start": 37.431,
+   "end": 37.8
+  },
+  {
+   "w": "seawater.",
+   "p": 9,
+   "start": 37.8,
+   "end": 38.328
+  },
+  {
+   "w": "Not",
+   "p": 9,
+   "start": 38.328,
+   "end": 38.592
+  },
+  {
+   "w": "even",
+   "p": 9,
+   "start": 38.592,
+   "end": 38.909
+  },
+  {
+   "w": "a",
+   "p": 9,
+   "start": 38.909,
+   "end": 39.068
+  },
+  {
+   "w": "little.",
+   "p": 9,
+   "start": 39.068,
+   "end": 39.49
+  },
+  {
+   "w": "Rule",
+   "p": 10,
+   "start": 39.69,
+   "end": 40.035
+  },
+  {
+   "w": "two:",
+   "p": 10,
+   "start": 40.035,
+   "end": 40.322
+  },
+  {
+   "w": "stay",
+   "p": 10,
+   "start": 40.322,
+   "end": 40.667
+  },
+  {
+   "w": "in",
+   "p": 10,
+   "start": 40.667,
+   "end": 40.897
+  },
+  {
+   "w": "the",
+   "p": 10,
+   "start": 40.897,
+   "end": 41.185
+  },
+  {
+   "w": "shade.",
+   "p": 10,
+   "start": 41.185,
+   "end": 41.587
+  },
+  {
+   "w": "Sweat",
+   "p": 10,
+   "start": 41.587,
+   "end": 41.989
+  },
+  {
+   "w": "is",
+   "p": 10,
+   "start": 41.989,
+   "end": 42.219
+  },
+  {
+   "w": "water",
+   "p": 10,
+   "start": 42.219,
+   "end": 42.622
+  },
+  {
+   "w": "you",
+   "p": 10,
+   "start": 42.622,
+   "end": 42.909
+  },
+  {
+   "w": "can't",
+   "p": 10,
+   "start": 42.909,
+   "end": 43.254
+  },
+  {
+   "w": "replace.",
+   "p": 10,
+   "start": 43.254,
+   "end": 43.771
+  },
+  {
+   "w": "Rule",
+   "p": 11,
+   "start": 43.971,
+   "end": 44.281
+  },
+  {
+   "w": "three:",
+   "p": 11,
+   "start": 44.281,
+   "end": 44.641
+  },
+  {
+   "w": "catch",
+   "p": 11,
+   "start": 44.641,
+   "end": 45.002
+  },
+  {
+   "w": "rain",
+   "p": 11,
+   "start": 45.002,
+   "end": 45.311
+  },
+  {
+   "w": "and",
+   "p": 11,
+   "start": 45.311,
+   "end": 45.569
+  },
+  {
+   "w": "morning",
+   "p": 11,
+   "start": 45.569,
+   "end": 46.033
+  },
+  {
+   "w": "dew",
+   "p": 11,
+   "start": 46.033,
+   "end": 46.29
+  },
+  {
+   "w": "with",
+   "p": 11,
+   "start": 46.29,
+   "end": 46.6
+  },
+  {
+   "w": "any",
+   "p": 11,
+   "start": 46.6,
+   "end": 46.857
+  },
+  {
+   "w": "cloth",
+   "p": 11,
+   "start": 46.857,
+   "end": 47.218
+  },
+  {
+   "w": "or",
+   "p": 11,
+   "start": 47.218,
+   "end": 47.424
+  },
+  {
+   "w": "container.",
+   "p": 11,
+   "start": 47.424,
+   "end": 47.991
+  },
+  {
+   "w": "Ration",
+   "p": 12,
+   "start": 48.191,
+   "end": 48.671
+  },
+  {
+   "w": "your",
+   "p": 12,
+   "start": 48.671,
+   "end": 49.031
+  },
+  {
+   "w": "fresh",
+   "p": 12,
+   "start": 49.031,
+   "end": 49.451
+  },
+  {
+   "w": "water.",
+   "p": 12,
+   "start": 49.451,
+   "end": 49.872
+  },
+  {
+   "w": "Small",
+   "p": 12,
+   "start": 49.872,
+   "end": 50.292
+  },
+  {
+   "w": "sips,",
+   "p": 12,
+   "start": 50.292,
+   "end": 50.652
+  },
+  {
+   "w": "never",
+   "p": 12,
+   "start": 50.652,
+   "end": 51.072
+  },
+  {
+   "w": "all",
+   "p": 12,
+   "start": 51.072,
+   "end": 51.372
+  },
+  {
+   "w": "at",
+   "p": 12,
+   "start": 51.372,
+   "end": 51.612
+  },
+  {
+   "w": "once.",
+   "p": 12,
+   "start": 51.612,
+   "end": 51.972
+  },
+  {
+   "w": "Rule",
+   "p": 13,
+   "start": 52.172,
+   "end": 52.51
+  },
+  {
+   "w": "four:",
+   "p": 13,
+   "start": 52.51,
+   "end": 52.847
+  },
+  {
+   "w": "stay",
+   "p": 13,
+   "start": 52.847,
+   "end": 53.185
+  },
+  {
+   "w": "with",
+   "p": 13,
+   "start": 53.185,
+   "end": 53.522
+  },
+  {
+   "w": "the",
+   "p": 13,
+   "start": 53.522,
+   "end": 53.803
+  },
+  {
+   "w": "raft.",
+   "p": 13,
+   "start": 53.803,
+   "end": 54.141
+  },
+  {
+   "w": "It's",
+   "p": 13,
+   "start": 54.141,
+   "end": 54.422
+  },
+  {
+   "w": "far",
+   "p": 13,
+   "start": 54.422,
+   "end": 54.703
+  },
+  {
+   "w": "easier",
+   "p": 13,
+   "start": 54.703,
+   "end": 55.153
+  },
+  {
+   "w": "to",
+   "p": 13,
+   "start": 55.153,
+   "end": 55.378
+  },
+  {
+   "w": "spot",
+   "p": 13,
+   "start": 55.378,
+   "end": 55.715
+  },
+  {
+   "w": "than",
+   "p": 13,
+   "start": 55.715,
+   "end": 56.053
+  },
+  {
+   "w": "a",
+   "p": 13,
+   "start": 56.053,
+   "end": 56.222
+  },
+  {
+   "w": "swimmer.",
+   "p": 13,
+   "start": 56.222,
+   "end": 56.728
+  },
+  {
+   "w": "And",
+   "p": 14,
+   "start": 56.928,
+   "end": 57.212
+  },
+  {
+   "w": "signal.",
+   "p": 14,
+   "start": 57.212,
+   "end": 57.666
+  },
+  {
+   "w": "A",
+   "p": 14,
+   "start": 57.666,
+   "end": 57.837
+  },
+  {
+   "w": "mirror,",
+   "p": 14,
+   "start": 57.837,
+   "end": 58.291
+  },
+  {
+   "w": "a",
+   "p": 14,
+   "start": 58.291,
+   "end": 58.462
+  },
+  {
+   "w": "bright",
+   "p": 14,
+   "start": 58.462,
+   "end": 58.916
+  },
+  {
+   "w": "cloth,",
+   "p": 14,
+   "start": 58.916,
+   "end": 59.314
+  },
+  {
+   "w": "a",
+   "p": 14,
+   "start": 59.314,
+   "end": 59.485
+  },
+  {
+   "w": "whistle.",
+   "p": 14,
+   "start": 59.485,
+   "end": 59.996
+  },
+  {
+   "w": "Anything",
+   "p": 14,
+   "start": 59.996,
+   "end": 60.564
+  },
+  {
+   "w": "that",
+   "p": 14,
+   "start": 60.564,
+   "end": 60.905
+  },
+  {
+   "w": "catches",
+   "p": 14,
+   "start": 60.905,
+   "end": 61.416
+  },
+  {
+   "w": "the",
+   "p": 14,
+   "start": 61.416,
+   "end": 61.7
+  },
+  {
+   "w": "sun.",
+   "p": 14,
+   "start": 61.7,
+   "end": 61.985
+  },
+  {
+   "w": "Seawater",
+   "p": 15,
+   "start": 62.185,
+   "end": 62.802
+  },
+  {
+   "w": "isn't",
+   "p": 15,
+   "start": 62.802,
+   "end": 63.173
+  },
+  {
+   "w": "poison.",
+   "p": 15,
+   "start": 63.173,
+   "end": 63.667
+  },
+  {
+   "w": "Your",
+   "p": 15,
+   "start": 63.667,
+   "end": 64.038
+  },
+  {
+   "w": "body",
+   "p": 15,
+   "start": 64.038,
+   "end": 64.409
+  },
+  {
+   "w": "just",
+   "p": 15,
+   "start": 64.409,
+   "end": 64.779
+  },
+  {
+   "w": "can't",
+   "p": 15,
+   "start": 64.779,
+   "end": 65.15
+  },
+  {
+   "w": "use",
+   "p": 15,
+   "start": 65.15,
+   "end": 65.459
+  },
+  {
+   "w": "it.",
+   "p": 15,
+   "start": 65.459,
+   "end": 65.706
+  },
+  {
+   "w": "So",
+   "p": 16,
+   "start": 65.926,
+   "end": 66.104
+  },
+  {
+   "w": "would",
+   "p": 16,
+   "start": 66.104,
+   "end": 66.415
+  },
+  {
+   "w": "you",
+   "p": 16,
+   "start": 66.415,
+   "end": 66.638
+  },
+  {
+   "w": "wait",
+   "p": 16,
+   "start": 66.638,
+   "end": 66.905
+  },
+  {
+   "w": "for",
+   "p": 16,
+   "start": 66.905,
+   "end": 67.127
+  },
+  {
+   "w": "the",
+   "p": 16,
+   "start": 67.127,
+   "end": 67.349
+  },
+  {
+   "w": "rain?",
+   "p": 16,
+   "start": 67.349,
+   "end": 67.616
+  },
+  {
+   "w": "Tell",
+   "p": 16,
+   "start": 67.616,
+   "end": 67.883
+  },
+  {
+   "w": "me",
+   "p": 16,
+   "start": 67.883,
+   "end": 68.061
+  },
+  {
+   "w": "in",
+   "p": 16,
+   "start": 68.061,
+   "end": 68.239
+  },
+  {
+   "w": "the",
+   "p": 16,
+   "start": 68.239,
+   "end": 68.462
+  },
+  {
+   "w": "comments.",
+   "p": 16,
+   "start": 68.462,
+   "end": 68.906
+  }
+ ]
+}
