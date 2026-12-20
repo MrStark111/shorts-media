@@ -334,9 +334,9 @@
   {
    "file": "videos/roblox_25_twelve_rewinds.mp4",
    "compte": "roblox",
-   "status": "pending",
+   "status": "scheduled",
    "duree": 105.0,
-   "note": "made by Jarvis 20/12 (105.0 s, -14.8 LUFS, dialogue ~37%). Hook 'Everyone here gets one Rewind a year... I never used mine' (x12 vs x1). Plant: 3rd plank squeaks + red kite -> payoff. 12 rewinds x10 s.",
+   "note": "made by Jarvis 20/12 (105.0 s, -14.8 LUFS, dialogue ~37%). Hook 'Everyone here gets one Rewind a year... I never used mine' (x12 vs x1). Plant: 3rd plank squeaks + red kite -> payoff. 12 rewinds x10 s. | 20/12: TikTok Buffer 6b27d180544619e1600b5b2a 2026-12-21 22:00 Paris (AI label ok). YouTube = A FAIRE en direct Windsor (quota 1/jour, upload le 21/12 apres 09:00 Paris: private + publish_at 2026-12-21T22:00+01:00).",
    "tiktok_text": "Everyone here gets one Rewind a year. I never used mine… I have twelve ⏪ wait for the bridge #roblox #robloxstory #inthistown #storytime #fyp",
    "youtube_title": "I Saved 12 Rewinds ⏪",
    "youtube_text": "In this town, everyone gets one Rewind a year. Ten seconds back. I never used mine, until my little brother ran onto the old bridge. What would you save yours for? #roblox #robloxstory #inthistown #shorts"
@@ -344,12 +344,18 @@
   {
    "file": "videos/wys_20_seawater.mp4",
    "compte": "wys",
-   "status": "pending",
+   "status": "scheduled",
    "duree": 68.9,
-   "note": "made by Jarvis 20/12 (adrift at sea / seawater, 68.9 s, -14.6 LUFS, 190 words). Hooks: 1 'Adrift on a raft. One sip of seawater could kill you faster.' (kept) / 2 'Water everywhere, and drinking it kills you.' / 3 'Why you can never drink the ocean.'",
+   "note": "made by Jarvis 20/12 (adrift at sea / seawater, 68.9 s, -14.6 LUFS, 190 words). Hooks: 1 'Adrift on a raft. One sip of seawater could kill you faster.' (kept) / 2 'Water everywhere, and drinking it kills you.' / 3 'Why you can never drink the ocean.' | 20/12: TikTok Buffer 6b27d182ba690c34a147acd4 2026-12-21 22:30 Paris (AI label ok). YouTube = A FAIRE en direct Windsor (apres twelve_rewinds).",
    "tiktok_text": "You're adrift on a raft. One sip of seawater could kill you FASTER 🌊 What would REALLY happen? Would you wait for the rain? #wouldyousurvive #survival #whatif #fyp",
    "youtube_title": "Adrift at Sea: Never Drink the Water 🌊",
    "youtube_text": "What would REALLY happen if you drank seawater on a raft? Why salt makes you thirstier, how Poon Lim survived 133 days, and the 4 rules: shade, catch rain, ration, signal. #wouldyousurvive #survival #shorts"
+  },
+  {
+   "file": "(todo)",
+   "compte": "all",
+   "status": "note",
+   "note": "20/12 14:02 Paris: Buffer 10/10. YouTube direct Windsor FAIT 20/12 13:35: wys_19_whale I_m2CdLtnZs (private, publish 20/12 22:30). File YT direct (1/jour): twelve_rewinds (21/12), zero_lies, seawater, remembered, black_hole, sorries, hugs, bees, wildfire, blizzard. Stats 20/12: hugs 724 vues/23 s, battery 25 s moyen (histoires 90-125 s tiennent ~20 %), WYS 6-14 s (hooks WYS a durcir). Prochain cycle: 1 Roblox + 1 WYS quand Buffer a de la place."
   }
  ]
 }
