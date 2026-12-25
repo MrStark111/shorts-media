@@ -57,7 +57,8 @@ const lore = (ctx: Ctx, sc: SceneDef, lf: number, f: number, env: Env) => {
   const t = lf / FPS, W = work(env), k = env.scale;
   if (sc.spec) reveal(env, board(env, sc.spec), clamp(t / (sc.reveal ?? 0.55)), W); else { W.ctx.setTransform(1, 0, 0, 1, 0, 0); W.ctx.fillStyle = "#0b0a09"; W.ctx.fillRect(0, 0, W.canvas.width, W.canvas.height); }
   const c = W.ctx; c.save(); c.setTransform(k, 0, 0, k, 0, 0); c.lineCap = "round"; c.lineJoin = "round"; sc.live?.(c, t, f); c.restore();
-  const cm = sc.cam(t); blit(ctx, W, env, cm.z, cm.x, cm.y);
+  // a slow breath on every shot, so no picture ever sits still: the zoom creeps, the frame sways
+  const cm = sc.cam(t); blit(ctx, W, env, cm.z * (1 + 0.012 * t), cm.x + 9 * Math.sin(t * 0.9), cm.y + 7 * Math.sin(t * 0.7 + 1));
 };
 // ---------------------------------------------------------------- subtitles: 1-3 words, centre, white on a black outline, names in yellow, violence in red
 const CAPS = cues.caps as { f: number; t: number; w: [string, string][] }[];
