@@ -327,6 +327,7 @@ const fogScene = (ev: Record<string, number>, start: number): SceneDef => ({
     over: (c) => dwightMarks(c, 540, 1560, 380, 0) },
   live: (c, t, f) => { const lf = f - start, p = clamp(lf / ((ev.jamais - start) || 60)); for (let i = 0; i < 3; i++) fog(c, f + i * 200, 600 + i * 300, 1900, 0.16 + 0.22 * p, "226,230,228");
     c.save(); c.globalAlpha = 0.75 * p; c.fillStyle = "#d8dcda"; c.fillRect(0, 1000, 1080, 920); c.restore(); if (lf % 70 < 10) glow(c, 540, 1560 - 93.5 * 3.8, 30, "255,255,255", 0.8 * (1 - p));
+    const r = rng(12); for (let i = 0; i < 40; i++) { const x = (r() * 1180 + f * (1.5 + r() * 2)) % 1180 - 50, y = (r() * 1920 + f * (0.6 + r())) % 1920; c.fillStyle = "rgba(250,252,250,0.5)"; c.beginPath(); c.arc(x, y, 3 + r() * 4, 0, TAU); c.fill(); }
     tag(c, "PLUS JAMAIS REVU", 540, 520, t, (ev.jamais - start) / 30 - 0.3, 58, -0.03); },
   cam: (t) => ({ z: 1.12 - 0.08 * ease(clamp(t / 5)), x: 540, y: 1200 }),
 });
