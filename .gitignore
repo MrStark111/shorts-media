@@ -2,3 +2,4 @@ __pycache__/
 engine/ink/*_raw.wav
 engine/ink/*_sfx.wav
 engine/ink/*/*.wav
+engine/out/
