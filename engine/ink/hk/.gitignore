@@ -1,0 +1,4 @@
+build_*.log
+render_*.log
+queue_*.log
+build_all.done

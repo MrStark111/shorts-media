@@ -1,0 +1,1225 @@
+{
+ "duration": 56.34229166666667,
+ "phrases": [
+  {
+   "i": 0,
+   "text": "Le plan parfait du Roi P\u00e2le a \u00e9chou\u00e9 pour une raison tr\u00e8s simple.",
+   "start": 0.0,
+   "end": 3.093
+  },
+  {
+   "i": 1,
+   "text": "Le R\u00e9ceptacle n'\u00e9tait pas vide.",
+   "start": 3.253,
+   "end": 4.86
+  },
+  {
+   "i": 2,
+   "text": "En grandissant au palais, il a regard\u00e9 le roi. Et le roi l'a regard\u00e9.",
+   "start": 5.31,
+   "end": 8.884
+  },
+  {
+   "i": 3,
+   "text": "Entre eux, quelque chose est n\u00e9. Un lien. Presque celui d'un p\u00e8re et de son enfant.",
+   "start": 9.044,
+   "end": 12.985
+  },
+  {
+   "i": 4,
+   "text": "Une seule \u00e9motion. Une seule fissure. Et la Radiance n'a besoin que de \u00e7a.",
+   "start": 13.145,
+   "end": 16.932
+  },
+  {
+   "i": 5,
+   "text": "Dans le temple, elle ronge sa prison de l'int\u00e9rieur. Le masque se fend. L'Infection s'\u00e9chappe.",
+   "start": 17.382,
+   "end": 22.226
+  },
+  {
+   "i": 6,
+   "text": "Cette fois, plus rien ne l'arr\u00eate.",
+   "start": 22.386,
+   "end": 23.895
+  },
+  {
+   "i": 7,
+   "text": "La Cit\u00e9 se vide. Les gardes deviennent des coquilles. Les routes sont condamn\u00e9es.",
+   "start": 24.345,
+   "end": 28.11
+  },
+  {
+   "i": 8,
+   "text": "Et le Roi P\u00e2le ? Il dispara\u00eet. Lui, et son palais tout entier.",
+   "start": 28.27,
+   "end": 31.273
+  },
+  {
+   "i": 9,
+   "text": "On retrouvera plus tard son corps, seul sur son tr\u00f4ne, quelque part dans un r\u00eave.",
+   "start": 31.433,
+   "end": 35.642
+  },
+  {
+   "i": 10,
+   "text": "Les Grands Chevaliers tombent, ou s'effacent.",
+   "start": 36.092,
+   "end": 37.826
+  },
+  {
+   "i": 11,
+   "text": "Hornet, elle, reste. Elle prot\u00e8ge les ruines, et tue ceux qui s'approchent trop du secret.",
+   "start": 37.986,
+   "end": 42.071
+  },
+  {
+   "i": 12,
+   "text": "L'Enseignante, avant de s'endormir, confie son masque \u00e0 son \u00e9l\u00e8ve Quirrel, et l'envoie loin du royaume.",
+   "start": 42.231,
+   "end": 47.766
+  },
+  {
+   "i": 13,
+   "text": "Elle sait qu'un jour, quelqu'un devra briser les sceaux.",
+   "start": 47.926,
+   "end": 50.168
+  },
+  {
+   "i": 14,
+   "text": "Et loin, tr\u00e8s loin, un petit R\u00e9ceptacle entend un appel.",
+   "start": 50.618,
+   "end": 53.615
+  },
+  {
+   "i": 15,
+   "text": "Partie suivante : le retour du Chevalier.",
+   "start": 54.065,
+   "end": 56.182
+  }
+ ],
+ "words": [
+  {
+   "w": "Le",
+   "p": 0,
+   "start": 0.0,
+   "end": 0.159
+  },
+  {
+   "w": "plan",
+   "p": 0,
+   "start": 0.159,
+   "end": 0.397
+  },
+  {
+   "w": "parfait",
+   "p": 0,
+   "start": 0.397,
+   "end": 0.754
+  },
+  {
+   "w": "du",
+   "p": 0,
+   "start": 0.754,
+   "end": 0.912
+  },
+  {
+   "w": "Roi",
+   "p": 0,
+   "start": 0.912,
+   "end": 1.11
+  },
+  {
+   "w": "P\u00e2le",
+   "p": 0,
+   "start": 1.11,
+   "end": 1.348
+  },
+  {
+   "w": "a",
+   "p": 0,
+   "start": 1.348,
+   "end": 1.467
+  },
+  {
+   "w": "\u00e9chou\u00e9",
+   "p": 0,
+   "start": 1.467,
+   "end": 1.785
+  },
+  {
+   "w": "pour",
+   "p": 0,
+   "start": 1.785,
+   "end": 2.023
+  },
+  {
+   "w": "une",
+   "p": 0,
+   "start": 2.023,
+   "end": 2.221
+  },
+  {
+   "w": "raison",
+   "p": 0,
+   "start": 2.221,
+   "end": 2.538
+  },
+  {
+   "w": "tr\u00e8s",
+   "p": 0,
+   "start": 2.538,
+   "end": 2.776
+  },
+  {
+   "w": "simple.",
+   "p": 0,
+   "start": 2.776,
+   "end": 3.093
+  },
+  {
+   "w": "Le",
+   "p": 1,
+   "start": 3.253,
+   "end": 3.437
+  },
+  {
+   "w": "R\u00e9ceptacle",
+   "p": 1,
+   "start": 3.437,
+   "end": 3.988
+  },
+  {
+   "w": "n'\u00e9tait",
+   "p": 1,
+   "start": 3.988,
+   "end": 4.355
+  },
+  {
+   "w": "pas",
+   "p": 1,
+   "start": 4.355,
+   "end": 4.585
+  },
+  {
+   "w": "vide.",
+   "p": 1,
+   "start": 4.585,
+   "end": 4.86
+  },
+  {
+   "w": "En",
+   "p": 2,
+   "start": 5.31,
+   "end": 5.489
+  },
+  {
+   "w": "grandissant",
+   "p": 2,
+   "start": 5.489,
+   "end": 6.07
+  },
+  {
+   "w": "au",
+   "p": 2,
+   "start": 6.07,
+   "end": 6.248
+  },
+  {
+   "w": "palais,",
+   "p": 2,
+   "start": 6.248,
+   "end": 6.606
+  },
+  {
+   "w": "il",
+   "p": 2,
+   "start": 6.606,
+   "end": 6.784
+  },
+  {
+   "w": "a",
+   "p": 2,
+   "start": 6.784,
+   "end": 6.918
+  },
+  {
+   "w": "regard\u00e9",
+   "p": 2,
+   "start": 6.918,
+   "end": 7.32
+  },
+  {
+   "w": "le",
+   "p": 2,
+   "start": 7.32,
+   "end": 7.499
+  },
+  {
+   "w": "roi.",
+   "p": 2,
+   "start": 7.499,
+   "end": 7.722
+  },
+  {
+   "w": "Et",
+   "p": 2,
+   "start": 7.722,
+   "end": 7.901
+  },
+  {
+   "w": "le",
+   "p": 2,
+   "start": 7.901,
+   "end": 8.08
+  },
+  {
+   "w": "roi",
+   "p": 2,
+   "start": 8.08,
+   "end": 8.303
+  },
+  {
+   "w": "l'a",
+   "p": 2,
+   "start": 8.303,
+   "end": 8.482
+  },
+  {
+   "w": "regard\u00e9.",
+   "p": 2,
+   "start": 8.482,
+   "end": 8.884
+  },
+  {
+   "w": "Entre",
+   "p": 3,
+   "start": 9.044,
+   "end": 9.334
+  },
+  {
+   "w": "eux,",
+   "p": 3,
+   "start": 9.334,
+   "end": 9.541
+  },
+  {
+   "w": "quelque",
+   "p": 3,
+   "start": 9.541,
+   "end": 9.915
+  },
+  {
+   "w": "chose",
+   "p": 3,
+   "start": 9.915,
+   "end": 10.205
+  },
+  {
+   "w": "est",
+   "p": 3,
+   "start": 10.205,
+   "end": 10.413
+  },
+  {
+   "w": "n\u00e9.",
+   "p": 3,
+   "start": 10.413,
+   "end": 10.579
+  },
+  {
+   "w": "Un",
+   "p": 3,
+   "start": 10.579,
+   "end": 10.745
+  },
+  {
+   "w": "lien.",
+   "p": 3,
+   "start": 10.745,
+   "end": 10.994
+  },
+  {
+   "w": "Presque",
+   "p": 3,
+   "start": 10.994,
+   "end": 11.367
+  },
+  {
+   "w": "celui",
+   "p": 3,
+   "start": 11.367,
+   "end": 11.657
+  },
+  {
+   "w": "d'un",
+   "p": 3,
+   "start": 11.657,
+   "end": 11.865
+  },
+  {
+   "w": "p\u00e8re",
+   "p": 3,
+   "start": 11.865,
+   "end": 12.114
+  },
+  {
+   "w": "et",
+   "p": 3,
+   "start": 12.114,
+   "end": 12.28
+  },
+  {
+   "w": "de",
+   "p": 3,
+   "start": 12.28,
+   "end": 12.446
+  },
+  {
+   "w": "son",
+   "p": 3,
+   "start": 12.446,
+   "end": 12.653
+  },
+  {
+   "w": "enfant.",
+   "p": 3,
+   "start": 12.653,
+   "end": 12.985
+  },
+  {
+   "w": "Une",
+   "p": 4,
+   "start": 13.145,
+   "end": 13.368
+  },
+  {
+   "w": "seule",
+   "p": 4,
+   "start": 13.368,
+   "end": 13.68
+  },
+  {
+   "w": "\u00e9motion.",
+   "p": 4,
+   "start": 13.68,
+   "end": 14.081
+  },
+  {
+   "w": "Une",
+   "p": 4,
+   "start": 14.081,
+   "end": 14.303
+  },
+  {
+   "w": "seule",
+   "p": 4,
+   "start": 14.303,
+   "end": 14.615
+  },
+  {
+   "w": "fissure.",
+   "p": 4,
+   "start": 14.615,
+   "end": 15.016
+  },
+  {
+   "w": "Et",
+   "p": 4,
+   "start": 15.016,
+   "end": 15.194
+  },
+  {
+   "w": "la",
+   "p": 4,
+   "start": 15.194,
+   "end": 15.373
+  },
+  {
+   "w": "Radiance",
+   "p": 4,
+   "start": 15.373,
+   "end": 15.818
+  },
+  {
+   "w": "n'a",
+   "p": 4,
+   "start": 15.818,
+   "end": 15.996
+  },
+  {
+   "w": "besoin",
+   "p": 4,
+   "start": 15.996,
+   "end": 16.353
+  },
+  {
+   "w": "que",
+   "p": 4,
+   "start": 16.353,
+   "end": 16.576
+  },
+  {
+   "w": "de",
+   "p": 4,
+   "start": 16.576,
+   "end": 16.754
+  },
+  {
+   "w": "\u00e7a.",
+   "p": 4,
+   "start": 16.754,
+   "end": 16.932
+  },
+  {
+   "w": "Dans",
+   "p": 5,
+   "start": 17.382,
+   "end": 17.664
+  },
+  {
+   "w": "le",
+   "p": 5,
+   "start": 17.664,
+   "end": 17.852
+  },
+  {
+   "w": "temple,",
+   "p": 5,
+   "start": 17.852,
+   "end": 18.229
+  },
+  {
+   "w": "elle",
+   "p": 5,
+   "start": 18.229,
+   "end": 18.511
+  },
+  {
+   "w": "ronge",
+   "p": 5,
+   "start": 18.511,
+   "end": 18.84
+  },
+  {
+   "w": "sa",
+   "p": 5,
+   "start": 18.84,
+   "end": 19.028
+  },
+  {
+   "w": "prison",
+   "p": 5,
+   "start": 19.028,
+   "end": 19.404
+  },
+  {
+   "w": "de",
+   "p": 5,
+   "start": 19.404,
+   "end": 19.593
+  },
+  {
+   "w": "l'int\u00e9rieur.",
+   "p": 5,
+   "start": 19.593,
+   "end": 20.157
+  },
+  {
+   "w": "Le",
+   "p": 5,
+   "start": 20.157,
+   "end": 20.345
+  },
+  {
+   "w": "masque",
+   "p": 5,
+   "start": 20.345,
+   "end": 20.721
+  },
+  {
+   "w": "se",
+   "p": 5,
+   "start": 20.721,
+   "end": 20.91
+  },
+  {
+   "w": "fend.",
+   "p": 5,
+   "start": 20.91,
+   "end": 21.192
+  },
+  {
+   "w": "L'Infection",
+   "p": 5,
+   "start": 21.192,
+   "end": 21.756
+  },
+  {
+   "w": "s'\u00e9chappe.",
+   "p": 5,
+   "start": 21.756,
+   "end": 22.226
+  },
+  {
+   "w": "Cette",
+   "p": 6,
+   "start": 22.386,
+   "end": 22.664
+  },
+  {
+   "w": "fois,",
+   "p": 6,
+   "start": 22.664,
+   "end": 22.902
+  },
+  {
+   "w": "plus",
+   "p": 6,
+   "start": 22.902,
+   "end": 23.141
+  },
+  {
+   "w": "rien",
+   "p": 6,
+   "start": 23.141,
+   "end": 23.379
+  },
+  {
+   "w": "ne",
+   "p": 6,
+   "start": 23.379,
+   "end": 23.537
+  },
+  {
+   "w": "l'arr\u00eate.",
+   "p": 6,
+   "start": 23.537,
+   "end": 23.895
+  },
+  {
+   "w": "La",
+   "p": 7,
+   "start": 24.345,
+   "end": 24.508
+  },
+  {
+   "w": "Cit\u00e9",
+   "p": 7,
+   "start": 24.508,
+   "end": 24.754
+  },
+  {
+   "w": "se",
+   "p": 7,
+   "start": 24.754,
+   "end": 24.918
+  },
+  {
+   "w": "vide.",
+   "p": 7,
+   "start": 24.918,
+   "end": 25.163
+  },
+  {
+   "w": "Les",
+   "p": 7,
+   "start": 25.163,
+   "end": 25.368
+  },
+  {
+   "w": "gardes",
+   "p": 7,
+   "start": 25.368,
+   "end": 25.695
+  },
+  {
+   "w": "deviennent",
+   "p": 7,
+   "start": 25.695,
+   "end": 26.186
+  },
+  {
+   "w": "des",
+   "p": 7,
+   "start": 26.186,
+   "end": 26.391
+  },
+  {
+   "w": "coquilles.",
+   "p": 7,
+   "start": 26.391,
+   "end": 26.841
+  },
+  {
+   "w": "Les",
+   "p": 7,
+   "start": 26.841,
+   "end": 27.046
+  },
+  {
+   "w": "routes",
+   "p": 7,
+   "start": 27.046,
+   "end": 27.373
+  },
+  {
+   "w": "sont",
+   "p": 7,
+   "start": 27.373,
+   "end": 27.618
+  },
+  {
+   "w": "condamn\u00e9es.",
+   "p": 7,
+   "start": 27.618,
+   "end": 28.11
+  },
+  {
+   "w": "Et",
+   "p": 8,
+   "start": 28.27,
+   "end": 28.436
+  },
+  {
+   "w": "le",
+   "p": 8,
+   "start": 28.436,
+   "end": 28.603
+  },
+  {
+   "w": "Roi",
+   "p": 8,
+   "start": 28.603,
+   "end": 28.812
+  },
+  {
+   "w": "P\u00e2le",
+   "p": 8,
+   "start": 28.812,
+   "end": 29.062
+  },
+  {
+   "w": "?",
+   "p": 8,
+   "start": 29.062,
+   "end": 29.146
+  },
+  {
+   "w": "Il",
+   "p": 8,
+   "start": 29.146,
+   "end": 29.312
+  },
+  {
+   "w": "dispara\u00eet.",
+   "p": 8,
+   "start": 29.312,
+   "end": 29.771
+  },
+  {
+   "w": "Lui,",
+   "p": 8,
+   "start": 29.771,
+   "end": 29.98
+  },
+  {
+   "w": "et",
+   "p": 8,
+   "start": 29.98,
+   "end": 30.147
+  },
+  {
+   "w": "son",
+   "p": 8,
+   "start": 30.147,
+   "end": 30.355
+  },
+  {
+   "w": "palais",
+   "p": 8,
+   "start": 30.355,
+   "end": 30.689
+  },
+  {
+   "w": "tout",
+   "p": 8,
+   "start": 30.689,
+   "end": 30.94
+  },
+  {
+   "w": "entier.",
+   "p": 8,
+   "start": 30.94,
+   "end": 31.273
+  },
+  {
+   "w": "On",
+   "p": 9,
+   "start": 31.433,
+   "end": 31.612
+  },
+  {
+   "w": "retrouvera",
+   "p": 9,
+   "start": 31.612,
+   "end": 32.15
+  },
+  {
+   "w": "plus",
+   "p": 9,
+   "start": 32.15,
+   "end": 32.418
+  },
+  {
+   "w": "tard",
+   "p": 9,
+   "start": 32.418,
+   "end": 32.687
+  },
+  {
+   "w": "son",
+   "p": 9,
+   "start": 32.687,
+   "end": 32.911
+  },
+  {
+   "w": "corps,",
+   "p": 9,
+   "start": 32.911,
+   "end": 33.224
+  },
+  {
+   "w": "seul",
+   "p": 9,
+   "start": 33.224,
+   "end": 33.493
+  },
+  {
+   "w": "sur",
+   "p": 9,
+   "start": 33.493,
+   "end": 33.716
+  },
+  {
+   "w": "son",
+   "p": 9,
+   "start": 33.716,
+   "end": 33.94
+  },
+  {
+   "w": "tr\u00f4ne,",
+   "p": 9,
+   "start": 33.94,
+   "end": 34.254
+  },
+  {
+   "w": "quelque",
+   "p": 9,
+   "start": 34.254,
+   "end": 34.657
+  },
+  {
+   "w": "part",
+   "p": 9,
+   "start": 34.657,
+   "end": 34.925
+  },
+  {
+   "w": "dans",
+   "p": 9,
+   "start": 34.925,
+   "end": 35.194
+  },
+  {
+   "w": "un",
+   "p": 9,
+   "start": 35.194,
+   "end": 35.373
+  },
+  {
+   "w": "r\u00eave.",
+   "p": 9,
+   "start": 35.373,
+   "end": 35.642
+  },
+  {
+   "w": "Les",
+   "p": 10,
+   "start": 36.092,
+   "end": 36.269
+  },
+  {
+   "w": "Grands",
+   "p": 10,
+   "start": 36.269,
+   "end": 36.552
+  },
+  {
+   "w": "Chevaliers",
+   "p": 10,
+   "start": 36.552,
+   "end": 36.977
+  },
+  {
+   "w": "tombent,",
+   "p": 10,
+   "start": 36.977,
+   "end": 37.295
+  },
+  {
+   "w": "ou",
+   "p": 10,
+   "start": 37.295,
+   "end": 37.437
+  },
+  {
+   "w": "s'effacent.",
+   "p": 10,
+   "start": 37.437,
+   "end": 37.826
+  },
+  {
+   "w": "Hornet,",
+   "p": 11,
+   "start": 37.986,
+   "end": 38.313
+  },
+  {
+   "w": "elle,",
+   "p": 11,
+   "start": 38.313,
+   "end": 38.558
+  },
+  {
+   "w": "reste.",
+   "p": 11,
+   "start": 38.558,
+   "end": 38.844
+  },
+  {
+   "w": "Elle",
+   "p": 11,
+   "start": 38.844,
+   "end": 39.089
+  },
+  {
+   "w": "prot\u00e8ge",
+   "p": 11,
+   "start": 39.089,
+   "end": 39.457
+  },
+  {
+   "w": "les",
+   "p": 11,
+   "start": 39.457,
+   "end": 39.661
+  },
+  {
+   "w": "ruines,",
+   "p": 11,
+   "start": 39.661,
+   "end": 39.988
+  },
+  {
+   "w": "et",
+   "p": 11,
+   "start": 39.988,
+   "end": 40.151
+  },
+  {
+   "w": "tue",
+   "p": 11,
+   "start": 40.151,
+   "end": 40.355
+  },
+  {
+   "w": "ceux",
+   "p": 11,
+   "start": 40.355,
+   "end": 40.601
+  },
+  {
+   "w": "qui",
+   "p": 11,
+   "start": 40.601,
+   "end": 40.805
+  },
+  {
+   "w": "s'approchent",
+   "p": 11,
+   "start": 40.805,
+   "end": 41.336
+  },
+  {
+   "w": "trop",
+   "p": 11,
+   "start": 41.336,
+   "end": 41.581
+  },
+  {
+   "w": "du",
+   "p": 11,
+   "start": 41.581,
+   "end": 41.744
+  },
+  {
+   "w": "secret.",
+   "p": 11,
+   "start": 41.744,
+   "end": 42.071
+  },
+  {
+   "w": "L'Enseignante,",
+   "p": 12,
+   "start": 42.231,
+   "end": 42.917
+  },
+  {
+   "w": "avant",
+   "p": 12,
+   "start": 42.917,
+   "end": 43.26
+  },
+  {
+   "w": "de",
+   "p": 12,
+   "start": 43.26,
+   "end": 43.456
+  },
+  {
+   "w": "s'endormir,",
+   "p": 12,
+   "start": 43.456,
+   "end": 43.995
+  },
+  {
+   "w": "confie",
+   "p": 12,
+   "start": 43.995,
+   "end": 44.386
+  },
+  {
+   "w": "son",
+   "p": 12,
+   "start": 44.386,
+   "end": 44.631
+  },
+  {
+   "w": "masque",
+   "p": 12,
+   "start": 44.631,
+   "end": 45.023
+  },
+  {
+   "w": "\u00e0",
+   "p": 12,
+   "start": 45.023,
+   "end": 45.17
+  },
+  {
+   "w": "son",
+   "p": 12,
+   "start": 45.17,
+   "end": 45.415
+  },
+  {
+   "w": "\u00e9l\u00e8ve",
+   "p": 12,
+   "start": 45.415,
+   "end": 45.758
+  },
+  {
+   "w": "Quirrel,",
+   "p": 12,
+   "start": 45.758,
+   "end": 46.199
+  },
+  {
+   "w": "et",
+   "p": 12,
+   "start": 46.199,
+   "end": 46.395
+  },
+  {
+   "w": "l'envoie",
+   "p": 12,
+   "start": 46.395,
+   "end": 46.836
+  },
+  {
+   "w": "loin",
+   "p": 12,
+   "start": 46.836,
+   "end": 47.13
+  },
+  {
+   "w": "du",
+   "p": 12,
+   "start": 47.13,
+   "end": 47.326
+  },
+  {
+   "w": "royaume.",
+   "p": 12,
+   "start": 47.326,
+   "end": 47.767
+  },
+  {
+   "w": "Elle",
+   "p": 13,
+   "start": 47.926,
+   "end": 48.143
+  },
+  {
+   "w": "sait",
+   "p": 13,
+   "start": 48.143,
+   "end": 48.36
+  },
+  {
+   "w": "qu'un",
+   "p": 13,
+   "start": 48.36,
+   "end": 48.577
+  },
+  {
+   "w": "jour,",
+   "p": 13,
+   "start": 48.577,
+   "end": 48.794
+  },
+  {
+   "w": "quelqu'un",
+   "p": 13,
+   "start": 48.794,
+   "end": 49.156
+  },
+  {
+   "w": "devra",
+   "p": 13,
+   "start": 49.156,
+   "end": 49.409
+  },
+  {
+   "w": "briser",
+   "p": 13,
+   "start": 49.409,
+   "end": 49.698
+  },
+  {
+   "w": "les",
+   "p": 13,
+   "start": 49.698,
+   "end": 49.879
+  },
+  {
+   "w": "sceaux.",
+   "p": 13,
+   "start": 49.879,
+   "end": 50.168
+  },
+  {
+   "w": "Et",
+   "p": 14,
+   "start": 50.618,
+   "end": 50.805
+  },
+  {
+   "w": "loin,",
+   "p": 14,
+   "start": 50.805,
+   "end": 51.086
+  },
+  {
+   "w": "tr\u00e8s",
+   "p": 14,
+   "start": 51.086,
+   "end": 51.367
+  },
+  {
+   "w": "loin,",
+   "p": 14,
+   "start": 51.367,
+   "end": 51.648
+  },
+  {
+   "w": "un",
+   "p": 14,
+   "start": 51.648,
+   "end": 51.835
+  },
+  {
+   "w": "petit",
+   "p": 14,
+   "start": 51.835,
+   "end": 52.163
+  },
+  {
+   "w": "R\u00e9ceptacle",
+   "p": 14,
+   "start": 52.163,
+   "end": 52.725
+  },
+  {
+   "w": "entend",
+   "p": 14,
+   "start": 52.725,
+   "end": 53.1
+  },
+  {
+   "w": "un",
+   "p": 14,
+   "start": 53.1,
+   "end": 53.287
+  },
+  {
+   "w": "appel.",
+   "p": 14,
+   "start": 53.287,
+   "end": 53.615
+  },
+  {
+   "w": "Partie",
+   "p": 15,
+   "start": 54.065,
+   "end": 54.425
+  },
+  {
+   "w": "suivante",
+   "p": 15,
+   "start": 54.425,
+   "end": 54.876
+  },
+  {
+   "w": ":",
+   "p": 15,
+   "start": 54.876,
+   "end": 54.966
+  },
+  {
+   "w": "le",
+   "p": 15,
+   "start": 54.966,
+   "end": 55.146
+  },
+  {
+   "w": "retour",
+   "p": 15,
+   "start": 55.146,
+   "end": 55.507
+  },
+  {
+   "w": "du",
+   "p": 15,
+   "start": 55.507,
+   "end": 55.687
+  },
+  {
+   "w": "Chevalier.",
+   "p": 15,
+   "start": 55.687,
+   "end": 56.182
+  }
+ ]
+}

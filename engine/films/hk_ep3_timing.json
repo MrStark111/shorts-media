@@ -1,0 +1,1201 @@
+{
+ "duration": 57.42154166666667,
+ "phrases": [
+  {
+   "i": 0,
+   "text": "Hallownest \u00e9tait le plus grand royaume jamais b\u00e2ti.",
+   "start": 0.0,
+   "end": 2.297
+  },
+  {
+   "i": 1,
+   "text": "Et tout reposait sur une promesse impossible.",
+   "start": 2.457,
+   "end": 4.589
+  },
+  {
+   "i": 2,
+   "text": "Le Roi P\u00e2le promet \u00e0 ses sujets un royaume \u00e9ternel.",
+   "start": 5.039,
+   "end": 7.964
+  },
+  {
+   "i": 3,
+   "text": "Au centre, il b\u00e2tit la Cit\u00e9 des Larmes. Une capitale o\u00f9 il pleut sans fin, car un lac entier repose au-dessus d'elle.",
+   "start": 8.124,
+   "end": 14.11
+  },
+  {
+   "i": 4,
+   "text": "Des tramways, des ascenseurs, des gares pour les grands scarab\u00e9es. Tout le royaume est reli\u00e9.",
+   "start": 14.27,
+   "end": 19.243
+  },
+  {
+   "i": 5,
+   "text": "\u00c0 ses c\u00f4t\u00e9s, la Dame Blanche. Une racine vivante, aussi puissante que lui.",
+   "start": 19.403,
+   "end": 23.294
+  },
+  {
+   "i": 6,
+   "text": "Pour le prot\u00e9ger, cinq Grands Chevaliers. Hegemol, Ze'mer, Dryya, Isma et Ogrim.",
+   "start": 23.454,
+   "end": 27.579
+  },
+  {
+   "i": 7,
+   "text": "Mais tout le monde ne s'incline pas.",
+   "start": 28.029,
+   "end": 29.415
+  },
+  {
+   "i": 8,
+   "text": "Les Mantes refusent le roi. Elles signent une tr\u00eave : elles gardent la fronti\u00e8re, et on les laisse en paix.",
+   "start": 29.575,
+   "end": 34.427
+  },
+  {
+   "i": 9,
+   "text": "Plus bas, \u00e0 Nid-Profond, les araign\u00e9es de la reine Herrah n'ob\u00e9issent \u00e0 personne.",
+   "start": 34.587,
+   "end": 38.284
+  },
+  {
+   "i": 10,
+   "text": "Et la Ruche vit compl\u00e8tement \u00e0 part.",
+   "start": 38.444,
+   "end": 40.076
+  },
+  {
+   "i": 11,
+   "text": "Hallownest grandit quand m\u00eame. Des savants, des mineurs de cristal, un sanctuaire des \u00e2mes.",
+   "start": 40.526,
+   "end": 45.164
+  },
+  {
+   "i": 12,
+   "text": "\u00c0 l'entr\u00e9e, le roi fait graver : voici la derni\u00e8re et unique civilisation. Le royaume \u00e9ternel.",
+   "start": 45.324,
+   "end": 50.611
+  },
+  {
+   "i": 13,
+   "text": "Sauf que l\u00e0-haut, quelqu'un n'a pas oubli\u00e9.",
+   "start": 51.061,
+   "end": 52.923
+  },
+  {
+   "i": 14,
+   "text": "Et les insectes commencent \u00e0 faire d'\u00e9tranges r\u00eaves.",
+   "start": 53.083,
+   "end": 55.319
+  },
+  {
+   "i": 15,
+   "text": "Partie suivante : l'Infection.",
+   "start": 55.769,
+   "end": 57.262
+  }
+ ],
+ "words": [
+  {
+   "w": "Hallownest",
+   "p": 0,
+   "start": 0.0,
+   "end": 0.467
+  },
+  {
+   "w": "\u00e9tait",
+   "p": 0,
+   "start": 0.467,
+   "end": 0.74
+  },
+  {
+   "w": "le",
+   "p": 0,
+   "start": 0.74,
+   "end": 0.896
+  },
+  {
+   "w": "plus",
+   "p": 0,
+   "start": 0.896,
+   "end": 1.129
+  },
+  {
+   "w": "grand",
+   "p": 0,
+   "start": 1.129,
+   "end": 1.402
+  },
+  {
+   "w": "royaume",
+   "p": 0,
+   "start": 1.402,
+   "end": 1.752
+  },
+  {
+   "w": "jamais",
+   "p": 0,
+   "start": 1.752,
+   "end": 2.064
+  },
+  {
+   "w": "b\u00e2ti.",
+   "p": 0,
+   "start": 2.064,
+   "end": 2.297
+  },
+  {
+   "w": "Et",
+   "p": 1,
+   "start": 2.457,
+   "end": 2.621
+  },
+  {
+   "w": "tout",
+   "p": 1,
+   "start": 2.621,
+   "end": 2.867
+  },
+  {
+   "w": "reposait",
+   "p": 1,
+   "start": 2.867,
+   "end": 3.277
+  },
+  {
+   "w": "sur",
+   "p": 1,
+   "start": 3.277,
+   "end": 3.482
+  },
+  {
+   "w": "une",
+   "p": 1,
+   "start": 3.482,
+   "end": 3.687
+  },
+  {
+   "w": "promesse",
+   "p": 1,
+   "start": 3.687,
+   "end": 4.097
+  },
+  {
+   "w": "impossible.",
+   "p": 1,
+   "start": 4.097,
+   "end": 4.589
+  },
+  {
+   "w": "Le",
+   "p": 2,
+   "start": 5.039,
+   "end": 5.231
+  },
+  {
+   "w": "Roi",
+   "p": 2,
+   "start": 5.231,
+   "end": 5.471
+  },
+  {
+   "w": "P\u00e2le",
+   "p": 2,
+   "start": 5.471,
+   "end": 5.758
+  },
+  {
+   "w": "promet",
+   "p": 2,
+   "start": 5.758,
+   "end": 6.142
+  },
+  {
+   "w": "\u00e0",
+   "p": 2,
+   "start": 6.142,
+   "end": 6.286
+  },
+  {
+   "w": "ses",
+   "p": 2,
+   "start": 6.286,
+   "end": 6.525
+  },
+  {
+   "w": "sujets",
+   "p": 2,
+   "start": 6.525,
+   "end": 6.909
+  },
+  {
+   "w": "un",
+   "p": 2,
+   "start": 6.909,
+   "end": 7.101
+  },
+  {
+   "w": "royaume",
+   "p": 2,
+   "start": 7.101,
+   "end": 7.532
+  },
+  {
+   "w": "\u00e9ternel.",
+   "p": 2,
+   "start": 7.532,
+   "end": 7.964
+  },
+  {
+   "w": "Au",
+   "p": 3,
+   "start": 8.124,
+   "end": 8.302
+  },
+  {
+   "w": "centre,",
+   "p": 3,
+   "start": 8.302,
+   "end": 8.66
+  },
+  {
+   "w": "il",
+   "p": 3,
+   "start": 8.66,
+   "end": 8.838
+  },
+  {
+   "w": "b\u00e2tit",
+   "p": 3,
+   "start": 8.838,
+   "end": 9.151
+  },
+  {
+   "w": "la",
+   "p": 3,
+   "start": 9.151,
+   "end": 9.33
+  },
+  {
+   "w": "Cit\u00e9",
+   "p": 3,
+   "start": 9.33,
+   "end": 9.598
+  },
+  {
+   "w": "des",
+   "p": 3,
+   "start": 9.598,
+   "end": 9.821
+  },
+  {
+   "w": "Larmes.",
+   "p": 3,
+   "start": 9.821,
+   "end": 10.179
+  },
+  {
+   "w": "Une",
+   "p": 3,
+   "start": 10.179,
+   "end": 10.402
+  },
+  {
+   "w": "capitale",
+   "p": 3,
+   "start": 10.402,
+   "end": 10.849
+  },
+  {
+   "w": "o\u00f9",
+   "p": 3,
+   "start": 10.849,
+   "end": 11.028
+  },
+  {
+   "w": "il",
+   "p": 3,
+   "start": 11.028,
+   "end": 11.206
+  },
+  {
+   "w": "pleut",
+   "p": 3,
+   "start": 11.206,
+   "end": 11.519
+  },
+  {
+   "w": "sans",
+   "p": 3,
+   "start": 11.519,
+   "end": 11.787
+  },
+  {
+   "w": "fin,",
+   "p": 3,
+   "start": 11.787,
+   "end": 12.01
+  },
+  {
+   "w": "car",
+   "p": 3,
+   "start": 12.01,
+   "end": 12.234
+  },
+  {
+   "w": "un",
+   "p": 3,
+   "start": 12.234,
+   "end": 12.413
+  },
+  {
+   "w": "lac",
+   "p": 3,
+   "start": 12.413,
+   "end": 12.636
+  },
+  {
+   "w": "entier",
+   "p": 3,
+   "start": 12.636,
+   "end": 12.993
+  },
+  {
+   "w": "repose",
+   "p": 3,
+   "start": 12.993,
+   "end": 13.351
+  },
+  {
+   "w": "au-dessus",
+   "p": 3,
+   "start": 13.351,
+   "end": 13.797
+  },
+  {
+   "w": "d'elle.",
+   "p": 3,
+   "start": 13.797,
+   "end": 14.11
+  },
+  {
+   "w": "Des",
+   "p": 4,
+   "start": 14.27,
+   "end": 14.507
+  },
+  {
+   "w": "tramways,",
+   "p": 4,
+   "start": 14.507,
+   "end": 14.981
+  },
+  {
+   "w": "des",
+   "p": 4,
+   "start": 14.981,
+   "end": 15.217
+  },
+  {
+   "w": "ascenseurs,",
+   "p": 4,
+   "start": 15.217,
+   "end": 15.786
+  },
+  {
+   "w": "des",
+   "p": 4,
+   "start": 15.786,
+   "end": 16.023
+  },
+  {
+   "w": "gares",
+   "p": 4,
+   "start": 16.023,
+   "end": 16.354
+  },
+  {
+   "w": "pour",
+   "p": 4,
+   "start": 16.354,
+   "end": 16.638
+  },
+  {
+   "w": "les",
+   "p": 4,
+   "start": 16.638,
+   "end": 16.875
+  },
+  {
+   "w": "grands",
+   "p": 4,
+   "start": 16.875,
+   "end": 17.254
+  },
+  {
+   "w": "scarab\u00e9es.",
+   "p": 4,
+   "start": 17.254,
+   "end": 17.775
+  },
+  {
+   "w": "Tout",
+   "p": 4,
+   "start": 17.775,
+   "end": 18.059
+  },
+  {
+   "w": "le",
+   "p": 4,
+   "start": 18.059,
+   "end": 18.248
+  },
+  {
+   "w": "royaume",
+   "p": 4,
+   "start": 18.248,
+   "end": 18.675
+  },
+  {
+   "w": "est",
+   "p": 4,
+   "start": 18.675,
+   "end": 18.912
+  },
+  {
+   "w": "reli\u00e9.",
+   "p": 4,
+   "start": 18.912,
+   "end": 19.243
+  },
+  {
+   "w": "\u00c0",
+   "p": 5,
+   "start": 19.403,
+   "end": 19.542
+  },
+  {
+   "w": "ses",
+   "p": 5,
+   "start": 19.542,
+   "end": 19.774
+  },
+  {
+   "w": "c\u00f4t\u00e9s,",
+   "p": 5,
+   "start": 19.774,
+   "end": 20.098
+  },
+  {
+   "w": "la",
+   "p": 5,
+   "start": 20.098,
+   "end": 20.283
+  },
+  {
+   "w": "Dame",
+   "p": 5,
+   "start": 20.283,
+   "end": 20.561
+  },
+  {
+   "w": "Blanche.",
+   "p": 5,
+   "start": 20.561,
+   "end": 20.978
+  },
+  {
+   "w": "Une",
+   "p": 5,
+   "start": 20.978,
+   "end": 21.21
+  },
+  {
+   "w": "racine",
+   "p": 5,
+   "start": 21.21,
+   "end": 21.58
+  },
+  {
+   "w": "vivante,",
+   "p": 5,
+   "start": 21.58,
+   "end": 21.997
+  },
+  {
+   "w": "aussi",
+   "p": 5,
+   "start": 21.997,
+   "end": 22.322
+  },
+  {
+   "w": "puissante",
+   "p": 5,
+   "start": 22.322,
+   "end": 22.831
+  },
+  {
+   "w": "que",
+   "p": 5,
+   "start": 22.831,
+   "end": 23.063
+  },
+  {
+   "w": "lui.",
+   "p": 5,
+   "start": 23.063,
+   "end": 23.294
+  },
+  {
+   "w": "Pour",
+   "p": 6,
+   "start": 23.454,
+   "end": 23.742
+  },
+  {
+   "w": "le",
+   "p": 6,
+   "start": 23.742,
+   "end": 23.934
+  },
+  {
+   "w": "prot\u00e9ger,",
+   "p": 6,
+   "start": 23.934,
+   "end": 24.414
+  },
+  {
+   "w": "cinq",
+   "p": 6,
+   "start": 24.414,
+   "end": 24.701
+  },
+  {
+   "w": "Grands",
+   "p": 6,
+   "start": 24.701,
+   "end": 25.085
+  },
+  {
+   "w": "Chevaliers.",
+   "p": 6,
+   "start": 25.085,
+   "end": 25.661
+  },
+  {
+   "w": "Hegemol,",
+   "p": 6,
+   "start": 25.661,
+   "end": 26.092
+  },
+  {
+   "w": "Ze'mer,",
+   "p": 6,
+   "start": 26.092,
+   "end": 26.428
+  },
+  {
+   "w": "Dryya,",
+   "p": 6,
+   "start": 26.428,
+   "end": 26.764
+  },
+  {
+   "w": "Isma",
+   "p": 6,
+   "start": 26.764,
+   "end": 27.052
+  },
+  {
+   "w": "et",
+   "p": 6,
+   "start": 27.052,
+   "end": 27.244
+  },
+  {
+   "w": "Ogrim.",
+   "p": 6,
+   "start": 27.244,
+   "end": 27.579
+  },
+  {
+   "w": "Mais",
+   "p": 7,
+   "start": 28.029,
+   "end": 28.227
+  },
+  {
+   "w": "tout",
+   "p": 7,
+   "start": 28.227,
+   "end": 28.425
+  },
+  {
+   "w": "le",
+   "p": 7,
+   "start": 28.425,
+   "end": 28.557
+  },
+  {
+   "w": "monde",
+   "p": 7,
+   "start": 28.557,
+   "end": 28.788
+  },
+  {
+   "w": "ne",
+   "p": 7,
+   "start": 28.788,
+   "end": 28.92
+  },
+  {
+   "w": "s'incline",
+   "p": 7,
+   "start": 28.92,
+   "end": 29.25
+  },
+  {
+   "w": "pas.",
+   "p": 7,
+   "start": 29.25,
+   "end": 29.415
+  },
+  {
+   "w": "Les",
+   "p": 8,
+   "start": 29.575,
+   "end": 29.771
+  },
+  {
+   "w": "Mantes",
+   "p": 8,
+   "start": 29.771,
+   "end": 30.084
+  },
+  {
+   "w": "refusent",
+   "p": 8,
+   "start": 30.084,
+   "end": 30.475
+  },
+  {
+   "w": "le",
+   "p": 8,
+   "start": 30.475,
+   "end": 30.632
+  },
+  {
+   "w": "roi.",
+   "p": 8,
+   "start": 30.632,
+   "end": 30.827
+  },
+  {
+   "w": "Elles",
+   "p": 8,
+   "start": 30.827,
+   "end": 31.101
+  },
+  {
+   "w": "signent",
+   "p": 8,
+   "start": 31.101,
+   "end": 31.453
+  },
+  {
+   "w": "une",
+   "p": 8,
+   "start": 31.453,
+   "end": 31.649
+  },
+  {
+   "w": "tr\u00eave",
+   "p": 8,
+   "start": 31.649,
+   "end": 31.923
+  },
+  {
+   "w": ":",
+   "p": 8,
+   "start": 31.923,
+   "end": 32.001
+  },
+  {
+   "w": "elles",
+   "p": 8,
+   "start": 32.001,
+   "end": 32.275
+  },
+  {
+   "w": "gardent",
+   "p": 8,
+   "start": 32.275,
+   "end": 32.627
+  },
+  {
+   "w": "la",
+   "p": 8,
+   "start": 32.627,
+   "end": 32.784
+  },
+  {
+   "w": "fronti\u00e8re,",
+   "p": 8,
+   "start": 32.784,
+   "end": 33.214
+  },
+  {
+   "w": "et",
+   "p": 8,
+   "start": 33.214,
+   "end": 33.37
+  },
+  {
+   "w": "on",
+   "p": 8,
+   "start": 33.37,
+   "end": 33.527
+  },
+  {
+   "w": "les",
+   "p": 8,
+   "start": 33.527,
+   "end": 33.723
+  },
+  {
+   "w": "laisse",
+   "p": 8,
+   "start": 33.723,
+   "end": 34.036
+  },
+  {
+   "w": "en",
+   "p": 8,
+   "start": 34.036,
+   "end": 34.192
+  },
+  {
+   "w": "paix.",
+   "p": 8,
+   "start": 34.192,
+   "end": 34.427
+  },
+  {
+   "w": "Plus",
+   "p": 9,
+   "start": 34.587,
+   "end": 34.833
+  },
+  {
+   "w": "bas,",
+   "p": 9,
+   "start": 34.833,
+   "end": 35.039
+  },
+  {
+   "w": "\u00e0",
+   "p": 9,
+   "start": 35.039,
+   "end": 35.162
+  },
+  {
+   "w": "Nid-Profond,",
+   "p": 9,
+   "start": 35.162,
+   "end": 35.655
+  },
+  {
+   "w": "les",
+   "p": 9,
+   "start": 35.655,
+   "end": 35.861
+  },
+  {
+   "w": "araign\u00e9es",
+   "p": 9,
+   "start": 35.861,
+   "end": 36.312
+  },
+  {
+   "w": "de",
+   "p": 9,
+   "start": 36.312,
+   "end": 36.477
+  },
+  {
+   "w": "la",
+   "p": 9,
+   "start": 36.477,
+   "end": 36.641
+  },
+  {
+   "w": "reine",
+   "p": 9,
+   "start": 36.641,
+   "end": 36.929
+  },
+  {
+   "w": "Herrah",
+   "p": 9,
+   "start": 36.929,
+   "end": 37.257
+  },
+  {
+   "w": "n'ob\u00e9issent",
+   "p": 9,
+   "start": 37.257,
+   "end": 37.75
+  },
+  {
+   "w": "\u00e0",
+   "p": 9,
+   "start": 37.75,
+   "end": 37.874
+  },
+  {
+   "w": "personne.",
+   "p": 9,
+   "start": 37.874,
+   "end": 38.284
+  },
+  {
+   "w": "Et",
+   "p": 10,
+   "start": 38.444,
+   "end": 38.596
+  },
+  {
+   "w": "la",
+   "p": 10,
+   "start": 38.596,
+   "end": 38.748
+  },
+  {
+   "w": "Ruche",
+   "p": 10,
+   "start": 38.748,
+   "end": 39.014
+  },
+  {
+   "w": "vit",
+   "p": 10,
+   "start": 39.014,
+   "end": 39.204
+  },
+  {
+   "w": "compl\u00e8tement",
+   "p": 10,
+   "start": 39.204,
+   "end": 39.735
+  },
+  {
+   "w": "\u00e0",
+   "p": 10,
+   "start": 39.735,
+   "end": 39.849
+  },
+  {
+   "w": "part.",
+   "p": 10,
+   "start": 39.849,
+   "end": 40.076
+  },
+  {
+   "w": "Hallownest",
+   "p": 11,
+   "start": 40.526,
+   "end": 41.072
+  },
+  {
+   "w": "grandit",
+   "p": 11,
+   "start": 41.072,
+   "end": 41.481
+  },
+  {
+   "w": "quand",
+   "p": 11,
+   "start": 41.481,
+   "end": 41.799
+  },
+  {
+   "w": "m\u00eame.",
+   "p": 11,
+   "start": 41.799,
+   "end": 42.072
+  },
+  {
+   "w": "Des",
+   "p": 11,
+   "start": 42.072,
+   "end": 42.299
+  },
+  {
+   "w": "savants,",
+   "p": 11,
+   "start": 42.299,
+   "end": 42.709
+  },
+  {
+   "w": "des",
+   "p": 11,
+   "start": 42.709,
+   "end": 42.936
+  },
+  {
+   "w": "mineurs",
+   "p": 11,
+   "start": 42.936,
+   "end": 43.345
+  },
+  {
+   "w": "de",
+   "p": 11,
+   "start": 43.345,
+   "end": 43.527
+  },
+  {
+   "w": "cristal,",
+   "p": 11,
+   "start": 43.527,
+   "end": 43.936
+  },
+  {
+   "w": "un",
+   "p": 11,
+   "start": 43.936,
+   "end": 44.118
+  },
+  {
+   "w": "sanctuaire",
+   "p": 11,
+   "start": 44.118,
+   "end": 44.663
+  },
+  {
+   "w": "des",
+   "p": 11,
+   "start": 44.663,
+   "end": 44.891
+  },
+  {
+   "w": "\u00e2mes.",
+   "p": 11,
+   "start": 44.891,
+   "end": 45.164
+  },
+  {
+   "w": "\u00c0",
+   "p": 12,
+   "start": 45.324,
+   "end": 45.473
+  },
+  {
+   "w": "l'entr\u00e9e,",
+   "p": 12,
+   "start": 45.473,
+   "end": 45.922
+  },
+  {
+   "w": "le",
+   "p": 12,
+   "start": 45.922,
+   "end": 46.122
+  },
+  {
+   "w": "roi",
+   "p": 12,
+   "start": 46.122,
+   "end": 46.371
+  },
+  {
+   "w": "fait",
+   "p": 12,
+   "start": 46.371,
+   "end": 46.67
+  },
+  {
+   "w": "graver",
+   "p": 12,
+   "start": 46.67,
+   "end": 47.069
+  },
+  {
+   "w": ":",
+   "p": 12,
+   "start": 47.069,
+   "end": 47.169
+  },
+  {
+   "w": "voici",
+   "p": 12,
+   "start": 47.169,
+   "end": 47.518
+  },
+  {
+   "w": "la",
+   "p": 12,
+   "start": 47.518,
+   "end": 47.718
+  },
+  {
+   "w": "derni\u00e8re",
+   "p": 12,
+   "start": 47.718,
+   "end": 48.217
+  },
+  {
+   "w": "et",
+   "p": 12,
+   "start": 48.217,
+   "end": 48.416
+  },
+  {
+   "w": "unique",
+   "p": 12,
+   "start": 48.416,
+   "end": 48.815
+  },
+  {
+   "w": "civilisation.",
+   "p": 12,
+   "start": 48.815,
+   "end": 49.513
+  },
+  {
+   "w": "Le",
+   "p": 12,
+   "start": 49.513,
+   "end": 49.713
+  },
+  {
+   "w": "royaume",
+   "p": 12,
+   "start": 49.713,
+   "end": 50.162
+  },
+  {
+   "w": "\u00e9ternel.",
+   "p": 12,
+   "start": 50.162,
+   "end": 50.611
+  },
+  {
+   "w": "Sauf",
+   "p": 13,
+   "start": 51.061,
+   "end": 51.304
+  },
+  {
+   "w": "que",
+   "p": 13,
+   "start": 51.304,
+   "end": 51.506
+  },
+  {
+   "w": "l\u00e0-haut,",
+   "p": 13,
+   "start": 51.506,
+   "end": 51.83
+  },
+  {
+   "w": "quelqu'un",
+   "p": 13,
+   "start": 51.83,
+   "end": 52.235
+  },
+  {
+   "w": "n'a",
+   "p": 13,
+   "start": 52.235,
+   "end": 52.397
+  },
+  {
+   "w": "pas",
+   "p": 13,
+   "start": 52.397,
+   "end": 52.599
+  },
+  {
+   "w": "oubli\u00e9.",
+   "p": 13,
+   "start": 52.599,
+   "end": 52.923
+  },
+  {
+   "w": "Et",
+   "p": 14,
+   "start": 53.083,
+   "end": 53.234
+  },
+  {
+   "w": "les",
+   "p": 14,
+   "start": 53.234,
+   "end": 53.424
+  },
+  {
+   "w": "insectes",
+   "p": 14,
+   "start": 53.424,
+   "end": 53.803
+  },
+  {
+   "w": "commencent",
+   "p": 14,
+   "start": 53.803,
+   "end": 54.258
+  },
+  {
+   "w": "\u00e0",
+   "p": 14,
+   "start": 54.258,
+   "end": 54.371
+  },
+  {
+   "w": "faire",
+   "p": 14,
+   "start": 54.371,
+   "end": 54.637
+  },
+  {
+   "w": "d'\u00e9tranges",
+   "p": 14,
+   "start": 54.637,
+   "end": 55.053
+  },
+  {
+   "w": "r\u00eaves.",
+   "p": 14,
+   "start": 55.053,
+   "end": 55.319
+  },
+  {
+   "w": "Partie",
+   "p": 15,
+   "start": 55.769,
+   "end": 56.142
+  },
+  {
+   "w": "suivante",
+   "p": 15,
+   "start": 56.142,
+   "end": 56.608
+  },
+  {
+   "w": ":",
+   "p": 15,
+   "start": 56.608,
+   "end": 56.702
+  },
+  {
+   "w": "l'Infection.",
+   "p": 15,
+   "start": 56.702,
+   "end": 57.262
+  }
+ ]
+}

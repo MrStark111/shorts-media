@@ -1,0 +1,1315 @@
+{
+ "duration": 60.483875,
+ "phrases": [
+  {
+   "i": 0,
+   "text": "Hollow Knight cache encore deux histoires.",
+   "start": 0.0,
+   "end": 1.729
+  },
+  {
+   "i": 1,
+   "text": "Et l'une d'elles change compl\u00e8tement la fin.",
+   "start": 1.889,
+   "end": 3.661
+  },
+  {
+   "i": 2,
+   "text": "La premi\u00e8re : la Troupe Grimm. Un cirque \u00e9carlate qui appara\u00eet l\u00e0 o\u00f9 un royaume est mort.",
+   "start": 4.111,
+   "end": 8.892
+  },
+  {
+   "i": 3,
+   "text": "Son ma\u00eetre r\u00e9colte les flammes des ruines pour nourrir un autre dieu : le C\u0153ur du Cauchemar.",
+   "start": 9.052,
+   "end": 13.236
+  },
+  {
+   "i": 4,
+   "text": "Le rituel est un cycle. Grimm meurt. Son enfant le remplace. Et la troupe repart.",
+   "start": 13.396,
+   "end": 17.834
+  },
+  {
+   "i": 5,
+   "text": "Le Chevalier peut aller au bout du rituel. Ou bannir la troupe, et briser le cycle.",
+   "start": 17.994,
+   "end": 22.124
+  },
+  {
+   "i": 6,
+   "text": "La deuxi\u00e8me histoire : les Chercheurs de Dieux.",
+   "start": 22.574,
+   "end": 24.519
+  },
+  {
+   "i": 7,
+   "text": "Des insectes venus d'ailleurs, qui cherchent un dieu assez fort pour \u00eatre v\u00e9n\u00e9r\u00e9.",
+   "start": 24.679,
+   "end": 28.536
+  },
+  {
+   "i": 8,
+   "text": "Dans leur r\u00eave, le Chevalier r\u00e9affronte tout le royaume. Jusqu'au sommet.",
+   "start": 28.696,
+   "end": 32.121
+  },
+  {
+   "i": 9,
+   "text": "Et tout en haut, la Radiance, dans sa forme absolue.",
+   "start": 32.281,
+   "end": 34.679
+  },
+  {
+   "i": 10,
+   "text": "Mais cette fois, le Chevalier ne gagne pas comme un insecte.",
+   "start": 35.129,
+   "end": 37.727
+  },
+  {
+   "i": 11,
+   "text": "Il devient le Seigneur des Ombres. Le Vide lui-m\u00eame, avec une volont\u00e9.",
+   "start": 37.887,
+   "end": 41.618
+  },
+  {
+   "i": 12,
+   "text": "Il d\u00e9chire la Radiance. Puis le Vide d\u00e9borde du r\u00eave.",
+   "start": 41.778,
+   "end": 44.695
+  },
+  {
+   "i": 13,
+   "text": "Dans le temple, le Chevalier Creux est lib\u00e9r\u00e9, vivant, face \u00e0 Hornet.",
+   "start": 45.145,
+   "end": 48.625
+  },
+  {
+   "i": 14,
+   "text": "La d\u00e9esse de la lumi\u00e8re est morte. Un dieu des t\u00e9n\u00e8bres vient de na\u00eetre.",
+   "start": 48.785,
+   "end": 52.272
+  },
+  {
+   "i": 15,
+   "text": "Et Hornet ? Son histoire continue ailleurs. Captur\u00e9e, emmen\u00e9e vers un autre royaume.",
+   "start": 52.722,
+   "end": 56.895
+  },
+  {
+   "i": 16,
+   "text": "Mais \u00e7a, c'est Silksong.",
+   "start": 57.055,
+   "end": 58.606
+  },
+  {
+   "i": 17,
+   "text": "Abonne-toi pour la suite.",
+   "start": 59.056,
+   "end": 60.324
+  }
+ ],
+ "words": [
+  {
+   "w": "Hollow",
+   "p": 0,
+   "start": 0.0,
+   "end": 0.288
+  },
+  {
+   "w": "Knight",
+   "p": 0,
+   "start": 0.288,
+   "end": 0.576
+  },
+  {
+   "w": "cache",
+   "p": 0,
+   "start": 0.576,
+   "end": 0.828
+  },
+  {
+   "w": "encore",
+   "p": 0,
+   "start": 0.828,
+   "end": 1.116
+  },
+  {
+   "w": "deux",
+   "p": 0,
+   "start": 1.116,
+   "end": 1.332
+  },
+  {
+   "w": "histoires.",
+   "p": 0,
+   "start": 1.332,
+   "end": 1.729
+  },
+  {
+   "w": "Et",
+   "p": 1,
+   "start": 1.889,
+   "end": 2.033
+  },
+  {
+   "w": "l'une",
+   "p": 1,
+   "start": 2.033,
+   "end": 2.25
+  },
+  {
+   "w": "d'elles",
+   "p": 1,
+   "start": 2.25,
+   "end": 2.54
+  },
+  {
+   "w": "change",
+   "p": 1,
+   "start": 2.54,
+   "end": 2.829
+  },
+  {
+   "w": "compl\u00e8tement",
+   "p": 1,
+   "start": 2.829,
+   "end": 3.335
+  },
+  {
+   "w": "la",
+   "p": 1,
+   "start": 3.335,
+   "end": 3.48
+  },
+  {
+   "w": "fin.",
+   "p": 1,
+   "start": 3.48,
+   "end": 3.661
+  },
+  {
+   "w": "La",
+   "p": 2,
+   "start": 4.111,
+   "end": 4.295
+  },
+  {
+   "w": "premi\u00e8re",
+   "p": 2,
+   "start": 4.295,
+   "end": 4.755
+  },
+  {
+   "w": ":",
+   "p": 2,
+   "start": 4.755,
+   "end": 4.846
+  },
+  {
+   "w": "la",
+   "p": 2,
+   "start": 4.846,
+   "end": 5.03
+  },
+  {
+   "w": "Troupe",
+   "p": 2,
+   "start": 5.03,
+   "end": 5.398
+  },
+  {
+   "w": "Grimm.",
+   "p": 2,
+   "start": 5.398,
+   "end": 5.72
+  },
+  {
+   "w": "Un",
+   "p": 2,
+   "start": 5.72,
+   "end": 5.904
+  },
+  {
+   "w": "cirque",
+   "p": 2,
+   "start": 5.904,
+   "end": 6.271
+  },
+  {
+   "w": "\u00e9carlate",
+   "p": 2,
+   "start": 6.271,
+   "end": 6.731
+  },
+  {
+   "w": "qui",
+   "p": 2,
+   "start": 6.731,
+   "end": 6.961
+  },
+  {
+   "w": "appara\u00eet",
+   "p": 2,
+   "start": 6.961,
+   "end": 7.421
+  },
+  {
+   "w": "l\u00e0",
+   "p": 2,
+   "start": 7.421,
+   "end": 7.604
+  },
+  {
+   "w": "o\u00f9",
+   "p": 2,
+   "start": 7.604,
+   "end": 7.788
+  },
+  {
+   "w": "un",
+   "p": 2,
+   "start": 7.788,
+   "end": 7.972
+  },
+  {
+   "w": "royaume",
+   "p": 2,
+   "start": 7.972,
+   "end": 8.386
+  },
+  {
+   "w": "est",
+   "p": 2,
+   "start": 8.386,
+   "end": 8.616
+  },
+  {
+   "w": "mort.",
+   "p": 2,
+   "start": 8.616,
+   "end": 8.892
+  },
+  {
+   "w": "Son",
+   "p": 3,
+   "start": 9.052,
+   "end": 9.247
+  },
+  {
+   "w": "ma\u00eetre",
+   "p": 3,
+   "start": 9.247,
+   "end": 9.56
+  },
+  {
+   "w": "r\u00e9colte",
+   "p": 3,
+   "start": 9.56,
+   "end": 9.912
+  },
+  {
+   "w": "les",
+   "p": 3,
+   "start": 9.912,
+   "end": 10.107
+  },
+  {
+   "w": "flammes",
+   "p": 3,
+   "start": 10.107,
+   "end": 10.459
+  },
+  {
+   "w": "des",
+   "p": 3,
+   "start": 10.459,
+   "end": 10.655
+  },
+  {
+   "w": "ruines",
+   "p": 3,
+   "start": 10.655,
+   "end": 10.968
+  },
+  {
+   "w": "pour",
+   "p": 3,
+   "start": 10.968,
+   "end": 11.202
+  },
+  {
+   "w": "nourrir",
+   "p": 3,
+   "start": 11.202,
+   "end": 11.554
+  },
+  {
+   "w": "un",
+   "p": 3,
+   "start": 11.554,
+   "end": 11.711
+  },
+  {
+   "w": "autre",
+   "p": 3,
+   "start": 11.711,
+   "end": 11.984
+  },
+  {
+   "w": "dieu",
+   "p": 3,
+   "start": 11.984,
+   "end": 12.219
+  },
+  {
+   "w": ":",
+   "p": 3,
+   "start": 12.219,
+   "end": 12.297
+  },
+  {
+   "w": "le",
+   "p": 3,
+   "start": 12.297,
+   "end": 12.454
+  },
+  {
+   "w": "C\u0153ur",
+   "p": 3,
+   "start": 12.454,
+   "end": 12.649
+  },
+  {
+   "w": "du",
+   "p": 3,
+   "start": 12.649,
+   "end": 12.806
+  },
+  {
+   "w": "Cauchemar.",
+   "p": 3,
+   "start": 12.806,
+   "end": 13.236
+  },
+  {
+   "w": "Le",
+   "p": 4,
+   "start": 13.396,
+   "end": 13.587
+  },
+  {
+   "w": "rituel",
+   "p": 4,
+   "start": 13.587,
+   "end": 13.968
+  },
+  {
+   "w": "est",
+   "p": 4,
+   "start": 13.968,
+   "end": 14.207
+  },
+  {
+   "w": "un",
+   "p": 4,
+   "start": 14.207,
+   "end": 14.398
+  },
+  {
+   "w": "cycle.",
+   "p": 4,
+   "start": 14.398,
+   "end": 14.732
+  },
+  {
+   "w": "Grimm",
+   "p": 4,
+   "start": 14.732,
+   "end": 15.066
+  },
+  {
+   "w": "meurt.",
+   "p": 4,
+   "start": 15.066,
+   "end": 15.4
+  },
+  {
+   "w": "Son",
+   "p": 4,
+   "start": 15.4,
+   "end": 15.639
+  },
+  {
+   "w": "enfant",
+   "p": 4,
+   "start": 15.639,
+   "end": 16.02
+  },
+  {
+   "w": "le",
+   "p": 4,
+   "start": 16.02,
+   "end": 16.211
+  },
+  {
+   "w": "remplace.",
+   "p": 4,
+   "start": 16.211,
+   "end": 16.688
+  },
+  {
+   "w": "Et",
+   "p": 4,
+   "start": 16.688,
+   "end": 16.879
+  },
+  {
+   "w": "la",
+   "p": 4,
+   "start": 16.879,
+   "end": 17.07
+  },
+  {
+   "w": "troupe",
+   "p": 4,
+   "start": 17.07,
+   "end": 17.452
+  },
+  {
+   "w": "repart.",
+   "p": 4,
+   "start": 17.452,
+   "end": 17.834
+  },
+  {
+   "w": "Le",
+   "p": 5,
+   "start": 17.994,
+   "end": 18.164
+  },
+  {
+   "w": "Chevalier",
+   "p": 5,
+   "start": 18.164,
+   "end": 18.632
+  },
+  {
+   "w": "peut",
+   "p": 5,
+   "start": 18.632,
+   "end": 18.888
+  },
+  {
+   "w": "aller",
+   "p": 5,
+   "start": 18.888,
+   "end": 19.186
+  },
+  {
+   "w": "au",
+   "p": 5,
+   "start": 19.186,
+   "end": 19.356
+  },
+  {
+   "w": "bout",
+   "p": 5,
+   "start": 19.356,
+   "end": 19.612
+  },
+  {
+   "w": "du",
+   "p": 5,
+   "start": 19.612,
+   "end": 19.782
+  },
+  {
+   "w": "rituel.",
+   "p": 5,
+   "start": 19.782,
+   "end": 20.123
+  },
+  {
+   "w": "Ou",
+   "p": 5,
+   "start": 20.123,
+   "end": 20.293
+  },
+  {
+   "w": "bannir",
+   "p": 5,
+   "start": 20.293,
+   "end": 20.634
+  },
+  {
+   "w": "la",
+   "p": 5,
+   "start": 20.634,
+   "end": 20.804
+  },
+  {
+   "w": "troupe,",
+   "p": 5,
+   "start": 20.804,
+   "end": 21.145
+  },
+  {
+   "w": "et",
+   "p": 5,
+   "start": 21.145,
+   "end": 21.315
+  },
+  {
+   "w": "briser",
+   "p": 5,
+   "start": 21.315,
+   "end": 21.656
+  },
+  {
+   "w": "le",
+   "p": 5,
+   "start": 21.656,
+   "end": 21.826
+  },
+  {
+   "w": "cycle.",
+   "p": 5,
+   "start": 21.826,
+   "end": 22.124
+  },
+  {
+   "w": "La",
+   "p": 6,
+   "start": 22.574,
+   "end": 22.718
+  },
+  {
+   "w": "deuxi\u00e8me",
+   "p": 6,
+   "start": 22.718,
+   "end": 23.078
+  },
+  {
+   "w": "histoire",
+   "p": 6,
+   "start": 23.078,
+   "end": 23.439
+  },
+  {
+   "w": ":",
+   "p": 6,
+   "start": 23.439,
+   "end": 23.511
+  },
+  {
+   "w": "les",
+   "p": 6,
+   "start": 23.511,
+   "end": 23.691
+  },
+  {
+   "w": "Chercheurs",
+   "p": 6,
+   "start": 23.691,
+   "end": 24.123
+  },
+  {
+   "w": "de",
+   "p": 6,
+   "start": 24.123,
+   "end": 24.267
+  },
+  {
+   "w": "Dieux.",
+   "p": 6,
+   "start": 24.267,
+   "end": 24.519
+  },
+  {
+   "w": "Des",
+   "p": 7,
+   "start": 24.679,
+   "end": 24.889
+  },
+  {
+   "w": "insectes",
+   "p": 7,
+   "start": 24.889,
+   "end": 25.308
+  },
+  {
+   "w": "venus",
+   "p": 7,
+   "start": 25.308,
+   "end": 25.601
+  },
+  {
+   "w": "d'ailleurs,",
+   "p": 7,
+   "start": 25.601,
+   "end": 26.063
+  },
+  {
+   "w": "qui",
+   "p": 7,
+   "start": 26.063,
+   "end": 26.272
+  },
+  {
+   "w": "cherchent",
+   "p": 7,
+   "start": 26.272,
+   "end": 26.733
+  },
+  {
+   "w": "un",
+   "p": 7,
+   "start": 26.733,
+   "end": 26.901
+  },
+  {
+   "w": "dieu",
+   "p": 7,
+   "start": 26.901,
+   "end": 27.153
+  },
+  {
+   "w": "assez",
+   "p": 7,
+   "start": 27.153,
+   "end": 27.446
+  },
+  {
+   "w": "fort",
+   "p": 7,
+   "start": 27.446,
+   "end": 27.698
+  },
+  {
+   "w": "pour",
+   "p": 7,
+   "start": 27.698,
+   "end": 27.949
+  },
+  {
+   "w": "\u00eatre",
+   "p": 7,
+   "start": 27.949,
+   "end": 28.201
+  },
+  {
+   "w": "v\u00e9n\u00e9r\u00e9.",
+   "p": 7,
+   "start": 28.201,
+   "end": 28.536
+  },
+  {
+   "w": "Dans",
+   "p": 8,
+   "start": 28.696,
+   "end": 28.95
+  },
+  {
+   "w": "leur",
+   "p": 8,
+   "start": 28.95,
+   "end": 29.204
+  },
+  {
+   "w": "r\u00eave,",
+   "p": 8,
+   "start": 29.204,
+   "end": 29.457
+  },
+  {
+   "w": "le",
+   "p": 8,
+   "start": 29.457,
+   "end": 29.626
+  },
+  {
+   "w": "Chevalier",
+   "p": 8,
+   "start": 29.626,
+   "end": 30.091
+  },
+  {
+   "w": "r\u00e9affronte",
+   "p": 8,
+   "start": 30.091,
+   "end": 30.599
+  },
+  {
+   "w": "tout",
+   "p": 8,
+   "start": 30.599,
+   "end": 30.853
+  },
+  {
+   "w": "le",
+   "p": 8,
+   "start": 30.853,
+   "end": 31.022
+  },
+  {
+   "w": "royaume.",
+   "p": 8,
+   "start": 31.022,
+   "end": 31.402
+  },
+  {
+   "w": "Jusqu'au",
+   "p": 8,
+   "start": 31.402,
+   "end": 31.783
+  },
+  {
+   "w": "sommet.",
+   "p": 8,
+   "start": 31.783,
+   "end": 32.121
+  },
+  {
+   "w": "Et",
+   "p": 9,
+   "start": 32.281,
+   "end": 32.441
+  },
+  {
+   "w": "tout",
+   "p": 9,
+   "start": 32.441,
+   "end": 32.681
+  },
+  {
+   "w": "en",
+   "p": 9,
+   "start": 32.681,
+   "end": 32.841
+  },
+  {
+   "w": "haut,",
+   "p": 9,
+   "start": 32.841,
+   "end": 33.08
+  },
+  {
+   "w": "la",
+   "p": 9,
+   "start": 33.08,
+   "end": 33.24
+  },
+  {
+   "w": "Radiance,",
+   "p": 9,
+   "start": 33.24,
+   "end": 33.64
+  },
+  {
+   "w": "dans",
+   "p": 9,
+   "start": 33.64,
+   "end": 33.88
+  },
+  {
+   "w": "sa",
+   "p": 9,
+   "start": 33.88,
+   "end": 34.04
+  },
+  {
+   "w": "forme",
+   "p": 9,
+   "start": 34.04,
+   "end": 34.32
+  },
+  {
+   "w": "absolue.",
+   "p": 9,
+   "start": 34.32,
+   "end": 34.679
+  },
+  {
+   "w": "Mais",
+   "p": 10,
+   "start": 35.129,
+   "end": 35.352
+  },
+  {
+   "w": "cette",
+   "p": 10,
+   "start": 35.352,
+   "end": 35.612
+  },
+  {
+   "w": "fois,",
+   "p": 10,
+   "start": 35.612,
+   "end": 35.834
+  },
+  {
+   "w": "le",
+   "p": 10,
+   "start": 35.834,
+   "end": 35.983
+  },
+  {
+   "w": "Chevalier",
+   "p": 10,
+   "start": 35.983,
+   "end": 36.391
+  },
+  {
+   "w": "ne",
+   "p": 10,
+   "start": 36.391,
+   "end": 36.54
+  },
+  {
+   "w": "gagne",
+   "p": 10,
+   "start": 36.54,
+   "end": 36.799
+  },
+  {
+   "w": "pas",
+   "p": 10,
+   "start": 36.799,
+   "end": 36.985
+  },
+  {
+   "w": "comme",
+   "p": 10,
+   "start": 36.985,
+   "end": 37.245
+  },
+  {
+   "w": "un",
+   "p": 10,
+   "start": 37.245,
+   "end": 37.393
+  },
+  {
+   "w": "insecte.",
+   "p": 10,
+   "start": 37.393,
+   "end": 37.727
+  },
+  {
+   "w": "Il",
+   "p": 11,
+   "start": 37.887,
+   "end": 38.076
+  },
+  {
+   "w": "devient",
+   "p": 11,
+   "start": 38.076,
+   "end": 38.501
+  },
+  {
+   "w": "le",
+   "p": 11,
+   "start": 38.501,
+   "end": 38.69
+  },
+  {
+   "w": "Seigneur",
+   "p": 11,
+   "start": 38.69,
+   "end": 39.162
+  },
+  {
+   "w": "des",
+   "p": 11,
+   "start": 39.162,
+   "end": 39.398
+  },
+  {
+   "w": "Ombres.",
+   "p": 11,
+   "start": 39.398,
+   "end": 39.776
+  },
+  {
+   "w": "Le",
+   "p": 11,
+   "start": 39.776,
+   "end": 39.965
+  },
+  {
+   "w": "Vide",
+   "p": 11,
+   "start": 39.965,
+   "end": 40.248
+  },
+  {
+   "w": "lui-m\u00eame,",
+   "p": 11,
+   "start": 40.248,
+   "end": 40.673
+  },
+  {
+   "w": "avec",
+   "p": 11,
+   "start": 40.673,
+   "end": 40.957
+  },
+  {
+   "w": "une",
+   "p": 11,
+   "start": 40.957,
+   "end": 41.193
+  },
+  {
+   "w": "volont\u00e9.",
+   "p": 11,
+   "start": 41.193,
+   "end": 41.618
+  },
+  {
+   "w": "Il",
+   "p": 12,
+   "start": 41.778,
+   "end": 41.966
+  },
+  {
+   "w": "d\u00e9chire",
+   "p": 12,
+   "start": 41.966,
+   "end": 42.39
+  },
+  {
+   "w": "la",
+   "p": 12,
+   "start": 42.39,
+   "end": 42.578
+  },
+  {
+   "w": "Radiance.",
+   "p": 12,
+   "start": 42.578,
+   "end": 43.048
+  },
+  {
+   "w": "Puis",
+   "p": 12,
+   "start": 43.048,
+   "end": 43.331
+  },
+  {
+   "w": "le",
+   "p": 12,
+   "start": 43.331,
+   "end": 43.519
+  },
+  {
+   "w": "Vide",
+   "p": 12,
+   "start": 43.519,
+   "end": 43.801
+  },
+  {
+   "w": "d\u00e9borde",
+   "p": 12,
+   "start": 43.801,
+   "end": 44.224
+  },
+  {
+   "w": "du",
+   "p": 12,
+   "start": 44.224,
+   "end": 44.413
+  },
+  {
+   "w": "r\u00eave.",
+   "p": 12,
+   "start": 44.413,
+   "end": 44.695
+  },
+  {
+   "w": "Dans",
+   "p": 13,
+   "start": 45.145,
+   "end": 45.413
+  },
+  {
+   "w": "le",
+   "p": 13,
+   "start": 45.413,
+   "end": 45.591
+  },
+  {
+   "w": "temple,",
+   "p": 13,
+   "start": 45.591,
+   "end": 45.948
+  },
+  {
+   "w": "le",
+   "p": 13,
+   "start": 45.948,
+   "end": 46.127
+  },
+  {
+   "w": "Chevalier",
+   "p": 13,
+   "start": 46.127,
+   "end": 46.617
+  },
+  {
+   "w": "Creux",
+   "p": 13,
+   "start": 46.617,
+   "end": 46.93
+  },
+  {
+   "w": "est",
+   "p": 13,
+   "start": 46.93,
+   "end": 47.153
+  },
+  {
+   "w": "lib\u00e9r\u00e9,",
+   "p": 13,
+   "start": 47.153,
+   "end": 47.51
+  },
+  {
+   "w": "vivant,",
+   "p": 13,
+   "start": 47.51,
+   "end": 47.867
+  },
+  {
+   "w": "face",
+   "p": 13,
+   "start": 47.867,
+   "end": 48.135
+  },
+  {
+   "w": "\u00e0",
+   "p": 13,
+   "start": 48.135,
+   "end": 48.268
+  },
+  {
+   "w": "Hornet.",
+   "p": 13,
+   "start": 48.268,
+   "end": 48.625
+  },
+  {
+   "w": "La",
+   "p": 14,
+   "start": 48.785,
+   "end": 48.949
+  },
+  {
+   "w": "d\u00e9esse",
+   "p": 14,
+   "start": 48.949,
+   "end": 49.278
+  },
+  {
+   "w": "de",
+   "p": 14,
+   "start": 49.278,
+   "end": 49.442
+  },
+  {
+   "w": "la",
+   "p": 14,
+   "start": 49.442,
+   "end": 49.606
+  },
+  {
+   "w": "lumi\u00e8re",
+   "p": 14,
+   "start": 49.606,
+   "end": 49.975
+  },
+  {
+   "w": "est",
+   "p": 14,
+   "start": 49.975,
+   "end": 50.18
+  },
+  {
+   "w": "morte.",
+   "p": 14,
+   "start": 50.18,
+   "end": 50.467
+  },
+  {
+   "w": "Un",
+   "p": 14,
+   "start": 50.467,
+   "end": 50.631
+  },
+  {
+   "w": "dieu",
+   "p": 14,
+   "start": 50.631,
+   "end": 50.878
+  },
+  {
+   "w": "des",
+   "p": 14,
+   "start": 50.878,
+   "end": 51.083
+  },
+  {
+   "w": "t\u00e9n\u00e8bres",
+   "p": 14,
+   "start": 51.083,
+   "end": 51.493
+  },
+  {
+   "w": "vient",
+   "p": 14,
+   "start": 51.493,
+   "end": 51.78
+  },
+  {
+   "w": "de",
+   "p": 14,
+   "start": 51.78,
+   "end": 51.944
+  },
+  {
+   "w": "na\u00eetre.",
+   "p": 14,
+   "start": 51.944,
+   "end": 52.272
+  },
+  {
+   "w": "Et",
+   "p": 15,
+   "start": 52.722,
+   "end": 52.9
+  },
+  {
+   "w": "Hornet",
+   "p": 15,
+   "start": 52.9,
+   "end": 53.255
+  },
+  {
+   "w": "?",
+   "p": 15,
+   "start": 53.255,
+   "end": 53.344
+  },
+  {
+   "w": "Son",
+   "p": 15,
+   "start": 53.344,
+   "end": 53.566
+  },
+  {
+   "w": "histoire",
+   "p": 15,
+   "start": 53.566,
+   "end": 54.01
+  },
+  {
+   "w": "continue",
+   "p": 15,
+   "start": 54.01,
+   "end": 54.454
+  },
+  {
+   "w": "ailleurs.",
+   "p": 15,
+   "start": 54.454,
+   "end": 54.897
+  },
+  {
+   "w": "Captur\u00e9e,",
+   "p": 15,
+   "start": 54.897,
+   "end": 55.341
+  },
+  {
+   "w": "emmen\u00e9e",
+   "p": 15,
+   "start": 55.341,
+   "end": 55.741
+  },
+  {
+   "w": "vers",
+   "p": 15,
+   "start": 55.741,
+   "end": 56.007
+  },
+  {
+   "w": "un",
+   "p": 15,
+   "start": 56.007,
+   "end": 56.185
+  },
+  {
+   "w": "autre",
+   "p": 15,
+   "start": 56.185,
+   "end": 56.496
+  },
+  {
+   "w": "royaume.",
+   "p": 15,
+   "start": 56.496,
+   "end": 56.895
+  },
+  {
+   "w": "Mais",
+   "p": 16,
+   "start": 57.055,
+   "end": 57.413
+  },
+  {
+   "w": "\u00e7a,",
+   "p": 16,
+   "start": 57.413,
+   "end": 57.651
+  },
+  {
+   "w": "c'est",
+   "p": 16,
+   "start": 57.651,
+   "end": 58.009
+  },
+  {
+   "w": "Silksong.",
+   "p": 16,
+   "start": 58.009,
+   "end": 58.606
+  },
+  {
+   "w": "Abonne-toi",
+   "p": 17,
+   "start": 59.056,
+   "end": 59.554
+  },
+  {
+   "w": "pour",
+   "p": 17,
+   "start": 59.554,
+   "end": 59.826
+  },
+  {
+   "w": "la",
+   "p": 17,
+   "start": 59.826,
+   "end": 60.007
+  },
+  {
+   "w": "suite.",
+   "p": 17,
+   "start": 60.007,
+   "end": 60.324
+  }
+ ]
+}

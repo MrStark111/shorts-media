@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:IB;src:url(../fonts/Inter-Black.otf)}
+@font-face{font-family:IE;src:url(../fonts/Inter-ExtraBold.otf)}
+@font-face{font-family:IBo;src:url(../fonts/Inter-Bold.otf)}
+@font-face{font-family:MO;src:url(../fonts/DejaVuSansMono-Bold.ttf)}
+html,body{margin:0;width:1080px;height:1920px;background:#000;overflow:hidden}
+canvas{position:absolute;left:0;top:0}
+.ov{position:absolute;left:0;top:0;width:1080px;height:1920px;pointer-events:none}
+#flash{background:#fff;opacity:0}
+.sh{text-shadow:0 0 3px #000,0 3px 0 #000,0 -3px 0 #000,3px 0 0 #000,-3px 0 0 #000,2px 2px 0 #000,-2px 2px 0 #000,2px -2px 0 #000,-2px -2px 0 #000,0 6px 20px rgba(0,0,0,.9)}
+#hook{position:absolute;left:0;width:1080px;top:215px;text-align:center;font:100px/104px IB;color:#fff;opacity:0;padding:0 50px;box-sizing:border-box}
+#hook small{display:block;font:38px IE;letter-spacing:5px;color:#9fc4ff;margin-bottom:16px}
+#hook b{color:#ffd24a;font-weight:normal}#hook i{color:#ff4a5a;font-style:normal}#hook u{color:#9fc4ff;text-decoration:none}
+#cap{position:absolute;left:0;width:1080px;top:1480px;text-align:center;font:76px IB;line-height:90px;padding:0 80px;box-sizing:border-box;color:#f4f6f7}
+#cap span{display:inline-block;margin:0 20px}
+#end{position:absolute;left:0;width:1080px;top:250px;text-align:center;opacity:0;padding:0 40px;box-sizing:border-box}
+#end .s{font:40px IE;letter-spacing:10px;color:#9fc4ff;margin-bottom:14px}
+#end .a{font:112px/112px IB;color:#f4f6f7}
+#end .b{margin-top:22px;font:44px IE;letter-spacing:4px;color:#ffd24a}
+</style>
+</head><body>
+<div id="cap" class="sh"></div>
+<div id="end" class="sh"></div>
+<div id="hook" class="sh"></div>
+<div id="flash" class="ov"></div>
+<script type="module">
+const ep = new URLSearchParams(location.search).get('ep');
+import(`./hk_ep${ep}.js`).catch(e => { console.error('EP ERROR ' + e.message + ' ' + (e.stack || '')); });
+</script>
+</body></html>

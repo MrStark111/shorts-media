@@ -1,0 +1,1195 @@
+{
+ "duration": 54.20670833333333,
+ "phrases": [
+  {
+   "i": 0,
+   "text": "Avant Hallownest, cette terre appartenait d\u00e9j\u00e0 \u00e0 des dieux.",
+   "start": 0.0,
+   "end": 3.126
+  },
+  {
+   "i": 1,
+   "text": "Et le Roi P\u00e2le la leur a prise.",
+   "start": 3.286,
+   "end": 4.785
+  },
+  {
+   "i": 2,
+   "text": "\u00c0 l'\u00e9poque, les insectes vivent par instinct. Ils ne pensent pas.",
+   "start": 5.235,
+   "end": 7.954
+  },
+  {
+   "i": 3,
+   "text": "Mais des \u00eatres sup\u00e9rieurs veillent sur eux.",
+   "start": 8.114,
+   "end": 9.833
+  },
+  {
+   "i": 4,
+   "text": "Dans les jardins verts, il y a Unn, qui r\u00eave la mousse et les feuilles.",
+   "start": 10.283,
+   "end": 13.339
+  },
+  {
+   "i": 5,
+   "text": "Sur les sommets, la Radiance, une lumi\u00e8re v\u00e9n\u00e9r\u00e9e par le peuple des papillons de nuit.",
+   "start": 13.499,
+   "end": 17.712
+  },
+  {
+   "i": 6,
+   "text": "Et tout au fond, sous la terre, une mer noire que personne ne contr\u00f4le : le Vide.",
+   "start": 17.872,
+   "end": 21.738
+  },
+  {
+   "i": 7,
+   "text": "Puis un jour, une cr\u00e9ature gigantesque arrive aux confins du monde. Un Wyrm.",
+   "start": 22.188,
+   "end": 26.265
+  },
+  {
+   "i": 8,
+   "text": "Un ver ancien, immense, capable de voir l'avenir.",
+   "start": 26.425,
+   "end": 28.91
+  },
+  {
+   "i": 9,
+   "text": "Il vient ici pour mourir. Son corps s'effondre, et ses cendres tombent encore aujourd'hui.",
+   "start": 29.07,
+   "end": 33.742
+  },
+  {
+   "i": 10,
+   "text": "Sauf qu'il ne meurt pas vraiment. De sa carcasse sort une forme minuscule, toute blanche.",
+   "start": 33.902,
+   "end": 38.329
+  },
+  {
+   "i": 11,
+   "text": "Le Roi P\u00e2le.",
+   "start": 38.489,
+   "end": 39.342
+  },
+  {
+   "i": 12,
+   "text": "Sa lumi\u00e8re \u00e9veille l'esprit des insectes. Pour la premi\u00e8re fois, ils pensent.",
+   "start": 39.792,
+   "end": 43.662
+  },
+  {
+   "i": 13,
+   "text": "Alors ils le suivent. M\u00eame les papillons abandonnent la Radiance.",
+   "start": 43.822,
+   "end": 47.03
+  },
+  {
+   "i": 14,
+   "text": "Et plus personne ne se souvient d'elle.",
+   "start": 47.19,
+   "end": 48.823
+  },
+  {
+   "i": 15,
+   "text": "Le roi vient de cr\u00e9er un royaume. Et son pire ennemi.",
+   "start": 48.983,
+   "end": 51.481
+  },
+  {
+   "i": 16,
+   "text": "Partie suivante : l'\u00e2ge d'or d'Hallownest.",
+   "start": 51.931,
+   "end": 54.047
+  }
+ ],
+ "words": [
+  {
+   "w": "Avant",
+   "p": 0,
+   "start": 0.0,
+   "end": 0.327
+  },
+  {
+   "w": "Hallownest,",
+   "p": 0,
+   "start": 0.327,
+   "end": 0.886
+  },
+  {
+   "w": "cette",
+   "p": 0,
+   "start": 0.886,
+   "end": 1.213
+  },
+  {
+   "w": "terre",
+   "p": 0,
+   "start": 1.213,
+   "end": 1.54
+  },
+  {
+   "w": "appartenait",
+   "p": 0,
+   "start": 1.54,
+   "end": 2.146
+  },
+  {
+   "w": "d\u00e9j\u00e0",
+   "p": 0,
+   "start": 2.146,
+   "end": 2.426
+  },
+  {
+   "w": "\u00e0",
+   "p": 0,
+   "start": 2.426,
+   "end": 2.566
+  },
+  {
+   "w": "des",
+   "p": 0,
+   "start": 2.566,
+   "end": 2.799
+  },
+  {
+   "w": "dieux.",
+   "p": 0,
+   "start": 2.799,
+   "end": 3.126
+  },
+  {
+   "w": "Et",
+   "p": 1,
+   "start": 3.286,
+   "end": 3.44
+  },
+  {
+   "w": "le",
+   "p": 1,
+   "start": 3.44,
+   "end": 3.593
+  },
+  {
+   "w": "Roi",
+   "p": 1,
+   "start": 3.593,
+   "end": 3.785
+  },
+  {
+   "w": "P\u00e2le",
+   "p": 1,
+   "start": 3.785,
+   "end": 4.016
+  },
+  {
+   "w": "la",
+   "p": 1,
+   "start": 4.016,
+   "end": 4.17
+  },
+  {
+   "w": "leur",
+   "p": 1,
+   "start": 4.17,
+   "end": 4.4
+  },
+  {
+   "w": "a",
+   "p": 1,
+   "start": 4.4,
+   "end": 4.516
+  },
+  {
+   "w": "prise.",
+   "p": 1,
+   "start": 4.516,
+   "end": 4.785
+  },
+  {
+   "w": "\u00c0",
+   "p": 2,
+   "start": 5.235,
+   "end": 5.347
+  },
+  {
+   "w": "l'\u00e9poque,",
+   "p": 2,
+   "start": 5.347,
+   "end": 5.682
+  },
+  {
+   "w": "les",
+   "p": 2,
+   "start": 5.682,
+   "end": 5.868
+  },
+  {
+   "w": "insectes",
+   "p": 2,
+   "start": 5.868,
+   "end": 6.241
+  },
+  {
+   "w": "vivent",
+   "p": 2,
+   "start": 6.241,
+   "end": 6.539
+  },
+  {
+   "w": "par",
+   "p": 2,
+   "start": 6.539,
+   "end": 6.725
+  },
+  {
+   "w": "instinct.",
+   "p": 2,
+   "start": 6.725,
+   "end": 7.097
+  },
+  {
+   "w": "Ils",
+   "p": 2,
+   "start": 7.097,
+   "end": 7.284
+  },
+  {
+   "w": "ne",
+   "p": 2,
+   "start": 7.284,
+   "end": 7.433
+  },
+  {
+   "w": "pensent",
+   "p": 2,
+   "start": 7.433,
+   "end": 7.768
+  },
+  {
+   "w": "pas.",
+   "p": 2,
+   "start": 7.768,
+   "end": 7.954
+  },
+  {
+   "w": "Mais",
+   "p": 3,
+   "start": 8.114,
+   "end": 8.32
+  },
+  {
+   "w": "des",
+   "p": 3,
+   "start": 8.32,
+   "end": 8.492
+  },
+  {
+   "w": "\u00eatres",
+   "p": 3,
+   "start": 8.492,
+   "end": 8.733
+  },
+  {
+   "w": "sup\u00e9rieurs",
+   "p": 3,
+   "start": 8.733,
+   "end": 9.145
+  },
+  {
+   "w": "veillent",
+   "p": 3,
+   "start": 9.145,
+   "end": 9.489
+  },
+  {
+   "w": "sur",
+   "p": 3,
+   "start": 9.489,
+   "end": 9.661
+  },
+  {
+   "w": "eux.",
+   "p": 3,
+   "start": 9.661,
+   "end": 9.833
+  },
+  {
+   "w": "Dans",
+   "p": 4,
+   "start": 10.283,
+   "end": 10.501
+  },
+  {
+   "w": "les",
+   "p": 4,
+   "start": 10.501,
+   "end": 10.683
+  },
+  {
+   "w": "jardins",
+   "p": 4,
+   "start": 10.683,
+   "end": 11.011
+  },
+  {
+   "w": "verts,",
+   "p": 4,
+   "start": 11.011,
+   "end": 11.265
+  },
+  {
+   "w": "il",
+   "p": 4,
+   "start": 11.265,
+   "end": 11.411
+  },
+  {
+   "w": "y",
+   "p": 4,
+   "start": 11.411,
+   "end": 11.52
+  },
+  {
+   "w": "a",
+   "p": 4,
+   "start": 11.52,
+   "end": 11.629
+  },
+  {
+   "w": "Unn,",
+   "p": 4,
+   "start": 11.629,
+   "end": 11.811
+  },
+  {
+   "w": "qui",
+   "p": 4,
+   "start": 11.811,
+   "end": 11.993
+  },
+  {
+   "w": "r\u00eave",
+   "p": 4,
+   "start": 11.993,
+   "end": 12.211
+  },
+  {
+   "w": "la",
+   "p": 4,
+   "start": 12.211,
+   "end": 12.356
+  },
+  {
+   "w": "mousse",
+   "p": 4,
+   "start": 12.356,
+   "end": 12.647
+  },
+  {
+   "w": "et",
+   "p": 4,
+   "start": 12.647,
+   "end": 12.793
+  },
+  {
+   "w": "les",
+   "p": 4,
+   "start": 12.793,
+   "end": 12.975
+  },
+  {
+   "w": "feuilles.",
+   "p": 4,
+   "start": 12.975,
+   "end": 13.339
+  },
+  {
+   "w": "Sur",
+   "p": 5,
+   "start": 13.499,
+   "end": 13.711
+  },
+  {
+   "w": "les",
+   "p": 5,
+   "start": 13.711,
+   "end": 13.924
+  },
+  {
+   "w": "sommets,",
+   "p": 5,
+   "start": 13.924,
+   "end": 14.307
+  },
+  {
+   "w": "la",
+   "p": 5,
+   "start": 14.307,
+   "end": 14.478
+  },
+  {
+   "w": "Radiance,",
+   "p": 5,
+   "start": 14.478,
+   "end": 14.903
+  },
+  {
+   "w": "une",
+   "p": 5,
+   "start": 14.903,
+   "end": 15.116
+  },
+  {
+   "w": "lumi\u00e8re",
+   "p": 5,
+   "start": 15.116,
+   "end": 15.499
+  },
+  {
+   "w": "v\u00e9n\u00e9r\u00e9e",
+   "p": 5,
+   "start": 15.499,
+   "end": 15.882
+  },
+  {
+   "w": "par",
+   "p": 5,
+   "start": 15.882,
+   "end": 16.095
+  },
+  {
+   "w": "le",
+   "p": 5,
+   "start": 16.095,
+   "end": 16.265
+  },
+  {
+   "w": "peuple",
+   "p": 5,
+   "start": 16.265,
+   "end": 16.606
+  },
+  {
+   "w": "des",
+   "p": 5,
+   "start": 16.606,
+   "end": 16.819
+  },
+  {
+   "w": "papillons",
+   "p": 5,
+   "start": 16.819,
+   "end": 17.287
+  },
+  {
+   "w": "de",
+   "p": 5,
+   "start": 17.287,
+   "end": 17.457
+  },
+  {
+   "w": "nuit.",
+   "p": 5,
+   "start": 17.457,
+   "end": 17.712
+  },
+  {
+   "w": "Et",
+   "p": 6,
+   "start": 17.872,
+   "end": 18.035
+  },
+  {
+   "w": "tout",
+   "p": 6,
+   "start": 18.035,
+   "end": 18.279
+  },
+  {
+   "w": "au",
+   "p": 6,
+   "start": 18.279,
+   "end": 18.442
+  },
+  {
+   "w": "fond,",
+   "p": 6,
+   "start": 18.442,
+   "end": 18.686
+  },
+  {
+   "w": "sous",
+   "p": 6,
+   "start": 18.686,
+   "end": 18.93
+  },
+  {
+   "w": "la",
+   "p": 6,
+   "start": 18.93,
+   "end": 19.093
+  },
+  {
+   "w": "terre,",
+   "p": 6,
+   "start": 19.093,
+   "end": 19.378
+  },
+  {
+   "w": "une",
+   "p": 6,
+   "start": 19.378,
+   "end": 19.581
+  },
+  {
+   "w": "mer",
+   "p": 6,
+   "start": 19.581,
+   "end": 19.785
+  },
+  {
+   "w": "noire",
+   "p": 6,
+   "start": 19.785,
+   "end": 20.07
+  },
+  {
+   "w": "que",
+   "p": 6,
+   "start": 20.07,
+   "end": 20.273
+  },
+  {
+   "w": "personne",
+   "p": 6,
+   "start": 20.273,
+   "end": 20.68
+  },
+  {
+   "w": "ne",
+   "p": 6,
+   "start": 20.68,
+   "end": 20.843
+  },
+  {
+   "w": "contr\u00f4le",
+   "p": 6,
+   "start": 20.843,
+   "end": 21.25
+  },
+  {
+   "w": ":",
+   "p": 6,
+   "start": 21.25,
+   "end": 21.331
+  },
+  {
+   "w": "le",
+   "p": 6,
+   "start": 21.331,
+   "end": 21.494
+  },
+  {
+   "w": "Vide.",
+   "p": 6,
+   "start": 21.494,
+   "end": 21.738
+  },
+  {
+   "w": "Puis",
+   "p": 7,
+   "start": 22.188,
+   "end": 22.469
+  },
+  {
+   "w": "un",
+   "p": 7,
+   "start": 22.469,
+   "end": 22.657
+  },
+  {
+   "w": "jour,",
+   "p": 7,
+   "start": 22.657,
+   "end": 22.938
+  },
+  {
+   "w": "une",
+   "p": 7,
+   "start": 22.938,
+   "end": 23.172
+  },
+  {
+   "w": "cr\u00e9ature",
+   "p": 7,
+   "start": 23.172,
+   "end": 23.641
+  },
+  {
+   "w": "gigantesque",
+   "p": 7,
+   "start": 23.641,
+   "end": 24.25
+  },
+  {
+   "w": "arrive",
+   "p": 7,
+   "start": 24.25,
+   "end": 24.625
+  },
+  {
+   "w": "aux",
+   "p": 7,
+   "start": 24.625,
+   "end": 24.859
+  },
+  {
+   "w": "confins",
+   "p": 7,
+   "start": 24.859,
+   "end": 25.281
+  },
+  {
+   "w": "du",
+   "p": 7,
+   "start": 25.281,
+   "end": 25.469
+  },
+  {
+   "w": "monde.",
+   "p": 7,
+   "start": 25.469,
+   "end": 25.797
+  },
+  {
+   "w": "Un",
+   "p": 7,
+   "start": 25.797,
+   "end": 25.984
+  },
+  {
+   "w": "Wyrm.",
+   "p": 7,
+   "start": 25.984,
+   "end": 26.265
+  },
+  {
+   "w": "Un",
+   "p": 8,
+   "start": 26.425,
+   "end": 26.609
+  },
+  {
+   "w": "ver",
+   "p": 8,
+   "start": 26.609,
+   "end": 26.84
+  },
+  {
+   "w": "ancien,",
+   "p": 8,
+   "start": 26.84,
+   "end": 27.208
+  },
+  {
+   "w": "immense,",
+   "p": 8,
+   "start": 27.208,
+   "end": 27.622
+  },
+  {
+   "w": "capable",
+   "p": 8,
+   "start": 27.622,
+   "end": 28.036
+  },
+  {
+   "w": "de",
+   "p": 8,
+   "start": 28.036,
+   "end": 28.22
+  },
+  {
+   "w": "voir",
+   "p": 8,
+   "start": 28.22,
+   "end": 28.496
+  },
+  {
+   "w": "l'avenir.",
+   "p": 8,
+   "start": 28.496,
+   "end": 28.91
+  },
+  {
+   "w": "Il",
+   "p": 9,
+   "start": 29.07,
+   "end": 29.257
+  },
+  {
+   "w": "vient",
+   "p": 9,
+   "start": 29.257,
+   "end": 29.584
+  },
+  {
+   "w": "ici",
+   "p": 9,
+   "start": 29.584,
+   "end": 29.818
+  },
+  {
+   "w": "pour",
+   "p": 9,
+   "start": 29.818,
+   "end": 30.098
+  },
+  {
+   "w": "mourir.",
+   "p": 9,
+   "start": 30.098,
+   "end": 30.472
+  },
+  {
+   "w": "Son",
+   "p": 9,
+   "start": 30.472,
+   "end": 30.705
+  },
+  {
+   "w": "corps",
+   "p": 9,
+   "start": 30.705,
+   "end": 31.032
+  },
+  {
+   "w": "s'effondre,",
+   "p": 9,
+   "start": 31.032,
+   "end": 31.546
+  },
+  {
+   "w": "et",
+   "p": 9,
+   "start": 31.546,
+   "end": 31.733
+  },
+  {
+   "w": "ses",
+   "p": 9,
+   "start": 31.733,
+   "end": 31.967
+  },
+  {
+   "w": "cendres",
+   "p": 9,
+   "start": 31.967,
+   "end": 32.387
+  },
+  {
+   "w": "tombent",
+   "p": 9,
+   "start": 32.387,
+   "end": 32.808
+  },
+  {
+   "w": "encore",
+   "p": 9,
+   "start": 32.808,
+   "end": 33.181
+  },
+  {
+   "w": "aujourd'hui.",
+   "p": 9,
+   "start": 33.181,
+   "end": 33.742
+  },
+  {
+   "w": "Sauf",
+   "p": 10,
+   "start": 33.902,
+   "end": 34.165
+  },
+  {
+   "w": "qu'il",
+   "p": 10,
+   "start": 34.165,
+   "end": 34.428
+  },
+  {
+   "w": "ne",
+   "p": 10,
+   "start": 34.428,
+   "end": 34.603
+  },
+  {
+   "w": "meurt",
+   "p": 10,
+   "start": 34.603,
+   "end": 34.91
+  },
+  {
+   "w": "pas",
+   "p": 10,
+   "start": 34.91,
+   "end": 35.129
+  },
+  {
+   "w": "vraiment.",
+   "p": 10,
+   "start": 35.129,
+   "end": 35.567
+  },
+  {
+   "w": "De",
+   "p": 10,
+   "start": 35.567,
+   "end": 35.743
+  },
+  {
+   "w": "sa",
+   "p": 10,
+   "start": 35.743,
+   "end": 35.918
+  },
+  {
+   "w": "carcasse",
+   "p": 10,
+   "start": 35.918,
+   "end": 36.356
+  },
+  {
+   "w": "sort",
+   "p": 10,
+   "start": 36.356,
+   "end": 36.619
+  },
+  {
+   "w": "une",
+   "p": 10,
+   "start": 36.619,
+   "end": 36.839
+  },
+  {
+   "w": "forme",
+   "p": 10,
+   "start": 36.839,
+   "end": 37.145
+  },
+  {
+   "w": "minuscule,",
+   "p": 10,
+   "start": 37.145,
+   "end": 37.627
+  },
+  {
+   "w": "toute",
+   "p": 10,
+   "start": 37.627,
+   "end": 37.934
+  },
+  {
+   "w": "blanche.",
+   "p": 10,
+   "start": 37.934,
+   "end": 38.329
+  },
+  {
+   "w": "Le",
+   "p": 11,
+   "start": 38.489,
+   "end": 38.716
+  },
+  {
+   "w": "Roi",
+   "p": 11,
+   "start": 38.716,
+   "end": 39.001
+  },
+  {
+   "w": "P\u00e2le.",
+   "p": 11,
+   "start": 39.001,
+   "end": 39.342
+  },
+  {
+   "w": "Sa",
+   "p": 12,
+   "start": 39.792,
+   "end": 39.972
+  },
+  {
+   "w": "lumi\u00e8re",
+   "p": 12,
+   "start": 39.972,
+   "end": 40.377
+  },
+  {
+   "w": "\u00e9veille",
+   "p": 12,
+   "start": 40.377,
+   "end": 40.782
+  },
+  {
+   "w": "l'esprit",
+   "p": 12,
+   "start": 40.782,
+   "end": 41.187
+  },
+  {
+   "w": "des",
+   "p": 12,
+   "start": 41.187,
+   "end": 41.412
+  },
+  {
+   "w": "insectes.",
+   "p": 12,
+   "start": 41.412,
+   "end": 41.862
+  },
+  {
+   "w": "Pour",
+   "p": 12,
+   "start": 41.862,
+   "end": 42.132
+  },
+  {
+   "w": "la",
+   "p": 12,
+   "start": 42.132,
+   "end": 42.312
+  },
+  {
+   "w": "premi\u00e8re",
+   "p": 12,
+   "start": 42.312,
+   "end": 42.762
+  },
+  {
+   "w": "fois,",
+   "p": 12,
+   "start": 42.762,
+   "end": 43.032
+  },
+  {
+   "w": "ils",
+   "p": 12,
+   "start": 43.032,
+   "end": 43.257
+  },
+  {
+   "w": "pensent.",
+   "p": 12,
+   "start": 43.257,
+   "end": 43.662
+  },
+  {
+   "w": "Alors",
+   "p": 13,
+   "start": 43.822,
+   "end": 44.125
+  },
+  {
+   "w": "ils",
+   "p": 13,
+   "start": 44.125,
+   "end": 44.342
+  },
+  {
+   "w": "le",
+   "p": 13,
+   "start": 44.342,
+   "end": 44.515
+  },
+  {
+   "w": "suivent.",
+   "p": 13,
+   "start": 44.515,
+   "end": 44.906
+  },
+  {
+   "w": "M\u00eame",
+   "p": 13,
+   "start": 44.906,
+   "end": 45.166
+  },
+  {
+   "w": "les",
+   "p": 13,
+   "start": 45.166,
+   "end": 45.383
+  },
+  {
+   "w": "papillons",
+   "p": 13,
+   "start": 45.383,
+   "end": 45.86
+  },
+  {
+   "w": "abandonnent",
+   "p": 13,
+   "start": 45.86,
+   "end": 46.423
+  },
+  {
+   "w": "la",
+   "p": 13,
+   "start": 46.423,
+   "end": 46.597
+  },
+  {
+   "w": "Radiance.",
+   "p": 13,
+   "start": 46.597,
+   "end": 47.03
+  },
+  {
+   "w": "Et",
+   "p": 14,
+   "start": 47.19,
+   "end": 47.336
+  },
+  {
+   "w": "plus",
+   "p": 14,
+   "start": 47.336,
+   "end": 47.553
+  },
+  {
+   "w": "personne",
+   "p": 14,
+   "start": 47.553,
+   "end": 47.916
+  },
+  {
+   "w": "ne",
+   "p": 14,
+   "start": 47.916,
+   "end": 48.061
+  },
+  {
+   "w": "se",
+   "p": 14,
+   "start": 48.061,
+   "end": 48.206
+  },
+  {
+   "w": "souvient",
+   "p": 14,
+   "start": 48.206,
+   "end": 48.569
+  },
+  {
+   "w": "d'elle.",
+   "p": 14,
+   "start": 48.569,
+   "end": 48.823
+  },
+  {
+   "w": "Le",
+   "p": 15,
+   "start": 48.983,
+   "end": 49.141
+  },
+  {
+   "w": "roi",
+   "p": 15,
+   "start": 49.141,
+   "end": 49.34
+  },
+  {
+   "w": "vient",
+   "p": 15,
+   "start": 49.34,
+   "end": 49.617
+  },
+  {
+   "w": "de",
+   "p": 15,
+   "start": 49.617,
+   "end": 49.776
+  },
+  {
+   "w": "cr\u00e9er",
+   "p": 15,
+   "start": 49.776,
+   "end": 50.053
+  },
+  {
+   "w": "un",
+   "p": 15,
+   "start": 50.053,
+   "end": 50.212
+  },
+  {
+   "w": "royaume.",
+   "p": 15,
+   "start": 50.212,
+   "end": 50.569
+  },
+  {
+   "w": "Et",
+   "p": 15,
+   "start": 50.569,
+   "end": 50.727
+  },
+  {
+   "w": "son",
+   "p": 15,
+   "start": 50.727,
+   "end": 50.926
+  },
+  {
+   "w": "pire",
+   "p": 15,
+   "start": 50.926,
+   "end": 51.163
+  },
+  {
+   "w": "ennemi.",
+   "p": 15,
+   "start": 51.163,
+   "end": 51.481
+  },
+  {
+   "w": "Partie",
+   "p": 16,
+   "start": 51.931,
+   "end": 52.315
+  },
+  {
+   "w": "suivante",
+   "p": 16,
+   "start": 52.315,
+   "end": 52.796
+  },
+  {
+   "w": ":",
+   "p": 16,
+   "start": 52.796,
+   "end": 52.892
+  },
+  {
+   "w": "l'\u00e2ge",
+   "p": 16,
+   "start": 52.892,
+   "end": 53.181
+  },
+  {
+   "w": "d'or",
+   "p": 16,
+   "start": 53.181,
+   "end": 53.421
+  },
+  {
+   "w": "d'Hallownest.",
+   "p": 16,
+   "start": 53.421,
+   "end": 54.047
+  }
+ ]
+}

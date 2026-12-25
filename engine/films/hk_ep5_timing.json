@@ -1,0 +1,1237 @@
+{
+ "duration": 54.133208333333336,
+ "phrases": [
+  {
+   "i": 0,
+   "text": "Le Roi P\u00e2le a sacrifi\u00e9 ses propres enfants.",
+   "start": 0.0,
+   "end": 2.172
+  },
+  {
+   "i": 1,
+   "text": "Et ce n'est pas une fa\u00e7on de parler.",
+   "start": 2.332,
+   "end": 3.836
+  },
+  {
+   "i": 2,
+   "text": "Pour cr\u00e9er une prison vivante, il lui faut un \u00eatre n\u00e9 de deux choses : un dieu, et le Vide.",
+   "start": 4.286,
+   "end": 8.964
+  },
+  {
+   "i": 3,
+   "text": "Le dieu, c'est lui, et la Dame Blanche.",
+   "start": 9.124,
+   "end": 10.901
+  },
+  {
+   "i": 4,
+   "text": "Leurs \u0153ufs sont d\u00e9pos\u00e9s tout au fond de l'Ab\u00eeme, dans la mer de t\u00e9n\u00e8bres.",
+   "start": 11.061,
+   "end": 14.41
+  },
+  {
+   "i": 5,
+   "text": "Le Vide s'y infiltre. Et de chaque \u0153uf na\u00eet un R\u00e9ceptacle.",
+   "start": 14.57,
+   "end": 17.685
+  },
+  {
+   "i": 6,
+   "text": "Un petit \u00eatre au masque blanc, au corps fait d'ombre.",
+   "start": 17.845,
+   "end": 20.18
+  },
+  {
+   "i": 7,
+   "text": "La r\u00e8gle, grav\u00e9e par le roi lui-m\u00eame :",
+   "start": 20.63,
+   "end": 22.563
+  },
+  {
+   "i": 8,
+   "text": "Aucun esprit pour penser. Aucune volont\u00e9 \u00e0 briser. Aucune voix pour crier sa souffrance.",
+   "start": 22.723,
+   "end": 27.386
+  },
+  {
+   "i": 9,
+   "text": "Les R\u00e9ceptacles essaient de grimper vers la lumi\u00e8re. Presque tous tombent.",
+   "start": 27.836,
+   "end": 31.417
+  },
+  {
+   "i": 10,
+   "text": "Un seul arrive en haut. Le roi l'emm\u00e8ne.",
+   "start": 31.577,
+   "end": 33.466
+  },
+  {
+   "i": 11,
+   "text": "Et il scelle la porte derri\u00e8re lui.",
+   "start": 33.626,
+   "end": 35.146
+  },
+  {
+   "i": 12,
+   "text": "Juste avant, un autre atteint le bord. Il voit son fr\u00e8re partir. Puis il tombe.",
+   "start": 35.596,
+   "end": 39.824
+  },
+  {
+   "i": 13,
+   "text": "Celui-l\u00e0, c'est notre Chevalier.",
+   "start": 39.984,
+   "end": 41.437
+  },
+  {
+   "i": 14,
+   "text": "L'\u00e9lu grandit au Palais Blanc. On l'appelle le R\u00e9ceptacle Pur.",
+   "start": 41.887,
+   "end": 44.897
+  },
+  {
+   "i": 15,
+   "text": "La Dame Blanche, elle, s'enferme dans ses jardins et s'attache elle-m\u00eame, pour ne plus jamais enfanter.",
+   "start": 45.057,
+   "end": 50.066
+  },
+  {
+   "i": 16,
+   "text": "Il ne manque plus qu'une chose : des verrous.",
+   "start": 50.516,
+   "end": 52.15
+  },
+  {
+   "i": 17,
+   "text": "Partie suivante : les trois R\u00eaveurs.",
+   "start": 52.31,
+   "end": 53.973
+  }
+ ],
+ "words": [
+  {
+   "w": "Le",
+   "p": 0,
+   "start": 0.0,
+   "end": 0.17
+  },
+  {
+   "w": "Roi",
+   "p": 0,
+   "start": 0.17,
+   "end": 0.383
+  },
+  {
+   "w": "P\u00e2le",
+   "p": 0,
+   "start": 0.383,
+   "end": 0.639
+  },
+  {
+   "w": "a",
+   "p": 0,
+   "start": 0.639,
+   "end": 0.766
+  },
+  {
+   "w": "sacrifi\u00e9",
+   "p": 0,
+   "start": 0.766,
+   "end": 1.192
+  },
+  {
+   "w": "ses",
+   "p": 0,
+   "start": 1.192,
+   "end": 1.405
+  },
+  {
+   "w": "propres",
+   "p": 0,
+   "start": 1.405,
+   "end": 1.788
+  },
+  {
+   "w": "enfants.",
+   "p": 0,
+   "start": 1.788,
+   "end": 2.172
+  },
+  {
+   "w": "Et",
+   "p": 1,
+   "start": 2.332,
+   "end": 2.472
+  },
+  {
+   "w": "ce",
+   "p": 1,
+   "start": 2.472,
+   "end": 2.612
+  },
+  {
+   "w": "n'est",
+   "p": 1,
+   "start": 2.612,
+   "end": 2.822
+  },
+  {
+   "w": "pas",
+   "p": 1,
+   "start": 2.822,
+   "end": 2.997
+  },
+  {
+   "w": "une",
+   "p": 1,
+   "start": 2.997,
+   "end": 3.172
+  },
+  {
+   "w": "fa\u00e7on",
+   "p": 1,
+   "start": 3.172,
+   "end": 3.416
+  },
+  {
+   "w": "de",
+   "p": 1,
+   "start": 3.416,
+   "end": 3.556
+  },
+  {
+   "w": "parler.",
+   "p": 1,
+   "start": 3.556,
+   "end": 3.836
+  },
+  {
+   "w": "Pour",
+   "p": 2,
+   "start": 4.286,
+   "end": 4.546
+  },
+  {
+   "w": "cr\u00e9er",
+   "p": 2,
+   "start": 4.546,
+   "end": 4.849
+  },
+  {
+   "w": "une",
+   "p": 2,
+   "start": 4.849,
+   "end": 5.066
+  },
+  {
+   "w": "prison",
+   "p": 2,
+   "start": 5.066,
+   "end": 5.412
+  },
+  {
+   "w": "vivante,",
+   "p": 2,
+   "start": 5.412,
+   "end": 5.802
+  },
+  {
+   "w": "il",
+   "p": 2,
+   "start": 5.802,
+   "end": 5.975
+  },
+  {
+   "w": "lui",
+   "p": 2,
+   "start": 5.975,
+   "end": 6.192
+  },
+  {
+   "w": "faut",
+   "p": 2,
+   "start": 6.192,
+   "end": 6.452
+  },
+  {
+   "w": "un",
+   "p": 2,
+   "start": 6.452,
+   "end": 6.625
+  },
+  {
+   "w": "\u00eatre",
+   "p": 2,
+   "start": 6.625,
+   "end": 6.885
+  },
+  {
+   "w": "n\u00e9",
+   "p": 2,
+   "start": 6.885,
+   "end": 7.058
+  },
+  {
+   "w": "de",
+   "p": 2,
+   "start": 7.058,
+   "end": 7.231
+  },
+  {
+   "w": "deux",
+   "p": 2,
+   "start": 7.231,
+   "end": 7.491
+  },
+  {
+   "w": "choses",
+   "p": 2,
+   "start": 7.491,
+   "end": 7.838
+  },
+  {
+   "w": ":",
+   "p": 2,
+   "start": 7.838,
+   "end": 7.924
+  },
+  {
+   "w": "un",
+   "p": 2,
+   "start": 7.924,
+   "end": 8.098
+  },
+  {
+   "w": "dieu,",
+   "p": 2,
+   "start": 8.098,
+   "end": 8.357
+  },
+  {
+   "w": "et",
+   "p": 2,
+   "start": 8.357,
+   "end": 8.531
+  },
+  {
+   "w": "le",
+   "p": 2,
+   "start": 8.531,
+   "end": 8.704
+  },
+  {
+   "w": "Vide.",
+   "p": 2,
+   "start": 8.704,
+   "end": 8.964
+  },
+  {
+   "w": "Le",
+   "p": 3,
+   "start": 9.124,
+   "end": 9.285
+  },
+  {
+   "w": "dieu,",
+   "p": 3,
+   "start": 9.285,
+   "end": 9.528
+  },
+  {
+   "w": "c'est",
+   "p": 3,
+   "start": 9.528,
+   "end": 9.77
+  },
+  {
+   "w": "lui,",
+   "p": 3,
+   "start": 9.77,
+   "end": 9.972
+  },
+  {
+   "w": "et",
+   "p": 3,
+   "start": 9.972,
+   "end": 10.133
+  },
+  {
+   "w": "la",
+   "p": 3,
+   "start": 10.133,
+   "end": 10.295
+  },
+  {
+   "w": "Dame",
+   "p": 3,
+   "start": 10.295,
+   "end": 10.537
+  },
+  {
+   "w": "Blanche.",
+   "p": 3,
+   "start": 10.537,
+   "end": 10.901
+  },
+  {
+   "w": "Leurs",
+   "p": 4,
+   "start": 11.061,
+   "end": 11.34
+  },
+  {
+   "w": "\u0153ufs",
+   "p": 4,
+   "start": 11.34,
+   "end": 11.539
+  },
+  {
+   "w": "sont",
+   "p": 4,
+   "start": 11.539,
+   "end": 11.778
+  },
+  {
+   "w": "d\u00e9pos\u00e9s",
+   "p": 4,
+   "start": 11.778,
+   "end": 12.137
+  },
+  {
+   "w": "tout",
+   "p": 4,
+   "start": 12.137,
+   "end": 12.377
+  },
+  {
+   "w": "au",
+   "p": 4,
+   "start": 12.377,
+   "end": 12.536
+  },
+  {
+   "w": "fond",
+   "p": 4,
+   "start": 12.536,
+   "end": 12.775
+  },
+  {
+   "w": "de",
+   "p": 4,
+   "start": 12.775,
+   "end": 12.935
+  },
+  {
+   "w": "l'Ab\u00eeme,",
+   "p": 4,
+   "start": 12.935,
+   "end": 13.254
+  },
+  {
+   "w": "dans",
+   "p": 4,
+   "start": 13.254,
+   "end": 13.493
+  },
+  {
+   "w": "la",
+   "p": 4,
+   "start": 13.493,
+   "end": 13.653
+  },
+  {
+   "w": "mer",
+   "p": 4,
+   "start": 13.653,
+   "end": 13.852
+  },
+  {
+   "w": "de",
+   "p": 4,
+   "start": 13.852,
+   "end": 14.011
+  },
+  {
+   "w": "t\u00e9n\u00e8bres.",
+   "p": 4,
+   "start": 14.011,
+   "end": 14.41
+  },
+  {
+   "w": "Le",
+   "p": 5,
+   "start": 14.57,
+   "end": 14.759
+  },
+  {
+   "w": "Vide",
+   "p": 5,
+   "start": 14.759,
+   "end": 15.042
+  },
+  {
+   "w": "s'y",
+   "p": 5,
+   "start": 15.042,
+   "end": 15.231
+  },
+  {
+   "w": "infiltre.",
+   "p": 5,
+   "start": 15.231,
+   "end": 15.703
+  },
+  {
+   "w": "Et",
+   "p": 5,
+   "start": 15.703,
+   "end": 15.892
+  },
+  {
+   "w": "de",
+   "p": 5,
+   "start": 15.892,
+   "end": 16.081
+  },
+  {
+   "w": "chaque",
+   "p": 5,
+   "start": 16.081,
+   "end": 16.458
+  },
+  {
+   "w": "\u0153uf",
+   "p": 5,
+   "start": 16.458,
+   "end": 16.647
+  },
+  {
+   "w": "na\u00eet",
+   "p": 5,
+   "start": 16.647,
+   "end": 16.93
+  },
+  {
+   "w": "un",
+   "p": 5,
+   "start": 16.93,
+   "end": 17.119
+  },
+  {
+   "w": "R\u00e9ceptacle.",
+   "p": 5,
+   "start": 17.119,
+   "end": 17.685
+  },
+  {
+   "w": "Un",
+   "p": 6,
+   "start": 17.845,
+   "end": 17.998
+  },
+  {
+   "w": "petit",
+   "p": 6,
+   "start": 17.998,
+   "end": 18.266
+  },
+  {
+   "w": "\u00eatre",
+   "p": 6,
+   "start": 18.266,
+   "end": 18.496
+  },
+  {
+   "w": "au",
+   "p": 6,
+   "start": 18.496,
+   "end": 18.649
+  },
+  {
+   "w": "masque",
+   "p": 6,
+   "start": 18.649,
+   "end": 18.955
+  },
+  {
+   "w": "blanc,",
+   "p": 6,
+   "start": 18.955,
+   "end": 19.223
+  },
+  {
+   "w": "au",
+   "p": 6,
+   "start": 19.223,
+   "end": 19.376
+  },
+  {
+   "w": "corps",
+   "p": 6,
+   "start": 19.376,
+   "end": 19.644
+  },
+  {
+   "w": "fait",
+   "p": 6,
+   "start": 19.644,
+   "end": 19.874
+  },
+  {
+   "w": "d'ombre.",
+   "p": 6,
+   "start": 19.874,
+   "end": 20.18
+  },
+  {
+   "w": "La",
+   "p": 7,
+   "start": 20.63,
+   "end": 20.806
+  },
+  {
+   "w": "r\u00e8gle,",
+   "p": 7,
+   "start": 20.806,
+   "end": 21.113
+  },
+  {
+   "w": "grav\u00e9e",
+   "p": 7,
+   "start": 21.113,
+   "end": 21.465
+  },
+  {
+   "w": "par",
+   "p": 7,
+   "start": 21.465,
+   "end": 21.685
+  },
+  {
+   "w": "le",
+   "p": 7,
+   "start": 21.685,
+   "end": 21.86
+  },
+  {
+   "w": "roi",
+   "p": 7,
+   "start": 21.86,
+   "end": 22.08
+  },
+  {
+   "w": "lui-m\u00eame",
+   "p": 7,
+   "start": 22.08,
+   "end": 22.475
+  },
+  {
+   "w": ":",
+   "p": 7,
+   "start": 22.475,
+   "end": 22.563
+  },
+  {
+   "w": "Aucun",
+   "p": 8,
+   "start": 22.723,
+   "end": 23.05
+  },
+  {
+   "w": "esprit",
+   "p": 8,
+   "start": 23.05,
+   "end": 23.423
+  },
+  {
+   "w": "pour",
+   "p": 8,
+   "start": 23.423,
+   "end": 23.702
+  },
+  {
+   "w": "penser.",
+   "p": 8,
+   "start": 23.702,
+   "end": 24.075
+  },
+  {
+   "w": "Aucune",
+   "p": 8,
+   "start": 24.075,
+   "end": 24.448
+  },
+  {
+   "w": "volont\u00e9",
+   "p": 8,
+   "start": 24.448,
+   "end": 24.868
+  },
+  {
+   "w": "\u00e0",
+   "p": 8,
+   "start": 24.868,
+   "end": 25.008
+  },
+  {
+   "w": "briser.",
+   "p": 8,
+   "start": 25.008,
+   "end": 25.381
+  },
+  {
+   "w": "Aucune",
+   "p": 8,
+   "start": 25.381,
+   "end": 25.754
+  },
+  {
+   "w": "voix",
+   "p": 8,
+   "start": 25.754,
+   "end": 26.033
+  },
+  {
+   "w": "pour",
+   "p": 8,
+   "start": 26.033,
+   "end": 26.313
+  },
+  {
+   "w": "crier",
+   "p": 8,
+   "start": 26.313,
+   "end": 26.64
+  },
+  {
+   "w": "sa",
+   "p": 8,
+   "start": 26.64,
+   "end": 26.826
+  },
+  {
+   "w": "souffrance.",
+   "p": 8,
+   "start": 26.826,
+   "end": 27.386
+  },
+  {
+   "w": "Les",
+   "p": 9,
+   "start": 27.836,
+   "end": 28.049
+  },
+  {
+   "w": "R\u00e9ceptacles",
+   "p": 9,
+   "start": 28.049,
+   "end": 28.603
+  },
+  {
+   "w": "essaient",
+   "p": 9,
+   "start": 28.603,
+   "end": 29.029
+  },
+  {
+   "w": "de",
+   "p": 9,
+   "start": 29.029,
+   "end": 29.2
+  },
+  {
+   "w": "grimper",
+   "p": 9,
+   "start": 29.2,
+   "end": 29.584
+  },
+  {
+   "w": "vers",
+   "p": 9,
+   "start": 29.584,
+   "end": 29.839
+  },
+  {
+   "w": "la",
+   "p": 9,
+   "start": 29.839,
+   "end": 30.01
+  },
+  {
+   "w": "lumi\u00e8re.",
+   "p": 9,
+   "start": 30.01,
+   "end": 30.394
+  },
+  {
+   "w": "Presque",
+   "p": 9,
+   "start": 30.394,
+   "end": 30.777
+  },
+  {
+   "w": "tous",
+   "p": 9,
+   "start": 30.777,
+   "end": 31.033
+  },
+  {
+   "w": "tombent.",
+   "p": 9,
+   "start": 31.033,
+   "end": 31.417
+  },
+  {
+   "w": "Un",
+   "p": 10,
+   "start": 31.577,
+   "end": 31.741
+  },
+  {
+   "w": "seul",
+   "p": 10,
+   "start": 31.741,
+   "end": 31.988
+  },
+  {
+   "w": "arrive",
+   "p": 10,
+   "start": 31.988,
+   "end": 32.316
+  },
+  {
+   "w": "en",
+   "p": 10,
+   "start": 32.316,
+   "end": 32.48
+  },
+  {
+   "w": "haut.",
+   "p": 10,
+   "start": 32.48,
+   "end": 32.727
+  },
+  {
+   "w": "Le",
+   "p": 10,
+   "start": 32.727,
+   "end": 32.891
+  },
+  {
+   "w": "roi",
+   "p": 10,
+   "start": 32.891,
+   "end": 33.096
+  },
+  {
+   "w": "l'emm\u00e8ne.",
+   "p": 10,
+   "start": 33.096,
+   "end": 33.466
+  },
+  {
+   "w": "Et",
+   "p": 11,
+   "start": 33.626,
+   "end": 33.771
+  },
+  {
+   "w": "il",
+   "p": 11,
+   "start": 33.771,
+   "end": 33.916
+  },
+  {
+   "w": "scelle",
+   "p": 11,
+   "start": 33.916,
+   "end": 34.205
+  },
+  {
+   "w": "la",
+   "p": 11,
+   "start": 34.205,
+   "end": 34.35
+  },
+  {
+   "w": "porte",
+   "p": 11,
+   "start": 34.35,
+   "end": 34.603
+  },
+  {
+   "w": "derri\u00e8re",
+   "p": 11,
+   "start": 34.603,
+   "end": 34.965
+  },
+  {
+   "w": "lui.",
+   "p": 11,
+   "start": 34.965,
+   "end": 35.146
+  },
+  {
+   "w": "Juste",
+   "p": 12,
+   "start": 35.596,
+   "end": 35.921
+  },
+  {
+   "w": "avant,",
+   "p": 12,
+   "start": 35.921,
+   "end": 36.247
+  },
+  {
+   "w": "un",
+   "p": 12,
+   "start": 36.247,
+   "end": 36.433
+  },
+  {
+   "w": "autre",
+   "p": 12,
+   "start": 36.433,
+   "end": 36.758
+  },
+  {
+   "w": "atteint",
+   "p": 12,
+   "start": 36.758,
+   "end": 37.176
+  },
+  {
+   "w": "le",
+   "p": 12,
+   "start": 37.176,
+   "end": 37.362
+  },
+  {
+   "w": "bord.",
+   "p": 12,
+   "start": 37.362,
+   "end": 37.641
+  },
+  {
+   "w": "Il",
+   "p": 12,
+   "start": 37.641,
+   "end": 37.826
+  },
+  {
+   "w": "voit",
+   "p": 12,
+   "start": 37.826,
+   "end": 38.105
+  },
+  {
+   "w": "son",
+   "p": 12,
+   "start": 38.105,
+   "end": 38.338
+  },
+  {
+   "w": "fr\u00e8re",
+   "p": 12,
+   "start": 38.338,
+   "end": 38.663
+  },
+  {
+   "w": "partir.",
+   "p": 12,
+   "start": 38.663,
+   "end": 39.034
+  },
+  {
+   "w": "Puis",
+   "p": 12,
+   "start": 39.034,
+   "end": 39.313
+  },
+  {
+   "w": "il",
+   "p": 12,
+   "start": 39.313,
+   "end": 39.499
+  },
+  {
+   "w": "tombe.",
+   "p": 12,
+   "start": 39.499,
+   "end": 39.824
+  },
+  {
+   "w": "Celui-l\u00e0,",
+   "p": 13,
+   "start": 39.984,
+   "end": 40.381
+  },
+  {
+   "w": "c'est",
+   "p": 13,
+   "start": 40.381,
+   "end": 40.645
+  },
+  {
+   "w": "notre",
+   "p": 13,
+   "start": 40.645,
+   "end": 40.953
+  },
+  {
+   "w": "Chevalier.",
+   "p": 13,
+   "start": 40.953,
+   "end": 41.437
+  },
+  {
+   "w": "L'\u00e9lu",
+   "p": 14,
+   "start": 41.887,
+   "end": 42.149
+  },
+  {
+   "w": "grandit",
+   "p": 14,
+   "start": 42.149,
+   "end": 42.541
+  },
+  {
+   "w": "au",
+   "p": 14,
+   "start": 42.541,
+   "end": 42.716
+  },
+  {
+   "w": "Palais",
+   "p": 14,
+   "start": 42.716,
+   "end": 43.065
+  },
+  {
+   "w": "Blanc.",
+   "p": 14,
+   "start": 43.065,
+   "end": 43.37
+  },
+  {
+   "w": "On",
+   "p": 14,
+   "start": 43.37,
+   "end": 43.545
+  },
+  {
+   "w": "l'appelle",
+   "p": 14,
+   "start": 43.545,
+   "end": 43.981
+  },
+  {
+   "w": "le",
+   "p": 14,
+   "start": 43.981,
+   "end": 44.156
+  },
+  {
+   "w": "R\u00e9ceptacle",
+   "p": 14,
+   "start": 44.156,
+   "end": 44.679
+  },
+  {
+   "w": "Pur.",
+   "p": 14,
+   "start": 44.679,
+   "end": 44.897
+  },
+  {
+   "w": "La",
+   "p": 15,
+   "start": 45.057,
+   "end": 45.234
+  },
+  {
+   "w": "Dame",
+   "p": 15,
+   "start": 45.234,
+   "end": 45.5
+  },
+  {
+   "w": "Blanche,",
+   "p": 15,
+   "start": 45.5,
+   "end": 45.899
+  },
+  {
+   "w": "elle,",
+   "p": 15,
+   "start": 45.899,
+   "end": 46.165
+  },
+  {
+   "w": "s'enferme",
+   "p": 15,
+   "start": 46.165,
+   "end": 46.608
+  },
+  {
+   "w": "dans",
+   "p": 15,
+   "start": 46.608,
+   "end": 46.874
+  },
+  {
+   "w": "ses",
+   "p": 15,
+   "start": 46.874,
+   "end": 47.096
+  },
+  {
+   "w": "jardins",
+   "p": 15,
+   "start": 47.096,
+   "end": 47.495
+  },
+  {
+   "w": "et",
+   "p": 15,
+   "start": 47.495,
+   "end": 47.672
+  },
+  {
+   "w": "s'attache",
+   "p": 15,
+   "start": 47.672,
+   "end": 48.115
+  },
+  {
+   "w": "elle-m\u00eame,",
+   "p": 15,
+   "start": 48.115,
+   "end": 48.559
+  },
+  {
+   "w": "pour",
+   "p": 15,
+   "start": 48.559,
+   "end": 48.825
+  },
+  {
+   "w": "ne",
+   "p": 15,
+   "start": 48.825,
+   "end": 49.002
+  },
+  {
+   "w": "plus",
+   "p": 15,
+   "start": 49.002,
+   "end": 49.268
+  },
+  {
+   "w": "jamais",
+   "p": 15,
+   "start": 49.268,
+   "end": 49.622
+  },
+  {
+   "w": "enfanter.",
+   "p": 15,
+   "start": 49.622,
+   "end": 50.066
+  },
+  {
+   "w": "Il",
+   "p": 16,
+   "start": 50.516,
+   "end": 50.641
+  },
+  {
+   "w": "ne",
+   "p": 16,
+   "start": 50.641,
+   "end": 50.767
+  },
+  {
+   "w": "manque",
+   "p": 16,
+   "start": 50.767,
+   "end": 51.018
+  },
+  {
+   "w": "plus",
+   "p": 16,
+   "start": 51.018,
+   "end": 51.207
+  },
+  {
+   "w": "qu'une",
+   "p": 16,
+   "start": 51.207,
+   "end": 51.427
+  },
+  {
+   "w": "chose",
+   "p": 16,
+   "start": 51.427,
+   "end": 51.647
+  },
+  {
+   "w": ":",
+   "p": 16,
+   "start": 51.647,
+   "end": 51.71
+  },
+  {
+   "w": "des",
+   "p": 16,
+   "start": 51.71,
+   "end": 51.867
+  },
+  {
+   "w": "verrous.",
+   "p": 16,
+   "start": 51.867,
+   "end": 52.15
+  },
+  {
+   "w": "Partie",
+   "p": 17,
+   "start": 52.31,
+   "end": 52.634
+  },
+  {
+   "w": "suivante",
+   "p": 17,
+   "start": 52.634,
+   "end": 53.04
+  },
+  {
+   "w": ":",
+   "p": 17,
+   "start": 53.04,
+   "end": 53.121
+  },
+  {
+   "w": "les",
+   "p": 17,
+   "start": 53.121,
+   "end": 53.324
+  },
+  {
+   "w": "trois",
+   "p": 17,
+   "start": 53.324,
+   "end": 53.608
+  },
+  {
+   "w": "R\u00eaveurs.",
+   "p": 17,
+   "start": 53.608,
+   "end": 53.973
+  }
+ ]
+}

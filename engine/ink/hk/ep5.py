@@ -1,0 +1,6 @@
+# HOLLOW KNIGHT — LE LORE, partie 5/10 (FR). Ligne = texte affiché, ou (texte affiché, texte prononcé).
+LINES=['Le Roi Pâle a sacrifié ses propres enfants.', "Et ce n'est pas une façon de parler.", 'Pour créer une prison vivante, il lui faut un être né de deux choses : un dieu, et le Vide.', "Le dieu, c'est lui, et la Dame Blanche.", "Leurs œufs sont déposés tout au fond de l'Abîme, dans la mer de ténèbres.", "Le Vide s'y infiltre. Et de chaque œuf naît un Réceptacle.", "Un petit être au masque blanc, au corps fait d'ombre.", 'La règle, gravée par le roi lui-même :', 'Aucun esprit pour penser. Aucune volonté à briser. Aucune voix pour crier sa souffrance.', 'Les Réceptacles essaient de grimper vers la lumière. Presque tous tombent.', "Un seul arrive en haut. Le roi l'emmène.", 'Et il scelle la porte derrière lui.', 'Juste avant, un autre atteint le bord. Il voit son frère partir. Puis il tombe.', "Celui-là, c'est notre Chevalier.", "L'élu grandit au Palais Blanc. On l'appelle le Réceptacle Pur.", "La Dame Blanche, elle, s'enferme dans ses jardins et s'attache elle-même, pour ne plus jamais enfanter.", "Il ne manque plus qu'une chose : des verrous.", 'Partie suivante : les trois Rêveurs.']
+LONG=[1, 6, 8, 11, 13, 15]
+BOOM=[0, 11, 13]
+THUD=[8]
+PLING=[5, 10, 14]

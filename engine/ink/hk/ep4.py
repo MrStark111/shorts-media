@@ -1,0 +1,6 @@
+# HOLLOW KNIGHT — LE LORE, partie 4/10 (FR). Ligne = texte affiché, ou (texte affiché, texte prononcé).
+LINES=['Cette lumière orange a détruit un royaume entier.', 'Et elle a commencé par un simple rêve.', 'Souviens-toi : la Radiance, la déesse oubliée.', "Tant qu'on se souvient d'elle, même un tout petit peu, elle existe.", "Alors elle s'infiltre dans les rêves des insectes. Une voix. Une lumière. Qui leur promet de ne faire plus qu'un avec elle.", "Ceux qui l'écoutent trop longtemps perdent l'esprit.", 'Leurs yeux deviennent orange. Leur corps gonfle, plus fort, plus violent.', 'Et même morts, ils se relèvent.', 'Les mineurs continuent de creuser sans savoir pourquoi. Les gardes attaquent tout ce qui bouge.', "Les savants du Sanctuaire des Âmes essaient de la combattre avec l'âme des autres. Ils deviennent des monstres.", 'Le Roi Pâle comprend alors le problème.', 'On ne peut pas tuer une déesse qui vit dans les rêves.', "Mais on peut peut-être l'enfermer.", "Il lui faut une prison vivante. Sans esprit, sans rêves. Où elle n'aura rien à corrompre.", 'Et la seule matière capable de ça dort tout au fond du royaume.', 'Le Vide.', "Partie suivante : les enfants de l'Abîme."]
+LONG=[1, 3, 7, 9, 12, 15]
+BOOM=[0, 7, 15]
+THUD=[11]
+PLING=[2, 12]

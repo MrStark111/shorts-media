@@ -1,0 +1,1303 @@
+{
+ "duration": 59.54929166666667,
+ "phrases": [
+  {
+   "i": 0,
+   "text": "Un petit \u00eatre sans voix va tuer trois gardiens endormis.",
+   "start": 0.0,
+   "end": 2.964
+  },
+  {
+   "i": 1,
+   "text": "Et c'est exactement ce qu'il fallait faire.",
+   "start": 3.124,
+   "end": 4.998
+  },
+  {
+   "i": 2,
+   "text": "Le Chevalier arrive \u00e0 Dirtmouth, un village presque vide, au-dessus des ruines.",
+   "start": 5.448,
+   "end": 9.378
+  },
+  {
+   "i": 3,
+   "text": "Il descend. Et tr\u00e8s vite, quelqu'un lui barre la route : Hornet.",
+   "start": 9.538,
+   "end": 12.421
+  },
+  {
+   "i": 4,
+   "text": "Elle le teste. Elle a reconnu ce qu'il est.",
+   "start": 12.581,
+   "end": 14.509
+  },
+  {
+   "i": 5,
+   "text": "Plus bas, il croise Quirrel, attir\u00e9 vers le royaume sans savoir pourquoi.",
+   "start": 14.959,
+   "end": 18.674
+  },
+  {
+   "i": 6,
+   "text": "Puis les R\u00eaveurs l'aspirent dans un songe pour l'arr\u00eater. Une vieille papillon le sauve : la Voyante.",
+   "start": 18.834,
+   "end": 23.801
+  },
+  {
+   "i": 7,
+   "text": "La derni\u00e8re de son peuple. Celui qui avait oubli\u00e9 la Radiance.",
+   "start": 23.961,
+   "end": 27.272
+  },
+  {
+   "i": 8,
+   "text": "Elle lui offre l'Aiguillon Onirique. Une lame qui tranche le voile entre le monde et les r\u00eaves.",
+   "start": 27.722,
+   "end": 32.306
+  },
+  {
+   "i": 9,
+   "text": "Avec \u00e7a, il peut entrer dans le r\u00eave des gardiens. Et les tuer.",
+   "start": 32.466,
+   "end": 35.279
+  },
+  {
+   "i": 10,
+   "text": "Lurien, dans sa tour. Herrah, au fond de son nid. Monomon, dans son bassin, que Quirrel ouvre lui-m\u00eame.",
+   "start": 35.729,
+   "end": 40.892
+  },
+  {
+   "i": 11,
+   "text": "Aux confins du royaume, sur les cendres du Wyrm, Hornet l'affronte une derni\u00e8re fois.",
+   "start": 41.052,
+   "end": 45.447
+  },
+  {
+   "i": 12,
+   "text": "Puis elle le laisse prendre la Marque du Roi. La cl\u00e9 de l'Ab\u00eeme.",
+   "start": 45.607,
+   "end": 48.489
+  },
+  {
+   "i": 13,
+   "text": "Les trois sceaux sont bris\u00e9s. La porte de l'\u0152uf Noir s'ouvre.",
+   "start": 48.939,
+   "end": 51.887
+  },
+  {
+   "i": 14,
+   "text": "\u00c0 l'int\u00e9rieur, encha\u00een\u00e9, infect\u00e9, m\u00e9connaissable : son fr\u00e8re.",
+   "start": 52.047,
+   "end": 55.225
+  },
+  {
+   "i": 15,
+   "text": "Et il y a trois fa\u00e7ons de finir cette histoire.",
+   "start": 55.675,
+   "end": 57.702
+  },
+  {
+   "i": 16,
+   "text": "Partie suivante : les fins.",
+   "start": 58.152,
+   "end": 59.389
+  }
+ ],
+ "words": [
+  {
+   "w": "Un",
+   "p": 0,
+   "start": 0.0,
+   "end": 0.18
+  },
+  {
+   "w": "petit",
+   "p": 0,
+   "start": 0.18,
+   "end": 0.494
+  },
+  {
+   "w": "\u00eatre",
+   "p": 0,
+   "start": 0.494,
+   "end": 0.763
+  },
+  {
+   "w": "sans",
+   "p": 0,
+   "start": 0.763,
+   "end": 1.033
+  },
+  {
+   "w": "voix",
+   "p": 0,
+   "start": 1.033,
+   "end": 1.302
+  },
+  {
+   "w": "va",
+   "p": 0,
+   "start": 1.302,
+   "end": 1.482
+  },
+  {
+   "w": "tuer",
+   "p": 0,
+   "start": 1.482,
+   "end": 1.751
+  },
+  {
+   "w": "trois",
+   "p": 0,
+   "start": 1.751,
+   "end": 2.066
+  },
+  {
+   "w": "gardiens",
+   "p": 0,
+   "start": 2.066,
+   "end": 2.515
+  },
+  {
+   "w": "endormis.",
+   "p": 0,
+   "start": 2.515,
+   "end": 2.964
+  },
+  {
+   "w": "Et",
+   "p": 1,
+   "start": 3.124,
+   "end": 3.28
+  },
+  {
+   "w": "c'est",
+   "p": 1,
+   "start": 3.28,
+   "end": 3.514
+  },
+  {
+   "w": "exactement",
+   "p": 1,
+   "start": 3.514,
+   "end": 3.983
+  },
+  {
+   "w": "ce",
+   "p": 1,
+   "start": 3.983,
+   "end": 4.139
+  },
+  {
+   "w": "qu'il",
+   "p": 1,
+   "start": 4.139,
+   "end": 4.374
+  },
+  {
+   "w": "fallait",
+   "p": 1,
+   "start": 4.374,
+   "end": 4.725
+  },
+  {
+   "w": "faire.",
+   "p": 1,
+   "start": 4.725,
+   "end": 4.998
+  },
+  {
+   "w": "Le",
+   "p": 2,
+   "start": 5.448,
+   "end": 5.627
+  },
+  {
+   "w": "Chevalier",
+   "p": 2,
+   "start": 5.627,
+   "end": 6.118
+  },
+  {
+   "w": "arrive",
+   "p": 2,
+   "start": 6.118,
+   "end": 6.475
+  },
+  {
+   "w": "\u00e0",
+   "p": 2,
+   "start": 6.475,
+   "end": 6.609
+  },
+  {
+   "w": "Dirtmouth,",
+   "p": 2,
+   "start": 6.609,
+   "end": 7.101
+  },
+  {
+   "w": "un",
+   "p": 2,
+   "start": 7.101,
+   "end": 7.279
+  },
+  {
+   "w": "village",
+   "p": 2,
+   "start": 7.279,
+   "end": 7.681
+  },
+  {
+   "w": "presque",
+   "p": 2,
+   "start": 7.681,
+   "end": 8.083
+  },
+  {
+   "w": "vide,",
+   "p": 2,
+   "start": 8.083,
+   "end": 8.351
+  },
+  {
+   "w": "au-dessus",
+   "p": 2,
+   "start": 8.351,
+   "end": 8.797
+  },
+  {
+   "w": "des",
+   "p": 2,
+   "start": 8.797,
+   "end": 9.021
+  },
+  {
+   "w": "ruines.",
+   "p": 2,
+   "start": 9.021,
+   "end": 9.378
+  },
+  {
+   "w": "Il",
+   "p": 3,
+   "start": 9.538,
+   "end": 9.698
+  },
+  {
+   "w": "descend.",
+   "p": 3,
+   "start": 9.698,
+   "end": 10.058
+  },
+  {
+   "w": "Et",
+   "p": 3,
+   "start": 10.058,
+   "end": 10.218
+  },
+  {
+   "w": "tr\u00e8s",
+   "p": 3,
+   "start": 10.218,
+   "end": 10.459
+  },
+  {
+   "w": "vite,",
+   "p": 3,
+   "start": 10.459,
+   "end": 10.699
+  },
+  {
+   "w": "quelqu'un",
+   "p": 3,
+   "start": 10.699,
+   "end": 11.099
+  },
+  {
+   "w": "lui",
+   "p": 3,
+   "start": 11.099,
+   "end": 11.299
+  },
+  {
+   "w": "barre",
+   "p": 3,
+   "start": 11.299,
+   "end": 11.58
+  },
+  {
+   "w": "la",
+   "p": 3,
+   "start": 11.58,
+   "end": 11.74
+  },
+  {
+   "w": "route",
+   "p": 3,
+   "start": 11.74,
+   "end": 12.02
+  },
+  {
+   "w": ":",
+   "p": 3,
+   "start": 12.02,
+   "end": 12.1
+  },
+  {
+   "w": "Hornet.",
+   "p": 3,
+   "start": 12.1,
+   "end": 12.421
+  },
+  {
+   "w": "Elle",
+   "p": 4,
+   "start": 12.581,
+   "end": 12.812
+  },
+  {
+   "w": "le",
+   "p": 4,
+   "start": 12.812,
+   "end": 12.966
+  },
+  {
+   "w": "teste.",
+   "p": 4,
+   "start": 12.966,
+   "end": 13.236
+  },
+  {
+   "w": "Elle",
+   "p": 4,
+   "start": 13.236,
+   "end": 13.467
+  },
+  {
+   "w": "a",
+   "p": 4,
+   "start": 13.467,
+   "end": 13.583
+  },
+  {
+   "w": "reconnu",
+   "p": 4,
+   "start": 13.583,
+   "end": 13.93
+  },
+  {
+   "w": "ce",
+   "p": 4,
+   "start": 13.93,
+   "end": 14.084
+  },
+  {
+   "w": "qu'il",
+   "p": 4,
+   "start": 14.084,
+   "end": 14.316
+  },
+  {
+   "w": "est.",
+   "p": 4,
+   "start": 14.316,
+   "end": 14.509
+  },
+  {
+   "w": "Plus",
+   "p": 5,
+   "start": 14.959,
+   "end": 15.227
+  },
+  {
+   "w": "bas,",
+   "p": 5,
+   "start": 15.227,
+   "end": 15.451
+  },
+  {
+   "w": "il",
+   "p": 5,
+   "start": 15.451,
+   "end": 15.63
+  },
+  {
+   "w": "croise",
+   "p": 5,
+   "start": 15.63,
+   "end": 15.988
+  },
+  {
+   "w": "Quirrel,",
+   "p": 5,
+   "start": 15.988,
+   "end": 16.391
+  },
+  {
+   "w": "attir\u00e9",
+   "p": 5,
+   "start": 16.391,
+   "end": 16.749
+  },
+  {
+   "w": "vers",
+   "p": 5,
+   "start": 16.749,
+   "end": 17.018
+  },
+  {
+   "w": "le",
+   "p": 5,
+   "start": 17.018,
+   "end": 17.197
+  },
+  {
+   "w": "royaume",
+   "p": 5,
+   "start": 17.197,
+   "end": 17.6
+  },
+  {
+   "w": "sans",
+   "p": 5,
+   "start": 17.6,
+   "end": 17.869
+  },
+  {
+   "w": "savoir",
+   "p": 5,
+   "start": 17.869,
+   "end": 18.227
+  },
+  {
+   "w": "pourquoi.",
+   "p": 5,
+   "start": 18.227,
+   "end": 18.674
+  },
+  {
+   "w": "Puis",
+   "p": 6,
+   "start": 18.834,
+   "end": 19.096
+  },
+  {
+   "w": "les",
+   "p": 6,
+   "start": 19.096,
+   "end": 19.314
+  },
+  {
+   "w": "R\u00eaveurs",
+   "p": 6,
+   "start": 19.314,
+   "end": 19.706
+  },
+  {
+   "w": "l'aspirent",
+   "p": 6,
+   "start": 19.706,
+   "end": 20.185
+  },
+  {
+   "w": "dans",
+   "p": 6,
+   "start": 20.185,
+   "end": 20.446
+  },
+  {
+   "w": "un",
+   "p": 6,
+   "start": 20.446,
+   "end": 20.621
+  },
+  {
+   "w": "songe",
+   "p": 6,
+   "start": 20.621,
+   "end": 20.926
+  },
+  {
+   "w": "pour",
+   "p": 6,
+   "start": 20.926,
+   "end": 21.187
+  },
+  {
+   "w": "l'arr\u00eater.",
+   "p": 6,
+   "start": 21.187,
+   "end": 21.623
+  },
+  {
+   "w": "Une",
+   "p": 6,
+   "start": 21.623,
+   "end": 21.841
+  },
+  {
+   "w": "vieille",
+   "p": 6,
+   "start": 21.841,
+   "end": 22.233
+  },
+  {
+   "w": "papillon",
+   "p": 6,
+   "start": 22.233,
+   "end": 22.668
+  },
+  {
+   "w": "le",
+   "p": 6,
+   "start": 22.668,
+   "end": 22.843
+  },
+  {
+   "w": "sauve",
+   "p": 6,
+   "start": 22.843,
+   "end": 23.148
+  },
+  {
+   "w": ":",
+   "p": 6,
+   "start": 23.148,
+   "end": 23.235
+  },
+  {
+   "w": "la",
+   "p": 6,
+   "start": 23.235,
+   "end": 23.409
+  },
+  {
+   "w": "Voyante.",
+   "p": 6,
+   "start": 23.409,
+   "end": 23.801
+  },
+  {
+   "w": "La",
+   "p": 7,
+   "start": 23.961,
+   "end": 24.145
+  },
+  {
+   "w": "derni\u00e8re",
+   "p": 7,
+   "start": 24.145,
+   "end": 24.605
+  },
+  {
+   "w": "de",
+   "p": 7,
+   "start": 24.605,
+   "end": 24.789
+  },
+  {
+   "w": "son",
+   "p": 7,
+   "start": 24.789,
+   "end": 25.019
+  },
+  {
+   "w": "peuple.",
+   "p": 7,
+   "start": 25.019,
+   "end": 25.387
+  },
+  {
+   "w": "Celui",
+   "p": 7,
+   "start": 25.387,
+   "end": 25.708
+  },
+  {
+   "w": "qui",
+   "p": 7,
+   "start": 25.708,
+   "end": 25.938
+  },
+  {
+   "w": "avait",
+   "p": 7,
+   "start": 25.938,
+   "end": 26.26
+  },
+  {
+   "w": "oubli\u00e9",
+   "p": 7,
+   "start": 26.26,
+   "end": 26.628
+  },
+  {
+   "w": "la",
+   "p": 7,
+   "start": 26.628,
+   "end": 26.812
+  },
+  {
+   "w": "Radiance.",
+   "p": 7,
+   "start": 26.812,
+   "end": 27.272
+  },
+  {
+   "w": "Elle",
+   "p": 8,
+   "start": 27.722,
+   "end": 27.972
+  },
+  {
+   "w": "lui",
+   "p": 8,
+   "start": 27.972,
+   "end": 28.18
+  },
+  {
+   "w": "offre",
+   "p": 8,
+   "start": 28.18,
+   "end": 28.472
+  },
+  {
+   "w": "l'Aiguillon",
+   "p": 8,
+   "start": 28.472,
+   "end": 28.972
+  },
+  {
+   "w": "Onirique.",
+   "p": 8,
+   "start": 28.972,
+   "end": 29.389
+  },
+  {
+   "w": "Une",
+   "p": 8,
+   "start": 29.389,
+   "end": 29.597
+  },
+  {
+   "w": "lame",
+   "p": 8,
+   "start": 29.597,
+   "end": 29.847
+  },
+  {
+   "w": "qui",
+   "p": 8,
+   "start": 29.847,
+   "end": 30.056
+  },
+  {
+   "w": "tranche",
+   "p": 8,
+   "start": 30.056,
+   "end": 30.431
+  },
+  {
+   "w": "le",
+   "p": 8,
+   "start": 30.431,
+   "end": 30.598
+  },
+  {
+   "w": "voile",
+   "p": 8,
+   "start": 30.598,
+   "end": 30.889
+  },
+  {
+   "w": "entre",
+   "p": 8,
+   "start": 30.889,
+   "end": 31.181
+  },
+  {
+   "w": "le",
+   "p": 8,
+   "start": 31.181,
+   "end": 31.348
+  },
+  {
+   "w": "monde",
+   "p": 8,
+   "start": 31.348,
+   "end": 31.64
+  },
+  {
+   "w": "et",
+   "p": 8,
+   "start": 31.64,
+   "end": 31.806
+  },
+  {
+   "w": "les",
+   "p": 8,
+   "start": 31.806,
+   "end": 32.015
+  },
+  {
+   "w": "r\u00eaves.",
+   "p": 8,
+   "start": 32.015,
+   "end": 32.306
+  },
+  {
+   "w": "Avec",
+   "p": 9,
+   "start": 32.466,
+   "end": 32.695
+  },
+  {
+   "w": "\u00e7a,",
+   "p": 9,
+   "start": 32.695,
+   "end": 32.847
+  },
+  {
+   "w": "il",
+   "p": 9,
+   "start": 32.847,
+   "end": 32.999
+  },
+  {
+   "w": "peut",
+   "p": 9,
+   "start": 32.999,
+   "end": 33.227
+  },
+  {
+   "w": "entrer",
+   "p": 9,
+   "start": 33.227,
+   "end": 33.531
+  },
+  {
+   "w": "dans",
+   "p": 9,
+   "start": 33.531,
+   "end": 33.759
+  },
+  {
+   "w": "le",
+   "p": 9,
+   "start": 33.759,
+   "end": 33.911
+  },
+  {
+   "w": "r\u00eave",
+   "p": 9,
+   "start": 33.911,
+   "end": 34.139
+  },
+  {
+   "w": "des",
+   "p": 9,
+   "start": 34.139,
+   "end": 34.329
+  },
+  {
+   "w": "gardiens.",
+   "p": 9,
+   "start": 34.329,
+   "end": 34.709
+  },
+  {
+   "w": "Et",
+   "p": 9,
+   "start": 34.709,
+   "end": 34.861
+  },
+  {
+   "w": "les",
+   "p": 9,
+   "start": 34.861,
+   "end": 35.051
+  },
+  {
+   "w": "tuer.",
+   "p": 9,
+   "start": 35.051,
+   "end": 35.279
+  },
+  {
+   "w": "Lurien,",
+   "p": 10,
+   "start": 35.729,
+   "end": 36.092
+  },
+  {
+   "w": "dans",
+   "p": 10,
+   "start": 36.092,
+   "end": 36.363
+  },
+  {
+   "w": "sa",
+   "p": 10,
+   "start": 36.363,
+   "end": 36.545
+  },
+  {
+   "w": "tour.",
+   "p": 10,
+   "start": 36.545,
+   "end": 36.816
+  },
+  {
+   "w": "Herrah,",
+   "p": 10,
+   "start": 36.816,
+   "end": 37.179
+  },
+  {
+   "w": "au",
+   "p": 10,
+   "start": 37.179,
+   "end": 37.36
+  },
+  {
+   "w": "fond",
+   "p": 10,
+   "start": 37.36,
+   "end": 37.632
+  },
+  {
+   "w": "de",
+   "p": 10,
+   "start": 37.632,
+   "end": 37.813
+  },
+  {
+   "w": "son",
+   "p": 10,
+   "start": 37.813,
+   "end": 38.039
+  },
+  {
+   "w": "nid.",
+   "p": 10,
+   "start": 38.039,
+   "end": 38.266
+  },
+  {
+   "w": "Monomon,",
+   "p": 10,
+   "start": 38.266,
+   "end": 38.673
+  },
+  {
+   "w": "dans",
+   "p": 10,
+   "start": 38.673,
+   "end": 38.945
+  },
+  {
+   "w": "son",
+   "p": 10,
+   "start": 38.945,
+   "end": 39.171
+  },
+  {
+   "w": "bassin,",
+   "p": 10,
+   "start": 39.171,
+   "end": 39.534
+  },
+  {
+   "w": "que",
+   "p": 10,
+   "start": 39.534,
+   "end": 39.76
+  },
+  {
+   "w": "Quirrel",
+   "p": 10,
+   "start": 39.76,
+   "end": 40.168
+  },
+  {
+   "w": "ouvre",
+   "p": 10,
+   "start": 40.168,
+   "end": 40.485
+  },
+  {
+   "w": "lui-m\u00eame.",
+   "p": 10,
+   "start": 40.485,
+   "end": 40.892
+  },
+  {
+   "w": "Aux",
+   "p": 11,
+   "start": 41.052,
+   "end": 41.281
+  },
+  {
+   "w": "confins",
+   "p": 11,
+   "start": 41.281,
+   "end": 41.693
+  },
+  {
+   "w": "du",
+   "p": 11,
+   "start": 41.693,
+   "end": 41.876
+  },
+  {
+   "w": "royaume,",
+   "p": 11,
+   "start": 41.876,
+   "end": 42.288
+  },
+  {
+   "w": "sur",
+   "p": 11,
+   "start": 42.288,
+   "end": 42.517
+  },
+  {
+   "w": "les",
+   "p": 11,
+   "start": 42.517,
+   "end": 42.746
+  },
+  {
+   "w": "cendres",
+   "p": 11,
+   "start": 42.746,
+   "end": 43.158
+  },
+  {
+   "w": "du",
+   "p": 11,
+   "start": 43.158,
+   "end": 43.341
+  },
+  {
+   "w": "Wyrm,",
+   "p": 11,
+   "start": 43.341,
+   "end": 43.616
+  },
+  {
+   "w": "Hornet",
+   "p": 11,
+   "start": 43.616,
+   "end": 43.982
+  },
+  {
+   "w": "l'affronte",
+   "p": 11,
+   "start": 43.982,
+   "end": 44.486
+  },
+  {
+   "w": "une",
+   "p": 11,
+   "start": 44.486,
+   "end": 44.714
+  },
+  {
+   "w": "derni\u00e8re",
+   "p": 11,
+   "start": 44.714,
+   "end": 45.172
+  },
+  {
+   "w": "fois.",
+   "p": 11,
+   "start": 45.172,
+   "end": 45.447
+  },
+  {
+   "w": "Puis",
+   "p": 12,
+   "start": 45.607,
+   "end": 45.837
+  },
+  {
+   "w": "elle",
+   "p": 12,
+   "start": 45.837,
+   "end": 46.068
+  },
+  {
+   "w": "le",
+   "p": 12,
+   "start": 46.068,
+   "end": 46.222
+  },
+  {
+   "w": "laisse",
+   "p": 12,
+   "start": 46.222,
+   "end": 46.529
+  },
+  {
+   "w": "prendre",
+   "p": 12,
+   "start": 46.529,
+   "end": 46.875
+  },
+  {
+   "w": "la",
+   "p": 12,
+   "start": 46.875,
+   "end": 47.029
+  },
+  {
+   "w": "Marque",
+   "p": 12,
+   "start": 47.029,
+   "end": 47.336
+  },
+  {
+   "w": "du",
+   "p": 12,
+   "start": 47.336,
+   "end": 47.49
+  },
+  {
+   "w": "Roi.",
+   "p": 12,
+   "start": 47.49,
+   "end": 47.682
+  },
+  {
+   "w": "La",
+   "p": 12,
+   "start": 47.682,
+   "end": 47.835
+  },
+  {
+   "w": "cl\u00e9",
+   "p": 12,
+   "start": 47.835,
+   "end": 48.027
+  },
+  {
+   "w": "de",
+   "p": 12,
+   "start": 48.027,
+   "end": 48.181
+  },
+  {
+   "w": "l'Ab\u00eeme.",
+   "p": 12,
+   "start": 48.181,
+   "end": 48.489
+  },
+  {
+   "w": "Les",
+   "p": 13,
+   "start": 48.939,
+   "end": 49.155
+  },
+  {
+   "w": "trois",
+   "p": 13,
+   "start": 49.155,
+   "end": 49.459
+  },
+  {
+   "w": "sceaux",
+   "p": 13,
+   "start": 49.459,
+   "end": 49.806
+  },
+  {
+   "w": "sont",
+   "p": 13,
+   "start": 49.806,
+   "end": 50.066
+  },
+  {
+   "w": "bris\u00e9s.",
+   "p": 13,
+   "start": 50.066,
+   "end": 50.413
+  },
+  {
+   "w": "La",
+   "p": 13,
+   "start": 50.413,
+   "end": 50.586
+  },
+  {
+   "w": "porte",
+   "p": 13,
+   "start": 50.586,
+   "end": 50.89
+  },
+  {
+   "w": "de",
+   "p": 13,
+   "start": 50.89,
+   "end": 51.063
+  },
+  {
+   "w": "l'\u0152uf",
+   "p": 13,
+   "start": 51.063,
+   "end": 51.28
+  },
+  {
+   "w": "Noir",
+   "p": 13,
+   "start": 51.28,
+   "end": 51.54
+  },
+  {
+   "w": "s'ouvre.",
+   "p": 13,
+   "start": 51.54,
+   "end": 51.887
+  },
+  {
+   "w": "\u00c0",
+   "p": 14,
+   "start": 52.047,
+   "end": 52.196
+  },
+  {
+   "w": "l'int\u00e9rieur,",
+   "p": 14,
+   "start": 52.196,
+   "end": 52.792
+  },
+  {
+   "w": "encha\u00een\u00e9,",
+   "p": 14,
+   "start": 52.792,
+   "end": 53.288
+  },
+  {
+   "w": "infect\u00e9,",
+   "p": 14,
+   "start": 53.288,
+   "end": 53.735
+  },
+  {
+   "w": "m\u00e9connaissable",
+   "p": 14,
+   "start": 53.735,
+   "end": 54.53
+  },
+  {
+   "w": ":",
+   "p": 14,
+   "start": 54.53,
+   "end": 54.629
+  },
+  {
+   "w": "son",
+   "p": 14,
+   "start": 54.629,
+   "end": 54.877
+  },
+  {
+   "w": "fr\u00e8re.",
+   "p": 14,
+   "start": 54.877,
+   "end": 55.225
+  },
+  {
+   "w": "Et",
+   "p": 15,
+   "start": 55.675,
+   "end": 55.817
+  },
+  {
+   "w": "il",
+   "p": 15,
+   "start": 55.817,
+   "end": 55.96
+  },
+  {
+   "w": "y",
+   "p": 15,
+   "start": 55.96,
+   "end": 56.066
+  },
+  {
+   "w": "a",
+   "p": 15,
+   "start": 56.066,
+   "end": 56.173
+  },
+  {
+   "w": "trois",
+   "p": 15,
+   "start": 56.173,
+   "end": 56.422
+  },
+  {
+   "w": "fa\u00e7ons",
+   "p": 15,
+   "start": 56.422,
+   "end": 56.706
+  },
+  {
+   "w": "de",
+   "p": 15,
+   "start": 56.706,
+   "end": 56.849
+  },
+  {
+   "w": "finir",
+   "p": 15,
+   "start": 56.849,
+   "end": 57.098
+  },
+  {
+   "w": "cette",
+   "p": 15,
+   "start": 57.098,
+   "end": 57.347
+  },
+  {
+   "w": "histoire.",
+   "p": 15,
+   "start": 57.347,
+   "end": 57.702
+  },
+  {
+   "w": "Partie",
+   "p": 16,
+   "start": 58.152,
+   "end": 58.472
+  },
+  {
+   "w": "suivante",
+   "p": 16,
+   "start": 58.472,
+   "end": 58.871
+  },
+  {
+   "w": ":",
+   "p": 16,
+   "start": 58.871,
+   "end": 58.95
+  },
+  {
+   "w": "les",
+   "p": 16,
+   "start": 58.95,
+   "end": 59.15
+  },
+  {
+   "w": "fins.",
+   "p": 16,
+   "start": 59.15,
+   "end": 59.389
+  }
+ ]
+}
