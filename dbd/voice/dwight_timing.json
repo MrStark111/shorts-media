@@ -1,0 +1,2105 @@
+{
+ "duration": 132.677,
+ "phrases": [
+  {
+   "i": 0,
+   "scene": "open",
+   "text": "Pas de force. Pas d'arme. Pas de courage.",
+   "start": 0.25,
+   "end": 4.443
+  },
+  {
+   "i": 1,
+   "scene": "open",
+   "text": "Et pourtant, c'est lui que les survivants suivent. Voici l'histoire de Dwight Fairfield.",
+   "start": 4.743,
+   "end": 10.142
+  },
+  {
+   "i": 2,
+   "scene": "school",
+   "text": "Au lycée, Dwight est maigre, maladroit, invisible. Il rêve d'être un des populaires.",
+   "start": 10.692,
+   "end": 16.891
+  },
+  {
+   "i": 3,
+   "scene": "tryout",
+   "text": "Recalé au football. L'équipe de basket ne le regarde même pas. Et ses notes sont sous la moyenne.",
+   "start": 17.441,
+   "end": 24.334
+  },
+  {
+   "i": 4,
+   "scene": "costume",
+   "text": "Adulte, il enchaîne les petits boulots. Il se déguise même pour des anniversaires d'enfants.",
+   "start": 24.884,
+   "end": 30.302
+  },
+  {
+   "i": 5,
+   "scene": "office",
+   "text": "Puis il entre chez Peak 22, une agence de pub. Son travail : écrire de faux avis pour encenser le patron.",
+   "start": 30.852,
+   "end": 38.084
+  },
+  {
+   "i": 6,
+   "scene": "lazar",
+   "text": "Ce patron, c'est Lazar. Un narcissique, qui hurle sur tout le monde, et qui l'appelle Dwitch.",
+   "start": 38.634,
+   "end": 44.921
+  },
+  {
+   "i": 7,
+   "scene": "rose",
+   "text": "Quand Lazar gaspille l'argent des investisseurs, il fait renvoyer Rose, l'amie de Dwight, pour porter le chapeau.",
+   "start": 45.471,
+   "end": 51.87
+  },
+  {
+   "i": 8,
+   "scene": "coffee",
+   "text": "Alors Dwight se venge. Il verse une drogue qui fait rire dans le café de Lazar. Il ne se passera rien de grave, promet-il.",
+   "start": 52.42,
+   "end": 60.966
+  },
+  {
+   "i": 9,
+   "scene": "crash",
+   "text": "Mais tout dérape. L'agence ferme, et ses collègues perdent leur emploi.",
+   "start": 61.516,
+   "end": 66.115
+  },
+  {
+   "i": 10,
+   "scene": "settle",
+   "text": "On lui propose des millions pour se taire. Il exige une simple lettre d'excuses. On refuse. Alors il refuse l'argent.",
+   "start": 66.665,
+   "end": 76.092
+  },
+  {
+   "i": 11,
+   "scene": "woods",
+   "text": "Des années de petits boulots plus tard, son patron emmène l'équipe en forêt, pour un week-end de cohésion.",
+   "start": 76.642,
+   "end": 82.142
+  },
+  {
+   "i": 12,
+   "scene": "moonshine",
+   "text": "Au fond des bois, il sort l'alcool de contrebande de sa famille. Dwight boit une gorgée.",
+   "start": 82.692,
+   "end": 88.405
+  },
+  {
+   "i": 13,
+   "scene": "alone",
+   "text": "Il se réveille tard le lendemain. Seul. Pendant la nuit, les autres l'ont abandonné.",
+   "start": 88.955,
+   "end": 95.229
+  },
+  {
+   "i": 14,
+   "scene": "hike",
+   "text": "Encore une fois la risée de tous, il essaie de sortir de la forêt à pied.",
+   "start": 95.779,
+   "end": 99.578
+  },
+  {
+   "i": 15,
+   "scene": "fog",
+   "text": "Le brouillard se lève. Plus personne n'a jamais entendu parler de Dwight Fairfield.",
+   "start": 100.128,
+   "end": 105.163
+  },
+  {
+   "i": 16,
+   "scene": "entity",
+   "text": "L'Entité l'a emporté dans son royaume, pour ses épreuves.",
+   "start": 105.713,
+   "end": 108.789
+  },
+  {
+   "i": 17,
+   "scene": "trial",
+   "text": "Mais au lycée, il a passé des années à se rendre invisible. Maintenant, ça lui sauve la vie.",
+   "start": 109.339,
+   "end": 115.41
+  },
+  {
+   "i": 18,
+   "scene": "leader",
+   "text": "Le garçon que personne ne voyait devient celui qui donne les ordres. Et les autres le suivent.",
+   "start": 115.96,
+   "end": 121.41
+  },
+  {
+   "i": 19,
+   "scene": "glasses",
+   "text": "Sans ses lunettes, il est presque aveugle. Mais il n'abandonne jamais.",
+   "start": 121.96,
+   "end": 126.432
+  },
+  {
+   "i": 20,
+   "scene": "end",
+   "text": "Le plus faible de tous est devenu le meneur.",
+   "start": 126.982,
+   "end": 129.168
+  },
+  {
+   "i": 21,
+   "scene": "end",
+   "text": "Abonne-toi pour le prochain lore de Dead by Daylight.",
+   "start": 129.468,
+   "end": 132.127
+  }
+ ],
+ "words": [
+  {
+   "w": "Pas",
+   "p": 0,
+   "start": 0.127,
+   "end": 0.304
+  },
+  {
+   "w": "de",
+   "p": 0,
+   "start": 0.317,
+   "end": 0.426
+  },
+  {
+   "w": "force.",
+   "p": 0,
+   "start": 0.439,
+   "end": 0.983
+  },
+  {
+   "w": "Pas",
+   "p": 0,
+   "start": 1.925,
+   "end": 2.101
+  },
+  {
+   "w": "d'arme.",
+   "p": 0,
+   "start": 2.115,
+   "end": 2.618
+  },
+  {
+   "w": "Pas",
+   "p": 0,
+   "start": 3.555,
+   "end": 3.745
+  },
+  {
+   "w": "de",
+   "p": 0,
+   "start": 3.759,
+   "end": 3.868
+  },
+  {
+   "w": "courage.",
+   "p": 0,
+   "start": 3.881,
+   "end": 4.479
+  },
+  {
+   "w": "Et",
+   "p": 1,
+   "start": 4.627,
+   "end": 4.79
+  },
+  {
+   "w": "pourtant,",
+   "p": 1,
+   "start": 4.804,
+   "end": 5.266
+  },
+  {
+   "w": "c'est",
+   "p": 1,
+   "start": 5.619,
+   "end": 5.755
+  },
+  {
+   "w": "lui",
+   "p": 1,
+   "start": 5.769,
+   "end": 5.959
+  },
+  {
+   "w": "que",
+   "p": 1,
+   "start": 5.972,
+   "end": 6.108
+  },
+  {
+   "w": "les",
+   "p": 1,
+   "start": 6.122,
+   "end": 6.231
+  },
+  {
+   "w": "survivants",
+   "p": 1,
+   "start": 6.244,
+   "end": 6.733
+  },
+  {
+   "w": "suivent.",
+   "p": 1,
+   "start": 6.747,
+   "end": 7.25
+  },
+  {
+   "w": "Voici",
+   "p": 1,
+   "start": 8.191,
+   "end": 8.653
+  },
+  {
+   "w": "l'histoire",
+   "p": 1,
+   "start": 8.667,
+   "end": 9.115
+  },
+  {
+   "w": "de",
+   "p": 1,
+   "start": 9.129,
+   "end": 9.265
+  },
+  {
+   "w": "Dwight",
+   "p": 1,
+   "start": 9.278,
+   "end": 9.523
+  },
+  {
+   "w": "Fairfield.",
+   "p": 1,
+   "start": 9.537,
+   "end": 10.175
+  },
+  {
+   "w": "Au",
+   "p": 2,
+   "start": 10.571,
+   "end": 10.721
+  },
+  {
+   "w": "lycée,",
+   "p": 2,
+   "start": 10.734,
+   "end": 11.21
+  },
+  {
+   "w": "Dwight",
+   "p": 2,
+   "start": 11.55,
+   "end": 11.93
+  },
+  {
+   "w": "est",
+   "p": 2,
+   "start": 11.944,
+   "end": 11.998
+  },
+  {
+   "w": "maigre,",
+   "p": 2,
+   "start": 12.012,
+   "end": 12.419
+  },
+  {
+   "w": "maladroit,",
+   "p": 2,
+   "start": 12.732,
+   "end": 13.357
+  },
+  {
+   "w": "invisible.",
+   "p": 2,
+   "start": 13.615,
+   "end": 14.308
+  },
+  {
+   "w": "Il",
+   "p": 2,
+   "start": 15.25,
+   "end": 15.467
+  },
+  {
+   "w": "rêve",
+   "p": 2,
+   "start": 15.481,
+   "end": 15.698
+  },
+  {
+   "w": "d'être",
+   "p": 2,
+   "start": 15.712,
+   "end": 16.024
+  },
+  {
+   "w": "un",
+   "p": 2,
+   "start": 16.038,
+   "end": 16.092
+  },
+  {
+   "w": "des",
+   "p": 2,
+   "start": 16.106,
+   "end": 16.214
+  },
+  {
+   "w": "populaires.",
+   "p": 2,
+   "start": 16.228,
+   "end": 16.948
+  },
+  {
+   "w": "Recalé",
+   "p": 3,
+   "start": 17.323,
+   "end": 17.88
+  },
+  {
+   "w": "au",
+   "p": 3,
+   "start": 17.894,
+   "end": 17.962
+  },
+  {
+   "w": "football.",
+   "p": 3,
+   "start": 17.975,
+   "end": 18.627
+  },
+  {
+   "w": "L'équipe",
+   "p": 3,
+   "start": 19.569,
+   "end": 20.004
+  },
+  {
+   "w": "de",
+   "p": 3,
+   "start": 20.018,
+   "end": 20.126
+  },
+  {
+   "w": "basket",
+   "p": 3,
+   "start": 20.14,
+   "end": 20.588
+  },
+  {
+   "w": "ne",
+   "p": 3,
+   "start": 20.602,
+   "end": 20.724
+  },
+  {
+   "w": "le",
+   "p": 3,
+   "start": 20.738,
+   "end": 20.833
+  },
+  {
+   "w": "regarde",
+   "p": 3,
+   "start": 20.846,
+   "end": 21.254
+  },
+  {
+   "w": "même",
+   "p": 3,
+   "start": 21.268,
+   "end": 21.485
+  },
+  {
+   "w": "pas.",
+   "p": 3,
+   "start": 21.499,
+   "end": 21.798
+  },
+  {
+   "w": "Et",
+   "p": 3,
+   "start": 22.735,
+   "end": 22.884
+  },
+  {
+   "w": "ses",
+   "p": 3,
+   "start": 22.898,
+   "end": 23.034
+  },
+  {
+   "w": "notes",
+   "p": 3,
+   "start": 23.048,
+   "end": 23.278
+  },
+  {
+   "w": "sont",
+   "p": 3,
+   "start": 23.292,
+   "end": 23.455
+  },
+  {
+   "w": "sous",
+   "p": 3,
+   "start": 23.469,
+   "end": 23.645
+  },
+  {
+   "w": "la",
+   "p": 3,
+   "start": 23.659,
+   "end": 23.754
+  },
+  {
+   "w": "moyenne.",
+   "p": 3,
+   "start": 23.768,
+   "end": 24.365
+  },
+  {
+   "w": "Adulte,",
+   "p": 4,
+   "start": 24.766,
+   "end": 25.296
+  },
+  {
+   "w": "il",
+   "p": 4,
+   "start": 25.582,
+   "end": 25.704
+  },
+  {
+   "w": "enchaîne",
+   "p": 4,
+   "start": 25.718,
+   "end": 26.057
+  },
+  {
+   "w": "les",
+   "p": 4,
+   "start": 26.071,
+   "end": 26.193
+  },
+  {
+   "w": "petits",
+   "p": 4,
+   "start": 26.207,
+   "end": 26.478
+  },
+  {
+   "w": "boulots.",
+   "p": 4,
+   "start": 26.492,
+   "end": 26.886
+  },
+  {
+   "w": "Il",
+   "p": 4,
+   "start": 27.841,
+   "end": 28.059
+  },
+  {
+   "w": "se",
+   "p": 4,
+   "start": 28.072,
+   "end": 28.208
+  },
+  {
+   "w": "déguise",
+   "p": 4,
+   "start": 28.222,
+   "end": 28.602
+  },
+  {
+   "w": "même",
+   "p": 4,
+   "start": 28.616,
+   "end": 28.888
+  },
+  {
+   "w": "pour",
+   "p": 4,
+   "start": 28.901,
+   "end": 29.091
+  },
+  {
+   "w": "des",
+   "p": 4,
+   "start": 29.105,
+   "end": 29.187
+  },
+  {
+   "w": "anniversaires",
+   "p": 4,
+   "start": 29.2,
+   "end": 29.825
+  },
+  {
+   "w": "d'enfants.",
+   "p": 4,
+   "start": 29.839,
+   "end": 30.328
+  },
+  {
+   "w": "Puis",
+   "p": 5,
+   "start": 30.734,
+   "end": 30.952
+  },
+  {
+   "w": "il",
+   "p": 5,
+   "start": 30.965,
+   "end": 31.128
+  },
+  {
+   "w": "entre",
+   "p": 5,
+   "start": 31.142,
+   "end": 31.4
+  },
+  {
+   "w": "chez",
+   "p": 5,
+   "start": 31.414,
+   "end": 31.59
+  },
+  {
+   "w": "Peak",
+   "p": 5,
+   "start": 31.604,
+   "end": 31.848
+  },
+  {
+   "w": "22,",
+   "p": 5,
+   "start": 31.862,
+   "end": 32.338
+  },
+  {
+   "w": "une",
+   "p": 5,
+   "start": 32.664,
+   "end": 32.772
+  },
+  {
+   "w": "agence",
+   "p": 5,
+   "start": 32.786,
+   "end": 33.098
+  },
+  {
+   "w": "de",
+   "p": 5,
+   "start": 33.112,
+   "end": 33.262
+  },
+  {
+   "w": "pub.",
+   "p": 5,
+   "start": 33.275,
+   "end": 33.737
+  },
+  {
+   "w": "Son",
+   "p": 5,
+   "start": 34.679,
+   "end": 34.896
+  },
+  {
+   "w": "travail",
+   "p": 5,
+   "start": 34.91,
+   "end": 35.453
+  },
+  {
+   "w": "écrire",
+   "p": 5,
+   "start": 35.807,
+   "end": 36.16
+  },
+  {
+   "w": "de",
+   "p": 5,
+   "start": 36.173,
+   "end": 36.323
+  },
+  {
+   "w": "faux",
+   "p": 5,
+   "start": 36.337,
+   "end": 36.513
+  },
+  {
+   "w": "avis",
+   "p": 5,
+   "start": 36.527,
+   "end": 36.866
+  },
+  {
+   "w": "pour",
+   "p": 5,
+   "start": 36.88,
+   "end": 37.097
+  },
+  {
+   "w": "encenser",
+   "p": 5,
+   "start": 37.111,
+   "end": 37.546
+  },
+  {
+   "w": "le",
+   "p": 5,
+   "start": 37.559,
+   "end": 37.641
+  },
+  {
+   "w": "patron.",
+   "p": 5,
+   "start": 37.654,
+   "end": 38.103
+  },
+  {
+   "w": "Ce",
+   "p": 6,
+   "start": 38.515,
+   "end": 38.759
+  },
+  {
+   "w": "patron,",
+   "p": 6,
+   "start": 38.773,
+   "end": 39.208
+  },
+  {
+   "w": "c'est",
+   "p": 6,
+   "start": 39.466,
+   "end": 39.602
+  },
+  {
+   "w": "Lazar.",
+   "p": 6,
+   "start": 39.615,
+   "end": 40.24
+  },
+  {
+   "w": "Un",
+   "p": 6,
+   "start": 41.196,
+   "end": 41.345
+  },
+  {
+   "w": "narcissique,",
+   "p": 6,
+   "start": 41.359,
+   "end": 42.065
+  },
+  {
+   "w": "qui",
+   "p": 6,
+   "start": 42.323,
+   "end": 42.5
+  },
+  {
+   "w": "hurle",
+   "p": 6,
+   "start": 42.514,
+   "end": 42.731
+  },
+  {
+   "w": "sur",
+   "p": 6,
+   "start": 42.745,
+   "end": 42.948
+  },
+  {
+   "w": "tout",
+   "p": 6,
+   "start": 42.962,
+   "end": 43.098
+  },
+  {
+   "w": "le",
+   "p": 6,
+   "start": 43.111,
+   "end": 43.179
+  },
+  {
+   "w": "monde,",
+   "p": 6,
+   "start": 43.193,
+   "end": 43.506
+  },
+  {
+   "w": "et",
+   "p": 6,
+   "start": 43.804,
+   "end": 43.845
+  },
+  {
+   "w": "qui",
+   "p": 6,
+   "start": 43.859,
+   "end": 44.008
+  },
+  {
+   "w": "l'appelle",
+   "p": 6,
+   "start": 44.022,
+   "end": 44.361
+  },
+  {
+   "w": "Dwitch.",
+   "p": 6,
+   "start": 44.375,
+   "end": 44.959
+  },
+  {
+   "w": "Quand",
+   "p": 7,
+   "start": 45.363,
+   "end": 45.539
+  },
+  {
+   "w": "Lazar",
+   "p": 7,
+   "start": 45.553,
+   "end": 45.893
+  },
+  {
+   "w": "gaspille",
+   "p": 7,
+   "start": 45.906,
+   "end": 46.355
+  },
+  {
+   "w": "l'argent",
+   "p": 7,
+   "start": 46.368,
+   "end": 46.735
+  },
+  {
+   "w": "des",
+   "p": 7,
+   "start": 46.749,
+   "end": 46.857
+  },
+  {
+   "w": "investisseurs,",
+   "p": 7,
+   "start": 46.871,
+   "end": 47.713
+  },
+  {
+   "w": "il",
+   "p": 7,
+   "start": 47.999,
+   "end": 48.121
+  },
+  {
+   "w": "fait",
+   "p": 7,
+   "start": 48.134,
+   "end": 48.284
+  },
+  {
+   "w": "renvoyer",
+   "p": 7,
+   "start": 48.298,
+   "end": 48.759
+  },
+  {
+   "w": "Rose,",
+   "p": 7,
+   "start": 48.773,
+   "end": 49.167
+  },
+  {
+   "w": "l'amie",
+   "p": 7,
+   "start": 49.493,
+   "end": 49.765
+  },
+  {
+   "w": "de",
+   "p": 7,
+   "start": 49.779,
+   "end": 49.914
+  },
+  {
+   "w": "Dwight,",
+   "p": 7,
+   "start": 49.928,
+   "end": 50.376
+  },
+  {
+   "w": "pour",
+   "p": 7,
+   "start": 50.689,
+   "end": 50.893
+  },
+  {
+   "w": "porter",
+   "p": 7,
+   "start": 50.906,
+   "end": 51.287
+  },
+  {
+   "w": "le",
+   "p": 7,
+   "start": 51.3,
+   "end": 51.409
+  },
+  {
+   "w": "chapeau.",
+   "p": 7,
+   "start": 51.423,
+   "end": 51.925
+  },
+  {
+   "w": "Alors",
+   "p": 8,
+   "start": 52.302,
+   "end": 52.628
+  },
+  {
+   "w": "Dwight",
+   "p": 8,
+   "start": 52.642,
+   "end": 52.995
+  },
+  {
+   "w": "se",
+   "p": 8,
+   "start": 53.009,
+   "end": 53.158
+  },
+  {
+   "w": "venge.",
+   "p": 8,
+   "start": 53.172,
+   "end": 53.647
+  },
+  {
+   "w": "Il",
+   "p": 8,
+   "start": 54.589,
+   "end": 54.793
+  },
+  {
+   "w": "verse",
+   "p": 8,
+   "start": 54.807,
+   "end": 55.092
+  },
+  {
+   "w": "une",
+   "p": 8,
+   "start": 55.105,
+   "end": 55.241
+  },
+  {
+   "w": "drogue",
+   "p": 8,
+   "start": 55.255,
+   "end": 55.581
+  },
+  {
+   "w": "qui",
+   "p": 8,
+   "start": 55.595,
+   "end": 55.744
+  },
+  {
+   "w": "fait",
+   "p": 8,
+   "start": 55.758,
+   "end": 55.921
+  },
+  {
+   "w": "rire",
+   "p": 8,
+   "start": 55.934,
+   "end": 56.152
+  },
+  {
+   "w": "dans",
+   "p": 8,
+   "start": 56.165,
+   "end": 56.274
+  },
+  {
+   "w": "le",
+   "p": 8,
+   "start": 56.287,
+   "end": 56.396
+  },
+  {
+   "w": "café",
+   "p": 8,
+   "start": 56.41,
+   "end": 56.777
+  },
+  {
+   "w": "de",
+   "p": 8,
+   "start": 56.79,
+   "end": 56.885
+  },
+  {
+   "w": "Lazar.",
+   "p": 8,
+   "start": 56.899,
+   "end": 57.537
+  },
+  {
+   "w": "Il",
+   "p": 8,
+   "start": 58.475,
+   "end": 58.624
+  },
+  {
+   "w": "ne",
+   "p": 8,
+   "start": 58.638,
+   "end": 58.747
+  },
+  {
+   "w": "se",
+   "p": 8,
+   "start": 58.76,
+   "end": 58.896
+  },
+  {
+   "w": "passera",
+   "p": 8,
+   "start": 58.91,
+   "end": 59.277
+  },
+  {
+   "w": "rien",
+   "p": 8,
+   "start": 59.29,
+   "end": 59.48
+  },
+  {
+   "w": "de",
+   "p": 8,
+   "start": 59.494,
+   "end": 59.616
+  },
+  {
+   "w": "grave,",
+   "p": 8,
+   "start": 59.63,
+   "end": 60.038
+  },
+  {
+   "w": "promet-il.",
+   "p": 8,
+   "start": 60.241,
+   "end": 61.016
+  },
+  {
+   "w": "Mais",
+   "p": 9,
+   "start": 61.397,
+   "end": 61.656
+  },
+  {
+   "w": "tout",
+   "p": 9,
+   "start": 61.669,
+   "end": 61.832
+  },
+  {
+   "w": "dérape.",
+   "p": 9,
+   "start": 61.846,
+   "end": 62.376
+  },
+  {
+   "w": "L'agence",
+   "p": 9,
+   "start": 63.318,
+   "end": 63.82
+  },
+  {
+   "w": "ferme,",
+   "p": 9,
+   "start": 63.834,
+   "end": 64.201
+  },
+  {
+   "w": "et",
+   "p": 9,
+   "start": 64.568,
+   "end": 64.636
+  },
+  {
+   "w": "ses",
+   "p": 9,
+   "start": 64.649,
+   "end": 64.785
+  },
+  {
+   "w": "collègues",
+   "p": 9,
+   "start": 64.799,
+   "end": 65.179
+  },
+  {
+   "w": "perdent",
+   "p": 9,
+   "start": 65.193,
+   "end": 65.492
+  },
+  {
+   "w": "leur",
+   "p": 9,
+   "start": 65.505,
+   "end": 65.655
+  },
+  {
+   "w": "emploi.",
+   "p": 9,
+   "start": 65.668,
+   "end": 66.144
+  },
+  {
+   "w": "On",
+   "p": 10,
+   "start": 66.546,
+   "end": 66.695
+  },
+  {
+   "w": "lui",
+   "p": 10,
+   "start": 66.709,
+   "end": 66.872
+  },
+  {
+   "w": "propose",
+   "p": 10,
+   "start": 66.885,
+   "end": 67.307
+  },
+  {
+   "w": "des",
+   "p": 10,
+   "start": 67.32,
+   "end": 67.456
+  },
+  {
+   "w": "millions",
+   "p": 10,
+   "start": 67.47,
+   "end": 67.877
+  },
+  {
+   "w": "pour",
+   "p": 10,
+   "start": 67.891,
+   "end": 68.081
+  },
+  {
+   "w": "se",
+   "p": 10,
+   "start": 68.095,
+   "end": 68.231
+  },
+  {
+   "w": "taire.",
+   "p": 10,
+   "start": 68.244,
+   "end": 68.733
+  },
+  {
+   "w": "Il",
+   "p": 10,
+   "start": 69.689,
+   "end": 69.893
+  },
+  {
+   "w": "exige",
+   "p": 10,
+   "start": 69.906,
+   "end": 70.327
+  },
+  {
+   "w": "une",
+   "p": 10,
+   "start": 70.341,
+   "end": 70.477
+  },
+  {
+   "w": "simple",
+   "p": 10,
+   "start": 70.49,
+   "end": 70.871
+  },
+  {
+   "w": "lettre",
+   "p": 10,
+   "start": 70.884,
+   "end": 71.183
+  },
+  {
+   "w": "d'excuses.",
+   "p": 10,
+   "start": 71.197,
+   "end": 71.971
+  },
+  {
+   "w": "On",
+   "p": 10,
+   "start": 72.909,
+   "end": 73.058
+  },
+  {
+   "w": "refuse.",
+   "p": 10,
+   "start": 73.072,
+   "end": 73.724
+  },
+  {
+   "w": "Alors",
+   "p": 10,
+   "start": 74.662,
+   "end": 75.028
+  },
+  {
+   "w": "il",
+   "p": 10,
+   "start": 75.042,
+   "end": 75.178
+  },
+  {
+   "w": "refuse",
+   "p": 10,
+   "start": 75.191,
+   "end": 75.585
+  },
+  {
+   "w": "l'argent.",
+   "p": 10,
+   "start": 75.599,
+   "end": 76.115
+  },
+  {
+   "w": "Des",
+   "p": 11,
+   "start": 76.529,
+   "end": 76.747
+  },
+  {
+   "w": "années",
+   "p": 11,
+   "start": 76.76,
+   "end": 77.019
+  },
+  {
+   "w": "de",
+   "p": 11,
+   "start": 77.032,
+   "end": 77.154
+  },
+  {
+   "w": "petits",
+   "p": 11,
+   "start": 77.168,
+   "end": 77.44
+  },
+  {
+   "w": "boulots",
+   "p": 11,
+   "start": 77.453,
+   "end": 77.711
+  },
+  {
+   "w": "plus",
+   "p": 11,
+   "start": 77.725,
+   "end": 77.902
+  },
+  {
+   "w": "tard,",
+   "p": 11,
+   "start": 77.915,
+   "end": 78.309
+  },
+  {
+   "w": "son",
+   "p": 11,
+   "start": 78.595,
+   "end": 78.731
+  },
+  {
+   "w": "patron",
+   "p": 11,
+   "start": 78.744,
+   "end": 79.097
+  },
+  {
+   "w": "emmène",
+   "p": 11,
+   "start": 79.111,
+   "end": 79.41
+  },
+  {
+   "w": "l'équipe",
+   "p": 11,
+   "start": 79.423,
+   "end": 79.817
+  },
+  {
+   "w": "en",
+   "p": 11,
+   "start": 79.831,
+   "end": 79.899
+  },
+  {
+   "w": "forêt,",
+   "p": 11,
+   "start": 79.913,
+   "end": 80.347
+  },
+  {
+   "w": "pour",
+   "p": 11,
+   "start": 80.66,
+   "end": 80.877
+  },
+  {
+   "w": "un",
+   "p": 11,
+   "start": 80.891,
+   "end": 80.945
+  },
+  {
+   "w": "week-end",
+   "p": 11,
+   "start": 80.959,
+   "end": 81.421
+  },
+  {
+   "w": "de",
+   "p": 11,
+   "start": 81.434,
+   "end": 81.557
+  },
+  {
+   "w": "cohésion.",
+   "p": 11,
+   "start": 81.57,
+   "end": 82.141
+  },
+  {
+   "w": "Au",
+   "p": 12,
+   "start": 82.572,
+   "end": 82.735
+  },
+  {
+   "w": "fond",
+   "p": 12,
+   "start": 82.749,
+   "end": 82.953
+  },
+  {
+   "w": "des",
+   "p": 12,
+   "start": 82.966,
+   "end": 83.089
+  },
+  {
+   "w": "bois,",
+   "p": 12,
+   "start": 83.102,
+   "end": 83.415
+  },
+  {
+   "w": "il",
+   "p": 12,
+   "start": 83.754,
+   "end": 83.89
+  },
+  {
+   "w": "sort",
+   "p": 12,
+   "start": 83.904,
+   "end": 84.121
+  },
+  {
+   "w": "l'alcool",
+   "p": 12,
+   "start": 84.135,
+   "end": 84.556
+  },
+  {
+   "w": "de",
+   "p": 12,
+   "start": 84.57,
+   "end": 84.692
+  },
+  {
+   "w": "contrebande",
+   "p": 12,
+   "start": 84.705,
+   "end": 85.276
+  },
+  {
+   "w": "de",
+   "p": 12,
+   "start": 85.29,
+   "end": 85.426
+  },
+  {
+   "w": "sa",
+   "p": 12,
+   "start": 85.439,
+   "end": 85.561
+  },
+  {
+   "w": "famille.",
+   "p": 12,
+   "start": 85.575,
+   "end": 86.173
+  },
+  {
+   "w": "Dwight",
+   "p": 12,
+   "start": 87.128,
+   "end": 87.536
+  },
+  {
+   "w": "boit",
+   "p": 12,
+   "start": 87.549,
+   "end": 87.753
+  },
+  {
+   "w": "une",
+   "p": 12,
+   "start": 87.767,
+   "end": 87.903
+  },
+  {
+   "w": "gorgée.",
+   "p": 12,
+   "start": 87.916,
+   "end": 88.473
+  },
+  {
+   "w": "Il",
+   "p": 13,
+   "start": 88.832,
+   "end": 89.049
+  },
+  {
+   "w": "se",
+   "p": 13,
+   "start": 89.063,
+   "end": 89.199
+  },
+  {
+   "w": "réveille",
+   "p": 13,
+   "start": 89.213,
+   "end": 89.566
+  },
+  {
+   "w": "tard",
+   "p": 13,
+   "start": 89.579,
+   "end": 89.838
+  },
+  {
+   "w": "le",
+   "p": 13,
+   "start": 89.851,
+   "end": 89.933
+  },
+  {
+   "w": "lendemain.",
+   "p": 13,
+   "start": 89.946,
+   "end": 90.422
+  },
+  {
+   "w": "Seul.",
+   "p": 13,
+   "start": 91.364,
+   "end": 91.88
+  },
+  {
+   "w": "Pendant",
+   "p": 13,
+   "start": 92.817,
+   "end": 93.116
+  },
+  {
+   "w": "la",
+   "p": 13,
+   "start": 93.13,
+   "end": 93.239
+  },
+  {
+   "w": "nuit,",
+   "p": 13,
+   "start": 93.252,
+   "end": 93.565
+  },
+  {
+   "w": "les",
+   "p": 13,
+   "start": 93.904,
+   "end": 94.081
+  },
+  {
+   "w": "autres",
+   "p": 13,
+   "start": 94.095,
+   "end": 94.434
+  },
+  {
+   "w": "l'ont",
+   "p": 13,
+   "start": 94.448,
+   "end": 94.57
+  },
+  {
+   "w": "abandonné.",
+   "p": 13,
+   "start": 94.584,
+   "end": 95.277
+  },
+  {
+   "w": "Encore",
+   "p": 14,
+   "start": 95.664,
+   "end": 96.058
+  },
+  {
+   "w": "une",
+   "p": 14,
+   "start": 96.072,
+   "end": 96.181
+  },
+  {
+   "w": "fois",
+   "p": 14,
+   "start": 96.194,
+   "end": 96.384
+  },
+  {
+   "w": "la",
+   "p": 14,
+   "start": 96.398,
+   "end": 96.479
+  },
+  {
+   "w": "risée",
+   "p": 14,
+   "start": 96.493,
+   "end": 96.765
+  },
+  {
+   "w": "de",
+   "p": 14,
+   "start": 96.778,
+   "end": 96.928
+  },
+  {
+   "w": "tous,",
+   "p": 14,
+   "start": 96.941,
+   "end": 97.376
+  },
+  {
+   "w": "il",
+   "p": 14,
+   "start": 97.729,
+   "end": 97.825
+  },
+  {
+   "w": "essaie",
+   "p": 14,
+   "start": 97.838,
+   "end": 98.056
+  },
+  {
+   "w": "de",
+   "p": 14,
+   "start": 98.069,
+   "end": 98.205
+  },
+  {
+   "w": "sortir",
+   "p": 14,
+   "start": 98.219,
+   "end": 98.585
+  },
+  {
+   "w": "de",
+   "p": 14,
+   "start": 98.599,
+   "end": 98.694
+  },
+  {
+   "w": "la",
+   "p": 14,
+   "start": 98.708,
+   "end": 98.816
+  },
+  {
+   "w": "forêt",
+   "p": 14,
+   "start": 98.83,
+   "end": 99.143
+  },
+  {
+   "w": "à",
+   "p": 14,
+   "start": 99.156,
+   "end": 99.238
+  },
+  {
+   "w": "pied.",
+   "p": 14,
+   "start": 99.251,
+   "end": 99.645
+  },
+  {
+   "w": "Le",
+   "p": 15,
+   "start": 100.004,
+   "end": 100.208
+  },
+  {
+   "w": "brouillard",
+   "p": 15,
+   "start": 100.222,
+   "end": 100.643
+  },
+  {
+   "w": "se",
+   "p": 15,
+   "start": 100.657,
+   "end": 100.806
+  },
+  {
+   "w": "lève.",
+   "p": 15,
+   "start": 100.82,
+   "end": 101.254
+  },
+  {
+   "w": "Plus",
+   "p": 15,
+   "start": 102.196,
+   "end": 102.387
+  },
+  {
+   "w": "personne",
+   "p": 15,
+   "start": 102.4,
+   "end": 102.862
+  },
+  {
+   "w": "n'a",
+   "p": 15,
+   "start": 102.876,
+   "end": 102.998
+  },
+  {
+   "w": "jamais",
+   "p": 15,
+   "start": 103.012,
+   "end": 103.338
+  },
+  {
+   "w": "entendu",
+   "p": 15,
+   "start": 103.351,
+   "end": 103.786
+  },
+  {
+   "w": "parler",
+   "p": 15,
+   "start": 103.8,
+   "end": 104.112
+  },
+  {
+   "w": "de",
+   "p": 15,
+   "start": 104.126,
+   "end": 104.262
+  },
+  {
+   "w": "Dwight",
+   "p": 15,
+   "start": 104.275,
+   "end": 104.533
+  },
+  {
+   "w": "Fairfield.",
+   "p": 15,
+   "start": 104.547,
+   "end": 105.199
+  },
+  {
+   "w": "L'Entité",
+   "p": 16,
+   "start": 105.595,
+   "end": 106.152
+  },
+  {
+   "w": "l'a",
+   "p": 16,
+   "start": 106.166,
+   "end": 106.288
+  },
+  {
+   "w": "emporté",
+   "p": 16,
+   "start": 106.302,
+   "end": 106.777
+  },
+  {
+   "w": "dans",
+   "p": 16,
+   "start": 106.791,
+   "end": 106.94
+  },
+  {
+   "w": "son",
+   "p": 16,
+   "start": 106.954,
+   "end": 107.117
+  },
+  {
+   "w": "royaume,",
+   "p": 16,
+   "start": 107.131,
+   "end": 107.661
+  },
+  {
+   "w": "pour",
+   "p": 16,
+   "start": 107.905,
+   "end": 108.068
+  },
+  {
+   "w": "ses",
+   "p": 16,
+   "start": 108.082,
+   "end": 108.19
+  },
+  {
+   "w": "épreuves.",
+   "p": 16,
+   "start": 108.204,
+   "end": 108.843
+  },
+  {
+   "w": "Mais",
+   "p": 17,
+   "start": 109.216,
+   "end": 109.46
+  },
+  {
+   "w": "au",
+   "p": 17,
+   "start": 109.474,
+   "end": 109.542
+  },
+  {
+   "w": "lycée,",
+   "p": 17,
+   "start": 109.555,
+   "end": 110.031
+  },
+  {
+   "w": "il",
+   "p": 17,
+   "start": 110.384,
+   "end": 110.479
+  },
+  {
+   "w": "a",
+   "p": 17,
+   "start": 110.493,
+   "end": 110.547
+  },
+  {
+   "w": "passé",
+   "p": 17,
+   "start": 110.561,
+   "end": 110.887
+  },
+  {
+   "w": "des",
+   "p": 17,
+   "start": 110.901,
+   "end": 110.996
+  },
+  {
+   "w": "années",
+   "p": 17,
+   "start": 111.009,
+   "end": 111.308
+  },
+  {
+   "w": "à",
+   "p": 17,
+   "start": 111.322,
+   "end": 111.39
+  },
+  {
+   "w": "se",
+   "p": 17,
+   "start": 111.403,
+   "end": 111.566
+  },
+  {
+   "w": "rendre",
+   "p": 17,
+   "start": 111.58,
+   "end": 111.824
+  },
+  {
+   "w": "invisible.",
+   "p": 17,
+   "start": 111.838,
+   "end": 112.504
+  },
+  {
+   "w": "Maintenant,",
+   "p": 17,
+   "start": 113.446,
+   "end": 114.071
+  },
+  {
+   "w": "ça",
+   "p": 17,
+   "start": 114.438,
+   "end": 114.601
+  },
+  {
+   "w": "lui",
+   "p": 17,
+   "start": 114.614,
+   "end": 114.804
+  },
+  {
+   "w": "sauve",
+   "p": 17,
+   "start": 114.818,
+   "end": 115.035
+  },
+  {
+   "w": "la",
+   "p": 17,
+   "start": 115.049,
+   "end": 115.171
+  },
+  {
+   "w": "vie.",
+   "p": 17,
+   "start": 115.185,
+   "end": 115.443
+  },
+  {
+   "w": "Le",
+   "p": 18,
+   "start": 115.84,
+   "end": 116.017
+  },
+  {
+   "w": "garçon",
+   "p": 18,
+   "start": 116.031,
+   "end": 116.452
+  },
+  {
+   "w": "que",
+   "p": 18,
+   "start": 116.465,
+   "end": 116.615
+  },
+  {
+   "w": "personne",
+   "p": 18,
+   "start": 116.628,
+   "end": 117.063
+  },
+  {
+   "w": "ne",
+   "p": 18,
+   "start": 117.077,
+   "end": 117.199
+  },
+  {
+   "w": "voyait",
+   "p": 18,
+   "start": 117.213,
+   "end": 117.498
+  },
+  {
+   "w": "devient",
+   "p": 18,
+   "start": 117.512,
+   "end": 117.906
+  },
+  {
+   "w": "celui",
+   "p": 18,
+   "start": 117.919,
+   "end": 118.218
+  },
+  {
+   "w": "qui",
+   "p": 18,
+   "start": 118.232,
+   "end": 118.408
+  },
+  {
+   "w": "donne",
+   "p": 18,
+   "start": 118.422,
+   "end": 118.639
+  },
+  {
+   "w": "les",
+   "p": 18,
+   "start": 118.653,
+   "end": 118.748
+  },
+  {
+   "w": "ordres.",
+   "p": 18,
+   "start": 118.762,
+   "end": 119.291
+  },
+  {
+   "w": "Et",
+   "p": 18,
+   "start": 120.247,
+   "end": 120.383
+  },
+  {
+   "w": "les",
+   "p": 18,
+   "start": 120.396,
+   "end": 120.505
+  },
+  {
+   "w": "autres",
+   "p": 18,
+   "start": 120.519,
+   "end": 120.831
+  },
+  {
+   "w": "le",
+   "p": 18,
+   "start": 120.845,
+   "end": 120.967
+  },
+  {
+   "w": "suivent.",
+   "p": 18,
+   "start": 120.981,
+   "end": 121.47
+  },
+  {
+   "w": "Sans",
+   "p": 19,
+   "start": 121.848,
+   "end": 122.119
+  },
+  {
+   "w": "ses",
+   "p": 19,
+   "start": 122.133,
+   "end": 122.296
+  },
+  {
+   "w": "lunettes,",
+   "p": 19,
+   "start": 122.309,
+   "end": 122.744
+  },
+  {
+   "w": "il",
+   "p": 19,
+   "start": 123.098,
+   "end": 123.165
+  },
+  {
+   "w": "est",
+   "p": 19,
+   "start": 123.179,
+   "end": 123.233
+  },
+  {
+   "w": "presque",
+   "p": 19,
+   "start": 123.247,
+   "end": 123.614
+  },
+  {
+   "w": "aveugle.",
+   "p": 19,
+   "start": 123.627,
+   "end": 124.185
+  },
+  {
+   "w": "Mais",
+   "p": 19,
+   "start": 125.126,
+   "end": 125.357
+  },
+  {
+   "w": "il",
+   "p": 19,
+   "start": 125.371,
+   "end": 125.48
+  },
+  {
+   "w": "n'abandonne",
+   "p": 19,
+   "start": 125.493,
+   "end": 125.996
+  },
+  {
+   "w": "jamais.",
+   "p": 19,
+   "start": 126.009,
+   "end": 126.485
+  },
+  {
+   "w": "Le",
+   "p": 20,
+   "start": 126.861,
+   "end": 127.092
+  },
+  {
+   "w": "plus",
+   "p": 20,
+   "start": 127.106,
+   "end": 127.283
+  },
+  {
+   "w": "faible",
+   "p": 20,
+   "start": 127.296,
+   "end": 127.609
+  },
+  {
+   "w": "de",
+   "p": 20,
+   "start": 127.622,
+   "end": 127.758
+  },
+  {
+   "w": "tous",
+   "p": 20,
+   "start": 127.772,
+   "end": 128.084
+  },
+  {
+   "w": "est",
+   "p": 20,
+   "start": 128.098,
+   "end": 128.152
+  },
+  {
+   "w": "devenu",
+   "p": 20,
+   "start": 128.166,
+   "end": 128.573
+  },
+  {
+   "w": "le",
+   "p": 20,
+   "start": 128.587,
+   "end": 128.682
+  },
+  {
+   "w": "meneur.",
+   "p": 20,
+   "start": 128.696,
+   "end": 129.253
+  },
+  {
+   "w": "Abonne-toi",
+   "p": 21,
+   "start": 129.349,
+   "end": 129.987
+  },
+  {
+   "w": "pour",
+   "p": 21,
+   "start": 130.001,
+   "end": 130.164
+  },
+  {
+   "w": "le",
+   "p": 21,
+   "start": 130.178,
+   "end": 130.273
+  },
+  {
+   "w": "prochain",
+   "p": 21,
+   "start": 130.286,
+   "end": 130.721
+  },
+  {
+   "w": "lore",
+   "p": 21,
+   "start": 130.735,
+   "end": 130.911
+  },
+  {
+   "w": "de",
+   "p": 21,
+   "start": 130.925,
+   "end": 131.074
+  },
+  {
+   "w": "Dead",
+   "p": 21,
+   "start": 131.088,
+   "end": 131.305
+  },
+  {
+   "w": "by",
+   "p": 21,
+   "start": 131.319,
+   "end": 131.536
+  },
+  {
+   "w": "Daylight.",
+   "p": 21,
+   "start": 131.55,
+   "end": 132.175
+  }
+ ]
+}
