@@ -97,11 +97,11 @@ export const bladeRun: P[][] = [[[384, 1040], [386, 1090], [384, 1140]], [[370, 
 export const ridge: P[] = [[0, 720], [90, 690], [180, 648], [250, 610], [330, 640], [400, 600], [470, 566], [520, 580], [560, 620], [610, 640], [660, 612], [720, 566], [800, 600], [880, 640], [960, 676], [1080, 700]];
 export const ridgeFar: P[] = [[0, 640], [140, 600], [260, 540], [380, 520], [520, 470], [640, 500], [760, 470], [900, 530], [1080, 560]];
 // the chalet: an A-frame lodge on the slope, left of Frank, with a lit-less window
-export const lodge = { x: 92, y: 1052, w: 132, h: 112 };
+export const lodge = { x: 846, y: 1070, w: 168, h: 150 };
 export const lodgeShape = (): P[] => { const { x, y, w, h } = lodge; return [[x - 14, y + 4], [x + w * 0.5, y - h], [x + w + 14, y + 4], [x + w, y + 4], [x + w, y + h * 0.5], [x, y + h * 0.5], [x, y + 4]]; };
 export const lodgeWindow = (): P[] => { const { x, y, w, h } = lodge; return [[x + w * 0.42, y - h * 0.42], [x + w * 0.58, y - h * 0.42], [x + w * 0.58, y - h * 0.18], [x + w * 0.42, y - h * 0.18]]; };
 export type Tree = { x: number; top: number; base: number; w: number; depth: number; seed: number };
-export const trees: Tree[] = (() => { const r = rng(88), out: Tree[] = []; const xs = [40, 120, 196, 300, 352, 840, 900, 958, 1020, 1064, 760, 236, 980]; xs.forEach((x, i) => { const depth = i < 10 ? (i % 3) / 2 : 0.15; out.push({ x: x + (r() - 0.5) * 20, top: 560 + r() * 200 - (1 - depth) * 60, base: 1300 + (1 - depth) * 200, w: 6 + (1 - depth) * 12, depth, seed: i * 13 + 5 }); }); return out.sort((a, b) => b.depth - a.depth); })();
+export const trees: Tree[] = (() => { const r = rng(88), out: Tree[] = []; const xs = [40, 120, 196, 300, 352, 800, 1050, 1068, 1040, 760, 236, 150, 64]; xs.forEach((x, i) => { const depth = i < 10 ? (i % 3) / 2 : 0.15; out.push({ x: x + (r() - 0.5) * 20, top: 560 + r() * 200 - (1 - depth) * 60, base: 1300 + (1 - depth) * 200, w: 6 + (1 - depth) * 12, depth, seed: i * 13 + 5 }); }); return out.sort((a, b) => b.depth - a.depth); })();
 export const treePts = (t: Tree): { trunk: P[]; branches: P[][] } => {
   const r = rng(t.seed), trunk: P[] = []; for (let i = 0; i <= 8; i++) { const v = i / 8; trunk.push([t.x + Math.sin(v * 5 + t.seed) * 6 * v, t.base + (t.top - t.base) * v]); }
   const branches: P[][] = []; for (let i = 0; i < 7; i++) { const v = 0.35 + r() * 0.6, p = trunk[Math.round(v * 8)], side = r() < 0.5 ? -1 : 1, L = (30 + r() * 70) * (1.2 - v); branches.push([p, [p[0] + side * L * 0.5, p[1] - L * 0.35], [p[0] + side * L, p[1] - L * (0.5 + r() * 0.4)]]); }
@@ -151,7 +151,8 @@ export const fieldOf = (env: Env): Field => {
     else if (k === R.hood || k === R.jacket || k === R.sleeve) {
       // dark leather and cotton: a rim of moonlight on the left flank and the shoulder tops
       const rim = k === R.hood ? ss(0.6, 1, 1 - Math.hypot((x - 340) / 260, (y - 700) / 420)) * 0.5 + ss(60, 0, Math.abs(x - (300 + (y - 700) * -0.05))) * 0.0 : 0;
-      const sh = k === R.jacket ? 0.16 * ss(1400, 1180, y) * ss(700, 300, x) : 0;
+      // leather: a sheen along the shoulder tops and down the left front, lit by the moon on the left
+      const sh = k === R.jacket ? 0.2 * ss(1420, 1200, y) * ss(760, 200, x) + 0.16 * Math.exp(-(((x - 300) / 70) ** 2)) * ss(1900, 1400, y) + 0.12 * Math.exp(-(((x - 820) / 50) ** 2)) * ss(1300, 1220, y) : k === R.sleeve ? 0.14 * Math.exp(-(((x - (230 + (y - 1400) * -0.25)) / 50) ** 2)) : 0;
       t = (k === R.hood ? 0.17 : k === R.sleeve ? 0.2 : 0.13) + rim + sh + 0.06 * (fractal(17, x, y, 0.03, 0.03, 3) - 0.5) - 0.06 * ss(600, 950, x);
     }
     else if (k === R.hoodIn) t = 0.04 + 0.05 * ss(260, 0, Math.hypot(x - 450, y - 640));

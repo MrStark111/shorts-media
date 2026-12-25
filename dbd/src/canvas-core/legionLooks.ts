@@ -2,7 +2,7 @@
 // A hand is a way of making marks, not a palette: each look below names its medium, its edge
 // and the order its marks go down, and none of them shares a mark-maker with another.
 import type { Ctx, Env, Layer, P } from "./core";
-import { Gfx, fractal, rng } from "./core";
+import { Gfx, fractal, rng, sample } from "./core";
 import { registerFaces } from "./launchLook";
 import lora from "../../assets/fonts/Lora-Bold.ttf";
 import inst from "../../assets/fonts/InstrumentSans-Bold.ttf";
@@ -23,10 +23,11 @@ const cached = (env: Env, key: string, build: (L: Layer) => void): Layer => {
 };
 // draw background marks on their own sheet, then lift them wherever the figure stands in front
 const FIG = new Set<number>([S.R.hood, S.R.hoodIn, S.R.jacket, S.R.hoodie, S.R.mask, S.R.ink, S.R.eye, S.R.blood, S.R.sleeve, S.R.skin, S.R.blade, S.R.guard]);
-const behind = (env: Env, c: Ctx, fn: (g: Ctx) => void) => {
+const HAND = new Set<number>([S.R.skin, S.R.guard, S.R.blade, S.R.blood]);
+const behind = (env: Env, c: Ctx, fn: (g: Ctx) => void, mask: Set<number> = FIG) => {
   const k = env.scale, F = S.fieldOf(env), Lb = env.canvas(Math.round(S.W * k), Math.round(S.H * k)), g = Lb.ctx; g.setTransform(k, 0, 0, k, 0, 0); g.lineCap = "round"; g.lineJoin = "round"; fn(g);
   g.setTransform(1, 0, 0, 1, 0, 0); const im = g.getImageData(0, 0, Lb.canvas.width, Lb.canvas.height), d = im.data, w = Lb.canvas.width;
-  for (let i = 0; i < d.length; i += 4) if (d[i + 3] && FIG.has(S.idAt(F, ((i / 4) % w) / k, Math.floor(i / 4 / w) / k))) d[i + 3] = 0;
+  for (let i = 0; i < d.length; i += 4) if (d[i + 3] && mask.has(S.idAt(F, ((i / 4) % w) / k, Math.floor(i / 4 / w) / k))) d[i + 3] = 0;
   g.putImageData(im, 0, 0); c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.drawImage(Lb.canvas as CanvasImageSource, 0, 0); c.restore();
 };
 // the hook, the same words in every hand: lore-true (one evening, four of them, one knife)
@@ -52,9 +53,18 @@ const flowAt = (id: number, x: number, y: number): number => {
 // ORDER: rims where the moon catches, then a sparse direction layer, then mids, the crossing set,
 // the lights until they close up, the mask's brightest plane scraped flat; marker lines on the
 // mask, eye holes and blood are simply never cut. Lettering: cut in horizontal strokes.
-const scratch = (ctx: Ctx, _f: number, env: Env, words = true) => {
-  const L = cached(env, `legion:scratch:${words}`, (L) => {
-    const c = L.ctx, F = S.fieldOf(env), k = env.scale; c.setTransform(k, 0, 0, k, 0, 0);
+// rec: an optional second surface on which every cut is also filled with the FRAME it is made on
+// (grey level = frame), so a film can reveal the board cut by cut in the order the hand made it.
+export const buildScratch = (c: Ctx, env: Env, words: boolean, rec?: Ctx) => {
+  {
+    const F = S.fieldOf(env), k = env.scale; c.setTransform(k, 0, 0, k, 0, 0); if (rec) { rec.setTransform(k, 0, 0, k, 0, 0); rec.fillStyle = "#fff"; rec.fillRect(0, 0, S.W, S.H); }
+    let T0 = 0, T1 = 0, PI0 = 0; const MOUTH: P = [594, 900];
+    // the mask is cut first, from the grin outward, all of it inside the first second (frames 0..27,
+    // later passes a few frames later); then the rest of the board, the figure before the far fog
+    const when = (x: number, y: number) => { const id = S.idAt(F, x, y), n = (fractal(91, x, y, 0.01, 0.01, 2) - 0.5) * 0.25; let v: number;
+      if (id === T.mask) v = (PI0 - 1) * 2 + 12 * clamp(Math.hypot(x - MOUTH[0], (y - MOUTH[1]) * 0.8) / 230 + n * 0.4);
+      else v = T0 + (T1 - T0) * clamp(Math.hypot(x - S.MASK_C[0], (y - S.MASK_C[1]) * 0.62) / 980 + n);
+      v = Math.round(v); return `rgb(${v},${v},${v})`; };
     c.fillStyle = "#0b0a09"; c.fillRect(0, 0, S.W, S.H); c.fillStyle = "#ece6d9";
     const r = rng(77), keep = (id: number) => id !== T.ink && id !== T.eye;
     const cut = (x: number, y: number, a: number, len: number, w: number, th: number) => {
@@ -62,29 +72,48 @@ const scratch = (ctx: Ctx, _f: number, env: Env, words = true) => {
       for (let s = 0; s < len; s += 3) { px += Math.cos(ang) * 3; py += Math.sin(ang) * 3; if (S.idAt(F, px, py) !== id0 || S.toneAt(F, px, py) < th) break; pts.push([px, py]); let tg = flowAt(id0, px, py) + (a - flowAt(id0, x, y)); while (tg - ang > Math.PI / 2) tg -= Math.PI; while (tg - ang < -Math.PI / 2) tg += Math.PI; ang = 0.7 * ang + 0.3 * tg; }
       if (pts.length < 2) return; const n = pts.length, Lft: P[] = [], Rgt: P[] = [];
       pts.forEach((p, i) => { const q = pts[Math.min(n - 1, i + 1)], o = pts[Math.max(0, i - 1)], dx = q[0] - o[0], dy = q[1] - o[1], l = Math.hypot(dx, dy) || 1, t = i / (n - 1), ww = (w * Math.sqrt(clamp(t / 0.15 + 0.05)) * Math.pow(clamp((1 - t) / 0.8 + 0.02), 0.8)) / 2; Lft.push([p[0] - (dy / l) * ww, p[1] + (dx / l) * ww]); Rgt.push([p[0] + (dy / l) * ww, p[1] - (dx / l) * ww]); });
-      path(c, [...Lft, ...Rgt.reverse()]); c.fill();
+      const poly = [...Lft, ...Rgt.reverse()]; path(c, poly); c.fill(); if (rec) { rec.fillStyle = when(x, y); path(rec, poly); rec.fill(); }
     };
-    const pass = (gap: number, th: number, len: number, w: number, dAng: number, alpha: number) => {
-      c.globalAlpha = alpha;
+    const pass = (gap: number, th: number, len: number, w: number, dAng: number, alpha: number, t0 = 0, t1 = 0) => {
+      c.globalAlpha = alpha; T0 = t0; T1 = t1; PI0++;
       for (let y = 0; y < S.H; y += gap) for (let x = 0; x < S.W; x += gap) {
         const jx = x + (r() - 0.5) * gap, jy = y + (r() - 0.5) * gap, id = S.idAt(F, jx, jy); if (!keep(id) || id === T.blood) continue; { const m = words ? Math.min(760 - jx, jy - 110, 540 - jy) : -1; if (m > 0 && r() < 0.985 * clamp(m / 70 + (fractal(61, jx, jy, 0.02, 0.02, 2) - 0.5))) continue; } // the artist leaves the sky uncut where the words go
         const t = S.toneAt(F, jx, jy); if (t < th) continue;
         cut(jx, jy, flowAt(id, jx, jy) + dAng + (r() - 0.5) * 0.12, len * (0.6 + r() * 0.8), w * (0.7 + r() * 0.6), th);
       }
     };
-    pass(13, 0.14, 26, 1.6, 0, 0.9);      // direction layer: sparse, sets the grain everywhere light reaches
-    pass(8, 0.3, 30, 1.9, 0, 0.95);       // mids
-    pass(8, 0.44, 24, 1.7, 0.95, 0.9);    // the crossing set
-    pass(5, 0.6, 30, 2.3, 0, 1);          // lights close up
-    pass(3.5, 0.78, 34, 2.8, 0.4, 1);     // brightest: scraped nearly flat
+    // the frame windows are the film's reveal schedule (legionFilm.ts CUES.reveal); the still ignores them
+    pass(13, 0.14, 26, 1.6, 0, 0.9, 18, 60);       // direction layer: sparse, sets the grain everywhere light reaches
+    pass(8, 0.3, 30, 1.9, 0, 0.95, 26, 74);       // mids
+    pass(8, 0.44, 24, 1.7, 0.95, 0.9, 40, 86);   // the crossing set
+    pass(5, 0.6, 30, 2.3, 0, 1, 52, 96);         // lights close up
+    pass(3.5, 0.78, 34, 2.8, 0.4, 1, 62, 104);   // brightest: scraped nearly flat
     // rims: the moonlit edge of the hood, the mask's left cheek, the blade's spine
     c.globalAlpha = 1; c.strokeStyle = "#ece6d9"; c.lineCap = "round";
-    const rim = (pts: P[], w: number, from: number, to: number) => { const n = pts.length; c.lineWidth = w; for (let i = Math.floor(n * from); i < Math.floor(n * to) - 1; i += 2) { c.beginPath(); c.moveTo(...pts[i]); c.lineTo(...pts[i + 2 < n ? i + 2 : n - 1]); c.stroke(); } };
+    if (rec) { rec.lineCap = "round"; }
+    const rim = (pts: P[], w: number, from: number, to: number) => { const n = pts.length, i0 = Math.floor(n * from), i1 = Math.floor(n * to) - 1; c.lineWidth = w; for (let i = i0; i < i1; i += 2) { const seg: [P, P] = [pts[i], pts[i + 2 < n ? i + 2 : n - 1]]; c.beginPath(); c.moveTo(...seg[0]); c.lineTo(...seg[1]); c.stroke(); if (rec) { const v = Math.round(((i - i0) / Math.max(1, i1 - i0)) * 14) + (pts === S.hood ? 30 : 0); rec.strokeStyle = `rgb(${v},${v},${v})`; rec.lineWidth = w + 1; rec.beginPath(); rec.moveTo(...seg[0]); rec.lineTo(...seg[1]); rec.stroke(); } } };
     rim(S.mask, 3, 0.47, 0.78); rim(S.hood, 2.4, 0.18, 0.42);
-    c.lineWidth = 2.2; path(c, S.bladeSpine, false); c.stroke();
+    c.lineWidth = 2.2; path(c, S.bladeSpine, false); c.stroke(); if (rec) { rec.strokeStyle = "rgb(60,60,60)"; rec.lineWidth = 3.2; path(rec, S.bladeSpine, false); rec.stroke(); }
+    // DETAIL CUTS: the construction a knife line has to state, since the leather is too dark to hatch:
+    // collar and lapel edges, the zip, shoulder seams, sleeve folds, the drawstrings; each finger of
+    // the fist, the knuckle creases, the thumb; the guard and pommel; the blade's cutting edge.
+    const det = (pts: P[], w0: number, t: number, close = false) => { const w = w0 * 1.35; c.lineWidth = w; path(c, pts, close); c.stroke(); if (rec) { rec.strokeStyle = `rgb(${t},${t},${t})`; rec.lineWidth = w + 1.5; path(rec, pts, close); rec.stroke(); } };
+    c.globalAlpha = 0.95;
+    det(S.collarL, 2.4, 44, true); det(S.collarR, 2, 46, true); det(S.lapelL, 2.6, 48); det(S.lapelR, 1.8, 50); S.seams.forEach((sm, i) => det(sm, 1.6, 52 + i));
+    S.strings.forEach((st, i) => det(st, 2.2, 54 + i)); det(S.jacket.slice(1, 5), 2, 50); det(S.jacket.slice(8, -1), 1.4, 52);
+    { const zr = rng(5); [S.lapelL, S.lapelR].forEach((lp, side) => { const sp = lp.slice(0, 4); for (let i = 0; i < sp.length - 1; i++) { const a = sp[i], b = sp[i + 1], n = Math.floor(Math.hypot(b[0] - a[0], b[1] - a[1]) / 11); for (let j = 0; j < n; j++) { const t = j / n, x = a[0] + (b[0] - a[0]) * t + (side ? -7 : 7), y = a[1] + (b[1] - a[1]) * t; det([[x - 4, y], [x + 4 + zr() * 2, y + 1]], 1.4, 56); } } }); }
+    [[[150, 1600], [200, 1640], [240, 1700]], [[170, 1520], [220, 1550]], [[930, 1500], [980, 1560]], [[950, 1640], [1000, 1700], [1030, 1760]]].forEach((fl, i) => det(fl as P[], 1.6, 58 + i));
+    det(S.sleeve.slice(0, 7), 2.4, 42); det([[300, 1500], [340, 1520], [380, 1510]], 1.6, 44); det([[270, 1640], [320, 1660], [352, 1650]], 1.6, 45);
+    S.fingers.forEach((fg, i) => det(fg, 2, 34 + i, true)); det(S.thumb, 2.4, 33, true); S.knuckles.forEach((kn, i) => det(kn, 1.6, 38 + i));
+    det(S.hood.slice(10).concat([S.hood[0]]), 2.2, 40); // where the hood falls onto the shoulders
+    det(S.guard, 2, 31, true); det(S.pommel, 2, 32, true); c.globalAlpha = 1;
+    det([[382, 1200], [388, 1094], [394, 984], [390, 910], [374, 862]], 2.6, 30); // the cutting edge, a bright line of clay
     // lettering: each letter cut out of the ink in short horizontal strokes
     if (words) drawHook(env, c, (tc) => { tc.fillStyle = "#000"; }, (L2) => { const g = L2.ctx; g.globalCompositeOperation = "source-in"; g.fillStyle = "#ece6d9"; g.beginPath(); for (let y = 120; y < 560; y += 4.2) g.rect(0, y + Math.sin(y) * 0.6, S.W, 2.7); g.fill(); }, SERIF);
-  });
+  }
+};
+const scratch = (ctx: Ctx, _f: number, env: Env, words = true) => {
+  const L = cached(env, `legion:scratch:${words}`, (L) => buildScratch(L.ctx, env, words));
   ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.drawImage(L.canvas as CanvasImageSource, 0, 0);
 };
 
@@ -133,9 +162,9 @@ const news = (ctx: Ctx, _f: number, env: Env) => {
 // shadow pass, blacks, contour, blood in red marker last, the caption.
 const PAL: Record<number, [string, string]> = {
   [T.fog]: ["#9fb0bd", "#7c8e9c"], [T.ridgeFar]: ["#8c9daa", "#76889a"], [T.ridge]: ["#6c7f8f", "#55687a"], [T.treeFar]: ["#5f6f7d", "#4f5f6e"], [T.tree]: ["#26303a", "#1b232b"],
-  [T.lodge]: ["#3a3f47", "#2a2e35"], [T.snow]: ["#cdd7df", "#a9b8c4"], [T.hood]: ["#3b3d44", "#24262b"], [T.hoodIn]: ["#121316", "#0d0e10"], [T.jacket]: ["#3a3c43", "#23252a"],
+  [T.lodge]: ["#3a3f47", "#2a2e35"], [T.snow]: ["#cdd7df", "#a9b8c4"], [T.hood]: ["#3b3d44", "#24262b"], [T.hoodIn]: ["#121316", "#0d0e10"], [T.jacket]: ["#9097a4", "#636874"],
   [T.hoodie]: ["#80838b", "#5d6068"], [T.mask]: ["#f4f0e6", "#b9b4aa"], [T.ink]: ["#3b1212", "#2a0d0d"], [T.eye]: ["#0a0a0a", "#0a0a0a"], [T.blood]: ["#c0141c", "#8e0e14"],
-  [T.sleeve]: ["#3a3c43", "#23252a"], [T.skin]: ["#e0b090", "#b07a5e"], [T.blade]: ["#e6ecef", "#8e989f"], [T.guard]: ["#4a4038", "#2e2722"],
+  [T.sleeve]: ["#9097a4", "#636874"], [T.skin]: ["#e0b090", "#b07a5e"], [T.blade]: ["#a9b8c3", "#6f7e89"], [T.guard]: ["#4a4038", "#2e2722"],
 };
 const CUTOFF: Record<number, number> = { [T.mask]: 0.6, [T.skin]: 0.46, [T.blade]: 0.7, [T.hood]: 0.24, [T.jacket]: 0.17, [T.sleeve]: 0.22, [T.hoodie]: 0.22, [T.fog]: 0.55, [T.snow]: 0.6, [T.ridge]: 0.4, [T.ridgeFar]: 0.55 };
 const hex = (h: string) => [parseInt(h.slice(1, 3), 16), parseInt(h.slice(3, 5), 16), parseInt(h.slice(5, 7), 16)];
@@ -217,25 +246,37 @@ const charcoal = (ctx: Ctx, f: number, env: Env) => {
 // board: transparent inks brushed over it, which only show in the cut (white) lines; the uncut ink
 // stays black. The inks are the comic's flat palette, one per region, lit/shade by the same cel
 // cut. Lettering: the comic's caption box, hand-set capitals.
-const colourScratch = (ctx: Ctx, f: number, env: Env) => {
-  const L = cached(env, "legion:colourScratch", (L) => {
+export const colourBoard = (env: Env, caption: boolean): Layer => cached(env, `legion:colourScratch:${caption}`, (L) => {
     const c = L.ctx, k = env.scale, F = S.fieldOf(env), DW = Math.round(S.W * k), DH = Math.round(S.H * k);
-    scratch(c, f, env, false);
+    scratch(c, 0, env, false);
     const ink = env.canvas(DW, DH), img = ink.ctx.createImageData(DW, DH), d = img.data;
     const cols: Record<number, number[][]> = {}; Object.entries(PAL).forEach(([id, [a, b]]) => (cols[+id] = [hex(a), hex(b)]));
     const lift = (v: number) => Math.min(255, v * 1.18 + 18); // inks are transparent: a touch lighter than the marker flats
     for (let y = 0; y < DH; y++) for (let x = 0; x < DW; x++) { const lx = x / k, ly = y / k, id = S.idAt(F, lx, ly), t = S.toneAt(F, lx, ly), pc = cols[id] ?? cols[T.fog], col = t >= (CUTOFF[id] ?? 0.5) ? pc[0] : pc[1], i = (y * DW + x) * 4, wet = 0.96 + 0.08 * (fractal(71, lx, ly, 0.012, 0.012, 3) - 0.5); d[i] = lift(col[0]) * wet; d[i + 1] = lift(col[1]) * wet; d[i + 2] = lift(col[2]) * wet; d[i + 3] = 255; }
     ink.ctx.putImageData(img, 0, 0);
     c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.globalCompositeOperation = "multiply"; c.drawImage(ink.canvas as CanvasImageSource, 0, 0); c.restore();
+    // a second scrape after the wash: the construction lines of the jacket go back to bare clay so
+    // they read at phone size; the gaps between the fingers are left as ink
+    c.setTransform(k, 0, 0, k, 0, 0); c.lineCap = "round"; c.lineJoin = "round";
+    const scr = (pts: P[], w: number, col: string, close = false, g: Ctx = c) => { g.strokeStyle = col; g.lineWidth = w; path(g, close ? pts : sample(pts, false, 6), close); g.stroke(); };
+    // the jacket lines go on their own sheet and are lifted wherever the fist and knife sit in front
+    behind(env, c, (g) => { const CL = "#d9dee4"; const sm = (pts: P[], close: boolean) => sample(pts, close, 6);
+      scr(sm(S.collarL, true), 3, CL, true, g); scr(sm(S.collarR, true), 2.4, CL, true, g); scr(S.lapelL, 3.2, CL, false, g); scr(S.lapelR, 2.4, CL, false, g); S.seams.forEach((s2) => scr(s2, 2.2, CL, false, g)); scr(S.hood.slice(10).concat([S.hood[0]]), 2.6, CL, false, g);
+      S.strings.forEach((st) => scr(st, 3, "#e8e6e0", false, g)); scr(S.jacket.slice(1, 5), 2.6, CL, false, g);
+      [[[300, 1420], [350, 1480], [392, 1580]], [[880, 1300], [850, 1390], [842, 1470]]].forEach((sh) => scr(sh as P[], 4, "rgba(217,222,228,0.7)", false, g)); }, HAND);
+    c.setTransform(k, 0, 0, k, 0, 0); c.lineCap = "round"; c.lineJoin = "round";
+    S.fingers.slice(1).forEach((fg) => scr([[fg[0][0], fg[0][1]], [fg[1][0], fg[1][1]]], 3.2, "#1a1110"));
+    S.knuckles.forEach((kn) => { const e = kn[1]; c.fillStyle = "#f1d2b4"; c.beginPath(); c.ellipse(e[0] - 6, e[1] + 6, 7, 5, 0, 0, TAU); c.fill(); });
+    scr(S.thumb, 3, "#1a1110", true); c.fillStyle = "#e7bf9b"; path(c, S.thumb); c.fill(); scr(S.thumb, 2.4, "#1a1110", true);
     // red ink brushed straight onto the blood, opaque enough to sit on the black
     c.setTransform(k, 0, 0, k, 0, 0); c.fillStyle = "#b3121a"; c.strokeStyle = "#b3121a"; c.lineCap = "round";
     [...S.maskBlood.drops, ...S.bladeBlood].forEach((dp) => { c.beginPath(); c.ellipse(dp.c[0], dp.c[1], dp.r, dp.r * 1.1, 0, 0, TAU); c.fill(); });
     [S.maskBlood.run, ...S.bladeRun].forEach((rn) => { c.lineWidth = 4; path(c, rn, false); c.stroke(); });
-    c.fillStyle = "#f3e7b8"; c.strokeStyle = "#141110"; c.lineWidth = 5; c.beginPath(); c.rect(64, 150, 600, 330); c.fill(); c.stroke();
-    c.fillStyle = "#141110"; c.font = SANS(84); HOOK.forEach((s2, i) => c.fillText(s2, 96, 246 + i * 94));
-  });
-  ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.drawImage(L.canvas as CanvasImageSource, 0, 0);
-};
+    if (caption) { c.fillStyle = "#f3e7b8"; c.strokeStyle = "#141110"; c.lineWidth = 5; c.beginPath(); c.rect(64, 150, 600, 330); c.fill(); c.stroke();
+    c.fillStyle = "#141110"; c.font = SANS(84); HOOK.forEach((s2, i) => c.fillText(s2, 96, 246 + i * 94)); }
+});
+const colourScratch = (ctx: Ctx, _f: number, env: Env) => { ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.drawImage(colourBoard(env, true).canvas as CanvasImageSource, 0, 0); };
+export { PAL, CUTOFF, hex, SANS, SERIF, HOOK, path, flowAt, FIG };
 
 export const LOOKS: Look[] = [
   { id: "scratchboard", name: "Grattage (scratchboard)", draw: scratch },
