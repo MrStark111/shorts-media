@@ -1,0 +1,673 @@
+{
+ "duration": 31.455708333333334,
+ "phrases": [
+  {
+   "i": 0,
+   "text": "Ce royaume entier a \u00e9t\u00e9 d\u00e9truit. Par une lumi\u00e8re.",
+   "start": 0.0,
+   "end": 2.533
+  },
+  {
+   "i": 1,
+   "text": "Sous la terre, il y avait Hallownest. Un royaume d'insectes, immense, magnifique.",
+   "start": 2.983,
+   "end": 7.151
+  },
+  {
+   "i": 2,
+   "text": "Aujourd'hui, ses rues sont vides. Et ceux qui restent ont les yeux remplis d'une lueur orange.",
+   "start": 7.311,
+   "end": 11.733
+  },
+  {
+   "i": 3,
+   "text": "Mais ce que presque personne ne remarque en jouant...",
+   "start": 12.183,
+   "end": 14.683
+  },
+  {
+   "i": 4,
+   "text": "C'est que cette chute n'\u00e9tait pas un accident.",
+   "start": 14.843,
+   "end": 17.001
+  },
+  {
+   "i": 5,
+   "text": "Un roi a menti. Une d\u00e9esse a \u00e9t\u00e9 effac\u00e9e des m\u00e9moires.",
+   "start": 17.451,
+   "end": 20.41
+  },
+  {
+   "i": 6,
+   "text": "Et des milliers d'enfants ont \u00e9t\u00e9 sacrifi\u00e9s pour cacher la v\u00e9rit\u00e9.",
+   "start": 20.57,
+   "end": 23.948
+  },
+  {
+   "i": 7,
+   "text": "Aujourd'hui, je te raconte tout le lore de Hollow Knight. Depuis le tout d\u00e9but.",
+   "start": 24.398,
+   "end": 28.058
+  },
+  {
+   "i": 8,
+   "text": "Et crois-moi, apr\u00e8s \u00e7a, tu ne verras plus jamais ce jeu pareil.",
+   "start": 28.218,
+   "end": 31.296
+  }
+ ],
+ "words": [
+  {
+   "w": "Ce",
+   "p": 0,
+   "start": 0.0,
+   "end": 0.178
+  },
+  {
+   "w": "royaume",
+   "p": 0,
+   "start": 0.178,
+   "end": 0.578
+  },
+  {
+   "w": "entier",
+   "p": 0,
+   "start": 0.578,
+   "end": 0.933
+  },
+  {
+   "w": "a",
+   "p": 0,
+   "start": 0.933,
+   "end": 1.066
+  },
+  {
+   "w": "\u00e9t\u00e9",
+   "p": 0,
+   "start": 1.066,
+   "end": 1.288
+  },
+  {
+   "w": "d\u00e9truit.",
+   "p": 0,
+   "start": 1.288,
+   "end": 1.688
+  },
+  {
+   "w": "Par",
+   "p": 0,
+   "start": 1.688,
+   "end": 1.91
+  },
+  {
+   "w": "une",
+   "p": 0,
+   "start": 1.91,
+   "end": 2.133
+  },
+  {
+   "w": "lumi\u00e8re.",
+   "p": 0,
+   "start": 2.133,
+   "end": 2.533
+  },
+  {
+   "w": "Sous",
+   "p": 1,
+   "start": 2.983,
+   "end": 3.267
+  },
+  {
+   "w": "la",
+   "p": 1,
+   "start": 3.267,
+   "end": 3.456
+  },
+  {
+   "w": "terre,",
+   "p": 1,
+   "start": 3.456,
+   "end": 3.788
+  },
+  {
+   "w": "il",
+   "p": 1,
+   "start": 3.788,
+   "end": 3.977
+  },
+  {
+   "w": "y",
+   "p": 1,
+   "start": 3.977,
+   "end": 4.119
+  },
+  {
+   "w": "avait",
+   "p": 1,
+   "start": 4.119,
+   "end": 4.451
+  },
+  {
+   "w": "Hallownest.",
+   "p": 1,
+   "start": 4.451,
+   "end": 5.02
+  },
+  {
+   "w": "Un",
+   "p": 1,
+   "start": 5.02,
+   "end": 5.209
+  },
+  {
+   "w": "royaume",
+   "p": 1,
+   "start": 5.209,
+   "end": 5.635
+  },
+  {
+   "w": "d'insectes,",
+   "p": 1,
+   "start": 5.635,
+   "end": 6.157
+  },
+  {
+   "w": "immense,",
+   "p": 1,
+   "start": 6.157,
+   "end": 6.583
+  },
+  {
+   "w": "magnifique.",
+   "p": 1,
+   "start": 6.583,
+   "end": 7.151
+  },
+  {
+   "w": "Aujourd'hui,",
+   "p": 2,
+   "start": 7.311,
+   "end": 7.812
+  },
+  {
+   "w": "ses",
+   "p": 2,
+   "start": 7.812,
+   "end": 8.02
+  },
+  {
+   "w": "rues",
+   "p": 2,
+   "start": 8.02,
+   "end": 8.271
+  },
+  {
+   "w": "sont",
+   "p": 2,
+   "start": 8.271,
+   "end": 8.521
+  },
+  {
+   "w": "vides.",
+   "p": 2,
+   "start": 8.521,
+   "end": 8.813
+  },
+  {
+   "w": "Et",
+   "p": 2,
+   "start": 8.813,
+   "end": 8.98
+  },
+  {
+   "w": "ceux",
+   "p": 2,
+   "start": 8.98,
+   "end": 9.23
+  },
+  {
+   "w": "qui",
+   "p": 2,
+   "start": 9.23,
+   "end": 9.439
+  },
+  {
+   "w": "restent",
+   "p": 2,
+   "start": 9.439,
+   "end": 9.814
+  },
+  {
+   "w": "ont",
+   "p": 2,
+   "start": 9.814,
+   "end": 10.023
+  },
+  {
+   "w": "les",
+   "p": 2,
+   "start": 10.023,
+   "end": 10.231
+  },
+  {
+   "w": "yeux",
+   "p": 2,
+   "start": 10.231,
+   "end": 10.481
+  },
+  {
+   "w": "remplis",
+   "p": 2,
+   "start": 10.481,
+   "end": 10.857
+  },
+  {
+   "w": "d'une",
+   "p": 2,
+   "start": 10.857,
+   "end": 11.107
+  },
+  {
+   "w": "lueur",
+   "p": 2,
+   "start": 11.107,
+   "end": 11.399
+  },
+  {
+   "w": "orange.",
+   "p": 2,
+   "start": 11.399,
+   "end": 11.733
+  },
+  {
+   "w": "Mais",
+   "p": 3,
+   "start": 12.183,
+   "end": 12.433
+  },
+  {
+   "w": "ce",
+   "p": 3,
+   "start": 12.433,
+   "end": 12.599
+  },
+  {
+   "w": "que",
+   "p": 3,
+   "start": 12.599,
+   "end": 12.808
+  },
+  {
+   "w": "presque",
+   "p": 3,
+   "start": 12.808,
+   "end": 13.183
+  },
+  {
+   "w": "personne",
+   "p": 3,
+   "start": 13.183,
+   "end": 13.599
+  },
+  {
+   "w": "ne",
+   "p": 3,
+   "start": 13.599,
+   "end": 13.766
+  },
+  {
+   "w": "remarque",
+   "p": 3,
+   "start": 13.766,
+   "end": 14.183
+  },
+  {
+   "w": "en",
+   "p": 3,
+   "start": 14.183,
+   "end": 14.349
+  },
+  {
+   "w": "jouant...",
+   "p": 3,
+   "start": 14.349,
+   "end": 14.683
+  },
+  {
+   "w": "C'est",
+   "p": 4,
+   "start": 14.843,
+   "end": 15.092
+  },
+  {
+   "w": "que",
+   "p": 4,
+   "start": 15.092,
+   "end": 15.299
+  },
+  {
+   "w": "cette",
+   "p": 4,
+   "start": 15.299,
+   "end": 15.59
+  },
+  {
+   "w": "chute",
+   "p": 4,
+   "start": 15.59,
+   "end": 15.88
+  },
+  {
+   "w": "n'\u00e9tait",
+   "p": 4,
+   "start": 15.88,
+   "end": 16.213
+  },
+  {
+   "w": "pas",
+   "p": 4,
+   "start": 16.213,
+   "end": 16.42
+  },
+  {
+   "w": "un",
+   "p": 4,
+   "start": 16.42,
+   "end": 16.586
+  },
+  {
+   "w": "accident.",
+   "p": 4,
+   "start": 16.586,
+   "end": 17.001
+  },
+  {
+   "w": "Un",
+   "p": 5,
+   "start": 17.451,
+   "end": 17.636
+  },
+  {
+   "w": "roi",
+   "p": 5,
+   "start": 17.636,
+   "end": 17.867
+  },
+  {
+   "w": "a",
+   "p": 5,
+   "start": 17.867,
+   "end": 18.006
+  },
+  {
+   "w": "menti.",
+   "p": 5,
+   "start": 18.006,
+   "end": 18.33
+  },
+  {
+   "w": "Une",
+   "p": 5,
+   "start": 18.33,
+   "end": 18.561
+  },
+  {
+   "w": "d\u00e9esse",
+   "p": 5,
+   "start": 18.561,
+   "end": 18.931
+  },
+  {
+   "w": "a",
+   "p": 5,
+   "start": 18.931,
+   "end": 19.069
+  },
+  {
+   "w": "\u00e9t\u00e9",
+   "p": 5,
+   "start": 19.069,
+   "end": 19.3
+  },
+  {
+   "w": "effac\u00e9e",
+   "p": 5,
+   "start": 19.3,
+   "end": 19.717
+  },
+  {
+   "w": "des",
+   "p": 5,
+   "start": 19.717,
+   "end": 19.948
+  },
+  {
+   "w": "m\u00e9moires.",
+   "p": 5,
+   "start": 19.948,
+   "end": 20.41
+  },
+  {
+   "w": "Et",
+   "p": 6,
+   "start": 20.57,
+   "end": 20.748
+  },
+  {
+   "w": "des",
+   "p": 6,
+   "start": 20.748,
+   "end": 20.97
+  },
+  {
+   "w": "milliers",
+   "p": 6,
+   "start": 20.97,
+   "end": 21.414
+  },
+  {
+   "w": "d'enfants",
+   "p": 6,
+   "start": 21.414,
+   "end": 21.859
+  },
+  {
+   "w": "ont",
+   "p": 6,
+   "start": 21.859,
+   "end": 22.081
+  },
+  {
+   "w": "\u00e9t\u00e9",
+   "p": 6,
+   "start": 22.081,
+   "end": 22.303
+  },
+  {
+   "w": "sacrifi\u00e9s",
+   "p": 6,
+   "start": 22.303,
+   "end": 22.792
+  },
+  {
+   "w": "pour",
+   "p": 6,
+   "start": 22.792,
+   "end": 23.059
+  },
+  {
+   "w": "cacher",
+   "p": 6,
+   "start": 23.059,
+   "end": 23.414
+  },
+  {
+   "w": "la",
+   "p": 6,
+   "start": 23.414,
+   "end": 23.592
+  },
+  {
+   "w": "v\u00e9rit\u00e9.",
+   "p": 6,
+   "start": 23.592,
+   "end": 23.948
+  },
+  {
+   "w": "Aujourd'hui,",
+   "p": 7,
+   "start": 24.398,
+   "end": 24.886
+  },
+  {
+   "w": "je",
+   "p": 7,
+   "start": 24.886,
+   "end": 25.048
+  },
+  {
+   "w": "te",
+   "p": 7,
+   "start": 25.048,
+   "end": 25.211
+  },
+  {
+   "w": "raconte",
+   "p": 7,
+   "start": 25.211,
+   "end": 25.577
+  },
+  {
+   "w": "tout",
+   "p": 7,
+   "start": 25.577,
+   "end": 25.821
+  },
+  {
+   "w": "le",
+   "p": 7,
+   "start": 25.821,
+   "end": 25.984
+  },
+  {
+   "w": "lore",
+   "p": 7,
+   "start": 25.984,
+   "end": 26.228
+  },
+  {
+   "w": "de",
+   "p": 7,
+   "start": 26.228,
+   "end": 26.39
+  },
+  {
+   "w": "Hollow",
+   "p": 7,
+   "start": 26.39,
+   "end": 26.716
+  },
+  {
+   "w": "Knight.",
+   "p": 7,
+   "start": 26.716,
+   "end": 27.041
+  },
+  {
+   "w": "Depuis",
+   "p": 7,
+   "start": 27.041,
+   "end": 27.367
+  },
+  {
+   "w": "le",
+   "p": 7,
+   "start": 27.367,
+   "end": 27.529
+  },
+  {
+   "w": "tout",
+   "p": 7,
+   "start": 27.529,
+   "end": 27.773
+  },
+  {
+   "w": "d\u00e9but.",
+   "p": 7,
+   "start": 27.773,
+   "end": 28.058
+  },
+  {
+   "w": "Et",
+   "p": 8,
+   "start": 28.218,
+   "end": 28.389
+  },
+  {
+   "w": "crois-moi,",
+   "p": 8,
+   "start": 28.389,
+   "end": 28.816
+  },
+  {
+   "w": "apr\u00e8s",
+   "p": 8,
+   "start": 28.816,
+   "end": 29.116
+  },
+  {
+   "w": "\u00e7a,",
+   "p": 8,
+   "start": 29.116,
+   "end": 29.287
+  },
+  {
+   "w": "tu",
+   "p": 8,
+   "start": 29.287,
+   "end": 29.458
+  },
+  {
+   "w": "ne",
+   "p": 8,
+   "start": 29.458,
+   "end": 29.629
+  },
+  {
+   "w": "verras",
+   "p": 8,
+   "start": 29.629,
+   "end": 29.971
+  },
+  {
+   "w": "plus",
+   "p": 8,
+   "start": 29.971,
+   "end": 30.227
+  },
+  {
+   "w": "jamais",
+   "p": 8,
+   "start": 30.227,
+   "end": 30.569
+  },
+  {
+   "w": "ce",
+   "p": 8,
+   "start": 30.569,
+   "end": 30.74
+  },
+  {
+   "w": "jeu",
+   "p": 8,
+   "start": 30.74,
+   "end": 30.954
+  },
+  {
+   "w": "pareil.",
+   "p": 8,
+   "start": 30.954,
+   "end": 31.296
+  }
+ ]
+}
