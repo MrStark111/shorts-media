@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:IB;src:url(../fonts/Inter-Black.otf)}
+@font-face{font-family:IE;src:url(../fonts/Inter-ExtraBold.otf)}
+@font-face{font-family:IBo;src:url(../fonts/Inter-Bold.otf)}
+@font-face{font-family:MO;src:url(../fonts/DejaVuSansMono-Bold.ttf)}
+html,body{margin:0;width:1080px;height:1920px;background:#000;overflow:hidden}
+canvas{position:absolute;left:0;top:0}
+.ov{position:absolute;left:0;top:0;width:1080px;height:1920px;pointer-events:none}
+#flash{background:#fff;opacity:0}
+.sh{text-shadow:0 0 3px #000,0 3px 0 #000,0 -3px 0 #000,3px 0 0 #000,-3px 0 0 #000,2px 2px 0 #000,-2px 2px 0 #000,2px -2px 0 #000,-2px -2px 0 #000,0 6px 20px rgba(0,0,0,.9)}
+#brand{position:absolute;left:0;width:1080px;top:150px;text-align:center;font:24px IBo;letter-spacing:9px;color:rgba(232,238,240,.55)}
+#hook{position:absolute;left:0;width:1080px;top:230px;text-align:center;font:112px/116px IB;color:#fff;opacity:0}
+#hook small{display:block;font:40px IE;letter-spacing:6px;color:#9fc4ff;margin-bottom:18px}
+#cap{position:absolute;left:0;width:1080px;top:1480px;text-align:center;font:76px IB;line-height:90px;padding:0 80px;box-sizing:border-box;color:#f4f6f7}
+#cap span{display:inline-block;margin:0 20px}
+#end{position:absolute;left:0;width:1080px;top:250px;text-align:center;opacity:0}
+#end .s{font:40px IE;letter-spacing:10px;color:#9fc4ff;margin-bottom:10px}
+#end .a{font:128px/124px IB;color:#f4f6f7}
+#end .b{margin-top:22px;font:46px IE;letter-spacing:4px;color:#ffd24a}
+</style>
+</head><body>
+<div id="brand" class="sh">HOLLOW KNIGHT · LE LORE</div>
+<div id="cap" class="sh"></div>
+<div id="end" class="sh"><div class="s">TOUT LE LORE DE</div><div class="a">HOLLOW<br>KNIGHT</div><div class="b">EXPLIQUÉ DEPUIS LE DÉBUT</div></div>
+<div id="hook" class="sh"></div>
+<div id="flash" class="ov"></div>
+<script type="module" src="hk1.js"></script>
+</body></html>
