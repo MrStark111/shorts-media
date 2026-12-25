@@ -135,6 +135,8 @@ const draw = (ctx: Ctx, f: number, env: Env) => {
   if (tg >= 0) { const done = card(ctx, 246, 436, 580, 84, 1.16 - 0.16 * outBack(tg), 0); ctx.fillStyle = "#141110"; ctx.font = SANS(40); ctx.textAlign = "center"; ctx.fillText("LORE DBD · ÉPISODE 1", 536, 492); ctx.textAlign = "left"; done(); }
 };
 
+export { scene as openingScene, titleStrips, card, TITLE_Y };
+
 export const legionIntro: Film = {
   meta: {
     title: "The Legion · opening", W: 1080, H: 1920, fps: FPS, bpm: BPM, durationFrames: N, kind: "story", raster: "cpu",

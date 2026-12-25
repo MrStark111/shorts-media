@@ -4,3 +4,5 @@ out/*
 !out/legion_styles_A_C_AC.jpg
 .cache/
 !out/legion_intro_v2.mp4
+dist/
+voice/*.wav

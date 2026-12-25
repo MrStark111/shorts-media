@@ -1,0 +1,2066 @@
+{
+ "duration": 103.925,
+ "phrases": [
+  {
+   "i": 0,
+   "scene": "open",
+   "text": "Quatre ados. Un couteau. Une seule nuit.",
+   "start": 0.25,
+   "end": 1.939
+  },
+  {
+   "i": 1,
+   "scene": "open",
+   "text": "Voici la vraie histoire de Légion.",
+   "start": 2.389,
+   "end": 3.953
+  },
+  {
+   "i": 2,
+   "scene": "road",
+   "text": "Frank Morrison a dix-neuf ans. Depuis ses six ans, il passe de famille d'accueil en famille d'accueil.",
+   "start": 4.503,
+   "end": 10.303
+  },
+  {
+   "i": 3,
+   "scene": "road",
+   "text": "Son dernier père adoptif, Clive, l'emmène à Ormond, une petite ville perdue de l'Alberta.",
+   "start": 10.583,
+   "end": 15.365
+  },
+  {
+   "i": 4,
+   "scene": "bar",
+   "text": "Clive, lui, dépense l'argent des services sociaux au bar.",
+   "start": 15.915,
+   "end": 18.668
+  },
+  {
+   "i": 5,
+   "scene": "diner",
+   "text": "Un jour, dans un snack, une fille le dessine dans son carnet. C'est Julie.",
+   "start": 19.218,
+   "end": 22.688
+  },
+  {
+   "i": 6,
+   "scene": "diner",
+   "text": "Elle s'ennuie à mourir à Ormond. Et Frank, l'étranger, c'est son ticket de sortie.",
+   "start": 22.968,
+   "end": 27.452
+  },
+  {
+   "i": 7,
+   "scene": "crew",
+   "text": "Il y a aussi Joey, impulsif, qui adore frimer. Et Susie, timide, la meilleure amie de Julie.",
+   "start": 28.002,
+   "end": 32.87
+  },
+  {
+   "i": 8,
+   "scene": "lodge",
+   "text": "Leur repaire : un chalet abandonné, en haut du mont Ormond.",
+   "start": 33.42,
+   "end": 36.185
+  },
+  {
+   "i": 9,
+   "scene": "wall",
+   "text": "Frank les pousse toujours plus loin. Vols, vandalisme, et même un incendie.",
+   "start": 36.735,
+   "end": 41.065
+  },
+  {
+   "i": 10,
+   "scene": "wall",
+   "text": "Avec leurs masques, plus rien n'est interdit.",
+   "start": 41.345,
+   "end": 43.345
+  },
+  {
+   "i": 11,
+   "scene": "name",
+   "text": "C'est Julie qui trouve le nom de la bande : la Légion.",
+   "start": 43.895,
+   "end": 46.406
+  },
+  {
+   "i": 12,
+   "scene": "store",
+   "text": "Un soir, Joey se fait virer du magasin où il travaille. Accusé d'avoir volé une barre de chocolat.",
+   "start": 46.956,
+   "end": 52.158
+  },
+  {
+   "i": 13,
+   "scene": "store",
+   "text": "Alors la bande s'y introduit, en pleine nuit.",
+   "start": 52.438,
+   "end": 54.44
+  },
+  {
+   "i": 14,
+   "scene": "aisle",
+   "text": "Mais un agent d'entretien est encore là. Il attrape Julie.",
+   "start": 54.99,
+   "end": 57.902
+  },
+  {
+   "i": 15,
+   "scene": "stab",
+   "text": "Frank n'hésite pas une seconde. Il lui plante son couteau dans le dos.",
+   "start": 58.452,
+   "end": 62.872
+  },
+  {
+   "i": 16,
+   "scene": "knife",
+   "text": "Puis il force les autres à frapper à leur tour. Joey. Julie.",
+   "start": 63.422,
+   "end": 66.342
+  },
+  {
+   "i": 17,
+   "scene": "knife",
+   "text": "Et Susie, dont Frank tient lui-même les mains tremblantes.",
+   "start": 66.622,
+   "end": 69.706
+  },
+  {
+   "i": 18,
+   "scene": "dig",
+   "text": "Ils nettoient le sang, chargent le corps dans le coffre de Joey, et montent l'enterrer dans la neige du mont Ormond.",
+   "start": 70.256,
+   "end": 75.395
+  },
+  {
+   "i": 19,
+   "scene": "fog",
+   "text": "C'est là que Frank voit quelque chose bouger entre les arbres. Il prend son couteau, et s'enfonce dans le brouillard.",
+   "start": 75.945,
+   "end": 82.222
+  },
+  {
+   "i": 20,
+   "scene": "tracks",
+   "text": "Les trois autres suivent ses traces dans la neige. Aucun d'eux ne rentrera chez lui.",
+   "start": 82.772,
+   "end": 86.617
+  },
+  {
+   "i": 21,
+   "scene": "paper",
+   "text": "En ville, on croit d'abord à une fugue. Puis on retrouve un corps, près du chalet abandonné.",
+   "start": 87.167,
+   "end": 91.752
+  },
+  {
+   "i": 22,
+   "scene": "entity",
+   "text": "Mais les quatre ados, eux, ont disparu pour toujours. Dans le brouillard, l'Entité les attendait.",
+   "start": 92.302,
+   "end": 96.991
+  },
+  {
+   "i": 23,
+   "scene": "end",
+   "text": "Depuis, la Légion chasse pour elle. Ensemble.",
+   "start": 97.541,
+   "end": 99.692
+  },
+  {
+   "i": 24,
+   "scene": "end",
+   "text": "Abonne-toi pour le prochain lore de Dead by Daylight.",
+   "start": 99.972,
+   "end": 103.375
+  }
+ ],
+ "words": [
+  {
+   "w": "Quatre",
+   "p": 0,
+   "start": 0.25,
+   "end": 0.501
+  },
+  {
+   "w": "ados.",
+   "p": 0,
+   "start": 0.501,
+   "end": 0.784
+  },
+  {
+   "w": "Un",
+   "p": 0,
+   "start": 0.784,
+   "end": 0.903
+  },
+  {
+   "w": "couteau.",
+   "p": 0,
+   "start": 0.903,
+   "end": 1.286
+  },
+  {
+   "w": "Une",
+   "p": 0,
+   "start": 1.286,
+   "end": 1.438
+  },
+  {
+   "w": "seule",
+   "p": 0,
+   "start": 1.438,
+   "end": 1.655
+  },
+  {
+   "w": "nuit.",
+   "p": 0,
+   "start": 1.655,
+   "end": 1.939
+  },
+  {
+   "w": "Voici",
+   "p": 1,
+   "start": 2.389,
+   "end": 2.643
+  },
+  {
+   "w": "la",
+   "p": 1,
+   "start": 2.643,
+   "end": 2.782
+  },
+  {
+   "w": "vraie",
+   "p": 1,
+   "start": 2.782,
+   "end": 3.036
+  },
+  {
+   "w": "histoire",
+   "p": 1,
+   "start": 3.036,
+   "end": 3.406
+  },
+  {
+   "w": "de",
+   "p": 1,
+   "start": 3.406,
+   "end": 3.545
+  },
+  {
+   "w": "Légion.",
+   "p": 1,
+   "start": 3.545,
+   "end": 3.953
+  },
+  {
+   "w": "Frank",
+   "p": 2,
+   "start": 4.503,
+   "end": 4.832
+  },
+  {
+   "w": "Morrison",
+   "p": 2,
+   "start": 4.832,
+   "end": 5.312
+  },
+  {
+   "w": "a",
+   "p": 2,
+   "start": 5.312,
+   "end": 5.441
+  },
+  {
+   "w": "dix-neuf",
+   "p": 2,
+   "start": 5.441,
+   "end": 5.871
+  },
+  {
+   "w": "ans.",
+   "p": 2,
+   "start": 5.871,
+   "end": 6.25
+  },
+  {
+   "w": "Depuis",
+   "p": 2,
+   "start": 6.25,
+   "end": 6.629
+  },
+  {
+   "w": "ses",
+   "p": 2,
+   "start": 6.629,
+   "end": 6.859
+  },
+  {
+   "w": "six",
+   "p": 2,
+   "start": 6.859,
+   "end": 7.089
+  },
+  {
+   "w": "ans,",
+   "p": 2,
+   "start": 7.089,
+   "end": 7.468
+  },
+  {
+   "w": "il",
+   "p": 2,
+   "start": 7.468,
+   "end": 7.648
+  },
+  {
+   "w": "passe",
+   "p": 2,
+   "start": 7.648,
+   "end": 7.977
+  },
+  {
+   "w": "de",
+   "p": 2,
+   "start": 7.977,
+   "end": 8.157
+  },
+  {
+   "w": "famille",
+   "p": 2,
+   "start": 8.157,
+   "end": 8.586
+  },
+  {
+   "w": "d'accueil",
+   "p": 2,
+   "start": 8.586,
+   "end": 9.065
+  },
+  {
+   "w": "en",
+   "p": 2,
+   "start": 9.065,
+   "end": 9.245
+  },
+  {
+   "w": "famille",
+   "p": 2,
+   "start": 9.245,
+   "end": 9.674
+  },
+  {
+   "w": "d'accueil.",
+   "p": 2,
+   "start": 9.674,
+   "end": 10.303
+  },
+  {
+   "w": "Son",
+   "p": 3,
+   "start": 10.583,
+   "end": 10.794
+  },
+  {
+   "w": "dernier",
+   "p": 3,
+   "start": 10.794,
+   "end": 11.188
+  },
+  {
+   "w": "père",
+   "p": 3,
+   "start": 11.188,
+   "end": 11.444
+  },
+  {
+   "w": "adoptif,",
+   "p": 3,
+   "start": 11.444,
+   "end": 11.975
+  },
+  {
+   "w": "Clive,",
+   "p": 3,
+   "start": 11.975,
+   "end": 12.415
+  },
+  {
+   "w": "l'emmène",
+   "p": 3,
+   "start": 12.415,
+   "end": 12.809
+  },
+  {
+   "w": "à",
+   "p": 3,
+   "start": 12.809,
+   "end": 12.928
+  },
+  {
+   "w": "Ormond,",
+   "p": 3,
+   "start": 12.928,
+   "end": 13.414
+  },
+  {
+   "w": "une",
+   "p": 3,
+   "start": 13.414,
+   "end": 13.624
+  },
+  {
+   "w": "petite",
+   "p": 3,
+   "start": 13.624,
+   "end": 13.973
+  },
+  {
+   "w": "ville",
+   "p": 3,
+   "start": 13.973,
+   "end": 14.275
+  },
+  {
+   "w": "perdue",
+   "p": 3,
+   "start": 14.275,
+   "end": 14.623
+  },
+  {
+   "w": "de",
+   "p": 3,
+   "start": 14.623,
+   "end": 14.788
+  },
+  {
+   "w": "l'Alberta.",
+   "p": 3,
+   "start": 14.788,
+   "end": 15.365
+  },
+  {
+   "w": "Clive,",
+   "p": 4,
+   "start": 15.915,
+   "end": 16.301
+  },
+  {
+   "w": "lui,",
+   "p": 4,
+   "start": 16.301,
+   "end": 16.607
+  },
+  {
+   "w": "dépense",
+   "p": 4,
+   "start": 16.607,
+   "end": 16.953
+  },
+  {
+   "w": "l'argent",
+   "p": 4,
+   "start": 16.953,
+   "end": 17.3
+  },
+  {
+   "w": "des",
+   "p": 4,
+   "start": 17.3,
+   "end": 17.485
+  },
+  {
+   "w": "services",
+   "p": 4,
+   "start": 17.485,
+   "end": 17.871
+  },
+  {
+   "w": "sociaux",
+   "p": 4,
+   "start": 17.871,
+   "end": 18.217
+  },
+  {
+   "w": "au",
+   "p": 4,
+   "start": 18.217,
+   "end": 18.362
+  },
+  {
+   "w": "bar.",
+   "p": 4,
+   "start": 18.362,
+   "end": 18.668
+  },
+  {
+   "w": "Un",
+   "p": 5,
+   "start": 19.218,
+   "end": 19.356
+  },
+  {
+   "w": "jour,",
+   "p": 5,
+   "start": 19.356,
+   "end": 19.686
+  },
+  {
+   "w": "dans",
+   "p": 5,
+   "start": 19.686,
+   "end": 19.901
+  },
+  {
+   "w": "un",
+   "p": 5,
+   "start": 19.901,
+   "end": 20.039
+  },
+  {
+   "w": "snack,",
+   "p": 5,
+   "start": 20.039,
+   "end": 20.408
+  },
+  {
+   "w": "une",
+   "p": 5,
+   "start": 20.408,
+   "end": 20.585
+  },
+  {
+   "w": "fille",
+   "p": 5,
+   "start": 20.585,
+   "end": 20.838
+  },
+  {
+   "w": "le",
+   "p": 5,
+   "start": 20.838,
+   "end": 20.976
+  },
+  {
+   "w": "dessine",
+   "p": 5,
+   "start": 20.976,
+   "end": 21.306
+  },
+  {
+   "w": "dans",
+   "p": 5,
+   "start": 21.306,
+   "end": 21.521
+  },
+  {
+   "w": "son",
+   "p": 5,
+   "start": 21.521,
+   "end": 21.698
+  },
+  {
+   "w": "carnet.",
+   "p": 5,
+   "start": 21.698,
+   "end": 22.105
+  },
+  {
+   "w": "C'est",
+   "p": 5,
+   "start": 22.105,
+   "end": 22.32
+  },
+  {
+   "w": "Julie.",
+   "p": 5,
+   "start": 22.32,
+   "end": 22.688
+  },
+  {
+   "w": "Elle",
+   "p": 6,
+   "start": 22.968,
+   "end": 23.228
+  },
+  {
+   "w": "s'ennuie",
+   "p": 6,
+   "start": 23.228,
+   "end": 23.629
+  },
+  {
+   "w": "à",
+   "p": 6,
+   "start": 23.629,
+   "end": 23.749
+  },
+  {
+   "w": "mourir",
+   "p": 6,
+   "start": 23.749,
+   "end": 24.103
+  },
+  {
+   "w": "à",
+   "p": 6,
+   "start": 24.103,
+   "end": 24.224
+  },
+  {
+   "w": "Ormond.",
+   "p": 6,
+   "start": 24.224,
+   "end": 24.717
+  },
+  {
+   "w": "Et",
+   "p": 6,
+   "start": 24.717,
+   "end": 24.884
+  },
+  {
+   "w": "Frank,",
+   "p": 6,
+   "start": 24.884,
+   "end": 25.331
+  },
+  {
+   "w": "l'étranger,",
+   "p": 6,
+   "start": 25.331,
+   "end": 25.964
+  },
+  {
+   "w": "c'est",
+   "p": 6,
+   "start": 25.964,
+   "end": 26.224
+  },
+  {
+   "w": "son",
+   "p": 6,
+   "start": 26.224,
+   "end": 26.438
+  },
+  {
+   "w": "ticket",
+   "p": 6,
+   "start": 26.438,
+   "end": 26.791
+  },
+  {
+   "w": "de",
+   "p": 6,
+   "start": 26.791,
+   "end": 26.959
+  },
+  {
+   "w": "sortie.",
+   "p": 6,
+   "start": 26.959,
+   "end": 27.452
+  },
+  {
+   "w": "Il",
+   "p": 7,
+   "start": 28.002,
+   "end": 28.154
+  },
+  {
+   "w": "y",
+   "p": 7,
+   "start": 28.154,
+   "end": 28.264
+  },
+  {
+   "w": "a",
+   "p": 7,
+   "start": 28.264,
+   "end": 28.374
+  },
+  {
+   "w": "aussi",
+   "p": 7,
+   "start": 28.374,
+   "end": 28.653
+  },
+  {
+   "w": "Joey,",
+   "p": 7,
+   "start": 28.653,
+   "end": 29.016
+  },
+  {
+   "w": "impulsif,",
+   "p": 7,
+   "start": 29.016,
+   "end": 29.549
+  },
+  {
+   "w": "qui",
+   "p": 7,
+   "start": 29.549,
+   "end": 29.743
+  },
+  {
+   "w": "adore",
+   "p": 7,
+   "start": 29.743,
+   "end": 30.022
+  },
+  {
+   "w": "frimer.",
+   "p": 7,
+   "start": 30.022,
+   "end": 30.47
+  },
+  {
+   "w": "Et",
+   "p": 7,
+   "start": 30.47,
+   "end": 30.622
+  },
+  {
+   "w": "Susie,",
+   "p": 7,
+   "start": 30.622,
+   "end": 31.028
+  },
+  {
+   "w": "timide,",
+   "p": 7,
+   "start": 31.028,
+   "end": 31.476
+  },
+  {
+   "w": "la",
+   "p": 7,
+   "start": 31.476,
+   "end": 31.628
+  },
+  {
+   "w": "meilleure",
+   "p": 7,
+   "start": 31.628,
+   "end": 32.076
+  },
+  {
+   "w": "amie",
+   "p": 7,
+   "start": 32.076,
+   "end": 32.312
+  },
+  {
+   "w": "de",
+   "p": 7,
+   "start": 32.312,
+   "end": 32.464
+  },
+  {
+   "w": "Julie.",
+   "p": 7,
+   "start": 32.464,
+   "end": 32.87
+  },
+  {
+   "w": "Leur",
+   "p": 8,
+   "start": 33.42,
+   "end": 33.633
+  },
+  {
+   "w": "repaire",
+   "p": 8,
+   "start": 33.633,
+   "end": 33.961
+  },
+  {
+   "w": ":",
+   "p": 8,
+   "start": 33.961,
+   "end": 34.136
+  },
+  {
+   "w": "un",
+   "p": 8,
+   "start": 34.136,
+   "end": 34.273
+  },
+  {
+   "w": "chalet",
+   "p": 8,
+   "start": 34.273,
+   "end": 34.563
+  },
+  {
+   "w": "abandonné,",
+   "p": 8,
+   "start": 34.563,
+   "end": 35.081
+  },
+  {
+   "w": "en",
+   "p": 8,
+   "start": 35.081,
+   "end": 35.218
+  },
+  {
+   "w": "haut",
+   "p": 8,
+   "start": 35.218,
+   "end": 35.431
+  },
+  {
+   "w": "du",
+   "p": 8,
+   "start": 35.431,
+   "end": 35.568
+  },
+  {
+   "w": "mont",
+   "p": 8,
+   "start": 35.568,
+   "end": 35.781
+  },
+  {
+   "w": "Ormond.",
+   "p": 8,
+   "start": 35.781,
+   "end": 36.185
+  },
+  {
+   "w": "Frank",
+   "p": 9,
+   "start": 36.735,
+   "end": 37.048
+  },
+  {
+   "w": "les",
+   "p": 9,
+   "start": 37.048,
+   "end": 37.267
+  },
+  {
+   "w": "pousse",
+   "p": 9,
+   "start": 37.267,
+   "end": 37.628
+  },
+  {
+   "w": "toujours",
+   "p": 9,
+   "start": 37.628,
+   "end": 38.083
+  },
+  {
+   "w": "plus",
+   "p": 9,
+   "start": 38.083,
+   "end": 38.349
+  },
+  {
+   "w": "loin.",
+   "p": 9,
+   "start": 38.349,
+   "end": 38.758
+  },
+  {
+   "w": "Vols,",
+   "p": 9,
+   "start": 38.758,
+   "end": 39.166
+  },
+  {
+   "w": "vandalisme,",
+   "p": 9,
+   "start": 39.166,
+   "end": 39.859
+  },
+  {
+   "w": "et",
+   "p": 9,
+   "start": 39.859,
+   "end": 40.03
+  },
+  {
+   "w": "même",
+   "p": 9,
+   "start": 40.03,
+   "end": 40.296
+  },
+  {
+   "w": "un",
+   "p": 9,
+   "start": 40.296,
+   "end": 40.467
+  },
+  {
+   "w": "incendie.",
+   "p": 9,
+   "start": 40.467,
+   "end": 41.065
+  },
+  {
+   "w": "Avec",
+   "p": 10,
+   "start": 41.345,
+   "end": 41.556
+  },
+  {
+   "w": "leurs",
+   "p": 10,
+   "start": 41.556,
+   "end": 41.804
+  },
+  {
+   "w": "masques,",
+   "p": 10,
+   "start": 41.804,
+   "end": 42.24
+  },
+  {
+   "w": "plus",
+   "p": 10,
+   "start": 42.24,
+   "end": 42.45
+  },
+  {
+   "w": "rien",
+   "p": 10,
+   "start": 42.45,
+   "end": 42.661
+  },
+  {
+   "w": "n'est",
+   "p": 10,
+   "start": 42.661,
+   "end": 42.871
+  },
+  {
+   "w": "interdit.",
+   "p": 10,
+   "start": 42.871,
+   "end": 43.345
+  },
+  {
+   "w": "C'est",
+   "p": 11,
+   "start": 43.895,
+   "end": 44.111
+  },
+  {
+   "w": "Julie",
+   "p": 11,
+   "start": 44.111,
+   "end": 44.365
+  },
+  {
+   "w": "qui",
+   "p": 11,
+   "start": 44.365,
+   "end": 44.542
+  },
+  {
+   "w": "trouve",
+   "p": 11,
+   "start": 44.542,
+   "end": 44.835
+  },
+  {
+   "w": "le",
+   "p": 11,
+   "start": 44.835,
+   "end": 44.973
+  },
+  {
+   "w": "nom",
+   "p": 11,
+   "start": 44.973,
+   "end": 45.151
+  },
+  {
+   "w": "de",
+   "p": 11,
+   "start": 45.151,
+   "end": 45.289
+  },
+  {
+   "w": "la",
+   "p": 11,
+   "start": 45.289,
+   "end": 45.428
+  },
+  {
+   "w": "bande",
+   "p": 11,
+   "start": 45.428,
+   "end": 45.682
+  },
+  {
+   "w": ":",
+   "p": 11,
+   "start": 45.682,
+   "end": 45.859
+  },
+  {
+   "w": "la",
+   "p": 11,
+   "start": 45.859,
+   "end": 45.998
+  },
+  {
+   "w": "Légion.",
+   "p": 11,
+   "start": 45.998,
+   "end": 46.406
+  },
+  {
+   "w": "Un",
+   "p": 12,
+   "start": 46.956,
+   "end": 47.119
+  },
+  {
+   "w": "soir,",
+   "p": 12,
+   "start": 47.119,
+   "end": 47.509
+  },
+  {
+   "w": "Joey",
+   "p": 12,
+   "start": 47.509,
+   "end": 47.763
+  },
+  {
+   "w": "se",
+   "p": 12,
+   "start": 47.763,
+   "end": 47.926
+  },
+  {
+   "w": "fait",
+   "p": 12,
+   "start": 47.926,
+   "end": 48.179
+  },
+  {
+   "w": "virer",
+   "p": 12,
+   "start": 48.179,
+   "end": 48.479
+  },
+  {
+   "w": "du",
+   "p": 12,
+   "start": 48.479,
+   "end": 48.642
+  },
+  {
+   "w": "magasin",
+   "p": 12,
+   "start": 48.642,
+   "end": 49.031
+  },
+  {
+   "w": "où",
+   "p": 12,
+   "start": 49.031,
+   "end": 49.194
+  },
+  {
+   "w": "il",
+   "p": 12,
+   "start": 49.194,
+   "end": 49.358
+  },
+  {
+   "w": "travaille.",
+   "p": 12,
+   "start": 49.358,
+   "end": 49.974
+  },
+  {
+   "w": "Accusé",
+   "p": 12,
+   "start": 49.974,
+   "end": 50.318
+  },
+  {
+   "w": "d'avoir",
+   "p": 12,
+   "start": 50.318,
+   "end": 50.663
+  },
+  {
+   "w": "volé",
+   "p": 12,
+   "start": 50.663,
+   "end": 50.916
+  },
+  {
+   "w": "une",
+   "p": 12,
+   "start": 50.916,
+   "end": 51.125
+  },
+  {
+   "w": "barre",
+   "p": 12,
+   "start": 51.125,
+   "end": 51.424
+  },
+  {
+   "w": "de",
+   "p": 12,
+   "start": 51.424,
+   "end": 51.587
+  },
+  {
+   "w": "chocolat.",
+   "p": 12,
+   "start": 51.587,
+   "end": 52.158
+  },
+  {
+   "w": "Alors",
+   "p": 13,
+   "start": 52.438,
+   "end": 52.684
+  },
+  {
+   "w": "la",
+   "p": 13,
+   "start": 52.684,
+   "end": 52.818
+  },
+  {
+   "w": "bande",
+   "p": 13,
+   "start": 52.818,
+   "end": 53.063
+  },
+  {
+   "w": "s'y",
+   "p": 13,
+   "start": 53.063,
+   "end": 53.197
+  },
+  {
+   "w": "introduit,",
+   "p": 13,
+   "start": 53.197,
+   "end": 53.703
+  },
+  {
+   "w": "en",
+   "p": 13,
+   "start": 53.703,
+   "end": 53.837
+  },
+  {
+   "w": "pleine",
+   "p": 13,
+   "start": 53.837,
+   "end": 54.12
+  },
+  {
+   "w": "nuit.",
+   "p": 13,
+   "start": 54.12,
+   "end": 54.44
+  },
+  {
+   "w": "Mais",
+   "p": 14,
+   "start": 54.99,
+   "end": 55.23
+  },
+  {
+   "w": "un",
+   "p": 14,
+   "start": 55.23,
+   "end": 55.384
+  },
+  {
+   "w": "agent",
+   "p": 14,
+   "start": 55.384,
+   "end": 55.667
+  },
+  {
+   "w": "d'entretien",
+   "p": 14,
+   "start": 55.667,
+   "end": 56.163
+  },
+  {
+   "w": "est",
+   "p": 14,
+   "start": 56.163,
+   "end": 56.36
+  },
+  {
+   "w": "encore",
+   "p": 14,
+   "start": 56.36,
+   "end": 56.686
+  },
+  {
+   "w": "là.",
+   "p": 14,
+   "start": 56.686,
+   "end": 56.968
+  },
+  {
+   "w": "Il",
+   "p": 14,
+   "start": 56.968,
+   "end": 57.123
+  },
+  {
+   "w": "attrape",
+   "p": 14,
+   "start": 57.123,
+   "end": 57.491
+  },
+  {
+   "w": "Julie.",
+   "p": 14,
+   "start": 57.491,
+   "end": 57.902
+  },
+  {
+   "w": "Frank",
+   "p": 15,
+   "start": 58.452,
+   "end": 58.809
+  },
+  {
+   "w": "n'hésite",
+   "p": 15,
+   "start": 58.809,
+   "end": 59.273
+  },
+  {
+   "w": "pas",
+   "p": 15,
+   "start": 59.273,
+   "end": 59.522
+  },
+  {
+   "w": "une",
+   "p": 15,
+   "start": 59.522,
+   "end": 59.77
+  },
+  {
+   "w": "seconde.",
+   "p": 15,
+   "start": 59.77,
+   "end": 60.397
+  },
+  {
+   "w": "Il",
+   "p": 15,
+   "start": 60.397,
+   "end": 60.592
+  },
+  {
+   "w": "lui",
+   "p": 15,
+   "start": 60.592,
+   "end": 60.84
+  },
+  {
+   "w": "plante",
+   "p": 15,
+   "start": 60.84,
+   "end": 61.251
+  },
+  {
+   "w": "son",
+   "p": 15,
+   "start": 61.251,
+   "end": 61.5
+  },
+  {
+   "w": "couteau",
+   "p": 15,
+   "start": 61.5,
+   "end": 61.964
+  },
+  {
+   "w": "dans",
+   "p": 15,
+   "start": 61.964,
+   "end": 62.267
+  },
+  {
+   "w": "le",
+   "p": 15,
+   "start": 62.267,
+   "end": 62.461
+  },
+  {
+   "w": "dos.",
+   "p": 15,
+   "start": 62.461,
+   "end": 62.872
+  },
+  {
+   "w": "Puis",
+   "p": 16,
+   "start": 63.422,
+   "end": 63.642
+  },
+  {
+   "w": "il",
+   "p": 16,
+   "start": 63.642,
+   "end": 63.784
+  },
+  {
+   "w": "force",
+   "p": 16,
+   "start": 63.784,
+   "end": 64.044
+  },
+  {
+   "w": "les",
+   "p": 16,
+   "start": 64.044,
+   "end": 64.225
+  },
+  {
+   "w": "autres",
+   "p": 16,
+   "start": 64.225,
+   "end": 64.524
+  },
+  {
+   "w": "à",
+   "p": 16,
+   "start": 64.524,
+   "end": 64.626
+  },
+  {
+   "w": "frapper",
+   "p": 16,
+   "start": 64.626,
+   "end": 64.965
+  },
+  {
+   "w": "à",
+   "p": 16,
+   "start": 64.965,
+   "end": 65.067
+  },
+  {
+   "w": "leur",
+   "p": 16,
+   "start": 65.067,
+   "end": 65.287
+  },
+  {
+   "w": "tour.",
+   "p": 16,
+   "start": 65.287,
+   "end": 65.626
+  },
+  {
+   "w": "Joey.",
+   "p": 16,
+   "start": 65.626,
+   "end": 65.964
+  },
+  {
+   "w": "Julie.",
+   "p": 16,
+   "start": 65.964,
+   "end": 66.342
+  },
+  {
+   "w": "Et",
+   "p": 17,
+   "start": 66.622,
+   "end": 66.787
+  },
+  {
+   "w": "Susie,",
+   "p": 17,
+   "start": 66.787,
+   "end": 67.226
+  },
+  {
+   "w": "dont",
+   "p": 17,
+   "start": 67.226,
+   "end": 67.482
+  },
+  {
+   "w": "Frank",
+   "p": 17,
+   "start": 67.482,
+   "end": 67.784
+  },
+  {
+   "w": "tient",
+   "p": 17,
+   "start": 67.784,
+   "end": 68.086
+  },
+  {
+   "w": "lui-même",
+   "p": 17,
+   "start": 68.086,
+   "end": 68.48
+  },
+  {
+   "w": "les",
+   "p": 17,
+   "start": 68.48,
+   "end": 68.69
+  },
+  {
+   "w": "mains",
+   "p": 17,
+   "start": 68.69,
+   "end": 68.992
+  },
+  {
+   "w": "tremblantes.",
+   "p": 17,
+   "start": 68.992,
+   "end": 69.706
+  },
+  {
+   "w": "Ils",
+   "p": 18,
+   "start": 70.256,
+   "end": 70.432
+  },
+  {
+   "w": "nettoient",
+   "p": 18,
+   "start": 70.432,
+   "end": 70.836
+  },
+  {
+   "w": "le",
+   "p": 18,
+   "start": 70.836,
+   "end": 70.974
+  },
+  {
+   "w": "sang,",
+   "p": 18,
+   "start": 70.974,
+   "end": 71.302
+  },
+  {
+   "w": "chargent",
+   "p": 18,
+   "start": 71.302,
+   "end": 71.669
+  },
+  {
+   "w": "le",
+   "p": 18,
+   "start": 71.669,
+   "end": 71.806
+  },
+  {
+   "w": "corps",
+   "p": 18,
+   "start": 71.806,
+   "end": 72.058
+  },
+  {
+   "w": "dans",
+   "p": 18,
+   "start": 72.058,
+   "end": 72.272
+  },
+  {
+   "w": "le",
+   "p": 18,
+   "start": 72.272,
+   "end": 72.409
+  },
+  {
+   "w": "coffre",
+   "p": 18,
+   "start": 72.409,
+   "end": 72.7
+  },
+  {
+   "w": "de",
+   "p": 18,
+   "start": 72.7,
+   "end": 72.837
+  },
+  {
+   "w": "Joey,",
+   "p": 18,
+   "start": 72.837,
+   "end": 73.165
+  },
+  {
+   "w": "et",
+   "p": 18,
+   "start": 73.165,
+   "end": 73.303
+  },
+  {
+   "w": "montent",
+   "p": 18,
+   "start": 73.303,
+   "end": 73.631
+  },
+  {
+   "w": "l'enterrer",
+   "p": 18,
+   "start": 73.631,
+   "end": 74.036
+  },
+  {
+   "w": "dans",
+   "p": 18,
+   "start": 74.036,
+   "end": 74.25
+  },
+  {
+   "w": "la",
+   "p": 18,
+   "start": 74.25,
+   "end": 74.387
+  },
+  {
+   "w": "neige",
+   "p": 18,
+   "start": 74.387,
+   "end": 74.639
+  },
+  {
+   "w": "du",
+   "p": 18,
+   "start": 74.639,
+   "end": 74.776
+  },
+  {
+   "w": "mont",
+   "p": 18,
+   "start": 74.776,
+   "end": 74.99
+  },
+  {
+   "w": "Ormond.",
+   "p": 18,
+   "start": 74.99,
+   "end": 75.395
+  },
+  {
+   "w": "C'est",
+   "p": 19,
+   "start": 75.945,
+   "end": 76.207
+  },
+  {
+   "w": "là",
+   "p": 19,
+   "start": 76.207,
+   "end": 76.376
+  },
+  {
+   "w": "que",
+   "p": 19,
+   "start": 76.376,
+   "end": 76.591
+  },
+  {
+   "w": "Frank",
+   "p": 19,
+   "start": 76.591,
+   "end": 76.901
+  },
+  {
+   "w": "voit",
+   "p": 19,
+   "start": 76.901,
+   "end": 77.163
+  },
+  {
+   "w": "quelque",
+   "p": 19,
+   "start": 77.163,
+   "end": 77.566
+  },
+  {
+   "w": "chose",
+   "p": 19,
+   "start": 77.566,
+   "end": 77.875
+  },
+  {
+   "w": "bouger",
+   "p": 19,
+   "start": 77.875,
+   "end": 78.231
+  },
+  {
+   "w": "entre",
+   "p": 19,
+   "start": 78.231,
+   "end": 78.54
+  },
+  {
+   "w": "les",
+   "p": 19,
+   "start": 78.54,
+   "end": 78.756
+  },
+  {
+   "w": "arbres.",
+   "p": 19,
+   "start": 78.756,
+   "end": 79.252
+  },
+  {
+   "w": "Il",
+   "p": 19,
+   "start": 79.252,
+   "end": 79.421
+  },
+  {
+   "w": "prend",
+   "p": 19,
+   "start": 79.421,
+   "end": 79.73
+  },
+  {
+   "w": "son",
+   "p": 19,
+   "start": 79.73,
+   "end": 79.945
+  },
+  {
+   "w": "couteau,",
+   "p": 19,
+   "start": 79.945,
+   "end": 80.489
+  },
+  {
+   "w": "et",
+   "p": 19,
+   "start": 80.489,
+   "end": 80.657
+  },
+  {
+   "w": "s'enfonce",
+   "p": 19,
+   "start": 80.657,
+   "end": 81.107
+  },
+  {
+   "w": "dans",
+   "p": 19,
+   "start": 81.107,
+   "end": 81.369
+  },
+  {
+   "w": "le",
+   "p": 19,
+   "start": 81.369,
+   "end": 81.538
+  },
+  {
+   "w": "brouillard.",
+   "p": 19,
+   "start": 81.538,
+   "end": 82.222
+  },
+  {
+   "w": "Les",
+   "p": 20,
+   "start": 82.772,
+   "end": 82.954
+  },
+  {
+   "w": "trois",
+   "p": 20,
+   "start": 82.954,
+   "end": 83.216
+  },
+  {
+   "w": "autres",
+   "p": 20,
+   "start": 83.216,
+   "end": 83.517
+  },
+  {
+   "w": "suivent",
+   "p": 20,
+   "start": 83.517,
+   "end": 83.858
+  },
+  {
+   "w": "ses",
+   "p": 20,
+   "start": 83.858,
+   "end": 84.04
+  },
+  {
+   "w": "traces",
+   "p": 20,
+   "start": 84.04,
+   "end": 84.342
+  },
+  {
+   "w": "dans",
+   "p": 20,
+   "start": 84.342,
+   "end": 84.564
+  },
+  {
+   "w": "la",
+   "p": 20,
+   "start": 84.564,
+   "end": 84.706
+  },
+  {
+   "w": "neige.",
+   "p": 20,
+   "start": 84.706,
+   "end": 85.087
+  },
+  {
+   "w": "Aucun",
+   "p": 20,
+   "start": 85.087,
+   "end": 85.349
+  },
+  {
+   "w": "d'eux",
+   "p": 20,
+   "start": 85.349,
+   "end": 85.571
+  },
+  {
+   "w": "ne",
+   "p": 20,
+   "start": 85.571,
+   "end": 85.713
+  },
+  {
+   "w": "rentrera",
+   "p": 20,
+   "start": 85.713,
+   "end": 86.094
+  },
+  {
+   "w": "chez",
+   "p": 20,
+   "start": 86.094,
+   "end": 86.316
+  },
+  {
+   "w": "lui.",
+   "p": 20,
+   "start": 86.316,
+   "end": 86.617
+  },
+  {
+   "w": "En",
+   "p": 21,
+   "start": 87.167,
+   "end": 87.317
+  },
+  {
+   "w": "ville,",
+   "p": 21,
+   "start": 87.317,
+   "end": 87.716
+  },
+  {
+   "w": "on",
+   "p": 21,
+   "start": 87.716,
+   "end": 87.866
+  },
+  {
+   "w": "croit",
+   "p": 21,
+   "start": 87.866,
+   "end": 88.141
+  },
+  {
+   "w": "d'abord",
+   "p": 21,
+   "start": 88.141,
+   "end": 88.457
+  },
+  {
+   "w": "à",
+   "p": 21,
+   "start": 88.457,
+   "end": 88.565
+  },
+  {
+   "w": "une",
+   "p": 21,
+   "start": 88.565,
+   "end": 88.756
+  },
+  {
+   "w": "fugue.",
+   "p": 21,
+   "start": 88.756,
+   "end": 89.156
+  },
+  {
+   "w": "Puis",
+   "p": 21,
+   "start": 89.156,
+   "end": 89.389
+  },
+  {
+   "w": "on",
+   "p": 21,
+   "start": 89.389,
+   "end": 89.539
+  },
+  {
+   "w": "retrouve",
+   "p": 21,
+   "start": 89.539,
+   "end": 89.938
+  },
+  {
+   "w": "un",
+   "p": 21,
+   "start": 89.938,
+   "end": 90.088
+  },
+  {
+   "w": "corps,",
+   "p": 21,
+   "start": 90.088,
+   "end": 90.487
+  },
+  {
+   "w": "près",
+   "p": 21,
+   "start": 90.487,
+   "end": 90.72
+  },
+  {
+   "w": "du",
+   "p": 21,
+   "start": 90.72,
+   "end": 90.87
+  },
+  {
+   "w": "chalet",
+   "p": 21,
+   "start": 90.87,
+   "end": 91.186
+  },
+  {
+   "w": "abandonné.",
+   "p": 21,
+   "start": 91.186,
+   "end": 91.752
+  },
+  {
+   "w": "Mais",
+   "p": 22,
+   "start": 92.302,
+   "end": 92.528
+  },
+  {
+   "w": "les",
+   "p": 22,
+   "start": 92.528,
+   "end": 92.714
+  },
+  {
+   "w": "quatre",
+   "p": 22,
+   "start": 92.714,
+   "end": 93.022
+  },
+  {
+   "w": "ados,",
+   "p": 22,
+   "start": 93.022,
+   "end": 93.369
+  },
+  {
+   "w": "eux,",
+   "p": 22,
+   "start": 93.369,
+   "end": 93.676
+  },
+  {
+   "w": "ont",
+   "p": 22,
+   "start": 93.676,
+   "end": 93.862
+  },
+  {
+   "w": "disparu",
+   "p": 22,
+   "start": 93.862,
+   "end": 94.21
+  },
+  {
+   "w": "pour",
+   "p": 22,
+   "start": 94.21,
+   "end": 94.436
+  },
+  {
+   "w": "toujours.",
+   "p": 22,
+   "start": 94.436,
+   "end": 94.946
+  },
+  {
+   "w": "Dans",
+   "p": 22,
+   "start": 94.946,
+   "end": 95.172
+  },
+  {
+   "w": "le",
+   "p": 22,
+   "start": 95.172,
+   "end": 95.318
+  },
+  {
+   "w": "brouillard,",
+   "p": 22,
+   "start": 95.318,
+   "end": 95.908
+  },
+  {
+   "w": "l'Entité",
+   "p": 22,
+   "start": 95.908,
+   "end": 96.255
+  },
+  {
+   "w": "les",
+   "p": 22,
+   "start": 96.255,
+   "end": 96.441
+  },
+  {
+   "w": "attendait.",
+   "p": 22,
+   "start": 96.441,
+   "end": 96.991
+  },
+  {
+   "w": "Depuis,",
+   "p": 23,
+   "start": 97.541,
+   "end": 97.947
+  },
+  {
+   "w": "la",
+   "p": 23,
+   "start": 97.947,
+   "end": 98.084
+  },
+  {
+   "w": "Légion",
+   "p": 23,
+   "start": 98.084,
+   "end": 98.375
+  },
+  {
+   "w": "chasse",
+   "p": 23,
+   "start": 98.375,
+   "end": 98.666
+  },
+  {
+   "w": "pour",
+   "p": 23,
+   "start": 98.666,
+   "end": 98.881
+  },
+  {
+   "w": "elle.",
+   "p": 23,
+   "start": 98.881,
+   "end": 99.21
+  },
+  {
+   "w": "Ensemble.",
+   "p": 23,
+   "start": 99.21,
+   "end": 99.692
+  },
+  {
+   "w": "Abonne-toi",
+   "p": 24,
+   "start": 99.972,
+   "end": 100.569
+  },
+  {
+   "w": "pour",
+   "p": 24,
+   "start": 100.569,
+   "end": 100.885
+  },
+  {
+   "w": "le",
+   "p": 24,
+   "start": 100.885,
+   "end": 101.088
+  },
+  {
+   "w": "prochain",
+   "p": 24,
+   "start": 101.088,
+   "end": 101.628
+  },
+  {
+   "w": "lore",
+   "p": 24,
+   "start": 101.628,
+   "end": 101.944
+  },
+  {
+   "w": "de",
+   "p": 24,
+   "start": 101.944,
+   "end": 102.147
+  },
+  {
+   "w": "Dead",
+   "p": 24,
+   "start": 102.147,
+   "end": 102.462
+  },
+  {
+   "w": "by",
+   "p": 24,
+   "start": 102.462,
+   "end": 102.665
+  },
+  {
+   "w": "Daylight.",
+   "p": 24,
+   "start": 102.665,
+   "end": 103.375
+  }
+ ]
+}

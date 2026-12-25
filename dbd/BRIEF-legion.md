@@ -16,3 +16,11 @@
   traces… et disparaissent (l'Entité). Le corps est retrouvé près du lodge.
 - **Hook** (vrai d'après le lore) : « 4 ADOS. 1 COUTEAU. 1 NUIT. »
 - **Idée en une phrase** : quatre ados ordinaires d'une ville morte deviennent un seul tueur en une nuit.
+
+## Épisode 1 complet (105 s) : `legionEp1`
+- Film : `src/canvas-core/legionEp1.ts` ; scènes : `legionScenes.ts` ; main du style (grattage coloré A+C) pour toute scène : `scratchKit.ts`.
+- Script et sources : `voice/legion_script.py` (backstory officielle + Archives Tome 3 « Soldiers of Mayhem », mémoires de Julie 471-480).
+- Voix : Kokoro `ff_siwis` (gratuite, hors ligne, Apache-2.0), hauteur -8 %, `voice/make_voice.py` → `legion_voice.wav` + `legion_timing.json` (timing des mots estimé au prorata des lettres).
+- Repères : `voice/make_cues.py` → `legionEp1.cues.json` (24 plans calés sur les phrases, grille 120 bpm = 15 images).
+- Musique : `voice/make_score.py` (ré mineur, nappe, boîte à musique, battement de cœur, impacts, grattage à chaque planche), voix -15 LUFS, musique ~12 dB dessous, ~17 dB sous la parole ; mix final -14 LUFS.
+- Choix assumés : le nom du journal (« Ormond Gazette ») et la marque du chocolat sont inventés (le lore n'en nomme pas) ; Julie, Joey, Susie sont montrés en silhouettes avec leurs tenues et masques officiels (concept art Behaviour), pas de visages inventés.
