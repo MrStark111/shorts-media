@@ -26,7 +26,7 @@ const BLADE: P[] = [at(50, -24), at(70, -30), at(420, -26), at(600, -12), at(660
 const HANDLE: P[] = [at(-150, -20), at(-160, 0), at(-150, 22), at(-40, 26), at(-40, -24)];
 const FIST: P[] = [at(-58, -40), at(-30, -62), at(20, -64), at(54, -50), at(64, -16), at(62, 36), at(46, 60), at(10, 68), at(-30, 64), at(-56, 46), at(-66, 0)];
 const FRINGE: P[] = rot([[448, 560], [462, 494], [516, 460], [590, 454], [650, 476], [676, 526], [668, 560], [650, 534], [628, 518], [600, 522], [578, 540], [560, 560], [552, 532], [530, 520], [500, 528], [474, 548]], HX, HY, TILT);
-const spec = (): Spec => ({
+export const heroSpec = (): Spec => ({
   key: "myers:hero", seed: 31, focus: [560, 640],
   regs: {
     1: { lit: "#4a5f86", shade: "#18213a", tone: sum(rad(800, 330, 900, 0.62, -0.15), flat(0)), flow: 0.06 },              // night sky, moon top right
@@ -100,7 +100,7 @@ const spec = (): Spec => ({
 });
 
 const draw = (ctx: Ctx, local: number, env: Env) => {
-  const B = board(env, spec()), L = env.canvas(Math.round(W * env.scale), Math.round(H * env.scale)); reveal(env, B, Math.min(1, local / 40), L);
+  const B = board(env, heroSpec()), L = env.canvas(Math.round(W * env.scale), Math.round(H * env.scale)); reveal(env, B, Math.min(1, local / 40), L);
   ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.drawImage(L.canvas as CanvasImageSource, 0, 0);
   const k = env.scale; ctx.setTransform(k, 0, 0, k, 0, 0);
   if (local > 44) { ctx.fillStyle = "#f3e7a8"; ctx.strokeStyle = "#0b0a09"; ctx.lineWidth = 5; ctx.fillRect(70, 160, 520, 190); ctx.strokeRect(70, 160, 520, 190); ctx.fillStyle = "#0b0a09"; ctx.font = SANS(62); ctx.fillText("HALLOWEEN.", 100, 240); ctx.fillText("1963.", 100, 316); }

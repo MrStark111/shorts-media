@@ -1,0 +1,1941 @@
+{
+ "duration": 109.413,
+ "phrases": [
+  {
+   "i": 0,
+   "scene": "open",
+   "text": "Une nuit d'Halloween. Un enfant. Un couteau de cuisine.",
+   "start": 0.25,
+   "end": 3.405
+  },
+  {
+   "i": 1,
+   "scene": "open",
+   "text": "Voici l'histoire de Michael Myers.",
+   "start": 3.855,
+   "end": 5.447
+  },
+  {
+   "i": 2,
+   "scene": "town",
+   "text": "Haddonfield, Illinois. Une petite ville tranquille, où il ne se passe jamais rien.",
+   "start": 5.997,
+   "end": 10.646
+  },
+  {
+   "i": 3,
+   "scene": "house63",
+   "text": "Le soir d'Halloween 1963, Michael a six ans.",
+   "start": 11.196,
+   "end": 15.175
+  },
+  {
+   "i": 4,
+   "scene": "clown",
+   "text": "Déguisé en clown, il monte à l'étage, et tue sa grande sœur, Judith, avec un couteau de cuisine.",
+   "start": 15.725,
+   "end": 21.749
+  },
+  {
+   "i": 5,
+   "scene": "boy",
+   "text": "La police retrouve sur place un petit garçon déguisé en clown. Muet.",
+   "start": 22.299,
+   "end": 26.015
+  },
+  {
+   "i": 6,
+   "scene": "asylum",
+   "text": "On l'enferme à l'asile psychiatrique de Smith's Grove.",
+   "start": 26.565,
+   "end": 29.547
+  },
+  {
+   "i": 7,
+   "scene": "cell",
+   "text": "Les thérapies échouent. La nuit, on l'entend hurler. Michael se referme sur lui-même.",
+   "start": 30.097,
+   "end": 34.469
+  },
+  {
+   "i": 8,
+   "scene": "loomis",
+   "text": "Son psychiatre, le docteur Sam Loomis, essaie de l'atteindre pendant huit ans.",
+   "start": 35.019,
+   "end": 39.094
+  },
+  {
+   "i": 9,
+   "scene": "loomis",
+   "text": "Puis il passe sept ans à tout faire pour qu'on ne le libère jamais. Derrière ces yeux noirs, dit-il, il n'y a que le mal à l'état pur.",
+   "start": 39.374,
+   "end": 46.265
+  },
+  {
+   "i": 10,
+   "scene": "escape",
+   "text": "Trente octobre 1978. Michael s'évade. Il vole une voiture, et rentre chez lui, à Haddonfield.",
+   "start": 46.815,
+   "end": 54.0
+  },
+  {
+   "i": 11,
+   "scene": "store",
+   "text": "Une quincaillerie est cambriolée. Un masque blanc et des couteaux disparaissent.",
+   "start": 54.55,
+   "end": 58.188
+  },
+  {
+   "i": 12,
+   "scene": "mask",
+   "text": "Désormais, Michael porte une combinaison de mécanicien, et ce masque, sans expression.",
+   "start": 58.738,
+   "end": 63.473
+  },
+  {
+   "i": 13,
+   "scene": "laurie",
+   "text": "Il choisit sa proie : Laurie Strode, une lycéenne sans histoire.",
+   "start": 64.023,
+   "end": 67.253
+  },
+  {
+   "i": 14,
+   "scene": "hedge",
+   "text": "Il l'observe. Derrière une haie. Au coin d'une rue. Sans un bruit.",
+   "start": 67.803,
+   "end": 70.817
+  },
+  {
+   "i": 15,
+   "scene": "babysit",
+   "text": "Le soir d'Halloween, Laurie fait du baby-sitting.",
+   "start": 71.367,
+   "end": 74.803
+  },
+  {
+   "i": 16,
+   "scene": "friends",
+   "text": "Ses amis, Annie, Bob et Lynda, tombent un par un.",
+   "start": 75.353,
+   "end": 77.811
+  },
+  {
+   "i": 17,
+   "scene": "fight",
+   "text": "Puis il s'en prend à Laurie. Mais elle se bat. Elle refuse d'abandonner.",
+   "start": 78.361,
+   "end": 81.724
+  },
+  {
+   "i": 18,
+   "scene": "shots",
+   "text": "Loomis arrive enfin. Il tire six balles.",
+   "start": 82.274,
+   "end": 84.269
+  },
+  {
+   "i": 19,
+   "scene": "balcony",
+   "text": "Michael bascule par-dessus le balcon.",
+   "start": 84.819,
+   "end": 86.733
+  },
+  {
+   "i": 20,
+   "scene": "gone",
+   "text": "Mais quand Loomis se penche, le corps a disparu.",
+   "start": 87.283,
+   "end": 89.581
+  },
+  {
+   "i": 21,
+   "scene": "entity",
+   "text": "Dans le brouillard, l'Entité l'attendait.",
+   "start": 90.131,
+   "end": 91.982
+  },
+  {
+   "i": 22,
+   "scene": "entity",
+   "text": "D'après des notes retrouvées dans son royaume, il n'est même pas venu contre son gré. Il chasse comme s'il avait toujours fait ça.",
+   "start": 92.262,
+   "end": 98.643
+  },
+  {
+   "i": 23,
+   "scene": "realm",
+   "text": "L'Entité a recréé Haddonfield. Lampkin Lane, et la maison Myers. Chez lui.",
+   "start": 99.193,
+   "end": 103.545
+  },
+  {
+   "i": 24,
+   "scene": "end",
+   "text": "Le mal ne meurt jamais.",
+   "start": 104.095,
+   "end": 105.18
+  },
+  {
+   "i": 25,
+   "scene": "end",
+   "text": "Abonne-toi pour le prochain lore de Dead by Daylight.",
+   "start": 105.46,
+   "end": 108.863
+  }
+ ],
+ "words": [
+  {
+   "w": "Une",
+   "p": 0,
+   "start": 0.25,
+   "end": 0.469
+  },
+  {
+   "w": "nuit",
+   "p": 0,
+   "start": 0.469,
+   "end": 0.735
+  },
+  {
+   "w": "d'Halloween.",
+   "p": 0,
+   "start": 0.735,
+   "end": 1.428
+  },
+  {
+   "w": "Un",
+   "p": 0,
+   "start": 1.428,
+   "end": 1.599
+  },
+  {
+   "w": "enfant.",
+   "p": 0,
+   "start": 1.599,
+   "end": 2.103
+  },
+  {
+   "w": "Un",
+   "p": 0,
+   "start": 2.103,
+   "end": 2.274
+  },
+  {
+   "w": "couteau",
+   "p": 0,
+   "start": 2.274,
+   "end": 2.683
+  },
+  {
+   "w": "de",
+   "p": 0,
+   "start": 2.683,
+   "end": 2.854
+  },
+  {
+   "w": "cuisine.",
+   "p": 0,
+   "start": 2.854,
+   "end": 3.405
+  },
+  {
+   "w": "Voici",
+   "p": 1,
+   "start": 3.855,
+   "end": 4.124
+  },
+  {
+   "w": "l'histoire",
+   "p": 1,
+   "start": 4.124,
+   "end": 4.557
+  },
+  {
+   "w": "de",
+   "p": 1,
+   "start": 4.557,
+   "end": 4.704
+  },
+  {
+   "w": "Michael",
+   "p": 1,
+   "start": 4.704,
+   "end": 5.055
+  },
+  {
+   "w": "Myers.",
+   "p": 1,
+   "start": 5.055,
+   "end": 5.447
+  },
+  {
+   "w": "Haddonfield,",
+   "p": 2,
+   "start": 5.997,
+   "end": 6.731
+  },
+  {
+   "w": "Illinois.",
+   "p": 2,
+   "start": 6.731,
+   "end": 7.324
+  },
+  {
+   "w": "Une",
+   "p": 2,
+   "start": 7.324,
+   "end": 7.54
+  },
+  {
+   "w": "petite",
+   "p": 2,
+   "start": 7.54,
+   "end": 7.898
+  },
+  {
+   "w": "ville",
+   "p": 2,
+   "start": 7.898,
+   "end": 8.209
+  },
+  {
+   "w": "tranquille,",
+   "p": 2,
+   "start": 8.209,
+   "end": 8.896
+  },
+  {
+   "w": "où",
+   "p": 2,
+   "start": 8.896,
+   "end": 9.065
+  },
+  {
+   "w": "il",
+   "p": 2,
+   "start": 9.065,
+   "end": 9.234
+  },
+  {
+   "w": "ne",
+   "p": 2,
+   "start": 9.234,
+   "end": 9.404
+  },
+  {
+   "w": "se",
+   "p": 2,
+   "start": 9.404,
+   "end": 9.573
+  },
+  {
+   "w": "passe",
+   "p": 2,
+   "start": 9.573,
+   "end": 9.884
+  },
+  {
+   "w": "jamais",
+   "p": 2,
+   "start": 9.884,
+   "end": 10.241
+  },
+  {
+   "w": "rien.",
+   "p": 2,
+   "start": 10.241,
+   "end": 10.646
+  },
+  {
+   "w": "Le",
+   "p": 3,
+   "start": 11.196,
+   "end": 11.467
+  },
+  {
+   "w": "soir",
+   "p": 3,
+   "start": 11.467,
+   "end": 11.889
+  },
+  {
+   "w": "d'Halloween",
+   "p": 3,
+   "start": 11.889,
+   "end": 12.763
+  },
+  {
+   "w": "1963,",
+   "p": 3,
+   "start": 12.763,
+   "end": 13.412
+  },
+  {
+   "w": "Michael",
+   "p": 3,
+   "start": 13.412,
+   "end": 14.06
+  },
+  {
+   "w": "a",
+   "p": 3,
+   "start": 14.06,
+   "end": 14.256
+  },
+  {
+   "w": "six",
+   "p": 3,
+   "start": 14.256,
+   "end": 14.602
+  },
+  {
+   "w": "ans.",
+   "p": 3,
+   "start": 14.602,
+   "end": 15.175
+  },
+  {
+   "w": "Déguisé",
+   "p": 4,
+   "start": 15.725,
+   "end": 16.172
+  },
+  {
+   "w": "en",
+   "p": 4,
+   "start": 16.172,
+   "end": 16.36
+  },
+  {
+   "w": "clown,",
+   "p": 4,
+   "start": 16.36,
+   "end": 16.859
+  },
+  {
+   "w": "il",
+   "p": 4,
+   "start": 16.859,
+   "end": 17.046
+  },
+  {
+   "w": "monte",
+   "p": 4,
+   "start": 17.046,
+   "end": 17.39
+  },
+  {
+   "w": "à",
+   "p": 4,
+   "start": 17.39,
+   "end": 17.525
+  },
+  {
+   "w": "l'étage,",
+   "p": 4,
+   "start": 17.525,
+   "end": 18.076
+  },
+  {
+   "w": "et",
+   "p": 4,
+   "start": 18.076,
+   "end": 18.264
+  },
+  {
+   "w": "tue",
+   "p": 4,
+   "start": 18.264,
+   "end": 18.503
+  },
+  {
+   "w": "sa",
+   "p": 4,
+   "start": 18.503,
+   "end": 18.69
+  },
+  {
+   "w": "grande",
+   "p": 4,
+   "start": 18.69,
+   "end": 19.086
+  },
+  {
+   "w": "sœur,",
+   "p": 4,
+   "start": 19.086,
+   "end": 19.481
+  },
+  {
+   "w": "Judith,",
+   "p": 4,
+   "start": 19.481,
+   "end": 20.032
+  },
+  {
+   "w": "avec",
+   "p": 4,
+   "start": 20.032,
+   "end": 20.324
+  },
+  {
+   "w": "un",
+   "p": 4,
+   "start": 20.324,
+   "end": 20.511
+  },
+  {
+   "w": "couteau",
+   "p": 4,
+   "start": 20.511,
+   "end": 20.958
+  },
+  {
+   "w": "de",
+   "p": 4,
+   "start": 20.958,
+   "end": 21.146
+  },
+  {
+   "w": "cuisine.",
+   "p": 4,
+   "start": 21.146,
+   "end": 21.749
+  },
+  {
+   "w": "La",
+   "p": 5,
+   "start": 22.299,
+   "end": 22.466
+  },
+  {
+   "w": "police",
+   "p": 5,
+   "start": 22.466,
+   "end": 22.818
+  },
+  {
+   "w": "retrouve",
+   "p": 5,
+   "start": 22.818,
+   "end": 23.263
+  },
+  {
+   "w": "sur",
+   "p": 5,
+   "start": 23.263,
+   "end": 23.476
+  },
+  {
+   "w": "place",
+   "p": 5,
+   "start": 23.476,
+   "end": 23.782
+  },
+  {
+   "w": "un",
+   "p": 5,
+   "start": 23.782,
+   "end": 23.948
+  },
+  {
+   "w": "petit",
+   "p": 5,
+   "start": 23.948,
+   "end": 24.254
+  },
+  {
+   "w": "garçon",
+   "p": 5,
+   "start": 24.254,
+   "end": 24.606
+  },
+  {
+   "w": "déguisé",
+   "p": 5,
+   "start": 24.606,
+   "end": 25.005
+  },
+  {
+   "w": "en",
+   "p": 5,
+   "start": 25.005,
+   "end": 25.172
+  },
+  {
+   "w": "clown.",
+   "p": 5,
+   "start": 25.172,
+   "end": 25.617
+  },
+  {
+   "w": "Muet.",
+   "p": 5,
+   "start": 25.617,
+   "end": 26.015
+  },
+  {
+   "w": "On",
+   "p": 6,
+   "start": 26.565,
+   "end": 26.748
+  },
+  {
+   "w": "l'enferme",
+   "p": 6,
+   "start": 26.748,
+   "end": 27.234
+  },
+  {
+   "w": "à",
+   "p": 6,
+   "start": 27.234,
+   "end": 27.366
+  },
+  {
+   "w": "l'asile",
+   "p": 6,
+   "start": 27.366,
+   "end": 27.752
+  },
+  {
+   "w": "psychiatrique",
+   "p": 6,
+   "start": 27.752,
+   "end": 28.492
+  },
+  {
+   "w": "de",
+   "p": 6,
+   "start": 28.492,
+   "end": 28.675
+  },
+  {
+   "w": "Smith's",
+   "p": 6,
+   "start": 28.675,
+   "end": 29.06
+  },
+  {
+   "w": "Grove.",
+   "p": 6,
+   "start": 29.06,
+   "end": 29.547
+  },
+  {
+   "w": "Les",
+   "p": 7,
+   "start": 30.097,
+   "end": 30.299
+  },
+  {
+   "w": "thérapies",
+   "p": 7,
+   "start": 30.299,
+   "end": 30.763
+  },
+  {
+   "w": "échouent.",
+   "p": 7,
+   "start": 30.763,
+   "end": 31.315
+  },
+  {
+   "w": "La",
+   "p": 7,
+   "start": 31.315,
+   "end": 31.473
+  },
+  {
+   "w": "nuit,",
+   "p": 7,
+   "start": 31.473,
+   "end": 31.849
+  },
+  {
+   "w": "on",
+   "p": 7,
+   "start": 31.849,
+   "end": 32.007
+  },
+  {
+   "w": "l'entend",
+   "p": 7,
+   "start": 32.007,
+   "end": 32.384
+  },
+  {
+   "w": "hurler.",
+   "p": 7,
+   "start": 32.384,
+   "end": 32.848
+  },
+  {
+   "w": "Michael",
+   "p": 7,
+   "start": 32.848,
+   "end": 33.225
+  },
+  {
+   "w": "se",
+   "p": 7,
+   "start": 33.225,
+   "end": 33.383
+  },
+  {
+   "w": "referme",
+   "p": 7,
+   "start": 33.383,
+   "end": 33.759
+  },
+  {
+   "w": "sur",
+   "p": 7,
+   "start": 33.759,
+   "end": 33.961
+  },
+  {
+   "w": "lui-même.",
+   "p": 7,
+   "start": 33.961,
+   "end": 34.469
+  },
+  {
+   "w": "Son",
+   "p": 8,
+   "start": 35.019,
+   "end": 35.225
+  },
+  {
+   "w": "psychiatre,",
+   "p": 8,
+   "start": 35.225,
+   "end": 35.877
+  },
+  {
+   "w": "le",
+   "p": 8,
+   "start": 35.877,
+   "end": 36.038
+  },
+  {
+   "w": "docteur",
+   "p": 8,
+   "start": 36.038,
+   "end": 36.422
+  },
+  {
+   "w": "Sam",
+   "p": 8,
+   "start": 36.422,
+   "end": 36.628
+  },
+  {
+   "w": "Loomis,",
+   "p": 8,
+   "start": 36.628,
+   "end": 37.101
+  },
+  {
+   "w": "essaie",
+   "p": 8,
+   "start": 37.101,
+   "end": 37.441
+  },
+  {
+   "w": "de",
+   "p": 8,
+   "start": 37.441,
+   "end": 37.602
+  },
+  {
+   "w": "l'atteindre",
+   "p": 8,
+   "start": 37.602,
+   "end": 38.12
+  },
+  {
+   "w": "pendant",
+   "p": 8,
+   "start": 38.12,
+   "end": 38.504
+  },
+  {
+   "w": "huit",
+   "p": 8,
+   "start": 38.504,
+   "end": 38.754
+  },
+  {
+   "w": "ans.",
+   "p": 8,
+   "start": 38.754,
+   "end": 39.094
+  },
+  {
+   "w": "Puis",
+   "p": 9,
+   "start": 39.374,
+   "end": 39.622
+  },
+  {
+   "w": "il",
+   "p": 9,
+   "start": 39.622,
+   "end": 39.781
+  },
+  {
+   "w": "passe",
+   "p": 9,
+   "start": 39.781,
+   "end": 40.073
+  },
+  {
+   "w": "sept",
+   "p": 9,
+   "start": 40.073,
+   "end": 40.321
+  },
+  {
+   "w": "ans",
+   "p": 9,
+   "start": 40.321,
+   "end": 40.524
+  },
+  {
+   "w": "à",
+   "p": 9,
+   "start": 40.524,
+   "end": 40.639
+  },
+  {
+   "w": "tout",
+   "p": 9,
+   "start": 40.639,
+   "end": 40.887
+  },
+  {
+   "w": "faire",
+   "p": 9,
+   "start": 40.887,
+   "end": 41.179
+  },
+  {
+   "w": "pour",
+   "p": 9,
+   "start": 41.179,
+   "end": 41.426
+  },
+  {
+   "w": "qu'on",
+   "p": 9,
+   "start": 41.426,
+   "end": 41.674
+  },
+  {
+   "w": "ne",
+   "p": 9,
+   "start": 41.674,
+   "end": 41.833
+  },
+  {
+   "w": "le",
+   "p": 9,
+   "start": 41.833,
+   "end": 41.992
+  },
+  {
+   "w": "libère",
+   "p": 9,
+   "start": 41.992,
+   "end": 42.329
+  },
+  {
+   "w": "jamais.",
+   "p": 9,
+   "start": 42.329,
+   "end": 42.797
+  },
+  {
+   "w": "Derrière",
+   "p": 9,
+   "start": 42.797,
+   "end": 43.222
+  },
+  {
+   "w": "ces",
+   "p": 9,
+   "start": 43.222,
+   "end": 43.425
+  },
+  {
+   "w": "yeux",
+   "p": 9,
+   "start": 43.425,
+   "end": 43.673
+  },
+  {
+   "w": "noirs,",
+   "p": 9,
+   "start": 43.673,
+   "end": 44.098
+  },
+  {
+   "w": "dit-il,",
+   "p": 9,
+   "start": 44.098,
+   "end": 44.522
+  },
+  {
+   "w": "il",
+   "p": 9,
+   "start": 44.522,
+   "end": 44.682
+  },
+  {
+   "w": "n'y",
+   "p": 9,
+   "start": 44.682,
+   "end": 44.841
+  },
+  {
+   "w": "a",
+   "p": 9,
+   "start": 44.841,
+   "end": 44.956
+  },
+  {
+   "w": "que",
+   "p": 9,
+   "start": 44.956,
+   "end": 45.159
+  },
+  {
+   "w": "le",
+   "p": 9,
+   "start": 45.159,
+   "end": 45.318
+  },
+  {
+   "w": "mal",
+   "p": 9,
+   "start": 45.318,
+   "end": 45.522
+  },
+  {
+   "w": "à",
+   "p": 9,
+   "start": 45.522,
+   "end": 45.637
+  },
+  {
+   "w": "l'état",
+   "p": 9,
+   "start": 45.637,
+   "end": 45.929
+  },
+  {
+   "w": "pur.",
+   "p": 9,
+   "start": 45.929,
+   "end": 46.265
+  },
+  {
+   "w": "Trente",
+   "p": 10,
+   "start": 46.815,
+   "end": 47.303
+  },
+  {
+   "w": "octobre",
+   "p": 10,
+   "start": 47.303,
+   "end": 47.854
+  },
+  {
+   "w": "1978.",
+   "p": 10,
+   "start": 47.854,
+   "end": 48.406
+  },
+  {
+   "w": "Michael",
+   "p": 10,
+   "start": 48.406,
+   "end": 48.958
+  },
+  {
+   "w": "s'évade.",
+   "p": 10,
+   "start": 48.958,
+   "end": 49.638
+  },
+  {
+   "w": "Il",
+   "p": 10,
+   "start": 49.638,
+   "end": 49.869
+  },
+  {
+   "w": "vole",
+   "p": 10,
+   "start": 49.869,
+   "end": 50.228
+  },
+  {
+   "w": "une",
+   "p": 10,
+   "start": 50.228,
+   "end": 50.523
+  },
+  {
+   "w": "voiture,",
+   "p": 10,
+   "start": 50.523,
+   "end": 51.267
+  },
+  {
+   "w": "et",
+   "p": 10,
+   "start": 51.267,
+   "end": 51.498
+  },
+  {
+   "w": "rentre",
+   "p": 10,
+   "start": 51.498,
+   "end": 51.986
+  },
+  {
+   "w": "chez",
+   "p": 10,
+   "start": 51.986,
+   "end": 52.345
+  },
+  {
+   "w": "lui,",
+   "p": 10,
+   "start": 52.345,
+   "end": 52.832
+  },
+  {
+   "w": "à",
+   "p": 10,
+   "start": 52.832,
+   "end": 52.999
+  },
+  {
+   "w": "Haddonfield.",
+   "p": 10,
+   "start": 52.999,
+   "end": 54.0
+  },
+  {
+   "w": "Une",
+   "p": 11,
+   "start": 54.55,
+   "end": 54.733
+  },
+  {
+   "w": "quincaillerie",
+   "p": 11,
+   "start": 54.733,
+   "end": 55.313
+  },
+  {
+   "w": "est",
+   "p": 11,
+   "start": 55.313,
+   "end": 55.495
+  },
+  {
+   "w": "cambriolée.",
+   "p": 11,
+   "start": 55.495,
+   "end": 56.075
+  },
+  {
+   "w": "Un",
+   "p": 11,
+   "start": 56.075,
+   "end": 56.218
+  },
+  {
+   "w": "masque",
+   "p": 11,
+   "start": 56.218,
+   "end": 56.52
+  },
+  {
+   "w": "blanc",
+   "p": 11,
+   "start": 56.52,
+   "end": 56.782
+  },
+  {
+   "w": "et",
+   "p": 11,
+   "start": 56.782,
+   "end": 56.925
+  },
+  {
+   "w": "des",
+   "p": 11,
+   "start": 56.925,
+   "end": 57.108
+  },
+  {
+   "w": "couteaux",
+   "p": 11,
+   "start": 57.108,
+   "end": 57.489
+  },
+  {
+   "w": "disparaissent.",
+   "p": 11,
+   "start": 57.489,
+   "end": 58.188
+  },
+  {
+   "w": "Désormais,",
+   "p": 12,
+   "start": 58.738,
+   "end": 59.368
+  },
+  {
+   "w": "Michael",
+   "p": 12,
+   "start": 59.368,
+   "end": 59.767
+  },
+  {
+   "w": "porte",
+   "p": 12,
+   "start": 59.767,
+   "end": 60.072
+  },
+  {
+   "w": "une",
+   "p": 12,
+   "start": 60.072,
+   "end": 60.285
+  },
+  {
+   "w": "combinaison",
+   "p": 12,
+   "start": 60.285,
+   "end": 60.869
+  },
+  {
+   "w": "de",
+   "p": 12,
+   "start": 60.869,
+   "end": 61.036
+  },
+  {
+   "w": "mécanicien,",
+   "p": 12,
+   "start": 61.036,
+   "end": 61.712
+  },
+  {
+   "w": "et",
+   "p": 12,
+   "start": 61.712,
+   "end": 61.879
+  },
+  {
+   "w": "ce",
+   "p": 12,
+   "start": 61.879,
+   "end": 62.046
+  },
+  {
+   "w": "masque,",
+   "p": 12,
+   "start": 62.046,
+   "end": 62.537
+  },
+  {
+   "w": "sans",
+   "p": 12,
+   "start": 62.537,
+   "end": 62.797
+  },
+  {
+   "w": "expression.",
+   "p": 12,
+   "start": 62.797,
+   "end": 63.473
+  },
+  {
+   "w": "Il",
+   "p": 13,
+   "start": 64.023,
+   "end": 64.173
+  },
+  {
+   "w": "choisit",
+   "p": 13,
+   "start": 64.173,
+   "end": 64.531
+  },
+  {
+   "w": "sa",
+   "p": 13,
+   "start": 64.531,
+   "end": 64.681
+  },
+  {
+   "w": "proie",
+   "p": 13,
+   "start": 64.681,
+   "end": 64.955
+  },
+  {
+   "w": ":",
+   "p": 13,
+   "start": 64.955,
+   "end": 65.147
+  },
+  {
+   "w": "Laurie",
+   "p": 13,
+   "start": 65.147,
+   "end": 65.463
+  },
+  {
+   "w": "Strode,",
+   "p": 13,
+   "start": 65.463,
+   "end": 65.904
+  },
+  {
+   "w": "une",
+   "p": 13,
+   "start": 65.904,
+   "end": 66.096
+  },
+  {
+   "w": "lycéenne",
+   "p": 13,
+   "start": 66.096,
+   "end": 66.495
+  },
+  {
+   "w": "sans",
+   "p": 13,
+   "start": 66.495,
+   "end": 66.729
+  },
+  {
+   "w": "histoire.",
+   "p": 13,
+   "start": 66.729,
+   "end": 67.253
+  },
+  {
+   "w": "Il",
+   "p": 14,
+   "start": 67.803,
+   "end": 67.938
+  },
+  {
+   "w": "l'observe.",
+   "p": 14,
+   "start": 67.938,
+   "end": 68.412
+  },
+  {
+   "w": "Derrière",
+   "p": 14,
+   "start": 68.412,
+   "end": 68.773
+  },
+  {
+   "w": "une",
+   "p": 14,
+   "start": 68.773,
+   "end": 68.945
+  },
+  {
+   "w": "haie.",
+   "p": 14,
+   "start": 68.945,
+   "end": 69.269
+  },
+  {
+   "w": "Au",
+   "p": 14,
+   "start": 69.269,
+   "end": 69.404
+  },
+  {
+   "w": "coin",
+   "p": 14,
+   "start": 69.404,
+   "end": 69.614
+  },
+  {
+   "w": "d'une",
+   "p": 14,
+   "start": 69.614,
+   "end": 69.825
+  },
+  {
+   "w": "rue.",
+   "p": 14,
+   "start": 69.825,
+   "end": 70.11
+  },
+  {
+   "w": "Sans",
+   "p": 14,
+   "start": 70.11,
+   "end": 70.321
+  },
+  {
+   "w": "un",
+   "p": 14,
+   "start": 70.321,
+   "end": 70.456
+  },
+  {
+   "w": "bruit.",
+   "p": 14,
+   "start": 70.456,
+   "end": 70.817
+  },
+  {
+   "w": "Le",
+   "p": 15,
+   "start": 71.367,
+   "end": 71.587
+  },
+  {
+   "w": "soir",
+   "p": 15,
+   "start": 71.587,
+   "end": 71.929
+  },
+  {
+   "w": "d'Halloween,",
+   "p": 15,
+   "start": 71.929,
+   "end": 72.822
+  },
+  {
+   "w": "Laurie",
+   "p": 15,
+   "start": 72.822,
+   "end": 73.287
+  },
+  {
+   "w": "fait",
+   "p": 15,
+   "start": 73.287,
+   "end": 73.629
+  },
+  {
+   "w": "du",
+   "p": 15,
+   "start": 73.629,
+   "end": 73.849
+  },
+  {
+   "w": "baby-sitting.",
+   "p": 15,
+   "start": 73.849,
+   "end": 74.803
+  },
+  {
+   "w": "Ses",
+   "p": 16,
+   "start": 75.353,
+   "end": 75.53
+  },
+  {
+   "w": "amis,",
+   "p": 16,
+   "start": 75.53,
+   "end": 75.86
+  },
+  {
+   "w": "Annie,",
+   "p": 16,
+   "start": 75.86,
+   "end": 76.229
+  },
+  {
+   "w": "Bob",
+   "p": 16,
+   "start": 76.229,
+   "end": 76.405
+  },
+  {
+   "w": "et",
+   "p": 16,
+   "start": 76.405,
+   "end": 76.544
+  },
+  {
+   "w": "Lynda,",
+   "p": 16,
+   "start": 76.544,
+   "end": 76.912
+  },
+  {
+   "w": "tombent",
+   "p": 16,
+   "start": 76.912,
+   "end": 77.243
+  },
+  {
+   "w": "un",
+   "p": 16,
+   "start": 77.243,
+   "end": 77.381
+  },
+  {
+   "w": "par",
+   "p": 16,
+   "start": 77.381,
+   "end": 77.558
+  },
+  {
+   "w": "un.",
+   "p": 16,
+   "start": 77.558,
+   "end": 77.811
+  },
+  {
+   "w": "Puis",
+   "p": 17,
+   "start": 78.361,
+   "end": 78.583
+  },
+  {
+   "w": "il",
+   "p": 17,
+   "start": 78.583,
+   "end": 78.726
+  },
+  {
+   "w": "s'en",
+   "p": 17,
+   "start": 78.726,
+   "end": 78.908
+  },
+  {
+   "w": "prend",
+   "p": 17,
+   "start": 78.908,
+   "end": 79.17
+  },
+  {
+   "w": "à",
+   "p": 17,
+   "start": 79.17,
+   "end": 79.273
+  },
+  {
+   "w": "Laurie.",
+   "p": 17,
+   "start": 79.273,
+   "end": 79.694
+  },
+  {
+   "w": "Mais",
+   "p": 17,
+   "start": 79.694,
+   "end": 79.916
+  },
+  {
+   "w": "elle",
+   "p": 17,
+   "start": 79.916,
+   "end": 80.138
+  },
+  {
+   "w": "se",
+   "p": 17,
+   "start": 80.138,
+   "end": 80.28
+  },
+  {
+   "w": "bat.",
+   "p": 17,
+   "start": 80.28,
+   "end": 80.582
+  },
+  {
+   "w": "Elle",
+   "p": 17,
+   "start": 80.582,
+   "end": 80.804
+  },
+  {
+   "w": "refuse",
+   "p": 17,
+   "start": 80.804,
+   "end": 81.105
+  },
+  {
+   "w": "d'abandonner.",
+   "p": 17,
+   "start": 81.105,
+   "end": 81.724
+  },
+  {
+   "w": "Loomis",
+   "p": 18,
+   "start": 82.274,
+   "end": 82.582
+  },
+  {
+   "w": "arrive",
+   "p": 18,
+   "start": 82.582,
+   "end": 82.89
+  },
+  {
+   "w": "enfin.",
+   "p": 18,
+   "start": 82.89,
+   "end": 83.28
+  },
+  {
+   "w": "Il",
+   "p": 18,
+   "start": 83.28,
+   "end": 83.426
+  },
+  {
+   "w": "tire",
+   "p": 18,
+   "start": 83.426,
+   "end": 83.653
+  },
+  {
+   "w": "six",
+   "p": 18,
+   "start": 83.653,
+   "end": 83.839
+  },
+  {
+   "w": "balles.",
+   "p": 18,
+   "start": 83.839,
+   "end": 84.269
+  },
+  {
+   "w": "Michael",
+   "p": 19,
+   "start": 84.819,
+   "end": 85.211
+  },
+  {
+   "w": "bascule",
+   "p": 19,
+   "start": 85.211,
+   "end": 85.603
+  },
+  {
+   "w": "par-dessus",
+   "p": 19,
+   "start": 85.603,
+   "end": 86.086
+  },
+  {
+   "w": "le",
+   "p": 19,
+   "start": 86.086,
+   "end": 86.25
+  },
+  {
+   "w": "balcon.",
+   "p": 19,
+   "start": 86.25,
+   "end": 86.733
+  },
+  {
+   "w": "Mais",
+   "p": 20,
+   "start": 87.283,
+   "end": 87.503
+  },
+  {
+   "w": "quand",
+   "p": 20,
+   "start": 87.503,
+   "end": 87.763
+  },
+  {
+   "w": "Loomis",
+   "p": 20,
+   "start": 87.763,
+   "end": 88.062
+  },
+  {
+   "w": "se",
+   "p": 20,
+   "start": 88.062,
+   "end": 88.204
+  },
+  {
+   "w": "penche,",
+   "p": 20,
+   "start": 88.204,
+   "end": 88.621
+  },
+  {
+   "w": "le",
+   "p": 20,
+   "start": 88.621,
+   "end": 88.763
+  },
+  {
+   "w": "corps",
+   "p": 20,
+   "start": 88.763,
+   "end": 89.022
+  },
+  {
+   "w": "a",
+   "p": 20,
+   "start": 89.022,
+   "end": 89.125
+  },
+  {
+   "w": "disparu.",
+   "p": 20,
+   "start": 89.125,
+   "end": 89.581
+  },
+  {
+   "w": "Dans",
+   "p": 21,
+   "start": 90.131,
+   "end": 90.352
+  },
+  {
+   "w": "le",
+   "p": 21,
+   "start": 90.352,
+   "end": 90.493
+  },
+  {
+   "w": "brouillard,",
+   "p": 21,
+   "start": 90.493,
+   "end": 91.068
+  },
+  {
+   "w": "l'Entité",
+   "p": 21,
+   "start": 91.068,
+   "end": 91.407
+  },
+  {
+   "w": "l'attendait.",
+   "p": 21,
+   "start": 91.407,
+   "end": 91.982
+  },
+  {
+   "w": "D'après",
+   "p": 22,
+   "start": 92.262,
+   "end": 92.59
+  },
+  {
+   "w": "des",
+   "p": 22,
+   "start": 92.59,
+   "end": 92.789
+  },
+  {
+   "w": "notes",
+   "p": 22,
+   "start": 92.789,
+   "end": 93.074
+  },
+  {
+   "w": "retrouvées",
+   "p": 22,
+   "start": 93.074,
+   "end": 93.574
+  },
+  {
+   "w": "dans",
+   "p": 22,
+   "start": 93.574,
+   "end": 93.816
+  },
+  {
+   "w": "son",
+   "p": 22,
+   "start": 93.816,
+   "end": 94.015
+  },
+  {
+   "w": "royaume,",
+   "p": 22,
+   "start": 94.015,
+   "end": 94.516
+  },
+  {
+   "w": "il",
+   "p": 22,
+   "start": 94.516,
+   "end": 94.671
+  },
+  {
+   "w": "n'est",
+   "p": 22,
+   "start": 94.671,
+   "end": 94.913
+  },
+  {
+   "w": "même",
+   "p": 22,
+   "start": 94.913,
+   "end": 95.155
+  },
+  {
+   "w": "pas",
+   "p": 22,
+   "start": 95.155,
+   "end": 95.353
+  },
+  {
+   "w": "venu",
+   "p": 22,
+   "start": 95.353,
+   "end": 95.595
+  },
+  {
+   "w": "contre",
+   "p": 22,
+   "start": 95.595,
+   "end": 95.923
+  },
+  {
+   "w": "son",
+   "p": 22,
+   "start": 95.923,
+   "end": 96.122
+  },
+  {
+   "w": "gré.",
+   "p": 22,
+   "start": 96.122,
+   "end": 96.45
+  },
+  {
+   "w": "Il",
+   "p": 22,
+   "start": 96.45,
+   "end": 96.605
+  },
+  {
+   "w": "chasse",
+   "p": 22,
+   "start": 96.605,
+   "end": 96.933
+  },
+  {
+   "w": "comme",
+   "p": 22,
+   "start": 96.933,
+   "end": 97.218
+  },
+  {
+   "w": "s'il",
+   "p": 22,
+   "start": 97.218,
+   "end": 97.417
+  },
+  {
+   "w": "avait",
+   "p": 22,
+   "start": 97.417,
+   "end": 97.702
+  },
+  {
+   "w": "toujours",
+   "p": 22,
+   "start": 97.702,
+   "end": 98.116
+  },
+  {
+   "w": "fait",
+   "p": 22,
+   "start": 98.116,
+   "end": 98.358
+  },
+  {
+   "w": "ça.",
+   "p": 22,
+   "start": 98.358,
+   "end": 98.643
+  },
+  {
+   "w": "L'Entité",
+   "p": 23,
+   "start": 99.193,
+   "end": 99.613
+  },
+  {
+   "w": "a",
+   "p": 23,
+   "start": 99.613,
+   "end": 99.739
+  },
+  {
+   "w": "recréé",
+   "p": 23,
+   "start": 99.739,
+   "end": 100.11
+  },
+  {
+   "w": "Haddonfield.",
+   "p": 23,
+   "start": 100.11,
+   "end": 100.871
+  },
+  {
+   "w": "Lampkin",
+   "p": 23,
+   "start": 100.871,
+   "end": 101.291
+  },
+  {
+   "w": "Lane,",
+   "p": 23,
+   "start": 101.291,
+   "end": 101.711
+  },
+  {
+   "w": "et",
+   "p": 23,
+   "start": 101.711,
+   "end": 101.886
+  },
+  {
+   "w": "la",
+   "p": 23,
+   "start": 101.886,
+   "end": 102.062
+  },
+  {
+   "w": "maison",
+   "p": 23,
+   "start": 102.062,
+   "end": 102.433
+  },
+  {
+   "w": "Myers.",
+   "p": 23,
+   "start": 102.433,
+   "end": 102.901
+  },
+  {
+   "w": "Chez",
+   "p": 23,
+   "start": 102.901,
+   "end": 103.174
+  },
+  {
+   "w": "lui.",
+   "p": 23,
+   "start": 103.174,
+   "end": 103.545
+  },
+  {
+   "w": "Le",
+   "p": 24,
+   "start": 104.095,
+   "end": 104.23
+  },
+  {
+   "w": "mal",
+   "p": 24,
+   "start": 104.23,
+   "end": 104.402
+  },
+  {
+   "w": "ne",
+   "p": 24,
+   "start": 104.402,
+   "end": 104.536
+  },
+  {
+   "w": "meurt",
+   "p": 24,
+   "start": 104.536,
+   "end": 104.783
+  },
+  {
+   "w": "jamais.",
+   "p": 24,
+   "start": 104.783,
+   "end": 105.18
+  },
+  {
+   "w": "Abonne-toi",
+   "p": 25,
+   "start": 105.46,
+   "end": 106.057
+  },
+  {
+   "w": "pour",
+   "p": 25,
+   "start": 106.057,
+   "end": 106.373
+  },
+  {
+   "w": "le",
+   "p": 25,
+   "start": 106.373,
+   "end": 106.576
+  },
+  {
+   "w": "prochain",
+   "p": 25,
+   "start": 106.576,
+   "end": 107.116
+  },
+  {
+   "w": "lore",
+   "p": 25,
+   "start": 107.116,
+   "end": 107.432
+  },
+  {
+   "w": "de",
+   "p": 25,
+   "start": 107.432,
+   "end": 107.635
+  },
+  {
+   "w": "Dead",
+   "p": 25,
+   "start": 107.635,
+   "end": 107.95
+  },
+  {
+   "w": "by",
+   "p": 25,
+   "start": 107.95,
+   "end": 108.153
+  },
+  {
+   "w": "Daylight.",
+   "p": 25,
+   "start": 108.153,
+   "end": 108.863
+  }
+ ]
+}
