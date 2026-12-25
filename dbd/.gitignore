@@ -6,3 +6,4 @@ out/*
 !out/legion_intro_v2.mp4
 dist/
 voice/*.wav
+__pycache__/
