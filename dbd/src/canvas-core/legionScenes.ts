@@ -344,7 +344,7 @@ const knife = (ev: Record<string, number>, start: number): SceneDef => ({
     // the knife travels from hand to hand: Frank's (left), Joey's, Julie's, then Susie's with Frank's over them
     const keys: [number, number, number, number][] = [[0, 260, 1000, -0.3], [tj, 540, 900, 0.1], [tu, 800, 1000, 0.35], [ts, 540, 1040, 0]];
     let k = 0; while (k + 1 < keys.length && t >= keys[k + 1][0]) k++; const a = keys[k], b = keys[Math.min(k + 1, keys.length - 1)], mv = k + 1 < keys.length ? clamp((t - (b[0] - 0.35)) / 0.35) : 0, e = ease(mv);
-    const x = mix(a[1], b[1], e), y = mix(a[2], b[2], e) - Math.sin(e * Math.PI) * 120, rot = mix(a[3], b[3], e), shake = t >= ts ? 6 * Math.sin(t * 70) : 0;
+    const x = mix(a[1], b[1], e) + 14 * Math.sin(t * 2.3), y = mix(a[2], b[2], e) - Math.sin(e * Math.PI) * 120 + 18 * Math.sin(t * 3.1), rot = mix(a[3], b[3], e), shake = t >= ts ? 6 * Math.sin(t * 70) : 0;
     knifeDraw(c, x + shake, y - 40, rot); hand(c, x + shake, y, 1, rot);
     if (t >= ts) hand(c, x + 30 + shake, y + 50, 1.15, rot + 0.2, "#d9ad88");
     tag(c, "JOEY", 300, 540, t, tj, 52, -0.05); tag(c, "JULIE", 540, 450, t, tu, 52, 0.04); tag(c, "SUSIE", 780, 540, t, ts, 52, -0.03); },
