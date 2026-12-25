@@ -52,8 +52,8 @@ const flowAt = (id: number, x: number, y: number): number => {
 // ORDER: rims where the moon catches, then a sparse direction layer, then mids, the crossing set,
 // the lights until they close up, the mask's brightest plane scraped flat; marker lines on the
 // mask, eye holes and blood are simply never cut. Lettering: cut in horizontal strokes.
-const scratch = (ctx: Ctx, _f: number, env: Env) => {
-  const L = cached(env, "legion:scratch", (L) => {
+const scratch = (ctx: Ctx, _f: number, env: Env, words = true) => {
+  const L = cached(env, `legion:scratch:${words}`, (L) => {
     const c = L.ctx, F = S.fieldOf(env), k = env.scale; c.setTransform(k, 0, 0, k, 0, 0);
     c.fillStyle = "#0b0a09"; c.fillRect(0, 0, S.W, S.H); c.fillStyle = "#ece6d9";
     const r = rng(77), keep = (id: number) => id !== T.ink && id !== T.eye;
@@ -67,7 +67,7 @@ const scratch = (ctx: Ctx, _f: number, env: Env) => {
     const pass = (gap: number, th: number, len: number, w: number, dAng: number, alpha: number) => {
       c.globalAlpha = alpha;
       for (let y = 0; y < S.H; y += gap) for (let x = 0; x < S.W; x += gap) {
-        const jx = x + (r() - 0.5) * gap, jy = y + (r() - 0.5) * gap, id = S.idAt(F, jx, jy); if (!keep(id) || id === T.blood) continue; { const m = Math.min(760 - jx, jy - 110, 540 - jy); if (m > 0 && r() < 0.985 * clamp(m / 70 + (fractal(61, jx, jy, 0.02, 0.02, 2) - 0.5))) continue; } // the artist leaves the sky uncut where the words go
+        const jx = x + (r() - 0.5) * gap, jy = y + (r() - 0.5) * gap, id = S.idAt(F, jx, jy); if (!keep(id) || id === T.blood) continue; { const m = words ? Math.min(760 - jx, jy - 110, 540 - jy) : -1; if (m > 0 && r() < 0.985 * clamp(m / 70 + (fractal(61, jx, jy, 0.02, 0.02, 2) - 0.5))) continue; } // the artist leaves the sky uncut where the words go
         const t = S.toneAt(F, jx, jy); if (t < th) continue;
         cut(jx, jy, flowAt(id, jx, jy) + dAng + (r() - 0.5) * 0.12, len * (0.6 + r() * 0.8), w * (0.7 + r() * 0.6), th);
       }
@@ -83,7 +83,7 @@ const scratch = (ctx: Ctx, _f: number, env: Env) => {
     rim(S.mask, 3, 0.47, 0.78); rim(S.hood, 2.4, 0.18, 0.42);
     c.lineWidth = 2.2; path(c, S.bladeSpine, false); c.stroke();
     // lettering: each letter cut out of the ink in short horizontal strokes
-    drawHook(env, c, (tc) => { tc.fillStyle = "#000"; }, (L2) => { const g = L2.ctx; g.globalCompositeOperation = "source-in"; g.fillStyle = "#ece6d9"; g.beginPath(); for (let y = 120; y < 560; y += 4.2) g.rect(0, y + Math.sin(y) * 0.6, S.W, 2.7); g.fill(); }, SERIF);
+    if (words) drawHook(env, c, (tc) => { tc.fillStyle = "#000"; }, (L2) => { const g = L2.ctx; g.globalCompositeOperation = "source-in"; g.fillStyle = "#ece6d9"; g.beginPath(); for (let y = 120; y < 560; y += 4.2) g.rect(0, y + Math.sin(y) * 0.6, S.W, 2.7); g.fill(); }, SERIF);
   });
   ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.drawImage(L.canvas as CanvasImageSource, 0, 0);
 };
@@ -211,9 +211,36 @@ const charcoal = (ctx: Ctx, f: number, env: Env) => {
   ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.drawImage(L.canvas as CanvasImageSource, 0, 0);
 };
 
+
+// ======================================================================= 5 · COLOURED SCRATCHBOARD (A + C)
+// MEDIUM: the scratchboard of look 1, then tinted the way scratchboard artists colour a finished
+// board: transparent inks brushed over it, which only show in the cut (white) lines; the uncut ink
+// stays black. The inks are the comic's flat palette, one per region, lit/shade by the same cel
+// cut. Lettering: the comic's caption box, hand-set capitals.
+const colourScratch = (ctx: Ctx, f: number, env: Env) => {
+  const L = cached(env, "legion:colourScratch", (L) => {
+    const c = L.ctx, k = env.scale, F = S.fieldOf(env), DW = Math.round(S.W * k), DH = Math.round(S.H * k);
+    scratch(c, f, env, false);
+    const ink = env.canvas(DW, DH), img = ink.ctx.createImageData(DW, DH), d = img.data;
+    const cols: Record<number, number[][]> = {}; Object.entries(PAL).forEach(([id, [a, b]]) => (cols[+id] = [hex(a), hex(b)]));
+    const lift = (v: number) => Math.min(255, v * 1.18 + 18); // inks are transparent: a touch lighter than the marker flats
+    for (let y = 0; y < DH; y++) for (let x = 0; x < DW; x++) { const lx = x / k, ly = y / k, id = S.idAt(F, lx, ly), t = S.toneAt(F, lx, ly), pc = cols[id] ?? cols[T.fog], col = t >= (CUTOFF[id] ?? 0.5) ? pc[0] : pc[1], i = (y * DW + x) * 4, wet = 0.96 + 0.08 * (fractal(71, lx, ly, 0.012, 0.012, 3) - 0.5); d[i] = lift(col[0]) * wet; d[i + 1] = lift(col[1]) * wet; d[i + 2] = lift(col[2]) * wet; d[i + 3] = 255; }
+    ink.ctx.putImageData(img, 0, 0);
+    c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.globalCompositeOperation = "multiply"; c.drawImage(ink.canvas as CanvasImageSource, 0, 0); c.restore();
+    // red ink brushed straight onto the blood, opaque enough to sit on the black
+    c.setTransform(k, 0, 0, k, 0, 0); c.fillStyle = "#b3121a"; c.strokeStyle = "#b3121a"; c.lineCap = "round";
+    [...S.maskBlood.drops, ...S.bladeBlood].forEach((dp) => { c.beginPath(); c.ellipse(dp.c[0], dp.c[1], dp.r, dp.r * 1.1, 0, 0, TAU); c.fill(); });
+    [S.maskBlood.run, ...S.bladeRun].forEach((rn) => { c.lineWidth = 4; path(c, rn, false); c.stroke(); });
+    c.fillStyle = "#f3e7b8"; c.strokeStyle = "#141110"; c.lineWidth = 5; c.beginPath(); c.rect(64, 150, 600, 330); c.fill(); c.stroke();
+    c.fillStyle = "#141110"; c.font = SANS(84); HOOK.forEach((s2, i) => c.fillText(s2, 96, 246 + i * 94));
+  });
+  ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.drawImage(L.canvas as CanvasImageSource, 0, 0);
+};
+
 export const LOOKS: Look[] = [
   { id: "scratchboard", name: "Grattage (scratchboard)", draw: scratch },
   { id: "newsprint", name: "Une de journal (similigravure)", draw: news },
   { id: "comic", name: "Comic au marqueur", draw: comic },
   { id: "charcoal", name: "Fusain + conté rouge", draw: charcoal },
+  { id: "colourScratch", name: "Grattage mis en couleur (A+C)", draw: colourScratch },
 ];
