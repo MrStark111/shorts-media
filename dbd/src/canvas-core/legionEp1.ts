@@ -39,12 +39,12 @@ const smallCard = (ctx: Ctx, text: string, x: number, y: number, w: number, h: n
 
 // ---------------------------------------------------------------- OPENING: the mask cut out of the dark, the count, the title
 const opening = (ctx: Ctx, f: number, env: Env) => {
-  const L = openingScene(env, f), z = 1 + 0.06 * clamp(f / 120);
+  const L = openingScene(env, f), z = 1 + 0.06 * clamp(f / STARTS.road);
   blit(ctx, L, env, z, 592, 880);
-  const b = slap(f, EV.ados - 6), out = clamp((f - 66) / 8);
+  const T0 = EV.legion - 42, b = slap(f, EV.ados - 6), out = clamp((f - (T0 - 6)) / 8);
   if (b >= 0 && out < 1) { const done = card(ctx, 64, 190, 600, 330, 1.06 - 0.06 * outBack(b), -560 * ease(out)); ctx.fillStyle = "#141110"; ctx.font = SANS(84);
     [EV.ados - 6, EV.couteau - 3, EV.nuit - 3].forEach((at, i) => { const p = slap(f, at, 5); if (p < 0) return; ctx.save(); ctx.translate(96, 286 + i * 94); const zz = 1.1 - 0.1 * outBack(p); ctx.scale(zz, zz); ctx.fillText(HOOK[i], 0, 0); ctx.restore(); }); done(); }
-  if (f >= 72) title(ctx, env, f - 72, 26);
+  if (f >= T0) title(ctx, env, f - T0, 26);
 };
 // ---------------------------------------------------------------- END: back on the mask, the title, the call to follow
 const ending = (ctx: Ctx, lf: number, env: Env) => {
