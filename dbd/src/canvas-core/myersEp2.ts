@@ -51,7 +51,7 @@ const hero = (env: Env, f: number, p: number): Layer => { const W = work(env), k
 
 // ---------------------------------------------------------------- OPENING: the Shape cut out of the dark, the count, the title
 const opening = (ctx: Ctx, f: number, env: Env) => {
-  const L = hero(env, f, clamp(f / 36)), z = 1.16 - 0.1 * ease(clamp(f / STARTS.town)); blit(ctx, L, env, z, 560, 900);
+  const L = hero(env, f, clamp(f / 36)), z = 1.16 - 0.1 * clamp(f / STARTS.town); blit(ctx, L, env, z, 560, 900);
   const T0 = EV.myers - 30, b = slap(f, Math.max(2, EV.nuit - 8)), out = clamp((f - (T0 - 6)) / 8);
   if (b >= 0 && out < 1) { const done = card(ctx, 64, 190, 600, 330, 1.06 - 0.06 * outBack(b), -560 * ease(out)); ctx.fillStyle = "#141110"; ctx.font = SANS(84);
     [Math.max(2, EV.nuit - 8), EV.enfant - 3, EV.couteau - 3].forEach((at, i) => { const p = slap(f, at, 5); if (p < 0) return; ctx.save(); ctx.translate(96, 286 + i * 94); const zz = 1.1 - 0.1 * outBack(p); ctx.scale(zz, zz); ctx.fillText(HOOK[i], 0, 0); ctx.restore(); }); done(); }
@@ -59,7 +59,9 @@ const opening = (ctx: Ctx, f: number, env: Env) => {
 };
 // ---------------------------------------------------------------- END: back on the Shape, the title, the call to follow
 const ending = (ctx: Ctx, lf: number, env: Env) => {
-  const L = hero(env, lf, 1), u = ease(clamp(lf / 150)); blit(ctx, L, env, 1.02 + 0.12 * u, 560, 860 - 20 * u);
+  const L = hero(env, lf, 1); blit(ctx, L, env, 1.02 + 0.0009 * lf, 560 + 6 * Math.sin(lf * 0.03), 860 - 0.15 * lf);
+  // fog rolling across the bottom, so the end card never sits still
+  for (let i = 0; i < 6; i++) { const y = 1300 + i * 110, x = ((lf * (1.6 + i * 0.5) + i * 300) % 1700) - 300, g = ctx.createRadialGradient(x, y, 0, x, y, 380); g.addColorStop(0, "rgba(210,205,200,0.2)"); g.addColorStop(1, "rgba(210,205,200,0)"); ctx.fillStyle = g; ctx.fillRect(x - 380, y - 380, 760, 760); }
   title(ctx, env, lf, 30); smallCard(ctx, "LORE DBD · ÉPISODE 2", 246, 436, 580, 84, 40, lf - 30);
   const ca = EV.abonne - STARTS.end; if (lf >= ca) smallCard(ctx, "ABONNE-TOI POUR LA SUITE", 190, 1190, 700, 96, 46, lf - ca);
 };

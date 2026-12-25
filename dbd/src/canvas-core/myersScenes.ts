@@ -82,9 +82,9 @@ const town: SceneDef = {
       g.fillStyle = R(5); fillP(g, [[0, 1080], [1080, 1080], [1080, 1920], [0, 1920]]); g.fillStyle = R(6); fillP(g, [[500, 960], [580, 960], [1300, 1920], [-220, 1920]]);
       g.fillStyle = R(4); for (const [x, y, r] of [[150, 540, 180], [960, 520, 200], [470, 760, 90], [640, 780, 80]] as number[][]) { g.beginPath(); g.arc(x, y, r, 0, TAU); g.arc(x + r * 0.6, y + r * 0.3, r * 0.7, 0, TAU); g.arc(x - r * 0.6, y + r * 0.3, r * 0.7, 0, TAU); g.fill(); }
       g.fillStyle = R(7); for (let x = 0; x < 360; x += 26) g.fillRect(x, 1130, 10, 70); g.fillRect(0, 1150, 360, 8); for (let x = 760; x < 1080; x += 26) g.fillRect(x, 1140, 10, 70); g.fillRect(760, 1160, 320, 8); },
-    over: (c) => { c.fillStyle = "#3b3a3a"; c.fillRect(250, 1200, 20, 300); sign(c, "HADDONFIELD", 260, 1170, 56); },
+    over: (c) => { c.fillStyle = "#3b3a3a"; c.fillRect(330, 1200, 20, 300); sign(c, "HADDONFIELD", 340, 1170, 54); },
   },
-  live: (c, t, f) => { leaves(c, f, 3, 46); pumpkin(c, 240, 1100, 0.9, f); pumpkin(c, 880, 1112, 0.9, f + 9); tag(c, "ILLINOIS", 300, 1290, t, 1.4, 48, 0.04); },
+  live: (c, t, f) => { leaves(c, f, 3, 46); pumpkin(c, 240, 1100, 0.9, f); pumpkin(c, 880, 1112, 0.9, f + 9); tag(c, "ILLINOIS", 340, 1060, t, 1.4, 48, 0.04); },
   cam: still(540, 980, 1.04, 0.1, 5),
 };
 
@@ -130,7 +130,7 @@ const judith = (ev: Record<string, number>, start: number): SceneDef => ({
     c.save(); c.globalAlpha = 0.82; c.fillStyle = "#1a0c0a"; c.translate(460, 1350); const s = 2.2 + 0.4 * u; c.scale(s, s); person(c, "#1a0c0a", "#1a0c0a", 0, 0, 300, "clown");
     c.save(); c.translate(26, -230 + (st > 0 ? 60 * st : 0)); c.rotate(-Math.PI / 2 - 0.3 + (st > 0 ? 1.4 * st : 0)); c.fillRect(0, -6, 110, 12); c.restore(); c.restore();
     if (lf >= at && lf < at + 6) { c.fillStyle = `rgba(200,20,24,${0.55 * (1 - (lf - at) / 6)})`; c.fillRect(0, 0, 1080, 1920); }
-    tag(c, "JUDITH", 760, 900, (f - start) / 30, (ev.judith - start) / 30, 66, 0.04); },
+    tag(c, "JUDITH", 340, 1240, (f - start) / 30, (ev.judith - start) / 30, 66, 0.04); },
   cam: still(540, 960, 1.02, 0.1, 4),
 });
 
@@ -167,7 +167,7 @@ const cell = (ev: Record<string, number>, start: number): SceneDef => ({
     regs: { 1: { lit: "#8c9094", shade: "#2a2d30", cut: 0.42, tone: rad(700, 600, 900, 0.62, 0.12), flow: Math.PI / 2 }, 2: { lit: "#6c6e70", shade: "#222426", tone: lin(0, 1300, 0, 1920, 0.5, 0.2), flow: 0 }, 3: { lit: "#e8ecef", shade: "#9aa0a6", tone: flat(0.9) },
       4: { lit: "#e6e6e0", shade: "#7a7a74", cut: 0.4, tone: lin(0, 1100, 0, 1500, 0.66, 0.3), flow: 0 }, 5: { lit: "#7a7a74", shade: "#2a2a28", tone: flat(0.35) }, 6: ink },
     paint: (g, R) => { g.fillStyle = R(1); g.fillRect(0, 0, 1080, 1350); g.fillStyle = R(2); g.fillRect(0, 1340, 1080, 600); g.fillStyle = R(3); g.fillRect(620, 260, 220, 260); g.fillStyle = R(6); for (let i = 1; i < 5; i++) g.fillRect(620 + i * 44 - 5, 260, 10, 260);
-      g.fillStyle = R(5); g.fillRect(140, 1260, 560, 60); g.fillStyle = R(4); g.fillRect(140, 1200, 560, 70); person(g, R(6), R(6), 460, 1240, 420, "kid"); g.fillStyle = R(3); fillP(g, [[560, 1420], [880, 1420], [940, 1700], [520, 1700]]); } },
+      g.fillStyle = R(5); g.fillRect(140, 1260, 560, 60); g.fillStyle = R(4); g.fillRect(140, 1200, 560, 70); person(g, R(6), R(6), 460, 1240, 420, "kid"); } },
   live: (c, t, f) => { const at = (ev.hurler - start) / 30; if (t > at) { const u = clamp((t - at) / 0.6); c.strokeStyle = `rgba(220,40,40,${0.9 * (1 - u * 0.5)})`; c.lineWidth = 7; for (let k = 0; k < 4; k++) { const r0 = 60 + k * 60 + u * 80; c.beginPath(); for (let a = -0.9; a <= 0.9; a += 0.15) { const rr = r0 + (Math.round(a * 20) % 2 ? 14 : -14); const x = 460 + Math.cos(a - Math.PI / 2) * rr, y = 860 + Math.sin(a - Math.PI / 2) * rr * 0.6; a === -0.9 ? c.moveTo(x, y) : c.lineTo(x, y); } c.stroke(); } } },
   cam: still(560, 1000, 1.04, 0.12, 5),
 });
@@ -196,7 +196,7 @@ const eyes: SceneDef = {
     regs: { 1: { lit: "#f0e6da", shade: "#a6988a", cut: 0.4, tone: sum(rad(540, 860, 700, 0.96, 0.4), flat(0)), flow: (x, y) => Math.atan2(y - 900, x - 540) + Math.PI / 2, grain: 0.06 }, 2: ink, 3: { lit: "#5a3e28", shade: "#22160e", tone: flat(0.35), flow: 1.4 } },
     paint: (g, R) => { g.fillStyle = R(1); g.fillRect(0, 0, 1080, 1920); g.fillStyle = R(3); fillP(g, [[0, 0], [1080, 0], [1080, 420], [900, 520], [700, 440], [540, 520], [360, 430], [160, 520], [0, 430]]); g.fillStyle = R(2); g.beginPath(); g.ellipse(330, 900, 150, 90, 0.05, 0, TAU); g.ellipse(750, 900, 150, 90, -0.05, 0, TAU); g.fill(); },
     over: (c) => { for (const x of [330, 750]) { const gr = c.createRadialGradient(x, 900, 80, x, 900, 240); gr.addColorStop(0, "rgba(30,10,10,0.5)"); gr.addColorStop(1, "rgba(30,10,10,0)"); c.fillStyle = gr; c.fillRect(x - 240, 660, 480, 480); } } },
-  live: (c, t, f) => { const p = 0.5 + 0.5 * Math.sin(t * 2.4); for (const x of [330, 750]) { c.fillStyle = `rgba(200,16,20,${0.18 + 0.14 * p})`; c.beginPath(); c.ellipse(x, 900, 30, 20, 0, 0, TAU); c.fill(); } tag(c, "LE MAL À L'ÉTAT PUR", 540, 1220, t, 1.2, 60, -0.02); },
+  live: (c, t, f) => { const p = 0.5 + 0.5 * Math.sin(t * 2.4); for (const x of [330, 750]) { c.fillStyle = `rgba(0,0,0,${0.3 + 0.2 * p})`; c.beginPath(); c.ellipse(x, 900, 160, 100, 0, 0, TAU); c.fill(); } tag(c, "LE MAL À L'ÉTAT PUR", 540, 600, t, 1.2, 60, -0.02); },
   cam: (t) => ({ z: 1.0 + 0.22 * ease(clamp(t / 4)), x: 540, y: 920 }),
 };
 
@@ -217,7 +217,7 @@ const car: SceneDef = {
   spec: { key: "m:car", focus: [540, 820], seed: 61,
     regs: { 1: { lit: "#2a3446", shade: "#0b0f16", tone: rad(540, 820, 900, 0.36, 0.04, 0.6), flow: 0 }, 2: { lit: "#2c3326", shade: "#0b0f08", tone: lin(0, 830, 0, 1920, 0.2, 0.4), flow: 0 }, 3: { lit: "#4a4e56", shade: "#1a1c20", tone: lin(0, 830, 0, 1920, 0.12, 0.4), flow: (x, y) => Math.atan2(y - 820, x - 540) }, 4: ink },
     paint: (g, R) => { g.fillStyle = R(1); g.fillRect(0, 0, 1080, 840); g.fillStyle = R(2); g.fillRect(0, 820, 1080, 1100); g.fillStyle = R(3); fillP(g, [[520, 822], [560, 822], [1400, 1920], [-320, 1920]]); g.fillStyle = R(4); for (let i = 0; i < 7; i++) { const tt = Math.pow(0.66, i); bareTree(g, R(4), 540 - 700 * tt, 830 + 1000 * tt * 0.8, 900 * tt, 10 + i); bareTree(g, R(4), 540 + 700 * tt, 830 + 1000 * tt * 0.8, 860 * tt, 20 + i); } } },
-  live: (c, t, f) => { const u = clamp(t / 4.4), d = 0.5 * (1 - u) * (1 - u) + 0.03, x = 540 + 120 * d, y = 830 + 1000 * d, s = d * 1.6;
+  live: (c, t, f) => { const u = clamp(t / 4.4), d = 0.42 * (1 - u) * (1 - u) + 0.14, x = 540 + 120 * d, y = 830 + 1000 * d, s = d * 1.6;
     c.fillStyle = "#1a1c22"; c.beginPath(); c.roundRect(x - 220 * s, y - 120 * s, 440 * s, 120 * s, 20 * s); c.fill(); c.fillRect(x - 160 * s, y - 190 * s, 320 * s, 80 * s);
     for (const sx of [-1, 1]) { c.fillStyle = "#ff2a2a"; c.fillRect(x + sx * 180 * s - 20 * s, y - 90 * s, 40 * s, 22 * s); glow(c, x + sx * 180 * s, y - 80 * s, 90 * s, "255,40,40", 0.55); }
     rain(c, f, 11, 120, 0.4); tag(c, "HADDONFIELD · 241 KM", 540, 420, t, 1.0, 50, 0.03); },
@@ -261,7 +261,7 @@ const laurie = (ev: Record<string, number>, start: number): SceneDef => ({
       person(g, R(4), R(6), 520, 1820, 1300, "laurie"); g.fillStyle = R(5); fillP(g, [[520 - 13 * 13, 1820 - 52 * 13], [520 + 13 * 13, 1820 - 52 * 13], [520 + 11 * 13, 1820 - 4 * 13], [520 + 9 * 13, 1820], [520 + 2 * 13, 1820], [520 + 13, 1820 - 43 * 13], [520 - 13, 1820 - 43 * 13], [520 - 2 * 13, 1820], [520 - 9 * 13, 1820], [520 - 11 * 13, 1820 - 4 * 13]]);
       person(g, R(9), R(9), 930, 1120, 150, "shape"); },
     over: (c) => { const y = 1820 - 1170; c.fillStyle = "#3a2418"; c.beginPath(); c.ellipse(484, y, 9, 6, 0, 0, TAU); c.ellipse(556, y, 9, 6, 0, 0, TAU); c.fill(); c.strokeStyle = "#8a4a40"; c.lineWidth = 4; c.beginPath(); c.moveTo(500, y + 70); c.quadraticCurveTo(520, y + 76, 540, y + 70); c.stroke(); c.strokeStyle = "#8a5a48"; c.lineWidth = 3; c.beginPath(); c.moveTo(522, y + 10); c.lineTo(530, y + 44); c.lineTo(516, y + 46); c.stroke();
-      c.fillStyle = "#8a2a1e"; c.fillRect(380, 1820 - 820, 240, 60); c.fillStyle = "#2a4a6a"; c.fillRect(392, 1820 - 860, 220, 44); c.fillStyle = CLAY; c.fillRect(396, 1820 - 760, 230, 30); maskFace(c, 930, 1120, 150); } },
+      c.fillStyle = "#6a4a2a"; c.fillRect(380, 1820 - 820, 240, 60); c.fillStyle = "#3c5a32"; c.fillRect(392, 1820 - 860, 220, 44); c.fillStyle = "#4a3420"; c.fillRect(396, 1820 - 760, 230, 30); maskFace(c, 930, 1120, 150); } },
   live: (c, t, f) => { leaves(c, f, 13, 36); tag(c, "LAURIE STRODE", 540, 300, (f - start) / 30, (ev.laurie - start) / 30, 64, -0.03); },
   cam: still(540, 980, 1.02, 0.1, 4),
 });
@@ -328,6 +328,7 @@ const shots = (ev: Record<string, number>, start: number): SceneDef => ({
       g.fillStyle = R(3); fillP(g, [[300 - 100, 1880 - 1120], [300 - 96, 1880 - 1210], [300 - 70, 1880 - 1230], [300 - 76, 1880 - 1110]]); fillP(g, [[300 + 100, 1880 - 1120], [300 + 96, 1880 - 1210], [300 + 70, 1880 - 1230], [300 + 76, 1880 - 1110]]);
       g.fillStyle = R(2); fillP(g, [[300 + 200, 1880 - 1000], [300 + 520, 1880 - 980], [300 + 520, 1880 - 900], [300 + 200, 1880 - 880]]); g.fillStyle = R(5); fillP(g, [[820, 880], [900, 880], [900, 910], [850, 910], [840, 960], [810, 960]]); } },
   live: (c, t, f) => { const fy = 1880 - 1170; c.fillStyle = "#0b0a09"; c.beginPath(); c.ellipse(268, fy, 12, 8, 0, 0, TAU); c.ellipse(332, fy, 12, 8, 0, 0, TAU); c.fill(); c.strokeStyle = "#5a5652"; c.lineWidth = 8; c.beginPath(); c.moveTo(244, fy - 26); c.lineTo(288, fy - 20); c.moveTo(312, fy - 20); c.lineTo(356, fy - 26); c.stroke(); c.strokeStyle = "#4a2e22"; c.lineWidth = 5; c.beginPath(); c.moveTo(276, fy + 70); c.lineTo(324, fy + 70); c.moveTo(300, fy + 4); c.lineTo(306, fy + 40); c.stroke();
+    c.fillStyle = "#9aa2aa"; fillP(c, [[800, 872], [920, 872], [920, 900], [850, 900], [846, 960], [806, 960], [812, 900], [800, 900]]); c.strokeStyle = "#0b0a09"; c.lineWidth = 4; path(c, [[800, 872], [920, 872], [920, 900], [850, 900], [846, 960], [806, 960], [812, 900], [800, 900]]); c.stroke();
     const lf = f - ev.six; for (let i = 0; i < 6; i++) { const at = i * 5; if (lf >= at) { if (lf < at + 3) { glow(c, 920, 895, 260, "255,220,140", 0.9); c.fillStyle = "rgba(255,240,200,0.18)"; c.fillRect(0, 0, 1080, 1920); } c.save(); c.font = SANS(64); c.fillStyle = "#f3d34a"; c.strokeStyle = "#0b0a09"; c.lineWidth = 8; c.textAlign = "center"; c.strokeText(String(i + 1), 760 + (i % 3) * 110, 1220 + Math.floor(i / 3) * 110); c.fillText(String(i + 1), 760 + (i % 3) * 110, 1220 + Math.floor(i / 3) * 110); c.restore(); } } },
   cam: still(500, 960, 1.02, 0.1, 2.5),
 });
@@ -337,7 +338,7 @@ const balcony = (ev: Record<string, number>, start: number): SceneDef => ({
   spec: { key: "m:balcony", focus: [540, 700], seed: 77,
     regs: { 1: { lit: "#2f3c58", shade: "#0e1420", tone: rad(800, 200, 900, 0.5, 0.06), flow: 0.05 }, 2: { lit: "#a8a49c", shade: "#3c3a38", cut: 0.42, tone: lin(0, 0, 1080, 0, 0.6, 0.25), flow: 0 }, 3: { lit: "#2c3326", shade: "#0f130c", tone: lin(0, 1300, 0, 1920, 0.4, 0.15), flow: 0 }, 4: ink, 5: { lit: "#f2c56a", shade: "#b07a2c", tone: flat(0.85) } },
     paint: (g, R) => { g.fillStyle = R(1); g.fillRect(0, 0, 1080, 1500); g.fillStyle = R(2); g.fillRect(140, 200, 800, 1300); g.fillStyle = R(5); g.fillRect(400, 260, 280, 360); g.fillStyle = R(4); g.fillRect(100, 640, 880, 30); for (let x = 120; x < 970; x += 40) g.fillRect(x, 520, 10, 120); g.fillRect(100, 510, 880, 14); g.fillRect(400, 900, 280, 600); g.fillStyle = R(3); g.fillRect(0, 1480, 1080, 500); } },
-  live: (c, t, f) => { const lf = f - ev.bascule, u = clamp(lf / 18); const y = 640 + 820 * u * u, a = -0.2 - 1.4 * u; c.save(); c.translate(540, y); c.rotate(a); person(c, NAVY, MASK, 0, 0, 520, "shape"); maskFace(c, 0, 0, 520); c.restore(); if (lf >= 18 && lf < 24) { c.fillStyle = "rgba(255,255,255,0.3)"; c.fillRect(0, 0, 1080, 1920); } person(c, "#2a2218", "#c8b090", 300, 640, 340, "loomis"); },
+  live: (c, t, f) => { const lf = f - ev.bascule, u = clamp(lf / 18); const y = 640 + 700 * u * u, a = -0.2 - 1.4 * u; c.save(); c.translate(540 + 160 * u, y); c.rotate(a); person(c, NAVY, MASK, 0, 0, 520, "shape"); maskFace(c, 0, 0, 520); c.restore(); if (lf >= 18 && lf < 24) { c.fillStyle = "rgba(255,255,255,0.3)"; c.fillRect(0, 0, 1080, 1920); } person(c, "#2a2218", "#c8b090", 300, 640, 340, "loomis"); },
   cam: still(540, 960, 1.02, 0.06, 2),
 });
 
@@ -368,8 +369,8 @@ const notes: SceneDef = {
   spec: { key: "m:notes", focus: [540, 900], seed: 83,
     regs: { 1: { lit: "#4a3a3a", shade: "#160e0e", tone: rad(540, 900, 900, 0.4, 0.05), flow: 0.3 }, 2: { lit: "#efe2bc", shade: "#a8946a", cut: 0.5, tone: lin(200, 300, 900, 1500, 0.95, 0.6), flow: 0.02, grain: 0.05 } },
     paint: (g, R) => { g.fillStyle = R(1); g.fillRect(0, 0, 1080, 1920); g.fillStyle = R(2); fillP(g, [[170, 340], [900, 300], [930, 1500], [190, 1560], [200, 1300], [160, 1280], [196, 1240]]); },
-    over: (c) => { c.save(); c.translate(540, 920); c.rotate(-0.03); c.fillStyle = "rgba(40,28,20,0.85)"; c.font = `italic 600 46px Georgia, serif`; c.textAlign = "center";
-      ["Quelqu'un est là.", "Un homme derrière un masque.", "", "Il n'a pas l'air d'être", "venu contre son gré.", "", "Il semble déjà", "connaître la chasse..."].forEach((l, i) => c.fillText(l, 0, -360 + i * 72)); c.restore();
+    over: (c) => { c.save(); c.translate(540, 920); c.rotate(-0.03); c.fillStyle = "rgba(40,28,20,0.85)"; c.font = `italic 700 52px Georgia, serif`; c.textAlign = "center";
+      ["Quelqu'un est là.", "Un homme derrière un masque.", "", "Il n'a pas l'air d'être", "venu contre son gré.", "", "Il semble déjà", "connaître la chasse..."].forEach((l, i) => c.fillText(l, 0, -420 + i * 84)); c.restore();
       c.strokeStyle = "rgba(40,28,20,0.35)"; c.lineWidth = 2; for (let i = 0; i < 16; i++) { c.beginPath(); c.moveTo(220, 420 + i * 70); c.lineTo(880, 404 + i * 70); c.stroke(); } c.fillStyle = "rgba(140,20,20,0.6)"; c.beginPath(); c.ellipse(780, 1380, 50, 34, 0.4, 0, TAU); c.fill(); } },
   live: (c, t, f) => { fog(c, f, 300, 1700, 0.12, "200,180,180"); tag(c, "NOTE TROUVÉE DANS LE BROUILLARD", 540, 230, t, 0.6, 40, -0.02); },
   cam: (t) => ({ z: 1.08 + 0.1 * ease(clamp(t / 6)), x: 540, y: 820 + 120 * ease(clamp(t / 6)) }),
