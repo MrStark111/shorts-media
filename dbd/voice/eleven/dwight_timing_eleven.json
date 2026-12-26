@@ -1,0 +1,160 @@
+{
+ "duration": 132.677,
+ "phrases": [
+  {
+   "i": 0,
+   "scene": "open",
+   "text": "Pas de force. Pas d'arme. Pas de courage.",
+   "start": 0.25,
+   "end": 3.735
+  },
+  {
+   "i": 1,
+   "scene": "open",
+   "text": "Et pourtant, c'est lui que les survivants suivent. Voici l'histoire de Dwight Fairfield.",
+   "start": 4.743,
+   "end": 9.926
+  },
+  {
+   "i": 2,
+   "scene": "school",
+   "text": "Au lycée, Dwight est maigre, maladroit, invisible. Il rêve d'être un des populaires.",
+   "start": 10.692,
+   "end": 15.893
+  },
+  {
+   "i": 3,
+   "scene": "tryout",
+   "text": "Recalé au football. L'équipe de basket ne le regarde même pas. Et ses notes sont sous la moyenne.",
+   "start": 17.441,
+   "end": 22.703
+  },
+  {
+   "i": 4,
+   "scene": "costume",
+   "text": "Adulte, il enchaîne les petits boulots. Il se déguise même pour des anniversaires d'enfants.",
+   "start": 24.884,
+   "end": 29.016
+  },
+  {
+   "i": 5,
+   "scene": "office",
+   "text": "Puis il entre chez Peak 22, une agence de pub. Son travail : écrire de faux avis pour encenser le patron.",
+   "start": 30.852,
+   "end": 36.674
+  },
+  {
+   "i": 6,
+   "scene": "lazar",
+   "text": "Ce patron, c'est Lazar. Un narcissique, qui hurle sur tout le monde, et qui l'appelle Dwitch.",
+   "start": 38.634,
+   "end": 43.83
+  },
+  {
+   "i": 7,
+   "scene": "rose",
+   "text": "Quand Lazar gaspille l'argent des investisseurs, il fait renvoyer Rose, l'amie de Dwight, pour porter le chapeau.",
+   "start": 45.471,
+   "end": 50.596
+  },
+  {
+   "i": 8,
+   "scene": "coffee",
+   "text": "Alors Dwight se venge. Il verse une drogue qui fait rire dans le café de Lazar. Il ne se passera rien de grave, promet-il.",
+   "start": 52.42,
+   "end": 58.579
+  },
+  {
+   "i": 9,
+   "scene": "crash",
+   "text": "Mais tout dérape. L'agence ferme, et ses collègues perdent leur emploi.",
+   "start": 61.516,
+   "end": 65.093
+  },
+  {
+   "i": 10,
+   "scene": "settle",
+   "text": "On lui propose des millions pour se taire. Il exige une simple lettre d'excuses. On refuse. Alors il refuse l'argent.",
+   "start": 66.665,
+   "end": 72.932
+  },
+  {
+   "i": 11,
+   "scene": "woods",
+   "text": "Des années de petits boulots plus tard, son patron emmène l'équipe en forêt, pour un week-end de cohésion.",
+   "start": 76.642,
+   "end": 81.434
+  },
+  {
+   "i": 12,
+   "scene": "moonshine",
+   "text": "Au fond des bois, il sort l'alcool de contrebande de sa famille. Dwight boit une gorgée.",
+   "start": 82.692,
+   "end": 87.135
+  },
+  {
+   "i": 13,
+   "scene": "alone",
+   "text": "Il se réveille tard le lendemain. Seul. Pendant la nuit, les autres l'ont abandonné.",
+   "start": 88.955,
+   "end": 93.614
+  },
+  {
+   "i": 14,
+   "scene": "hike",
+   "text": "Encore une fois la risée de tous, il essaie de sortir de la forêt à pied.",
+   "start": 95.779,
+   "end": 99.233
+  },
+  {
+   "i": 15,
+   "scene": "fog",
+   "text": "Le brouillard se lève. Plus personne n'a jamais entendu parler de Dwight Fairfield.",
+   "start": 100.128,
+   "end": 104.543
+  },
+  {
+   "i": 16,
+   "scene": "entity",
+   "text": "L'Entité l'a emporté dans son royaume, pour ses épreuves.",
+   "start": 105.713,
+   "end": 108.612
+  },
+  {
+   "i": 17,
+   "scene": "trial",
+   "text": "Mais au lycée, il a passé des années à se rendre invisible. Maintenant, ça lui sauve la vie.",
+   "start": 109.339,
+   "end": 114.241
+  },
+  {
+   "i": 18,
+   "scene": "leader",
+   "text": "Le garçon que personne ne voyait devient celui qui donne les ordres. Et les autres le suivent.",
+   "start": 115.96,
+   "end": 120.551
+  },
+  {
+   "i": 19,
+   "scene": "glasses",
+   "text": "Sans ses lunettes, il est presque aveugle. Mais il n'abandonne jamais.",
+   "start": 121.96,
+   "end": 125.459
+  },
+  {
+   "i": 20,
+   "scene": "end",
+   "text": "Le plus faible de tous est devenu le meneur.",
+   "start": 126.982,
+   "end": 129.559
+  },
+  {
+   "i": 21,
+   "scene": "end",
+   "text": "Abonne-toi pour le prochain lore de Dead by Daylight.",
+   "start": 129.709,
+   "end": 131.953
+  }
+ ],
+ "source": "elevenlabs Kevan eleven_v4"
+}

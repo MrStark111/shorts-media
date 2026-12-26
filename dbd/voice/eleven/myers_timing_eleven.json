@@ -1,0 +1,188 @@
+{
+ "duration": 128.339,
+ "phrases": [
+  {
+   "i": 0,
+   "scene": "open",
+   "text": "Une nuit d'Halloween. Un enfant. Un couteau de cuisine.",
+   "start": 0.25,
+   "end": 3.941
+  },
+  {
+   "i": 1,
+   "scene": "open",
+   "text": "Voici l'histoire de Michael Myers.",
+   "start": 5.495,
+   "end": 8.576
+  },
+  {
+   "i": 2,
+   "scene": "town",
+   "text": "Haddonfield, Illinois. Une petite ville tranquille, où il ne se passe jamais rien.",
+   "start": 8.726,
+   "end": 13.004
+  },
+  {
+   "i": 3,
+   "scene": "house63",
+   "text": "Le soir d'Halloween 1963, Michael a six ans.",
+   "start": 13.897,
+   "end": 17.013
+  },
+  {
+   "i": 4,
+   "scene": "clown",
+   "text": "Déguisé en clown, il monte à l'étage, et tue sa grande sœur, Judith, avec un couteau de cuisine.",
+   "start": 17.97,
+   "end": 23.637
+  },
+  {
+   "i": 5,
+   "scene": "boy",
+   "text": "La police retrouve sur place un petit garçon déguisé en clown. Muet.",
+   "start": 24.629,
+   "end": 28.18
+  },
+  {
+   "i": 6,
+   "scene": "asylum",
+   "text": "On l'enferme à l'asile psychiatrique de Smith's Grove.",
+   "start": 29.87,
+   "end": 32.259
+  },
+  {
+   "i": 7,
+   "scene": "cell",
+   "text": "Les thérapies échouent. La nuit, on l'entend hurler. Michael se referme sur lui-même.",
+   "start": 33.128,
+   "end": 37.784
+  },
+  {
+   "i": 8,
+   "scene": "loomis",
+   "text": "Son psychiatre, le docteur Sam Loomis, essaie de l'atteindre pendant huit ans.",
+   "start": 40.2,
+   "end": 43.767
+  },
+  {
+   "i": 9,
+   "scene": "loomis",
+   "text": "Puis il passe sept ans à tout faire pour qu'on ne le libère jamais. Derrière ces yeux noirs, dit-il, il n'y a que le mal à l'état pur.",
+   "start": 44.814,
+   "end": 51.683
+  },
+  {
+   "i": 10,
+   "scene": "escape",
+   "text": "Trente octobre 1978. Michael s'évade. Il vole une voiture, et rentre chez lui, à Haddonfield.",
+   "start": 53.087,
+   "end": 58.962
+  },
+  {
+   "i": 11,
+   "scene": "store",
+   "text": "Une quincaillerie est cambriolée. Un masque blanc et des couteaux disparaissent.",
+   "start": 62.157,
+   "end": 65.875
+  },
+  {
+   "i": 12,
+   "scene": "mask",
+   "text": "Désormais, Michael porte une combinaison de mécanicien, et ce masque, sans expression.",
+   "start": 67.35,
+   "end": 71.965
+  },
+  {
+   "i": 13,
+   "scene": "laurie",
+   "text": "Il choisit sa proie : Laurie Strode, une lycéenne sans histoire.",
+   "start": 73.264,
+   "end": 76.694
+  },
+  {
+   "i": 14,
+   "scene": "hedge",
+   "text": "Il l'observe. Derrière une haie. Au coin d'une rue. Sans un bruit.",
+   "start": 77.67,
+   "end": 81.565
+  },
+  {
+   "i": 15,
+   "scene": "babysit",
+   "text": "Le soir d'Halloween, Laurie fait du baby-sitting.",
+   "start": 84.383,
+   "end": 86.709
+  },
+  {
+   "i": 16,
+   "scene": "friends",
+   "text": "Ses amis, Annie, Bob et Lynda, tombent un par un.",
+   "start": 87.782,
+   "end": 90.865
+  },
+  {
+   "i": 17,
+   "scene": "fight",
+   "text": "Puis il s'en prend à Laurie. Mais elle se bat. Elle refuse d'abandonner.",
+   "start": 91.648,
+   "end": 94.981
+  },
+  {
+   "i": 18,
+   "scene": "shots",
+   "text": "Loomis arrive enfin. Il tire six balles.",
+   "start": 97.407,
+   "end": 99.559
+  },
+  {
+   "i": 19,
+   "scene": "balcony",
+   "text": "Michael bascule par-dessus le balcon.",
+   "start": 100.867,
+   "end": 102.54
+  },
+  {
+   "i": 20,
+   "scene": "gone",
+   "text": "Mais quand Loomis se penche, le corps a disparu.",
+   "start": 103.428,
+   "end": 106.13
+  },
+  {
+   "i": 21,
+   "scene": "entity",
+   "text": "Dans le brouillard, l'Entité l'attendait.",
+   "start": 106.624,
+   "end": 108.723
+  },
+  {
+   "i": 22,
+   "scene": "entity",
+   "text": "D'après des notes retrouvées dans son royaume, il n'est même pas venu contre son gré. Il chasse comme s'il avait toujours fait ça.",
+   "start": 108.995,
+   "end": 114.686
+  },
+  {
+   "i": 23,
+   "scene": "realm",
+   "text": "L'Entité a recréé Haddonfield. Lampkin Lane, et la maison Myers. Chez lui.",
+   "start": 116.703,
+   "end": 121.477
+  },
+  {
+   "i": 24,
+   "scene": "end",
+   "text": "Le mal ne meurt jamais.",
+   "start": 123.768,
+   "end": 125.436
+  },
+  {
+   "i": 25,
+   "scene": "end",
+   "text": "Abonne-toi pour le prochain lore de Dead by Daylight.",
+   "start": 125.586,
+   "end": 127.906
+  }
+ ],
+ "source": "elevenlabs Kevan eleven_v4"
+}
