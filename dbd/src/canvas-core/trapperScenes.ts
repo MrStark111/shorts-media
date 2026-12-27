@@ -193,7 +193,7 @@ const story = (ev: Record<string, number>, start: number): SceneDef => ({
       // a grizzly reared up, a dark silhouette
       g.fillStyle = R(2); fillP(g, [[300, 1800], [320, 1300], [260, 1000], [300, 820], [400, 700], [460, 560], [560, 520], [660, 560], [720, 700], [820, 820], [860, 1000], [780, 1300], [800, 1800]]);
       g.beginPath(); g.arc(470, 520, 50, 0, TAU); g.arc(650, 520, 50, 0, TAU); g.fill(); fillP(g, [[240, 960], [130, 780], [180, 760], [300, 900]]); fillP(g, [[840, 960], [950, 780], [900, 760], [780, 900]]); } },
-  live: (c, t, f) => { const lf = f - start, ch = ev.change - start; glow(c, 520, 640, 30, "255,240,200", 0.7); glow(c, 600, 640, 30, "255,240,200", 0.7);
+  live: (c, t, f) => { const lf = f - start, ch = ev.change - start, eye = 0.5 + 0.4 * Math.sin(f * 0.25); glow(c, 520, 640, 60, "255,200,150", eye); glow(c, 600, 640, 60, "255,200,150", eye); fog(c, f * 3, 1300, 1900, 0.16, "150,110,90");
     // the claws twitch; the distance in the story flips: 5 miles, 10 miles, ?
     for (const [x, y] of [[130, 780], [950, 780]] as P[]) { c.strokeStyle = "#e8dcc4"; c.lineWidth = 6; for (let i = -1; i <= 1; i++) { c.beginPath(); c.moveTo(x + i * 16, y); c.lineTo(x + i * 18 + 4 * Math.sin(f * 0.3), y - 40); c.stroke(); } }
     const labels = ["5 MILES ?", "10 MILES ?", "??"], k = lf < ch ? 0 : Math.min(2, Math.floor((lf - ch) / 14) + 1); tag(c, labels[k], 540, 1520, t, (ev.grizzly - start) / 30, 66, k % 2 ? 0.06 : -0.06);
@@ -335,7 +335,7 @@ const fogScene = (ev: Record<string, number>, start: number): SceneDef => ({
     for (const [x, ph] of [[360, 0], [540, 1], [720, 2]] as number[][]) hook(c, x, 780, 160, 0.12 * Math.sin(f * 0.07 + ph), 1.2);
     c.strokeStyle = "#5a5a5e"; c.lineWidth = 18; c.beginPath(); c.moveTo(0, 260 + 3 * Math.sin(f * 1.3)); c.lineTo(1080, 240 + 3 * Math.sin(f * 1.1)); c.stroke();
     // the black fog, thick at first, thinning to show the room
-    c.save(); c.globalAlpha = 0.92 * (1 - rev * 0.85); c.fillStyle = "#050404"; c.fillRect(0, 0, 1080, 1920); c.restore(); for (let i = 0; i < 3; i++) fog(c, f + i * 170, 400 + i * 400, 1900, 0.18 * (1 - rev * 0.5), "40,36,36");
+    c.save(); c.globalAlpha = 0.88 * (1 - rev * 0.85); c.fillStyle = "#050404"; c.fillRect(0, 0, 1080, 1920); c.restore(); for (let i = 0; i < 4; i++) fog(c, f * 4 + i * 170, 300 + i * 400, 1900, 0.22 * (1 - rev * 0.4), "90,80,80"); dust(c, f * 2, 41, 30, "200,60,50", 0.5);
     tag(c, "BROUILLARD NOIR", 540, 340, t, (ev.brouillard - start) / 30 - 0.2, 54, -0.03); tag(c, "DU SANG ET DES CROCHETS", 540, 1760, t, (ev.crochets - start) / 30 - 0.4, 44, 0.03); },
   cam: (t) => ({ z: 1.1 - 0.06 * ease(clamp(t / 6)), x: 540, y: 1000 }),
 });
