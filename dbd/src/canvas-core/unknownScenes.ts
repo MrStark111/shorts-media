@@ -10,7 +10,8 @@ import { rng } from "./core";
 import { TAU, clamp, path, lin, rad, flat, type Reg } from "./scratchKit";
 import { SANS } from "./legionLooks";
 import { tag, type SceneDef } from "./legionScenes";
-import { heroSpec, bulbs } from "./unknownLook";
+import { heroSpec, bulbs, unknownRegs, unknownPaint, unknownOver } from "./unknownLook";
+import { oliviaRegs, oliviaPaint, oliviaOver, oliviaFace } from "./oliviaArt";
 
 const ease = (t: number) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
 const mix = (a: number, b: number, t: number) => a + (b - a) * t;
@@ -101,21 +102,22 @@ const legend = (ev: Record<string, number>, start: number): SceneDef => ({
 });
 
 // ======================================================================= THESIS · Olivia, a student; her thesis on urban legends; she wants to prove it is only modern myth
-const thesis = (ev: Record<string, number>, start: number): SceneDef => ({
-  spec: { key: "u:thesis", focus: [540, 1200], seed: 503, regs: { ...room(["#5a4a36", "#140e08"]), 3: { lit: "#ece2c8", shade: "#9a8e72", cut: 0.5, tone: flat(0.9), flow: 0.02 }, 4: { lit: "#6a4a2a", shade: "#1e1208", tone: flat(0.45), flow: 0.03 } },
-    paint: (g, R) => { g.fillStyle = R(1); g.fillRect(0, 0, 1080, 1920); g.fillStyle = R(4); fillP(g, [[0, 1360], [1080, 1340], [1080, 1460], [0, 1480]]); g.fillStyle = R(2); g.fillRect(0, 1480, 1080, 440);
-      // shelves of books behind her
-      g.fillStyle = R(4); for (const y of [500, 760]) fillP(g, [[600, y], [1040, y], [1040, y + 20], [600, y + 20]]);
-      g.fillStyle = R(3); fillP(g, [[300, 1300], [600, 1290], [620, 1350], [280, 1360]]);
-      olivia(g, R, 360, 1800, 900, [0.5, 1.9]); } },
-  live: (c, t, f) => { face(c, 360, 1800, 900, "calm"); const r = rng(8);
-    for (let i = 0; i < 14; i++) { const x = 610 + i * 30, y = 500, h = 90 + r() * 60; c.fillStyle = ["#7a2a22", "#2a4a6a", "#6a5a2a", "#3a5a3a"][i % 4]; c.fillRect(x, y - h, 24, h); c.fillRect(x, 760 - h * 0.8, 24, h * 0.8); }
-    c.save(); c.translate(450, 1320); c.rotate(-0.03); c.fillStyle = "#141110"; c.font = SANS(24); c.fillText("MÉMOIRE :", -120, -10); c.fillText("LÉGENDES URBAINES", -120, 22); c.restore();
-    const wx = 500 + 30 * Math.sin(f * 0.4); c.strokeStyle = "#e8c23a"; c.lineWidth = 8; c.beginPath(); c.moveTo(wx, 1290); c.lineTo(wx + 40, 1220); c.stroke();
-    glow(c, 260, 600, 320, "255,210,140", 0.3 + 0.04 * Math.sin(f * 0.7)); tag(c, "OLIVIA", 360, 1800 - 900 - 80, t, 0.3, 54, -0.04);
-    tag(c, "« UN MYTHE MODERNE »", 760, 1000, t, (ev.mythe - start) / 30 - 0.3, 42, 0.04); },
-  cam: still(500, 1150, 1.04, 0.1, 6),
-});
+const thesis = (ev: Record<string, number>, start: number): SceneDef => { const O = { x: 360, y: 1960, k: 1.2 }, pose = { arms: [0.14, 0.12, 0.3, -2.0] as [number, number, number, number] }; return {
+  spec: { key: "u:thesis2", focus: [380, 900], seed: 503, regs: { ...room(["#5a4a36", "#140e08"]), 4: { lit: "#6a4a2a", shade: "#1e1208", tone: flat(0.45), flow: 0.03 }, ...oliviaRegs(O.x, O.y, O.k) },
+    paint: (g, R) => { g.fillStyle = R(1); g.fillRect(0, 0, 1080, 1920); g.fillStyle = R(2); g.fillRect(0, 1560, 1080, 360);
+      g.fillStyle = R(4); for (const y of [500, 760, 1020]) fillP(g, [[600, y], [1040, y], [1040, y + 20], [600, y + 20]]);
+      oliviaPaint(g, R, O.x, O.y, O.k, pose); },
+    over: (c) => oliviaOver(c, O.x, O.y, O.k, pose) },
+  live: (c, t, f) => { const lf = f - start, r = rng(8);
+    for (let i = 0; i < 14; i++) { const x = 610 + i * 30, h = 90 + r() * 60; c.fillStyle = ["#7a2a22", "#2a4a6a", "#6a5a2a", "#3a5a3a"][i % 4]; c.fillRect(x, 500 - h, 24, h); c.fillRect(x, 760 - h * 0.8, 24, h * 0.8); c.fillRect(x, 1020 - h * 0.7, 24, h * 0.7); }
+    oliviaFace(c, O.x, O.y, O.k, lf > ev.mythe - start - 10 ? "focus" : "calm", 0.6, (f % 70) < 3);
+    // her thesis, clutched to her chest
+    c.save(); c.translate(400, 1250); c.rotate(-0.12); c.fillStyle = "#efe6cc"; c.strokeStyle = "#141110"; c.lineWidth = 4; c.fillRect(-110, -140, 220, 280); c.strokeRect(-110, -140, 220, 280);
+    c.fillStyle = "#141110"; c.font = SANS(22); c.textAlign = "center"; c.fillText("MÉMOIRE", 0, -96); c.font = SANS(17); c.fillText("LÉGENDES URBAINES", 0, -66); for (let i = 0; i < 5; i++) c.fillRect(-80, -30 + i * 30, 160 - (i % 2) * 40, 7); c.textAlign = "left"; c.restore();
+    glow(c, 260, 600, 320, "255,210,140", 0.3 + 0.04 * Math.sin(f * 0.7)); dust(c, f, 41, 18, "255,230,190", 0.3); tag(c, "OLIVIA", 360, 660, t, 0.3, 54, -0.04);
+    tag(c, "« UN MYTHE MODERNE »", 760, 1180, t, (ev.mythe - start) / 30 - 0.3, 42, 0.04); },
+  cam: still(480, 1000, 1.04, 0.1, 6),
+}; };
 
 // ======================================================================= STAGE · in Greenville a woman vanishes on stage, in front of a room full of witnesses
 const stage = (ev: Record<string, number>, start: number): SceneDef => ({
@@ -166,9 +168,10 @@ const motel = (ev: Record<string, number>, start: number): SceneDef => ({
 
 // ======================================================================= BOARD · articles, theories, all tied with red string
 const board = (ev: Record<string, number>, start: number): SceneDef => ({
-  spec: { key: "u:board", focus: [540, 900], seed: 511, regs: { 1: CORK, 2: { lit: "#ece2c8", shade: "#9a8e72", cut: 0.5, tone: flat(0.9), flow: 0.02 }, 3: { lit: "#d8d0b8", shade: "#8a8068", cut: 0.5, tone: flat(0.85), flow: 1.4 } },
-    paint: (g, R) => { g.fillStyle = R(1); g.fillRect(0, 0, 1080, 1920); const r = rng(13);
-      for (const [x, y, w, h] of [[80, 300, 300, 380], [700, 260, 300, 340], [420, 560, 260, 300], [100, 900, 320, 300], [700, 860, 300, 380], [380, 1220, 340, 300], [60, 1400, 260, 300], [760, 1420, 260, 320]] as number[][]) { g.fillStyle = r() < 0.5 ? R(2) : R(3); g.save(); g.translate(x + w / 2, y + h / 2); g.rotate((r() - 0.5) * 0.12); g.fillRect(-w / 2, -h / 2, w, h); g.restore(); } } },
+  spec: { key: "u:board2", focus: [540, 900], seed: 511, regs: { ...oliviaRegs(190, 2080, 0.92), 1: CORK, 2: { lit: "#ece2c8", shade: "#9a8e72", cut: 0.5, tone: flat(0.9), flow: 0.02 }, 3: { lit: "#d8d0b8", shade: "#8a8068", cut: 0.5, tone: flat(0.85), flow: 1.4 } },
+    paint: (g, R) => { g.fillStyle = R(1); g.fillRect(0, 0, 1080, 1920); const r = rng(13); const bk = () => oliviaPaint(g, R, 190, 2080, 0.92, { back: true, arms: [0.1, 0.1, 2.3, 0.4] });
+      for (const [x, y, w, h] of [[80, 300, 300, 380], [700, 260, 300, 340], [420, 560, 260, 300], [100, 900, 320, 300], [700, 860, 300, 380], [380, 1220, 340, 300], [60, 1400, 260, 300], [760, 1420, 260, 320]] as number[][]) { g.fillStyle = r() < 0.5 ? R(2) : R(3); g.save(); g.translate(x + w / 2, y + h / 2); g.rotate((r() - 0.5) * 0.12); g.fillRect(-w / 2, -h / 2, w, h); g.restore(); } bk(); },
+    over: (c) => oliviaOver(c, 190, 2080, 0.92, { back: true, arms: [0.1, 0.1, 2.3, 0.4] }) },
   live: (c, t, f) => { const lf = f - start, P: P[] = [[230, 320], [850, 280], [550, 580], [260, 920], [850, 880], [550, 1240], [190, 1420], [890, 1440]];
     const r = rng(17); c.fillStyle = "#141110"; c.font = SANS(30); const heads = ["DISPARUS", "1958", "HÔPITAL", "GREENVILLE", "SÉANCE", "ZONE 51", "?", "APPLE-PIE"];
     P.forEach(([x, y], i) => { c.fillText(heads[i], x - 90, y + 60); for (let k = 0; k < 4; k++) c.fillRect(x - 90, y + 90 + k * 30, 170 - r() * 60, 8); });
@@ -212,14 +215,15 @@ const cinema = (ev: Record<string, number>, start: number): SceneDef => ({
 
 // ======================================================================= VOICES · that night the projectionist hears voices in the empty hall
 const voices = (ev: Record<string, number>, start: number): SceneDef => ({
-  spec: { key: "u:voices", focus: [540, 1000], seed: 517, regs: { 1: { lit: "#2a0e10", shade: "#060102", tone: rad(540, 1000, 1000, 0.3, 0.02), flow: Math.PI / 2, grain: 0.4 }, 3: { lit: "#5a1418", shade: "#160304", tone: lin(0, 1100, 0, 1920, 0.4, 0.2), flow: 0.05 } },
-    paint: (g, R) => { g.fillStyle = R(1); g.fillRect(0, 0, 1080, 1920); g.fillStyle = R(3); for (let row = 0; row < 5; row++) for (let i = 0; i < 7; i++) { const x = 60 + i * 150 + (row % 2) * 30, y = 900 + row * 210; g.beginPath(); g.ellipse(x, y, 60, 30, 0, Math.PI, TAU); g.fill(); g.fillRect(x - 60, y, 120, 140); } } },
+  spec: { key: "u:voices2", focus: [540, 1000], seed: 517, regs: { ...unknownRegs(560, 1920 - 1920 * 0.5, 0.5), 1: { lit: "#2a0e10", shade: "#060102", tone: rad(540, 1000, 1000, 0.3, 0.02), flow: Math.PI / 2, grain: 0.4 }, 3: { lit: "#5a1418", shade: "#160304", tone: lin(0, 1100, 0, 1920, 0.4, 0.2), flow: 0.05 } },
+    paint: (g, R) => { g.fillStyle = R(1); g.fillRect(0, 0, 1080, 1920); g.fillStyle = R(3); for (let row = 0; row < 5; row++) for (let i = 0; i < 7; i++) { const x = 60 + i * 150 + (row % 2) * 30, y = 900 + row * 210; g.beginPath(); g.ellipse(x, y, 60, 30, 0, Math.PI, TAU); g.fill(); g.fillRect(x - 60, y, 120, 140); } unknownPaint(g, R, 560, 960, 0.5); g.fillStyle = R(3); g.fillRect(0, 1530, 1080, 400); for (let i = 0; i < 8; i++) { const x = 20 + i * 150; g.beginPath(); g.ellipse(x, 1530, 66, 34, 0, Math.PI, TAU); g.fill(); } },
+    over: (c) => { c.save(); c.beginPath(); c.rect(0, 0, 1080, 1500); c.clip(); unknownOver(c, 560, 960, 0.5); c.restore(); } },
   live: (c, t, f) => { const lf = f - start;
     // the projection booth window high up, his silhouette; whisper words drifting over empty seats
     c.fillStyle = "#ffe8a8"; c.fillRect(440, 220, 200, 120); c.fillStyle = "#141010"; c.beginPath(); c.ellipse(560, 300, 30, 36, 0, 0, TAU); c.fill(); glow(c, 540, 280, 240, "255,220,150", 0.3);
     const W = ["…aide-moi…", "…ici…", "…viens…", "…j'ai froid…", "…ici…"], r = rng(21); c.font = SANS(40); c.textAlign = "center";
     W.forEach((w, i) => { const t0 = 6 + i * 16, k = clamp((lf - t0) / 60); if (k <= 0 || k >= 1) return; c.fillStyle = `rgba(230,220,230,${Math.sin(k * Math.PI) * 0.8})`; c.fillText(w, 160 + r() * 760 + 40 * Math.sin(f * 0.05 + i), 1400 - r() * 400 - k * 200); }); c.textAlign = "left";
-    fog(c, f * 2, 1100, 1800, 0.08, "200,180,200"); tag(c, "LE PROJECTIONNISTE", 540, 450, t, 0.3, 46, -0.03); },
+    c.fillStyle = `rgba(6,2,3,${0.5 + 0.12 * Math.sin(f * 0.11)})`; c.fillRect(560, 1100, 520, 440); fog(c, f * 2, 1100, 1800, 0.08, "200,180,200"); tag(c, "LE PROJECTIONNISTE", 540, 450, t, 0.3, 46, -0.03); },
   cam: still(540, 900, 1.04, 0.1, 4),
 });
 
@@ -267,19 +271,19 @@ const apple = (ev: Record<string, number>, start: number): SceneDef => ({
 });
 
 // ======================================================================= DARK · it lives in darkness, imitates its victims, steals their voices
-const dark = (ev: Record<string, number>, start: number): SceneDef => ({
-  spec: { key: "u:dark", focus: [540, 1000], seed: 525, regs: { 1: { lit: "#141418", shade: "#020203", tone: rad(540, 1000, 900, 0.22, 0.01), flow: 0.06 }, ...FIG },
-    paint: (g, R) => { g.fillStyle = R(1); g.fillRect(0, 0, 1080, 1920); } },
+const dark = (ev: Record<string, number>, start: number): SceneDef => { const U = { x: 170, y: 1920 - 1920 * 0.78, k: 0.78 }; return {
+  spec: { key: "u:dark2", focus: [430, 800], seed: 525, regs: { 1: { lit: "#141418", shade: "#020203", tone: rad(540, 1000, 900, 0.22, 0.01), flow: 0.06 }, ...unknownRegs(U.x, U.y, U.k) },
+    paint: (g, R) => { g.fillStyle = R(1); g.fillRect(0, 0, 1080, 1920); unknownPaint(g, R, U.x, U.y, U.k); },
+    over: (c) => unknownOver(c, U.x, U.y, U.k) },
   live: (c, t, f) => { const lf = f - start, im = ev.imite - start, vo = ev.vole - start;
-    // only eyes and a grin in the dark, then a false copy of a person beside the real one, then a stolen voice bubble
-    fog(c, f * 2.5, 1100, 1900, 0.1, "150,150,170"); dust(c, f, 33, 30, "200,200,220", 0.3); const blink = Math.floor(f / 50) % 6 === 0 && f % 50 < 4; if (!blink) { for (const [x, y] of [[480, 760], [580, 770]] as P[]) glow(c, x, y, 30, "230,220,230", 0.5); c.fillStyle = "#e8e0e8"; c.beginPath(); c.ellipse(480, 760, 10, 12, 0, 0, TAU); c.ellipse(580, 770, 9, 11, 0, 0, TAU); c.fill(); }
-    c.strokeStyle = "rgba(214,192,136,0.8)"; c.lineWidth = 6; c.beginPath(); c.arc(530, 800, 90, 0.2 * Math.PI, 0.8 * Math.PI); c.stroke(); for (let i = 0; i < 9; i++) { const a = (0.25 + i * 0.065) * Math.PI; c.beginPath(); c.moveTo(530 + Math.cos(a) * 90, 800 + Math.sin(a) * 90); c.lineTo(530 + Math.cos(a) * 74, 800 + Math.sin(a) * 74); c.stroke(); }
-    if (lf > im - 6) { const k = clamp((lf - im + 6) / 14), jit = Math.sin(f * 1.3) * 6; other(c as unknown as Ctx, (n) => ["", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "#6a6a70", "#2a2a3a", "#e8c4a6", "#3a261c", "#6a6a70", "#c8b8a0"][n] ?? "#888", 300, 1700, 640, [0.1, 0.1]);
-      c.save(); c.globalAlpha = k; c.translate(jit, 0); fig(c, { x: 760, y: 1700, h: 660, shirt: "#6a6a78", pants: "#2a2a3a", skin: "#c8b6c2", hair: "#3a261c", arms: [0.2, -0.1] }); c.fillStyle = "#050304"; c.beginPath(); c.arc(752, 1700 - 93.5 * 6.6, 9, 0, TAU); c.arc(776, 1700 - 93.5 * 6.6, 9, 0, TAU); c.fill(); c.strokeStyle = "#3a0c0c"; c.lineWidth = 6; c.beginPath(); c.arc(764, 1700 - 90 * 6.6, 22, 0.1 * Math.PI, 0.9 * Math.PI); c.stroke(); c.restore();
-      face(c, 300, 1700, 640, "scared"); tag(c, "LA COPIE", 760, 1700 - 660 - 80, t, im / 30 + 0.3, 40, 0.05); }
-    bubble(c, "« AIDE-MOI… »", 760, 600, 52, t, vo / 30 + 0.3); tag(c, "IL VIT DANS LE NOIR", 540, 340, t, (ev.noir - start) / 30 - 0.4, 50, -0.03); },
-  cam: still(540, 1000, 1.02, 0.08, 6),
-});
+    // the dark closes over it: only a breathing pool of light shows the face, wider as the narration names what it does
+    const open = 260 + 120 * clamp((lf - im + 10) / 30) + 30 * Math.sin(f * 0.09), hx = U.x + 330 * U.k, hy = U.y + 420 * U.k + 80;
+    const g = c.createRadialGradient(hx, hy, open * 0.35, hx, hy, open * 1.6); g.addColorStop(0, "rgba(2,2,3,0)"); g.addColorStop(0.55, "rgba(2,2,3,0.65)"); g.addColorStop(1, "rgba(2,2,3,0.97)"); c.fillStyle = g; c.fillRect(0, 0, 1080, 1920);
+    fog(c, f * 2.5, 1300, 1900, 0.08, "150,150,170"); dust(c, f, 33, 30, "200,200,220", 0.3);
+    tag(c, "IL VIT DANS LE NOIR", 540, 200, t, (ev.noir - start) / 30 - 0.4, 50, -0.03); tag(c, "IL IMITE", 820, 300, t, im / 30, 44, 0.04);
+    bubble(c, "« AIDE-MOI… »", 780, 560, 50, t, vo / 30 + 0.3); },
+  cam: still(500, 900, 1.06, 0.1, 6),
+}; };
 
 // ======================================================================= FOG · but in Greenville there is one more detail: a fog, thick, unnatural
 const fogScene = (ev: Record<string, number>, start: number): SceneDef => ({
@@ -319,10 +323,11 @@ const nothing = (ev: Record<string, number>, start: number): SceneDef => ({
 
 // ======================================================================= WHISPER · 2 a.m., a whisper from the bathroom: "Olivia… help…"
 const whisper = (ev: Record<string, number>, start: number): SceneDef => ({
-  spec: { key: "u:whisper", focus: [700, 1000], seed: 533, regs: { ...room(["#3a3a44", "#0a0a10"]), 3: { lit: "#6a6460", shade: "#1a1816", cut: 0.45, tone: flat(0.5), flow: Math.PI / 2, grain: 0.2 }, 4: { lit: "#060606", shade: "#000", tone: flat(0), ink: true } },
+  spec: { key: "u:whisper2", focus: [700, 1000], seed: 533, regs: { ...room(["#3a3a44", "#0a0a10"]), ...oliviaRegs(280, 1880, 0.95), 3: { lit: "#6a6460", shade: "#1a1816", cut: 0.45, tone: flat(0.5), flow: Math.PI / 2, grain: 0.2 }, 4: { lit: "#060606", shade: "#000", tone: flat(0), ink: true } },
     paint: (g, R) => { g.fillStyle = R(1); g.fillRect(0, 0, 1080, 1920); g.fillStyle = R(2); g.fillRect(0, 1500, 1080, 420); g.fillStyle = R(3); fillP(g, [[600, 600], [940, 600], [940, 1500], [600, 1500]]);
-      olivia(g, R, 260, 1820, 860, [0.2, 0.3]); } },
-  live: (c, t, f) => { const lf = f - start; face(c, 260, 1820, 860, lf > ev.olivia - start ? "scared" : "calm"); c.fillStyle = "#c8c0b0"; c.beginPath(); c.arc(640, 1060, 14, 0, TAU); c.fill();
+      oliviaPaint(g, R, 280, 1880, 0.95, { arms: [0.14, 0.1, 0.4, -1.7] }); },
+    over: (c) => oliviaOver(c, 280, 1880, 0.95, { arms: [0.14, 0.1, 0.4, -1.7] }) },
+  live: (c, t, f) => { const lf = f - start; oliviaFace(c, 280, 1880, 0.95, lf > ev.aide - start ? "terror" : lf > ev.olivia - start ? "scared" : "calm", lf > ev.olivia - start ? 1 : 0, lf < ev.olivia - start && (f % 60) < 3); c.fillStyle = "#c8c0b0"; c.beginPath(); c.arc(640, 1060, 14, 0, TAU); c.fill();
     // the light under the door, the words seeping out
     c.fillStyle = `rgba(255,240,200,${0.5 + 0.2 * Math.sin(f * 0.3)})`; c.fillRect(600, 1494, 340, 6); glow(c, 770, 1500, 200, "255,240,200", 0.2);
     c.font = SANS(52); c.textAlign = "center"; const w1 = clamp((lf - (ev.olivia - start)) / 20), w2 = clamp((lf - (ev.aide - start)) / 20); c.fillStyle = `rgba(230,220,240,${w1})`; c.fillText("« Olivia… »", 770 + 6 * Math.sin(f * 0.4), 900 - 30 * w1); c.fillStyle = `rgba(255,120,110,${w2})`; c.fillText("« Aide-moi… »", 770 + 6 * Math.sin(f * 0.5), 1180 - 30 * w2); c.textAlign = "left";
@@ -332,9 +337,10 @@ const whisper = (ev: Record<string, number>, start: number): SceneDef => ({
 
 // ======================================================================= FLICKER · the lights flicker; "Ariella? Sean? Stop messing around…"
 const flicker = (ev: Record<string, number>, start: number): SceneDef => ({
-  spec: { key: "u:flicker", focus: [540, 900], seed: 535, regs: { ...room(["#4a4a50", "#0e0e12"]), 3: { lit: "#6a6460", shade: "#1a1816", cut: 0.45, tone: flat(0.5), flow: Math.PI / 2, grain: 0.2 } },
-    paint: (g, R) => { g.fillStyle = R(1); g.fillRect(0, 0, 1080, 1920); g.fillStyle = R(2); g.fillRect(0, 1500, 1080, 420); g.fillStyle = R(3); fillP(g, [[600, 600], [940, 600], [940, 1500], [600, 1500]]); olivia(g, R, 340, 1820, 980, [0.6, 1.2]); } },
-  live: (c, t, f) => { const lf = f - start, off = (f % 13 < 3) || (f % 29 < 2); face(c, 340, 1820, 980, "scared");
+  spec: { key: "u:flicker2", focus: [540, 900], seed: 535, regs: { ...room(["#4a4a50", "#0e0e12"]), ...oliviaRegs(330, 1900, 1.04), 3: { lit: "#6a6460", shade: "#1a1816", cut: 0.45, tone: flat(0.5), flow: Math.PI / 2, grain: 0.2 } },
+    paint: (g, R) => { g.fillStyle = R(1); g.fillRect(0, 0, 1080, 1920); g.fillStyle = R(2); g.fillRect(0, 1500, 1080, 420); g.fillStyle = R(3); fillP(g, [[600, 600], [940, 600], [940, 1500], [600, 1500]]); oliviaPaint(g, R, 330, 1900, 1.04, { arms: [0.5, -1.9, 0.5, -1.9] }); },
+    over: (c) => oliviaOver(c, 330, 1900, 1.04, { arms: [0.5, -1.9, 0.5, -1.9] }) },
+  live: (c, t, f) => { const lf = f - start, off = (f % 13 < 3) || (f % 29 < 2); oliviaFace(c, 330, 1900, 1.04, "terror", Math.sin(f * 0.13));
     c.fillStyle = "#e8e0c0"; c.beginPath(); c.arc(540, 140, 30, 0, TAU); c.fill(); c.strokeStyle = "#1a1a1a"; c.lineWidth = 4; c.beginPath(); c.moveTo(540, 0); c.lineTo(540, 110); c.stroke(); if (!off) glow(c, 540, 140, 600, "255,240,200", 0.35);
     if (off) { c.fillStyle = "rgba(0,0,0,0.75)"; c.fillRect(0, 0, 1080, 1920); }
     bubble(c, "ARIELLA ?", 560, 560, 50, t, (ev.ariella - start) / 30 - 0.1); bubble(c, "SEAN ?", 800, 760, 50, t, (ev.sean - start) / 30 - 0.1); },
@@ -377,22 +383,40 @@ const tentacles = (ev: Record<string, number>, start: number): SceneDef => ({
     // the black fog vortex pulling it in
     for (let i = 0; i < 40; i++) { const a = i * 0.5 + f * 0.08, d = 120 + ((i * 37 + lf * 4) % 520); c.strokeStyle = `rgba(60,50,70,${0.4 * (1 - d / 640)})`; c.lineWidth = 14; c.beginPath(); c.arc(540, 600, d, a, a + 0.6); c.stroke(); }
     if (pull < 1) { c.save(); c.translate(cx, cy); c.scale(s, s);
-      // the bulky mass, frenzied tentacles thrashing (frenetic speed until it goes quiet)
-      const sp = quiet ? 0.05 : 0.4; for (let i = 0; i < 11; i++) { const a0 = (i / 11) * TAU + 0.3; c.strokeStyle = i % 2 ? "#8a7a88" : "#6a5a68"; c.lineWidth = 34 - i; c.lineCap = "round"; c.beginPath(); c.moveTo(0, 0);
-        for (let k = 1; k <= 6; k++) { const r = k * 70, w = Math.sin(f * sp + i * 1.7 + k * 0.8) * 0.5 * k / 3; c.lineTo(Math.cos(a0 + w) * r, Math.sin(a0 + w) * r + k * 20); } c.stroke(); }
-      c.fillStyle = "#7a6a78"; c.beginPath(); c.ellipse(0, 0, 200, 170, 0, 0, TAU); c.fill(); c.fillStyle = "#3a0c0c"; c.beginPath(); c.ellipse(-20, 40, 90, 50, 0.1, 0, TAU); c.fill(); c.fillStyle = "#d6c088"; for (let i = 0; i < 9; i++) c.fillRect(-90 + i * 18, 6, 10, 18);
-      c.fillStyle = "#050304"; c.beginPath(); c.ellipse(-60, -60, 22, 26, 0, 0, TAU); c.ellipse(40, -64, 20, 24, 0, 0, TAU); c.fill(); c.restore(); }
+      // the bulky mass, frenzied tentacles thrashing (frenetic until it goes quiet): ribbed like its neck, the same pale lilac skin
+      const sp = quiet ? 0.05 : 0.42, tr = rng(61);
+      for (let i = 0; i < 12; i++) { const a0 = (i / 12) * TAU + 0.25, len = 14 + (i % 3) * 3, pts: P[] = [[0, 0]];
+        for (let k = 1; k <= len; k++) { const r = k * 24, w = Math.sin(f * sp + i * 1.7 + k * 0.3) * 0.5 * k / 8; pts.push([Math.cos(a0 + w) * r, Math.sin(a0 + w) * r + k * 6]); }
+        const WD = (k: number) => 46 * (1 - k / (len + 1)) + 6; c.lineCap = "round";
+        for (const pass of [0, 1]) for (let k = 1; k < pts.length; k++) { const [x0, y0] = pts[k - 1], [x1, y1] = pts[k], wd = WD(k);
+          c.strokeStyle = pass ? "#b4a2b0" : "#3e2e3c"; c.lineWidth = pass ? wd : wd + 8; c.beginPath(); c.moveTo(x0, y0); c.lineTo(x1, y1); c.stroke(); }
+        c.strokeStyle = "rgba(60,36,52,0.7)"; c.lineWidth = 3; for (let k = 2; k < pts.length; k += 2) { const [x0, y0] = pts[k - 1], [x1, y1] = pts[k], wd = WD(k), nx = -(y1 - y0), ny = x1 - x0, nl = Math.hypot(nx, ny) || 1; // the rings
+          c.beginPath(); c.moveTo(x1 + nx / nl * wd / 2, y1 + ny / nl * wd / 2); c.quadraticCurveTo(x1 + (x1 - x0) * 0.3, y1 + (y1 - y0) * 0.3, x1 - nx / nl * wd / 2, y1 - ny / nl * wd / 2); c.stroke(); }
+        const [ex, ey] = pts[pts.length - 1]; c.fillStyle = "rgba(130,16,16,0.8)"; c.beginPath(); c.arc(ex, ey, 6, 0, TAU); c.fill(); }
+      // the body: wrinkled pale skin, torn blue-grey shirt rags, several hollow eyes and the stretched grin
+      c.fillStyle = "#3e2e3c"; c.beginPath(); c.ellipse(0, 0, 214, 184, 0, 0, TAU); c.fill(); c.fillStyle = "#c8b6c2"; c.beginPath(); c.ellipse(0, 0, 204, 174, 0, 0, TAU); c.fill();
+      c.fillStyle = "#8a9aaa"; path(c, [[-200, 40], [-150, 120], [-60, 170], [-90, 110], [-140, 60]]); c.fill(); path(c, [[190, 60], [120, 150], [150, 80]]); c.fill();
+      c.strokeStyle = "rgba(70,46,62,0.7)"; c.lineWidth = 4; for (const yy of [-130, -108, -86]) { c.beginPath(); c.moveTo(-90, yy); c.quadraticCurveTo(0, yy - 14, 90, yy + 4); c.stroke(); }
+      for (const [ex2, ey2, r] of [[-70, -50, 24], [60, -54, 20], [140, -10, 11], [-140, -6, 10]] as number[][]) { c.fillStyle = "rgba(60,30,52,0.55)"; c.beginPath(); c.ellipse(ex2, ey2 + 5, r + 14, r + 16, 0, 0, TAU); c.fill(); c.fillStyle = "#040203"; c.beginPath(); c.ellipse(ex2, ey2, r, r * 1.2, 0, 0, TAU); c.fill(); }
+      const M: P[] = [[-130, 20], [-60, 6], [0, 4], [60, 6], [130, 24], [110, 96], [40, 140], [-40, 140], [-110, 96]];
+      c.fillStyle = "#3a0c0c"; path(c, M); c.fill(); c.save(); path(c, M); c.clip(); c.fillStyle = "#8a2a28"; c.fillRect(-140, 0, 280, 30); c.fillRect(-140, 118, 280, 30);
+      for (let i = 0; i < 13; i++) { const lx = -114 + i * 19, l = 22 + tr() * 18, tilt = (tr() - 0.5) * 8; c.fillStyle = tr() < 0.35 ? "#a8843a" : "#d6c088"; path(c, [[lx - 7, 14], [lx + 7, 14], [lx + 5 + tilt, 14 + l], [lx - 5 + tilt, 10 + l]]); c.fill(); }
+      for (let i = 0; i < 11; i++) { const lx = -96 + i * 19, l = 18 + tr() * 14, tilt = (tr() - 0.5) * 8; c.fillStyle = tr() < 0.35 ? "#9a7a34" : "#c8b27a"; path(c, [[lx - 7, 132], [lx + 7, 132], [lx + 5 + tilt, 132 - l], [lx - 5 + tilt, 136 - l]]); c.fill(); }
+      c.restore(); c.strokeStyle = "rgba(60,30,40,0.85)"; c.lineWidth = 5; path(c, M); c.stroke();
+      c.fillStyle = "rgba(130,16,16,0.75)"; for (let i = 0; i < 6; i++) { const x = -80 + tr() * 160; c.fillRect(x - 5, 130, 10, 40 + tr() * 70); }
+      c.restore(); }
     glow(c, 540, 600, 200, "120,90,160", 0.2 + 0.1 * Math.sin(f * 0.3)); if (!quiet) stamp(c, "AAAAAH", 540, 1600, 90, lf, 4, -0.1, "255,60,40"); else tag(c, "… SILENCE.", 540, 1600, t, (ev.arretent - start) / 30, 52, -0.03); },
   cam: (t) => ({ z: 1.06, x: 540 + 6 * Math.sin(t * 9), y: 960 }),
 });
 
 // ======================================================================= ABYSS · a black abyss; dozens of voices calling her, promising the impossible
 const abyss = (ev: Record<string, number>, start: number): SceneDef => ({
-  spec: { key: "u:abyss", focus: [540, 900], seed: 543, regs: { 3: { lit: "#050304", shade: "#000", tone: flat(0), ink: true }, 1: { lit: "#3a3a40", shade: "#0a0a0e", cut: 0.45, tone: flat(0.32), flow: Math.PI / 2, grain: 0.3 }, 2: { lit: "#6a6460", shade: "#1a1816", cut: 0.45, tone: flat(0.5), flow: Math.PI / 2 }, ...FIG },
-    paint: (g, R) => { g.fillStyle = R(1); g.fillRect(0, 0, 1080, 1920); g.fillStyle = R(2); fillP(g, [[200, 300], [880, 300], [880, 1500], [200, 1500]]); g.fillStyle = R(3); g.fillRect(260, 360, 560, 1140); olivia(g, R, 540, 2140, 1300, [0.15, 0.15]); } },
+  spec: { key: "u:abyss2", focus: [540, 900], seed: 543, regs: { 3: { lit: "#050304", shade: "#000", tone: flat(0), ink: true }, 1: { lit: "#3a3a40", shade: "#0a0a0e", cut: 0.45, tone: flat(0.32), flow: Math.PI / 2, grain: 0.3 }, 2: { lit: "#6a6460", shade: "#1a1816", cut: 0.45, tone: flat(0.5), flow: Math.PI / 2 }, ...FIG, ...oliviaRegs(540, 2150, 1.3), 23: { lit: "#8a6048", shade: "#24120a", cut: 0.4, tone: flat(0.66), flow: 1.35, grain: 0.35 } },
+    paint: (g, R) => { g.fillStyle = R(1); g.fillRect(0, 0, 1080, 1920); g.fillStyle = R(2); fillP(g, [[200, 300], [880, 300], [880, 1500], [200, 1500]]); g.fillStyle = R(3); g.fillRect(260, 360, 560, 1140); oliviaPaint(g, R, 540, 2150, 1.3, { back: true }); },
+    over: (c) => oliviaOver(c, 540, 2150, 1.3, { back: true }) },
   live: (c, t, f) => { const lf = f - start;
     // the doorway is a black pit with a faint red Entity glow; voices spiral out of it towards her
-    glow(c, 540, 900, 300, "200,30,40", 0.15 + 0.08 * Math.sin(f * 0.2));
+    glow(c, 540, 930, 380, "220,40,50", 0.32 + 0.08 * Math.sin(f * 0.2));
     const W = ["…Olivia…", "…viens…", "…tu sauras…", "…l'impossible…", "…par ici…", "…Olivia…", "…l'inconnu…"], r = rng(29); c.font = SANS(40); c.textAlign = "center";
     for (let i = 0; i < 14; i++) { const k = ((lf * 1.2 + i * 28) % 160) / 160, a = r() * TAU + k * 2, d = 40 + k * 420; c.fillStyle = `rgba(230,210,230,${Math.sin(k * Math.PI) * 0.8})`; c.fillText(W[i % W.length], 540 + Math.cos(a) * d, 900 + Math.sin(a) * d * 0.9); } c.textAlign = "left";
     tag(c, "UN GOUFFRE NOIR", 540, 220, t, (ev.gouffre - start) / 30 - 0.3, 52, -0.03); },

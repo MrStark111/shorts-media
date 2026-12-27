@@ -30,21 +30,25 @@ const LP = (pts: P[]): P[] => pts.map(([x, y]) => local(x, y));
 const MOUTH: P[] = [[-128, 40], [-80, 18], [-20, 12], [40, 14], [96, 22], [130, 46], [118, 120], [70, 186], [0, 204], [-70, 188], [-116, 124]];
 const SHIRT: P[] = [[150, 1920], [150, 1500], [80, 1480], [70, 1200], [120, 1050], [260, 990], [430, 980], [560, 1010], [700, 980], [880, 1000], [1000, 1080], [1040, 1300], [1000, 1480], [930, 1500], [930, 1920]];
 const BELLY: P[] = [[560, 1330], [600, 1380], [580, 1440], [640, 1500], [620, 1580], [680, 1660], [700, 1920], [470, 1920], [500, 1760], [480, 1660], [530, 1560], [510, 1450]];
+// the Unknown's own regions, for a copy of its figure placed at (tx, ty) and scaled by k (gradients and grain follow it)
+export const unknownRegs = (tx: number, ty: number, k: number): Spec["regs"] => { const X = (x: number) => tx + x * k, Y = (y: number) => ty + y * k, ix = (x: number) => (x - tx) / k, iy = (y: number) => (y - ty) / k; return {
+    4: { lit: "#c8b6c2", shade: "#3e2e3c", cut: 0.4, tone: sum(rad(X(310), Y(360), 330 * k, 0.9, 0.3), lin(X(200), Y(0), X(700), Y(0), 0.04, -0.12)), flow: (x, y) => Math.atan2(iy(y) - 400, ix(x) - 330) + 1.6, grain: 0.16 }, // pale lilac skin, face
+    5: { lit: "#9aaabb", shade: "#2e3644", cut: 0.42, tone: sum(lin(X(200), Y(900), X(900), Y(1700), 0.82, 0.36), rad(X(300), Y(1100), 300 * k, 0.1, 0)), flow: (x) => 1.45 + (ix(x) - 540) * 0.0012, grain: 0.2 }, // blue-grey shirt
+    6: { lit: "#6a4a36", shade: "#1a100a", tone: flat(0.5), flow: -1.2, grain: 0.5 },                                            // messy dark hair
+    7: { lit: "#3a0c0c", shade: "#0a0202", tone: flat(0.16) },                                                                     // inside the mouth
+    8: { lit: "#c8302a", shade: "#4a0a08", cut: 0.4, tone: lin(X(860), Y(560), X(1060), Y(560), 0.55, 0.95), flow: 0.3, grain: 0.15 },          // the red axe head
+    9: { lit: "#a07a4a", shade: "#3a2610", tone: flat(0.55), flow: -1.1, grain: 0.3 },                                             // the worn haft
+    10: { lit: "#b8a8b4", shade: "#3e2e3c", cut: 0.42, tone: lin(X(0), Y(600), X(0), Y(1920), 0.6, 0.3), flow: (x, y) => tangentFlow(iy(y)), grain: 0.18 }, // the ribbed neck
+    12: { lit: "#b8a8b2", shade: "#40303c", cut: 0.4, tone: lin(X(0), Y(1100), X(0), Y(1900), 0.75, 0.35), flow: Math.PI / 2, grain: 0.2 },  // arms and belly skin
+}; };
 export const heroSpec = (): Spec => ({
   key: "unknown:hero", seed: 35, focus: [330, 420],
   regs: {
     1: { lit: "#2a3044", shade: "#080a12", tone: sum(rad(700, 500, 1100, 0.48, 0.04), flat(0)), flow: 0.05 },                     // night sky over Greenville
     2: { lit: "#2e2a2c", shade: "#0a0809", tone: lin(0, 300, 0, 1300, 0.36, 0.1), flow: Math.PI / 2, grain: 0.3 },                // the street's facades
     3: { lit: "#e8c070", shade: "#5a3a18", cut: 0.4, tone: rad(850, 230, 240, 0.9, 0.4), flow: 0.02 },                             // the cinema marquee, lit
-    4: { lit: "#c8b6c2", shade: "#3e2e3c", cut: 0.4, tone: sum(rad(310, 360, 330, 0.9, 0.3), lin(200, 0, 700, 0, 0.04, -0.12)), flow: (x, y) => Math.atan2(y - 400, x - 330) + 1.6, grain: 0.16 }, // pale lilac skin, face
-    5: { lit: "#9aaabb", shade: "#2e3644", cut: 0.42, tone: sum(lin(200, 900, 900, 1700, 0.82, 0.36), rad(300, 1100, 300, 0.1, 0)), flow: (x) => 1.45 + (x - 540) * 0.0012, grain: 0.2 }, // blue-grey shirt
-    6: { lit: "#6a4a36", shade: "#1a100a", tone: flat(0.5), flow: -1.2, grain: 0.5 },                                            // messy dark hair
-    7: { lit: "#3a0c0c", shade: "#0a0202", tone: flat(0.16) },                                                                     // inside the mouth
-    8: { lit: "#c8302a", shade: "#4a0a08", cut: 0.4, tone: lin(860, 560, 1060, 560, 0.55, 0.95), flow: 0.3, grain: 0.15 },          // the red axe head
-    9: { lit: "#a07a4a", shade: "#3a2610", tone: flat(0.55), flow: -1.1, grain: 0.3 },                                             // the worn haft
-    10: { lit: "#b8a8b4", shade: "#3e2e3c", cut: 0.42, tone: lin(0, 600, 0, 1920, 0.6, 0.3), flow: (x, y) => tangentFlow(y), grain: 0.18 }, // the ribbed neck
     11: { lit: "#2a2624", shade: "#0a0808", tone: lin(0, 1500, 0, 1920, 0.3, 0.1), flow: 0.05 },                                   // the street
-    12: { lit: "#b8a8b2", shade: "#40303c", cut: 0.4, tone: lin(0, 1100, 0, 1900, 0.75, 0.35), flow: Math.PI / 2, grain: 0.2 },  // arms and belly skin
+    ...unknownRegs(0, 0, 1),
   },
   paint: (g, R) => {
     g.fillStyle = R(1); g.fillRect(0, 0, W, H);
@@ -52,6 +56,16 @@ export const heroSpec = (): Spec => ({
     g.fillStyle = R(2); fillP(g, [[0, 1500], [0, 640], [200, 640], [200, 560], [330, 560], [330, 1500]]); fillP(g, [[600, 1500], [600, 80], [1080, 80], [1080, 1500]]);
     g.fillStyle = R(3); fillP(g, [[640, 160], [1060, 160], [1044, 300], [656, 300]]);
     g.fillStyle = R(11); fillP(g, [[0, 1480], [1080, 1460], [1080, 1920], [0, 1920]]);
+    figPaint(g, R);
+  },
+  over: (c) => {
+    figOver(c);
+    // lit windows on the facades; the marquee's letters
+    c.fillStyle = "rgba(230,200,120,0.55)"; for (const [x, y] of [[60, 760], [140, 760], [60, 900], [680, 400], [780, 400]] as P[]) c.fillRect(x, y, 50, 70);
+    c.fillStyle = "#3a2210"; c.font = SANS(44); c.textAlign = "center"; c.fillText("GREENVILLE", 850, 248); c.textAlign = "left";
+  },
+});
+const figPaint = (g: Ctx, R: (n: number) => string) => {
     // arms: the long one hanging (viewer's left), the forearm raised to grip the haft (viewer's right)
     g.fillStyle = R(12); fillP(g, [[80, 1460], [170, 1470], [180, 1920], [60, 1920]]);
     // the red axe head behind the shoulder
@@ -69,8 +83,8 @@ export const heroSpec = (): Spec => ({
     g.fillStyle = R(6); { const hr = rng(17), pts: P[] = []; for (let i = 0; i <= 22; i++) { const t = i / 22, x = -170 + 340 * t, base = -100 - Math.sin(t * Math.PI) * 70; pts.push([x + (hr() - 0.5) * 20, base + (hr() - 0.5) * 16]); pts.push([x + 8 + (hr() - 0.5) * 30, base - 40 - hr() * 70]); }
       pts.push([170, -90], [120, -120], [40, -136], [-40, -134], [-120, -116], [-170, -90]); fillP(g, LP(pts)); }
     g.fillStyle = R(7); fillP(g, LP(MOUTH));
-  },
-  over: (c) => {
+};
+const figOver = (c: Ctx) => {
     // the neck's rings: ribs across the spine, tighter near the head
     c.lineCap = "round";
     for (let i = 0; i < 26; i++) { const t = 0.04 + (i / 25) * 0.9, [x, y] = spine(t), [tx, ty] = tangent(t), w = neckW(t) * 0.96; c.strokeStyle = `rgba(60,36,52,${0.55 - 0.2 * Math.sin(i)})`; c.lineWidth = 4 + (i % 3);
@@ -111,11 +125,11 @@ export const heroSpec = (): Spec => ({
     c.strokeStyle = "rgba(255,230,200,0.75)"; c.lineWidth = 5; c.beginPath(); c.moveTo(1048, 458); c.quadraticCurveTo(1072, 560, 1044, 668); c.stroke();
     c.fillStyle = "rgba(90,10,8,0.75)"; for (const [x, y, r] of [[1000, 580, 22], [1030, 620, 13], [960, 560, 11], [1016, 520, 9]]) { c.beginPath(); c.arc(x, y, r, 0, TAU); c.fill(); }
     c.strokeStyle = "rgba(60,36,16,0.6)"; c.lineWidth = 3; for (let i = 0; i < 6; i++) { const t = 0.15 + i * 0.13, x = 656 + (915 - 656) * (1 - t), y = 1645 - (1645 - 585) * (1 - t); c.beginPath(); c.moveTo(x - 10, y); c.lineTo(x + 10, y + 30); c.stroke(); }
-    // lit windows on the facades; the marquee's letters
-    c.fillStyle = "rgba(230,200,120,0.55)"; for (const [x, y] of [[60, 760], [140, 760], [60, 900], [680, 400], [780, 400]] as P[]) c.fillRect(x, y, 50, 70);
-    c.fillStyle = "#3a2210"; c.font = SANS(44); c.textAlign = "center"; c.fillText("GREENVILLE", 850, 248); c.textAlign = "left";
-  },
-});
+};
+// the Unknown's figure alone (no street), placed at (tx, ty), scaled by k: for the episode's scenes. Its regions: unknownRegs(tx, ty, k)
+// (ids 4-10 and 12, so a scene using it keeps its own regions to 1-3, 11 and 13+).
+export const unknownPaint = (g: Ctx, R: (n: number) => string, tx: number, ty: number, k: number) => { g.save(); g.translate(tx, ty); g.scale(k, k); figPaint(g, R); g.restore(); };
+export const unknownOver = (c: Ctx, tx: number, ty: number, k: number) => { c.save(); c.translate(tx, ty); c.scale(k, k); figOver(c); c.restore(); };
 const tangentFlow = (y: number) => { const t = Math.min(1, Math.max(0, (1040 - y) / 480)); const [tx, ty] = tangent(t); return Math.atan2(ty, tx) + Math.PI / 2; };
 
 // the marquee bulbs, chasing (live)
