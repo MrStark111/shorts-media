@@ -1,0 +1,2372 @@
+{
+ "duration": 111.77,
+ "phrases": [
+  {
+   "i": 0,
+   "scene": "open",
+   "text": "Une mine. Une centaine d'hommes. Une seule explosion.",
+   "start": 0.33,
+   "end": 4.53
+  },
+  {
+   "i": 1,
+   "scene": "open",
+   "text": "Voici l'histoire du Trappeur, Evan MacMillan.",
+   "start": 4.874,
+   "end": 7.73
+  },
+  {
+   "i": 2,
+   "scene": "mine",
+   "text": "Evan est l'héritier du domaine MacMillan, une des mines les plus rentables de Seattle.",
+   "start": 8.01,
+   "end": 12.13
+  },
+  {
+   "i": 3,
+   "scene": "father",
+   "text": "Son père, Archie, dirige ses ouvriers d'une main de fer. Il les appelle des asticots.",
+   "start": 12.41,
+   "end": 17.143
+  },
+  {
+   "i": 4,
+   "scene": "jaw",
+   "text": "Avec son fils, il n'est pas plus tendre. Pour un simple signe de faiblesse, il lui brise la mâchoire.",
+   "start": 17.21,
+   "end": 22.29
+  },
+  {
+   "i": 5,
+   "scene": "sketch",
+   "text": "En cachette, Evan dessine. Son père l'interdit. Alors pour lui, dessiner, c'est résister.",
+   "start": 22.635,
+   "end": 28.29
+  },
+  {
+   "i": 6,
+   "scene": "union",
+   "text": "Il s'est fait des amis parmi les mineurs. Ensemble, ils préparent un syndicat. Son père n'en sait rien.",
+   "start": 28.472,
+   "end": 33.461
+  },
+  {
+   "i": 7,
+   "scene": "bear",
+   "text": "Archie est obsédé par la chasse à l'ours. Il force son fils à poser des pièges dans la forêt.",
+   "start": 33.53,
+   "end": 38.023
+  },
+  {
+   "i": 8,
+   "scene": "story",
+   "text": "Il raconte toujours la même histoire : un grizzly aurait tué son frère. Mais l'histoire change à chaque fois.",
+   "start": 38.09,
+   "end": 43.298
+  },
+  {
+   "i": 9,
+   "scene": "truth",
+   "text": "Evan en est sûr : c'est son père qui a tué son oncle. Et sa mère n'a pas disparu par accident.",
+   "start": 43.37,
+   "end": 48.338
+  },
+  {
+   "i": 10,
+   "scene": "stone",
+   "text": "Une nuit, il se tient au-dessus du lit de son père, une pierre à la main. Mais il n'y arrive pas. Il l'aime encore.",
+   "start": 48.45,
+   "end": 54.341
+  },
+  {
+   "i": 11,
+   "scene": "sold",
+   "text": "Puis ses amis le vendent à son père, pour quelques dollars.",
+   "start": 54.399,
+   "end": 57.228
+  },
+  {
+   "i": 12,
+   "scene": "hate",
+   "text": "Evan ressent de la haine pour eux. Et pour son père… de l'admiration.",
+   "start": 57.37,
+   "end": 61.38
+  },
+  {
+   "i": 13,
+   "scene": "snap",
+   "text": "Quand Archie sombre dans la folie, Evan devient son bras armé.",
+   "start": 61.44,
+   "end": 64.586
+  },
+  {
+   "i": 14,
+   "scene": "tunnel",
+   "text": "Plus d'une centaine d'ouvriers sont menés au fond des galeries.",
+   "start": 64.714,
+   "end": 67.221
+  },
+  {
+   "i": 15,
+   "scene": "blast",
+   "text": "Puis les explosifs sautent. Et les tunnels se referment sur eux.",
+   "start": 67.279,
+   "end": 70.513
+  },
+  {
+   "i": 16,
+   "scene": "news",
+   "text": "On parlera du pire massacre de l'histoire moderne. Mais rien n'a jamais été prouvé.",
+   "start": 70.627,
+   "end": 74.819
+  },
+  {
+   "i": 17,
+   "scene": "cellar",
+   "text": "Un jour, Evan enferme son père dans le sous-sol. Il veut juste partir. Plus de mine. Plus de meurtres.",
+   "start": 74.89,
+   "end": 80.497
+  },
+  {
+   "i": 18,
+   "scene": "fog",
+   "text": "Mais dans l'escalier, un brouillard noir l'avale. Et il se retrouve dans un autre sous-sol, couvert de sang et de crochets.",
+   "start": 80.563,
+   "end": 86.741
+  },
+  {
+   "i": 19,
+   "scene": "beast",
+   "text": "Une bête surgit des marches. Elle l'appelle « asticot », comme son père.",
+   "start": 86.81,
+   "end": 90.903
+  },
+  {
+   "i": 20,
+   "scene": "snapT",
+   "text": "Evan pose son piège à ours. La bête s'y fait broyer.",
+   "start": 90.97,
+   "end": 93.859
+  },
+  {
+   "i": 21,
+   "scene": "mask",
+   "text": "Dans l'os de la bête, il taille un masque. Un sourire, fait de ses dents.",
+   "start": 93.93,
+   "end": 98.103
+  },
+  {
+   "i": 22,
+   "scene": "found",
+   "text": "Archie sera retrouvé mort, abandonné dans le sous-sol de son entrepôt. Evan, lui, a disparu.",
+   "start": 98.17,
+   "end": 103.539
+  },
+  {
+   "i": 23,
+   "scene": "end",
+   "text": "Pour lui, l'Entité ne l'a pas enlevé. Elle l'a sauvé de son père. Et depuis, il chasse pour elle.",
+   "start": 103.61,
+   "end": 109.466
+  },
+  {
+   "i": 24,
+   "scene": "end",
+   "text": "Abonne-toi pour le prochain lore de Dead by Daylight.",
+   "start": 109.61,
+   "end": 111.85
+  }
+ ],
+ "words": [
+  {
+   "p": 0,
+   "w": "Une",
+   "start": 0.33,
+   "end": 0.49
+  },
+  {
+   "p": 0,
+   "w": "mine.",
+   "start": 0.57,
+   "end": 1.25
+  },
+  {
+   "p": 0,
+   "w": "Une",
+   "start": 1.53,
+   "end": 1.69
+  },
+  {
+   "p": 0,
+   "w": "centaine",
+   "start": 1.77,
+   "end": 2.17
+  },
+  {
+   "p": 0,
+   "w": "d'hommes.",
+   "start": 2.25,
+   "end": 2.85
+  },
+  {
+   "p": 0,
+   "w": "Une",
+   "start": 3.13,
+   "end": 3.21
+  },
+  {
+   "p": 0,
+   "w": "seule",
+   "start": 3.45,
+   "end": 3.61
+  },
+  {
+   "p": 0,
+   "w": "explosion.",
+   "start": 3.73,
+   "end": 4.53
+  },
+  {
+   "p": 1,
+   "w": "Voici",
+   "start": 4.874,
+   "end": 5.13
+  },
+  {
+   "p": 1,
+   "w": "l'histoire",
+   "start": 5.17,
+   "end": 5.53
+  },
+  {
+   "p": 1,
+   "w": "du",
+   "start": 5.57,
+   "end": 5.61
+  },
+  {
+   "p": 1,
+   "w": "Trappeur,",
+   "start": 5.69,
+   "end": 6.37
+  },
+  {
+   "p": 1,
+   "w": "Evan",
+   "start": 6.57,
+   "end": 6.89
+  },
+  {
+   "p": 1,
+   "w": "MacMillan.",
+   "start": 7.01,
+   "end": 7.73
+  },
+  {
+   "p": 2,
+   "w": "Evan",
+   "start": 8.01,
+   "end": 8.25
+  },
+  {
+   "p": 2,
+   "w": "est",
+   "start": 8.33,
+   "end": 8.37
+  },
+  {
+   "p": 2,
+   "w": "l'héritier",
+   "start": 8.41,
+   "end": 8.81
+  },
+  {
+   "p": 2,
+   "w": "du",
+   "start": 8.85,
+   "end": 8.89
+  },
+  {
+   "p": 2,
+   "w": "domaine",
+   "start": 9.01,
+   "end": 9.17
+  },
+  {
+   "p": 2,
+   "w": "MacMillan,",
+   "start": 9.21,
+   "end": 9.93
+  },
+  {
+   "p": 2,
+   "w": "une",
+   "start": 10.09,
+   "end": 10.17
+  },
+  {
+   "p": 2,
+   "w": "des",
+   "start": 10.25,
+   "end": 10.33
+  },
+  {
+   "p": 2,
+   "w": "mines",
+   "start": 10.41,
+   "end": 10.53
+  },
+  {
+   "p": 2,
+   "w": "les",
+   "start": 10.57,
+   "end": 10.65
+  },
+  {
+   "p": 2,
+   "w": "plus",
+   "start": 10.73,
+   "end": 10.81
+  },
+  {
+   "p": 2,
+   "w": "rentables",
+   "start": 10.89,
+   "end": 11.29
+  },
+  {
+   "p": 2,
+   "w": "de",
+   "start": 11.37,
+   "end": 11.45
+  },
+  {
+   "p": 2,
+   "w": "Seattle.",
+   "start": 11.69,
+   "end": 12.13
+  },
+  {
+   "p": 3,
+   "w": "Son",
+   "start": 12.41,
+   "end": 12.57
+  },
+  {
+   "p": 3,
+   "w": "père,",
+   "start": 12.61,
+   "end": 12.97
+  },
+  {
+   "p": 3,
+   "w": "Archie,",
+   "start": 13.05,
+   "end": 13.743
+  },
+  {
+   "p": 3,
+   "w": "dirige",
+   "start": 13.797,
+   "end": 14.01
+  },
+  {
+   "p": 3,
+   "w": "ses",
+   "start": 14.09,
+   "end": 14.17
+  },
+  {
+   "p": 3,
+   "w": "ouvriers",
+   "start": 14.25,
+   "end": 14.49
+  },
+  {
+   "p": 3,
+   "w": "d'une",
+   "start": 14.57,
+   "end": 14.65
+  },
+  {
+   "p": 3,
+   "w": "main",
+   "start": 14.73,
+   "end": 14.81
+  },
+  {
+   "p": 3,
+   "w": "de",
+   "start": 14.89,
+   "end": 14.97
+  },
+  {
+   "p": 3,
+   "w": "fer.",
+   "start": 15.25,
+   "end": 15.557
+  },
+  {
+   "p": 3,
+   "w": "Il",
+   "start": 15.583,
+   "end": 15.61
+  },
+  {
+   "p": 3,
+   "w": "les",
+   "start": 15.69,
+   "end": 15.77
+  },
+  {
+   "p": 3,
+   "w": "appelle",
+   "start": 15.85,
+   "end": 16.09
+  },
+  {
+   "p": 3,
+   "w": "des",
+   "start": 16.17,
+   "end": 16.25
+  },
+  {
+   "p": 3,
+   "w": "asticots.",
+   "start": 16.33,
+   "end": 17.143
+  },
+  {
+   "p": 4,
+   "w": "Avec",
+   "start": 17.21,
+   "end": 17.37
+  },
+  {
+   "p": 4,
+   "w": "son",
+   "start": 17.45,
+   "end": 17.53
+  },
+  {
+   "p": 4,
+   "w": "fils,",
+   "start": 17.61,
+   "end": 18.117
+  },
+  {
+   "p": 4,
+   "w": "il",
+   "start": 18.143,
+   "end": 18.17
+  },
+  {
+   "p": 4,
+   "w": "n'est",
+   "start": 18.21,
+   "end": 18.33
+  },
+  {
+   "p": 4,
+   "w": "pas",
+   "start": 18.41,
+   "end": 18.49
+  },
+  {
+   "p": 4,
+   "w": "plus",
+   "start": 18.57,
+   "end": 18.65
+  },
+  {
+   "p": 4,
+   "w": "tendre.",
+   "start": 18.69,
+   "end": 19.317
+  },
+  {
+   "p": 4,
+   "w": "Pour",
+   "start": 19.343,
+   "end": 19.37
+  },
+  {
+   "p": 4,
+   "w": "un",
+   "start": 19.45,
+   "end": 19.61
+  },
+  {
+   "p": 4,
+   "w": "simple",
+   "start": 19.77,
+   "end": 19.93
+  },
+  {
+   "p": 4,
+   "w": "signe",
+   "start": 20.01,
+   "end": 20.17
+  },
+  {
+   "p": 4,
+   "w": "de",
+   "start": 20.21,
+   "end": 20.25
+  },
+  {
+   "p": 4,
+   "w": "faiblesse,",
+   "start": 20.33,
+   "end": 21.01
+  },
+  {
+   "p": 4,
+   "w": "il",
+   "start": 21.05,
+   "end": 21.13
+  },
+  {
+   "p": 4,
+   "w": "lui",
+   "start": 21.183,
+   "end": 21.29
+  },
+  {
+   "p": 4,
+   "w": "brise",
+   "start": 21.33,
+   "end": 21.53
+  },
+  {
+   "p": 4,
+   "w": "la",
+   "start": 21.57,
+   "end": 21.61
+  },
+  {
+   "p": 4,
+   "w": "mâchoire.",
+   "start": 21.65,
+   "end": 22.29
+  },
+  {
+   "p": 5,
+   "w": "En",
+   "start": 22.635,
+   "end": 22.65
+  },
+  {
+   "p": 5,
+   "w": "cachette,",
+   "start": 22.69,
+   "end": 23.397
+  },
+  {
+   "p": 5,
+   "w": "Evan",
+   "start": 23.423,
+   "end": 23.69
+  },
+  {
+   "p": 5,
+   "w": "dessine.",
+   "start": 23.81,
+   "end": 24.53
+  },
+  {
+   "p": 5,
+   "w": "Son",
+   "start": 24.57,
+   "end": 24.73
+  },
+  {
+   "p": 5,
+   "w": "père",
+   "start": 24.783,
+   "end": 24.89
+  },
+  {
+   "p": 5,
+   "w": "l'interdit.",
+   "start": 24.917,
+   "end": 25.73
+  },
+  {
+   "p": 5,
+   "w": "Alors",
+   "start": 25.77,
+   "end": 26.01
+  },
+  {
+   "p": 5,
+   "w": "pour",
+   "start": 26.09,
+   "end": 26.17
+  },
+  {
+   "p": 5,
+   "w": "lui,",
+   "start": 26.21,
+   "end": 26.73
+  },
+  {
+   "p": 5,
+   "w": "dessiner,",
+   "start": 26.81,
+   "end": 27.41
+  },
+  {
+   "p": 5,
+   "w": "c'est",
+   "start": 27.45,
+   "end": 27.53
+  },
+  {
+   "p": 5,
+   "w": "résister.",
+   "start": 27.61,
+   "end": 28.29
+  },
+  {
+   "p": 6,
+   "w": "Il",
+   "start": 28.472,
+   "end": 28.49
+  },
+  {
+   "p": 6,
+   "w": "s'est",
+   "start": 28.517,
+   "end": 28.57
+  },
+  {
+   "p": 6,
+   "w": "fait",
+   "start": 28.65,
+   "end": 28.73
+  },
+  {
+   "p": 6,
+   "w": "des",
+   "start": 28.81,
+   "end": 28.89
+  },
+  {
+   "p": 6,
+   "w": "amis",
+   "start": 28.97,
+   "end": 29.13
+  },
+  {
+   "p": 6,
+   "w": "parmi",
+   "start": 29.21,
+   "end": 29.37
+  },
+  {
+   "p": 6,
+   "w": "les",
+   "start": 29.45,
+   "end": 29.53
+  },
+  {
+   "p": 6,
+   "w": "mineurs.",
+   "start": 29.61,
+   "end": 30.21
+  },
+  {
+   "p": 6,
+   "w": "Ensemble,",
+   "start": 30.25,
+   "end": 30.863
+  },
+  {
+   "p": 6,
+   "w": "ils",
+   "start": 30.917,
+   "end": 30.97
+  },
+  {
+   "p": 6,
+   "w": "préparent",
+   "start": 31.05,
+   "end": 31.29
+  },
+  {
+   "p": 6,
+   "w": "un",
+   "start": 31.33,
+   "end": 31.37
+  },
+  {
+   "p": 6,
+   "w": "syndicat.",
+   "start": 31.45,
+   "end": 32.29
+  },
+  {
+   "p": 6,
+   "w": "Son",
+   "start": 32.33,
+   "end": 32.49
+  },
+  {
+   "p": 6,
+   "w": "père",
+   "start": 32.53,
+   "end": 32.65
+  },
+  {
+   "p": 6,
+   "w": "n'en",
+   "start": 32.703,
+   "end": 32.81
+  },
+  {
+   "p": 6,
+   "w": "sait",
+   "start": 32.85,
+   "end": 32.97
+  },
+  {
+   "p": 6,
+   "w": "rien.",
+   "start": 33.21,
+   "end": 33.461
+  },
+  {
+   "p": 7,
+   "w": "Archie",
+   "start": 33.53,
+   "end": 33.77
+  },
+  {
+   "p": 7,
+   "w": "est",
+   "start": 33.85,
+   "end": 34.01
+  },
+  {
+   "p": 7,
+   "w": "obsédé",
+   "start": 34.13,
+   "end": 34.49
+  },
+  {
+   "p": 7,
+   "w": "par",
+   "start": 34.53,
+   "end": 34.57
+  },
+  {
+   "p": 7,
+   "w": "la",
+   "start": 34.65,
+   "end": 34.73
+  },
+  {
+   "p": 7,
+   "w": "chasse",
+   "start": 34.77,
+   "end": 34.97
+  },
+  {
+   "p": 7,
+   "w": "à",
+   "start": 34.997,
+   "end": 35.023
+  },
+  {
+   "p": 7,
+   "w": "l'ours.",
+   "start": 35.05,
+   "end": 35.69
+  },
+  {
+   "p": 7,
+   "w": "Il",
+   "start": 35.77,
+   "end": 35.85
+  },
+  {
+   "p": 7,
+   "w": "force",
+   "start": 35.97,
+   "end": 36.09
+  },
+  {
+   "p": 7,
+   "w": "son",
+   "start": 36.17,
+   "end": 36.25
+  },
+  {
+   "p": 7,
+   "w": "fils",
+   "start": 36.33,
+   "end": 36.49
+  },
+  {
+   "p": 7,
+   "w": "à",
+   "start": 36.57,
+   "end": 36.61
+  },
+  {
+   "p": 7,
+   "w": "poser",
+   "start": 36.65,
+   "end": 36.81
+  },
+  {
+   "p": 7,
+   "w": "des",
+   "start": 36.89,
+   "end": 36.97
+  },
+  {
+   "p": 7,
+   "w": "pièges",
+   "start": 37.05,
+   "end": 37.21
+  },
+  {
+   "p": 7,
+   "w": "dans",
+   "start": 37.25,
+   "end": 37.33
+  },
+  {
+   "p": 7,
+   "w": "la",
+   "start": 37.37,
+   "end": 37.45
+  },
+  {
+   "p": 7,
+   "w": "forêt.",
+   "start": 37.57,
+   "end": 38.023
+  },
+  {
+   "p": 8,
+   "w": "Il",
+   "start": 38.09,
+   "end": 38.17
+  },
+  {
+   "p": 8,
+   "w": "raconte",
+   "start": 38.21,
+   "end": 38.49
+  },
+  {
+   "p": 8,
+   "w": "toujours",
+   "start": 38.53,
+   "end": 38.73
+  },
+  {
+   "p": 8,
+   "w": "la",
+   "start": 38.81,
+   "end": 38.89
+  },
+  {
+   "p": 8,
+   "w": "même",
+   "start": 38.97,
+   "end": 39.05
+  },
+  {
+   "p": 8,
+   "w": "histoire :",
+   "start": 39.41,
+   "end": 39.823
+  },
+  {
+   "p": 8,
+   "w": "un",
+   "start": 39.85,
+   "end": 39.93
+  },
+  {
+   "p": 8,
+   "w": "grizzly",
+   "start": 40.01,
+   "end": 40.41
+  },
+  {
+   "p": 8,
+   "w": "aurait",
+   "start": 40.49,
+   "end": 40.65
+  },
+  {
+   "p": 8,
+   "w": "tué",
+   "start": 40.73,
+   "end": 40.89
+  },
+  {
+   "p": 8,
+   "w": "son",
+   "start": 40.97,
+   "end": 41.05
+  },
+  {
+   "p": 8,
+   "w": "frère.",
+   "start": 41.13,
+   "end": 41.73
+  },
+  {
+   "p": 8,
+   "w": "Mais",
+   "start": 41.77,
+   "end": 41.85
+  },
+  {
+   "p": 8,
+   "w": "l'histoire",
+   "start": 41.877,
+   "end": 42.25
+  },
+  {
+   "p": 8,
+   "w": "change",
+   "start": 42.33,
+   "end": 42.49
+  },
+  {
+   "p": 8,
+   "w": "à",
+   "start": 42.65,
+   "end": 42.677
+  },
+  {
+   "p": 8,
+   "w": "chaque",
+   "start": 42.703,
+   "end": 42.81
+  },
+  {
+   "p": 8,
+   "w": "fois.",
+   "start": 42.89,
+   "end": 43.298
+  },
+  {
+   "p": 9,
+   "w": "Evan",
+   "start": 43.37,
+   "end": 43.61
+  },
+  {
+   "p": 9,
+   "w": "en",
+   "start": 43.65,
+   "end": 43.69
+  },
+  {
+   "p": 9,
+   "w": "est",
+   "start": 43.77,
+   "end": 43.85
+  },
+  {
+   "p": 9,
+   "w": "sûr :",
+   "start": 43.93,
+   "end": 44.463
+  },
+  {
+   "p": 9,
+   "w": "c'est",
+   "start": 44.49,
+   "end": 44.65
+  },
+  {
+   "p": 9,
+   "w": "son",
+   "start": 44.73,
+   "end": 44.81
+  },
+  {
+   "p": 9,
+   "w": "père",
+   "start": 44.89,
+   "end": 45.05
+  },
+  {
+   "p": 9,
+   "w": "qui",
+   "start": 45.13,
+   "end": 45.17
+  },
+  {
+   "p": 9,
+   "w": "a",
+   "start": 45.21,
+   "end": 45.29
+  },
+  {
+   "p": 9,
+   "w": "tué",
+   "start": 45.37,
+   "end": 45.49
+  },
+  {
+   "p": 9,
+   "w": "son",
+   "start": 45.53,
+   "end": 45.69
+  },
+  {
+   "p": 9,
+   "w": "oncle.",
+   "start": 45.77,
+   "end": 46.303
+  },
+  {
+   "p": 9,
+   "w": "Et",
+   "start": 46.357,
+   "end": 46.41
+  },
+  {
+   "p": 9,
+   "w": "sa",
+   "start": 46.49,
+   "end": 46.57
+  },
+  {
+   "p": 9,
+   "w": "mère",
+   "start": 46.61,
+   "end": 46.73
+  },
+  {
+   "p": 9,
+   "w": "n'a",
+   "start": 46.81,
+   "end": 46.97
+  },
+  {
+   "p": 9,
+   "w": "pas",
+   "start": 47.01,
+   "end": 47.05
+  },
+  {
+   "p": 9,
+   "w": "disparu",
+   "start": 47.13,
+   "end": 47.53
+  },
+  {
+   "p": 9,
+   "w": "par",
+   "start": 47.57,
+   "end": 47.61
+  },
+  {
+   "p": 9,
+   "w": "accident.",
+   "start": 47.69,
+   "end": 48.338
+  },
+  {
+   "p": 10,
+   "w": "Une",
+   "start": 48.45,
+   "end": 48.49
+  },
+  {
+   "p": 10,
+   "w": "nuit,",
+   "start": 48.57,
+   "end": 49.09
+  },
+  {
+   "p": 10,
+   "w": "il",
+   "start": 49.13,
+   "end": 49.21
+  },
+  {
+   "p": 10,
+   "w": "se",
+   "start": 49.29,
+   "end": 49.37
+  },
+  {
+   "p": 10,
+   "w": "tient",
+   "start": 49.41,
+   "end": 49.53
+  },
+  {
+   "p": 10,
+   "w": "au-dessus",
+   "start": 49.57,
+   "end": 49.93
+  },
+  {
+   "p": 10,
+   "w": "du",
+   "start": 49.97,
+   "end": 50.01
+  },
+  {
+   "p": 10,
+   "w": "lit",
+   "start": 50.09,
+   "end": 50.17
+  },
+  {
+   "p": 10,
+   "w": "de",
+   "start": 50.21,
+   "end": 50.25
+  },
+  {
+   "p": 10,
+   "w": "son",
+   "start": 50.33,
+   "end": 50.41
+  },
+  {
+   "p": 10,
+   "w": "père,",
+   "start": 50.49,
+   "end": 50.85
+  },
+  {
+   "p": 10,
+   "w": "une",
+   "start": 50.89,
+   "end": 51.05
+  },
+  {
+   "p": 10,
+   "w": "pierre",
+   "start": 51.09,
+   "end": 51.29
+  },
+  {
+   "p": 10,
+   "w": "à",
+   "start": 51.317,
+   "end": 51.343
+  },
+  {
+   "p": 10,
+   "w": "la",
+   "start": 51.37,
+   "end": 51.45
+  },
+  {
+   "p": 10,
+   "w": "main.",
+   "start": 51.77,
+   "end": 52.13
+  },
+  {
+   "p": 10,
+   "w": "Mais",
+   "start": 52.17,
+   "end": 52.25
+  },
+  {
+   "p": 10,
+   "w": "il",
+   "start": 52.33,
+   "end": 52.41
+  },
+  {
+   "p": 10,
+   "w": "n'y",
+   "start": 52.437,
+   "end": 52.49
+  },
+  {
+   "p": 10,
+   "w": "arrive",
+   "start": 52.57,
+   "end": 52.81
+  },
+  {
+   "p": 10,
+   "w": "pas.",
+   "start": 53.05,
+   "end": 53.33
+  },
+  {
+   "p": 10,
+   "w": "Il",
+   "start": 53.37,
+   "end": 53.45
+  },
+  {
+   "p": 10,
+   "w": "l'aime",
+   "start": 53.49,
+   "end": 53.69
+  },
+  {
+   "p": 10,
+   "w": "encore.",
+   "start": 53.81,
+   "end": 54.341
+  },
+  {
+   "p": 11,
+   "w": "Puis",
+   "start": 54.399,
+   "end": 54.49
+  },
+  {
+   "p": 11,
+   "w": "ses",
+   "start": 54.57,
+   "end": 54.65
+  },
+  {
+   "p": 11,
+   "w": "amis",
+   "start": 54.73,
+   "end": 54.89
+  },
+  {
+   "p": 11,
+   "w": "le",
+   "start": 54.97,
+   "end": 55.05
+  },
+  {
+   "p": 11,
+   "w": "vendent",
+   "start": 55.13,
+   "end": 55.29
+  },
+  {
+   "p": 11,
+   "w": "à",
+   "start": 55.37,
+   "end": 55.41
+  },
+  {
+   "p": 11,
+   "w": "son",
+   "start": 55.45,
+   "end": 55.61
+  },
+  {
+   "p": 11,
+   "w": "père,",
+   "start": 55.65,
+   "end": 56.05
+  },
+  {
+   "p": 11,
+   "w": "pour",
+   "start": 56.09,
+   "end": 56.25
+  },
+  {
+   "p": 11,
+   "w": "quelques",
+   "start": 56.33,
+   "end": 56.57
+  },
+  {
+   "p": 11,
+   "w": "dollars.",
+   "start": 56.65,
+   "end": 57.228
+  },
+  {
+   "p": 12,
+   "w": "Evan",
+   "start": 57.37,
+   "end": 57.53
+  },
+  {
+   "p": 12,
+   "w": "ressent",
+   "start": 57.61,
+   "end": 57.85
+  },
+  {
+   "p": 12,
+   "w": "de",
+   "start": 57.93,
+   "end": 57.97
+  },
+  {
+   "p": 12,
+   "w": "la",
+   "start": 58.01,
+   "end": 58.17
+  },
+  {
+   "p": 12,
+   "w": "haine",
+   "start": 58.21,
+   "end": 58.41
+  },
+  {
+   "p": 12,
+   "w": "pour",
+   "start": 58.49,
+   "end": 58.65
+  },
+  {
+   "p": 12,
+   "w": "eux.",
+   "start": 58.81,
+   "end": 59.183
+  },
+  {
+   "p": 12,
+   "w": "Et",
+   "start": 59.237,
+   "end": 59.29
+  },
+  {
+   "p": 12,
+   "w": "pour",
+   "start": 59.37,
+   "end": 59.45
+  },
+  {
+   "p": 12,
+   "w": "son",
+   "start": 59.53,
+   "end": 59.61
+  },
+  {
+   "p": 12,
+   "w": "père…",
+   "start": 59.69,
+   "end": 60.357
+  },
+  {
+   "p": 12,
+   "w": "de",
+   "start": 60.383,
+   "end": 60.41
+  },
+  {
+   "p": 12,
+   "w": "l'admiration.",
+   "start": 60.437,
+   "end": 61.38
+  },
+  {
+   "p": 13,
+   "w": "Quand",
+   "start": 61.44,
+   "end": 61.53
+  },
+  {
+   "p": 13,
+   "w": "Archie",
+   "start": 61.61,
+   "end": 61.93
+  },
+  {
+   "p": 13,
+   "w": "sombre",
+   "start": 61.97,
+   "end": 62.25
+  },
+  {
+   "p": 13,
+   "w": "dans",
+   "start": 62.277,
+   "end": 62.33
+  },
+  {
+   "p": 13,
+   "w": "la",
+   "start": 62.41,
+   "end": 62.49
+  },
+  {
+   "p": 13,
+   "w": "folie,",
+   "start": 62.57,
+   "end": 63.103
+  },
+  {
+   "p": 13,
+   "w": "Evan",
+   "start": 63.157,
+   "end": 63.37
+  },
+  {
+   "p": 13,
+   "w": "devient",
+   "start": 63.45,
+   "end": 63.69
+  },
+  {
+   "p": 13,
+   "w": "son",
+   "start": 63.77,
+   "end": 63.85
+  },
+  {
+   "p": 13,
+   "w": "bras",
+   "start": 63.93,
+   "end": 64.01
+  },
+  {
+   "p": 13,
+   "w": "armé.",
+   "start": 64.09,
+   "end": 64.586
+  },
+  {
+   "p": 14,
+   "w": "Plus",
+   "start": 64.714,
+   "end": 64.73
+  },
+  {
+   "p": 14,
+   "w": "d'une",
+   "start": 64.81,
+   "end": 64.97
+  },
+  {
+   "p": 14,
+   "w": "centaine",
+   "start": 65.09,
+   "end": 65.37
+  },
+  {
+   "p": 14,
+   "w": "d'ouvriers",
+   "start": 65.397,
+   "end": 65.77
+  },
+  {
+   "p": 14,
+   "w": "sont",
+   "start": 65.85,
+   "end": 65.93
+  },
+  {
+   "p": 14,
+   "w": "menés",
+   "start": 66.01,
+   "end": 66.223
+  },
+  {
+   "p": 14,
+   "w": "au",
+   "start": 66.277,
+   "end": 66.33
+  },
+  {
+   "p": 14,
+   "w": "fond",
+   "start": 66.383,
+   "end": 66.49
+  },
+  {
+   "p": 14,
+   "w": "des",
+   "start": 66.53,
+   "end": 66.57
+  },
+  {
+   "p": 14,
+   "w": "galeries.",
+   "start": 66.65,
+   "end": 67.221
+  },
+  {
+   "p": 15,
+   "w": "Puis",
+   "start": 67.279,
+   "end": 67.37
+  },
+  {
+   "p": 15,
+   "w": "les",
+   "start": 67.45,
+   "end": 67.53
+  },
+  {
+   "p": 15,
+   "w": "explosifs",
+   "start": 67.65,
+   "end": 68.09
+  },
+  {
+   "p": 15,
+   "w": "sautent.",
+   "start": 68.17,
+   "end": 68.757
+  },
+  {
+   "p": 15,
+   "w": "Et",
+   "start": 68.783,
+   "end": 68.81
+  },
+  {
+   "p": 15,
+   "w": "les",
+   "start": 68.89,
+   "end": 68.97
+  },
+  {
+   "p": 15,
+   "w": "tunnels",
+   "start": 69.01,
+   "end": 69.29
+  },
+  {
+   "p": 15,
+   "w": "se",
+   "start": 69.37,
+   "end": 69.45
+  },
+  {
+   "p": 15,
+   "w": "referment",
+   "start": 69.53,
+   "end": 69.93
+  },
+  {
+   "p": 15,
+   "w": "sur",
+   "start": 70.01,
+   "end": 70.09
+  },
+  {
+   "p": 15,
+   "w": "eux.",
+   "start": 70.223,
+   "end": 70.513
+  },
+  {
+   "p": 16,
+   "w": "On",
+   "start": 70.627,
+   "end": 70.65
+  },
+  {
+   "p": 16,
+   "w": "parlera",
+   "start": 70.73,
+   "end": 71.05
+  },
+  {
+   "p": 16,
+   "w": "du",
+   "start": 71.17,
+   "end": 71.29
+  },
+  {
+   "p": 16,
+   "w": "pire",
+   "start": 71.41,
+   "end": 71.53
+  },
+  {
+   "p": 16,
+   "w": "massacre",
+   "start": 71.65,
+   "end": 72.01
+  },
+  {
+   "p": 16,
+   "w": "de",
+   "start": 72.05,
+   "end": 72.09
+  },
+  {
+   "p": 16,
+   "w": "l'histoire",
+   "start": 72.17,
+   "end": 72.41
+  },
+  {
+   "p": 16,
+   "w": "moderne.",
+   "start": 72.53,
+   "end": 73.17
+  },
+  {
+   "p": 16,
+   "w": "Mais",
+   "start": 73.21,
+   "end": 73.29
+  },
+  {
+   "p": 16,
+   "w": "rien",
+   "start": 73.37,
+   "end": 73.53
+  },
+  {
+   "p": 16,
+   "w": "n'a",
+   "start": 73.61,
+   "end": 73.69
+  },
+  {
+   "p": 16,
+   "w": "jamais",
+   "start": 73.77,
+   "end": 73.93
+  },
+  {
+   "p": 16,
+   "w": "été",
+   "start": 74.01,
+   "end": 74.17
+  },
+  {
+   "p": 16,
+   "w": "prouvé.",
+   "start": 74.25,
+   "end": 74.819
+  },
+  {
+   "p": 17,
+   "w": "Un",
+   "start": 74.89,
+   "end": 74.97
+  },
+  {
+   "p": 17,
+   "w": "jour,",
+   "start": 75.05,
+   "end": 75.57
+  },
+  {
+   "p": 17,
+   "w": "Evan",
+   "start": 75.61,
+   "end": 75.85
+  },
+  {
+   "p": 17,
+   "w": "enferme",
+   "start": 75.93,
+   "end": 76.17
+  },
+  {
+   "p": 17,
+   "w": "son",
+   "start": 76.25,
+   "end": 76.41
+  },
+  {
+   "p": 17,
+   "w": "père",
+   "start": 76.45,
+   "end": 76.57
+  },
+  {
+   "p": 17,
+   "w": "dans",
+   "start": 76.597,
+   "end": 76.65
+  },
+  {
+   "p": 17,
+   "w": "le",
+   "start": 76.69,
+   "end": 76.73
+  },
+  {
+   "p": 17,
+   "w": "sous-sol.",
+   "start": 76.81,
+   "end": 77.503
+  },
+  {
+   "p": 17,
+   "w": "Il",
+   "start": 77.557,
+   "end": 77.61
+  },
+  {
+   "p": 17,
+   "w": "veut",
+   "start": 77.65,
+   "end": 77.77
+  },
+  {
+   "p": 17,
+   "w": "juste",
+   "start": 77.85,
+   "end": 78.09
+  },
+  {
+   "p": 17,
+   "w": "partir.",
+   "start": 78.17,
+   "end": 78.943
+  },
+  {
+   "p": 17,
+   "w": "Plus",
+   "start": 78.997,
+   "end": 79.05
+  },
+  {
+   "p": 17,
+   "w": "de",
+   "start": 79.09,
+   "end": 79.13
+  },
+  {
+   "p": 17,
+   "w": "mine.",
+   "start": 79.37,
+   "end": 79.663
+  },
+  {
+   "p": 17,
+   "w": "Plus",
+   "start": 79.717,
+   "end": 79.77
+  },
+  {
+   "p": 17,
+   "w": "de",
+   "start": 79.81,
+   "end": 79.85
+  },
+  {
+   "p": 17,
+   "w": "meurtres.",
+   "start": 79.93,
+   "end": 80.497
+  },
+  {
+   "p": 18,
+   "w": "Mais",
+   "start": 80.563,
+   "end": 80.57
+  },
+  {
+   "p": 18,
+   "w": "dans",
+   "start": 80.65,
+   "end": 80.73
+  },
+  {
+   "p": 18,
+   "w": "l'escalier,",
+   "start": 80.757,
+   "end": 81.57
+  },
+  {
+   "p": 18,
+   "w": "un",
+   "start": 81.61,
+   "end": 81.69
+  },
+  {
+   "p": 18,
+   "w": "brouillard",
+   "start": 81.73,
+   "end": 82.09
+  },
+  {
+   "p": 18,
+   "w": "noir",
+   "start": 82.17,
+   "end": 82.41
+  },
+  {
+   "p": 18,
+   "w": "l'avale.",
+   "start": 82.49,
+   "end": 83.157
+  },
+  {
+   "p": 18,
+   "w": "Et",
+   "start": 83.183,
+   "end": 83.21
+  },
+  {
+   "p": 18,
+   "w": "il",
+   "start": 83.29,
+   "end": 83.37
+  },
+  {
+   "p": 18,
+   "w": "se",
+   "start": 83.41,
+   "end": 83.45
+  },
+  {
+   "p": 18,
+   "w": "retrouve",
+   "start": 83.53,
+   "end": 83.85
+  },
+  {
+   "p": 18,
+   "w": "dans",
+   "start": 83.903,
+   "end": 84.01
+  },
+  {
+   "p": 18,
+   "w": "un",
+   "start": 84.09,
+   "end": 84.17
+  },
+  {
+   "p": 18,
+   "w": "autre",
+   "start": 84.25,
+   "end": 84.49
+  },
+  {
+   "p": 18,
+   "w": "sous-sol,",
+   "start": 84.57,
+   "end": 85.183
+  },
+  {
+   "p": 18,
+   "w": "couvert",
+   "start": 85.237,
+   "end": 85.45
+  },
+  {
+   "p": 18,
+   "w": "de",
+   "start": 85.53,
+   "end": 85.69
+  },
+  {
+   "p": 18,
+   "w": "sang",
+   "start": 85.73,
+   "end": 85.85
+  },
+  {
+   "p": 18,
+   "w": "et",
+   "start": 85.89,
+   "end": 85.93
+  },
+  {
+   "p": 18,
+   "w": "de",
+   "start": 86.01,
+   "end": 86.09
+  },
+  {
+   "p": 18,
+   "w": "crochets.",
+   "start": 86.21,
+   "end": 86.741
+  },
+  {
+   "p": 19,
+   "w": "Une",
+   "start": 86.81,
+   "end": 86.97
+  },
+  {
+   "p": 19,
+   "w": "bête",
+   "start": 87.05,
+   "end": 87.29
+  },
+  {
+   "p": 19,
+   "w": "surgit",
+   "start": 87.33,
+   "end": 87.61
+  },
+  {
+   "p": 19,
+   "w": "des",
+   "start": 87.65,
+   "end": 87.69
+  },
+  {
+   "p": 19,
+   "w": "marches.",
+   "start": 87.77,
+   "end": 88.37
+  },
+  {
+   "p": 19,
+   "w": "Elle",
+   "start": 88.41,
+   "end": 88.49
+  },
+  {
+   "p": 19,
+   "w": "l'appelle",
+   "start": 88.57,
+   "end": 89.13
+  },
+  {
+   "p": 19,
+   "w": "«",
+   "start": 89.25,
+   "end": 89.37
+  },
+  {
+   "p": 19,
+   "w": "asticot »,",
+   "start": 89.49,
+   "end": 89.983
+  },
+  {
+   "p": 19,
+   "w": "comme",
+   "start": 90.01,
+   "end": 90.17
+  },
+  {
+   "p": 19,
+   "w": "son",
+   "start": 90.25,
+   "end": 90.41
+  },
+  {
+   "p": 19,
+   "w": "père.",
+   "start": 90.45,
+   "end": 90.903
+  },
+  {
+   "p": 20,
+   "w": "Evan",
+   "start": 90.97,
+   "end": 91.29
+  },
+  {
+   "p": 20,
+   "w": "pose",
+   "start": 91.37,
+   "end": 91.45
+  },
+  {
+   "p": 20,
+   "w": "son",
+   "start": 91.53,
+   "end": 91.61
+  },
+  {
+   "p": 20,
+   "w": "piège",
+   "start": 91.69,
+   "end": 91.85
+  },
+  {
+   "p": 20,
+   "w": "à",
+   "start": 91.93,
+   "end": 91.97
+  },
+  {
+   "p": 20,
+   "w": "ours.",
+   "start": 92.01,
+   "end": 92.53
+  },
+  {
+   "p": 20,
+   "w": "La",
+   "start": 92.57,
+   "end": 92.73
+  },
+  {
+   "p": 20,
+   "w": "bête",
+   "start": 92.77,
+   "end": 92.89
+  },
+  {
+   "p": 20,
+   "w": "s'y",
+   "start": 92.97,
+   "end": 93.05
+  },
+  {
+   "p": 20,
+   "w": "fait",
+   "start": 93.13,
+   "end": 93.21
+  },
+  {
+   "p": 20,
+   "w": "broyer.",
+   "start": 93.25,
+   "end": 93.859
+  },
+  {
+   "p": 21,
+   "w": "Dans",
+   "start": 93.93,
+   "end": 94.01
+  },
+  {
+   "p": 21,
+   "w": "l'os",
+   "start": 94.09,
+   "end": 94.25
+  },
+  {
+   "p": 21,
+   "w": "de",
+   "start": 94.33,
+   "end": 94.41
+  },
+  {
+   "p": 21,
+   "w": "la",
+   "start": 94.45,
+   "end": 94.49
+  },
+  {
+   "p": 21,
+   "w": "bête,",
+   "start": 94.57,
+   "end": 95.09
+  },
+  {
+   "p": 21,
+   "w": "il",
+   "start": 95.13,
+   "end": 95.29
+  },
+  {
+   "p": 21,
+   "w": "taille",
+   "start": 95.37,
+   "end": 95.49
+  },
+  {
+   "p": 21,
+   "w": "un",
+   "start": 95.53,
+   "end": 95.61
+  },
+  {
+   "p": 21,
+   "w": "masque.",
+   "start": 95.73,
+   "end": 96.37
+  },
+  {
+   "p": 21,
+   "w": "Un",
+   "start": 96.41,
+   "end": 96.57
+  },
+  {
+   "p": 21,
+   "w": "sourire,",
+   "start": 96.61,
+   "end": 97.25
+  },
+  {
+   "p": 21,
+   "w": "fait",
+   "start": 97.29,
+   "end": 97.37
+  },
+  {
+   "p": 21,
+   "w": "de",
+   "start": 97.45,
+   "end": 97.53
+  },
+  {
+   "p": 21,
+   "w": "ses",
+   "start": 97.57,
+   "end": 97.61
+  },
+  {
+   "p": 21,
+   "w": "dents.",
+   "start": 97.69,
+   "end": 98.103
+  },
+  {
+   "p": 22,
+   "w": "Archie",
+   "start": 98.17,
+   "end": 98.41
+  },
+  {
+   "p": 22,
+   "w": "sera",
+   "start": 98.49,
+   "end": 98.73
+  },
+  {
+   "p": 22,
+   "w": "retrouvé",
+   "start": 98.77,
+   "end": 99.13
+  },
+  {
+   "p": 22,
+   "w": "mort,",
+   "start": 99.21,
+   "end": 99.65
+  },
+  {
+   "p": 22,
+   "w": "abandonné",
+   "start": 99.69,
+   "end": 100.09
+  },
+  {
+   "p": 22,
+   "w": "dans",
+   "start": 100.17,
+   "end": 100.25
+  },
+  {
+   "p": 22,
+   "w": "le",
+   "start": 100.29,
+   "end": 100.33
+  },
+  {
+   "p": 22,
+   "w": "sous-sol",
+   "start": 100.383,
+   "end": 100.65
+  },
+  {
+   "p": 22,
+   "w": "de",
+   "start": 100.73,
+   "end": 100.81
+  },
+  {
+   "p": 22,
+   "w": "son",
+   "start": 100.85,
+   "end": 100.89
+  },
+  {
+   "p": 22,
+   "w": "entrepôt.",
+   "start": 100.97,
+   "end": 101.81
+  },
+  {
+   "p": 22,
+   "w": "Evan,",
+   "start": 101.85,
+   "end": 102.21
+  },
+  {
+   "p": 22,
+   "w": "lui,",
+   "start": 102.25,
+   "end": 102.69
+  },
+  {
+   "p": 22,
+   "w": "a",
+   "start": 102.73,
+   "end": 102.81
+  },
+  {
+   "p": 22,
+   "w": "disparu.",
+   "start": 102.93,
+   "end": 103.539
+  },
+  {
+   "p": 23,
+   "w": "Pour",
+   "start": 103.61,
+   "end": 103.69
+  },
+  {
+   "p": 23,
+   "w": "lui,",
+   "start": 103.77,
+   "end": 104.277
+  },
+  {
+   "p": 23,
+   "w": "l'Entité",
+   "start": 104.303,
+   "end": 104.65
+  },
+  {
+   "p": 23,
+   "w": "ne",
+   "start": 104.73,
+   "end": 104.81
+  },
+  {
+   "p": 23,
+   "w": "l'a",
+   "start": 104.863,
+   "end": 104.97
+  },
+  {
+   "p": 23,
+   "w": "pas",
+   "start": 105.01,
+   "end": 105.05
+  },
+  {
+   "p": 23,
+   "w": "enlevé.",
+   "start": 105.13,
+   "end": 105.823
+  },
+  {
+   "p": 23,
+   "w": "Elle",
+   "start": 105.85,
+   "end": 105.93
+  },
+  {
+   "p": 23,
+   "w": "l'a",
+   "start": 106.01,
+   "end": 106.17
+  },
+  {
+   "p": 23,
+   "w": "sauvé",
+   "start": 106.25,
+   "end": 106.49
+  },
+  {
+   "p": 23,
+   "w": "de",
+   "start": 106.53,
+   "end": 106.57
+  },
+  {
+   "p": 23,
+   "w": "son",
+   "start": 106.65,
+   "end": 106.73
+  },
+  {
+   "p": 23,
+   "w": "père.",
+   "start": 106.81,
+   "end": 107.41
+  },
+  {
+   "p": 23,
+   "w": "Et",
+   "start": 107.45,
+   "end": 107.53
+  },
+  {
+   "p": 23,
+   "w": "depuis,",
+   "start": 107.61,
+   "end": 108.29
+  },
+  {
+   "p": 23,
+   "w": "il",
+   "start": 108.33,
+   "end": 108.49
+  },
+  {
+   "p": 23,
+   "w": "chasse",
+   "start": 108.57,
+   "end": 108.81
+  },
+  {
+   "p": 23,
+   "w": "pour",
+   "start": 108.89,
+   "end": 108.97
+  },
+  {
+   "p": 23,
+   "w": "elle.",
+   "start": 109.05,
+   "end": 109.466
+  },
+  {
+   "p": 24,
+   "w": "Abonne-toi",
+   "start": 109.61,
+   "end": 110.01
+  },
+  {
+   "p": 24,
+   "w": "pour",
+   "start": 110.05,
+   "end": 110.09
+  },
+  {
+   "p": 24,
+   "w": "le",
+   "start": 110.17,
+   "end": 110.25
+  },
+  {
+   "p": 24,
+   "w": "prochain",
+   "start": 110.33,
+   "end": 110.57
+  },
+  {
+   "p": 24,
+   "w": "lore",
+   "start": 110.65,
+   "end": 110.73
+  },
+  {
+   "p": 24,
+   "w": "de",
+   "start": 110.81,
+   "end": 110.89
+  },
+  {
+   "p": 24,
+   "w": "Dead",
+   "start": 110.97,
+   "end": 111.05
+  },
+  {
+   "p": 24,
+   "w": "by",
+   "start": 111.13,
+   "end": 111.21
+  },
+  {
+   "p": 24,
+   "w": "Daylight.",
+   "start": 111.29,
+   "end": 111.85
+  }
+ ]
+}
