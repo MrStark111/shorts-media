@@ -329,13 +329,13 @@ const fogScene = (ev: Record<string, number>, start: number): SceneDef => ({
     paint: (g, R) => { g.fillStyle = R(1); g.fillRect(0, 0, 1080, 1920); g.fillStyle = R(3); for (let i = 0; i < 12; i++) g.fillRect(i * 96, 0, 8, 1600); g.fillStyle = R(2); g.fillRect(0, 1600, 1080, 320);
       // the hook structure in the middle
       g.fillStyle = R(3); fillP(g, [[500, 1620], [510, 700], [570, 700], [580, 1620]]); fillP(g, [[330, 720], [750, 720], [750, 780], [330, 780]]); } },
-  live: (c, t, f) => { const lf = f - start, rev = clamp((lf - (ev.autre - start) + 10) / 30);
+  live: (c, t, f) => { const lf = f - start, rev = clamp(0.15 + 0.85 * lf / (ev.autre - start + 20));
     // blood streaks down the planks, hooks swinging, pipes rattling
     const r = rng(23); for (let i = 0; i < 14; i++) { const x = r() * 1080, l = 200 + r() * 900 * rev; c.strokeStyle = "rgba(140,16,12,0.75)"; c.lineWidth = 8 + r() * 14; c.beginPath(); c.moveTo(x, 0); c.lineTo(x + 6 * Math.sin(i), l); c.stroke(); }
     for (const [x, ph] of [[360, 0], [540, 1], [720, 2]] as number[][]) hook(c, x, 780, 160, 0.12 * Math.sin(f * 0.07 + ph), 1.2);
     c.strokeStyle = "#5a5a5e"; c.lineWidth = 18; c.beginPath(); c.moveTo(0, 260 + 3 * Math.sin(f * 1.3)); c.lineTo(1080, 240 + 3 * Math.sin(f * 1.1)); c.stroke();
     // the black fog, thick at first, thinning to show the room
-    c.save(); c.globalAlpha = 0.88 * (1 - rev * 0.85); c.fillStyle = "#050404"; c.fillRect(0, 0, 1080, 1920); c.restore(); for (let i = 0; i < 4; i++) fog(c, f * 4 + i * 170, 300 + i * 400, 1900, 0.22 * (1 - rev * 0.4), "90,80,80"); dust(c, f * 2, 41, 30, "200,60,50", 0.5);
+    c.save(); c.globalAlpha = 0.88 * (1 - rev * 0.85); c.fillStyle = "#050404"; c.fillRect(0, 0, 1080, 1920); c.restore(); for (let i = 0; i < 4; i++) fog(c, f * 4 + i * 170, 300 + i * 400, 1900, 0.22 * (1 - rev * 0.4), "90,80,80"); dust(c, f * 3, 41, 60, "220,70,50", 0.7);
     tag(c, "BROUILLARD NOIR", 540, 340, t, (ev.brouillard - start) / 30 - 0.2, 54, -0.03); tag(c, "DU SANG ET DES CROCHETS", 540, 1760, t, (ev.crochets - start) / 30 - 0.4, 44, 0.03); },
   cam: (t) => ({ z: 1.1 - 0.06 * ease(clamp(t / 6)), x: 540, y: 1000 }),
 });
