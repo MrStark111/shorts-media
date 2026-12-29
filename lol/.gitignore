@@ -7,3 +7,9 @@ voice/*.wav
 __pycache__/
 !out/viego_chibi_BA.jpg
 !out/viego_baby.jpg
+
+# Pyke ep.2 build intermediates (rebuilt by voice/make_*_pyke.py)
+voice/pyke/*.wav
+voice/pyke/*.mp4
+voice/pyke/src16.mp3
+!voice/pyke/lines/*.wav
