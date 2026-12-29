@@ -1,0 +1,7 @@
+node_modules/
+out/*
+!out/viego_styles_ABCD.jpg
+.cache/
+dist/
+voice/*.wav
+__pycache__/
