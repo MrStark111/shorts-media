@@ -1,0 +1,2705 @@
+{
+ "duration": 135.31,
+ "segs": [
+  {
+   "i": 0,
+   "kind": "v",
+   "ref": "p1",
+   "scene": "hook",
+   "start": 0.3,
+   "end": 4.64,
+   "text": "Le monde m'a regardé me noyer et n'a rien fait."
+  },
+  {
+   "i": 1,
+   "kind": "n",
+   "ref": 0,
+   "scene": "title",
+   "start": 5.06,
+   "end": 11.88,
+   "text": "Pourquoi Pyke dit ça ? Parce que c'est exactement ce qui lui est arrivé. Voici l'histoire de Pyke, l'Éventreur des abysses."
+  },
+  {
+   "i": 2,
+   "kind": "n",
+   "ref": 1,
+   "scene": "docks",
+   "start": 12.2,
+   "end": 22.12,
+   "text": "Bilgewater. Une ville de pirates, de marchands… et de sang. Le jeune Pyke grandit sur les quais-abattoirs, là où l'on découpe les monstres marins ramenés par les navires."
+  },
+  {
+   "i": 3,
+   "kind": "v",
+   "ref": "p2",
+   "scene": "docks",
+   "start": 22.54,
+   "end": 25.64,
+   "text": "Je suis né là où les monstres meurent."
+  },
+  {
+   "i": 4,
+   "kind": "n",
+   "ref": 2,
+   "scene": "harpoon",
+   "start": 26.06,
+   "end": 35.98,
+   "text": "Il devient le meilleur harponneur du port. Et la prise la plus précieuse, c'est le poisson jaull. Dans sa gueule, il cache des poches remplies de pierres précieuses que les marchands paient une fortune."
+  },
+  {
+   "i": 5,
+   "kind": "n",
+   "ref": 3,
+   "scene": "hunt",
+   "start": 36.3,
+   "end": 45.22,
+   "text": "Un jour, un équipage l'engage pour chasser un jaull gigantesque. La bête jaillit des flots, gueule grande ouverte. Pyke plonge à l'intérieur pour arracher les pierres…"
+  },
+  {
+   "i": 6,
+   "kind": "n",
+   "ref": 4,
+   "scene": "maw",
+   "start": 45.54,
+   "end": 56.11,
+   "text": "Et les mâchoires se referment. Le monstre l'avale tout entier. Pyke est encore relié au navire par sa corde. Il suffirait de le remonter. Mais le capitaine a peur… et il coupe la corde."
+  },
+  {
+   "i": 7,
+   "kind": "v",
+   "ref": "p3",
+   "scene": "cut",
+   "start": 56.53,
+   "end": 62.29,
+   "text": "L'équipage de la Terreur m'a regardé me faire engloutir par un monstre."
+  },
+  {
+   "i": 8,
+   "kind": "n",
+   "ref": 5,
+   "scene": "sink",
+   "start": 62.71,
+   "end": 68.07,
+   "text": "Personne ne plonge pour le sauver. Ils repartent avec leur butin et le laissent au fond de l'océan."
+  },
+  {
+   "i": 9,
+   "kind": "v",
+   "ref": "p4",
+   "scene": "captain",
+   "start": 68.49,
+   "end": 72.46,
+   "text": "Les capitaines sauvent toujours leurs magots avant de sauver leurs hommes."
+  },
+  {
+   "i": 10,
+   "kind": "n",
+   "ref": 6,
+   "scene": "rise",
+   "start": 72.88,
+   "end": 81.56,
+   "text": "Pyke aurait dû mourir dans le ventre de la bête. Et pourtant… il est revenu. Plus comme un homme, mais comme un spectre de vengeance. Personne ne sait comment."
+  },
+  {
+   "i": 11,
+   "kind": "v",
+   "ref": "p5",
+   "scene": "abyss",
+   "start": 81.98,
+   "end": 88.42,
+   "text": "J'ai plongé trop profondément. Une partie de moi flotte encore dans les abysses."
+  },
+  {
+   "i": 12,
+   "kind": "n",
+   "ref": 7,
+   "scene": "alley",
+   "start": 88.84,
+   "end": 97.86,
+   "text": "Depuis, il hante les ruelles de Bilgewater. Il commence par les capitaines. Puis les seconds, les banquiers, les marchands… tous ceux qui s'enrichissent sur le dos des autres."
+  },
+  {
+   "i": 13,
+   "kind": "v",
+   "ref": "p6",
+   "scene": "alley",
+   "start": 98.28,
+   "end": 104.65,
+   "text": "Les hommes riches sont des menteurs. Et les menteurs méritent de mourir."
+  },
+  {
+   "i": 14,
+   "kind": "n",
+   "ref": 8,
+   "scene": "list",
+   "start": 105.07,
+   "end": 111.75,
+   "text": "Chaque victime a son nom sur sa liste. Mais la liste ne finit jamais. Son esprit est brisé, et il voit des coupables partout."
+  },
+  {
+   "i": 15,
+   "kind": "v",
+   "ref": "p7",
+   "scene": "mind",
+   "start": 112.17,
+   "end": 115.35,
+   "text": "Mon esprit n'est plus seulement à moi désormais."
+  },
+  {
+   "i": 16,
+   "kind": "n",
+   "ref": 9,
+   "scene": "terror",
+   "start": 115.77,
+   "end": 124.71,
+   "text": "Le plus troublant ? Aucun navire nommé la Terreur n'a jamais accosté à Bilgewater. Ce souvenir est peut-être faux. Et pourtant, Pyke continue de tuer."
+  },
+  {
+   "i": 17,
+   "kind": "v",
+   "ref": "p8",
+   "scene": "listend",
+   "start": 125.13,
+   "end": 130.01,
+   "text": "Tu es sur ma liste. Mais ton nom est tout à la fin."
+  },
+  {
+   "i": 18,
+   "kind": "n",
+   "ref": 10,
+   "scene": "end",
+   "start": 130.43,
+   "end": 133.39,
+   "text": "Abonne-toi… avant que ton nom soit sur la liste."
+  }
+ ],
+ "words": [
+  {
+   "seg": 0,
+   "w": "Le",
+   "start": 0.42,
+   "end": 0.62,
+   "v": true
+  },
+  {
+   "seg": 0,
+   "w": "monde",
+   "start": 0.62,
+   "end": 1.12,
+   "v": true
+  },
+  {
+   "seg": 0,
+   "w": "m'a",
+   "start": 1.12,
+   "end": 1.62,
+   "v": true
+  },
+  {
+   "seg": 0,
+   "w": "regardé",
+   "start": 1.62,
+   "end": 2.14,
+   "v": true
+  },
+  {
+   "seg": 0,
+   "w": "me",
+   "start": 2.14,
+   "end": 2.34,
+   "v": true
+  },
+  {
+   "seg": 0,
+   "w": "noyer",
+   "start": 2.34,
+   "end": 2.72,
+   "v": true
+  },
+  {
+   "seg": 0,
+   "w": "et",
+   "start": 2.72,
+   "end": 3.7,
+   "v": true
+  },
+  {
+   "seg": 0,
+   "w": "n'a",
+   "start": 3.7,
+   "end": 3.86,
+   "v": true
+  },
+  {
+   "seg": 0,
+   "w": "rien",
+   "start": 3.86,
+   "end": 4.1,
+   "v": true
+  },
+  {
+   "seg": 0,
+   "w": "fait.",
+   "start": 4.1,
+   "end": 4.42,
+   "v": true
+  },
+  {
+   "seg": 1,
+   "w": "Pourquoi",
+   "start": 5.1,
+   "end": 5.38,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "Pyke",
+   "start": 5.38,
+   "end": 5.64,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "dit",
+   "start": 5.64,
+   "end": 5.88,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "ça ?",
+   "start": 5.88,
+   "end": 6.26,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "Parce",
+   "start": 6.26,
+   "end": 6.68,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "que",
+   "start": 6.68,
+   "end": 6.8,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "c'est",
+   "start": 6.8,
+   "end": 6.96,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "exactement",
+   "start": 6.96,
+   "end": 7.52,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "ce",
+   "start": 7.52,
+   "end": 7.86,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "qui",
+   "start": 7.86,
+   "end": 8.0,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "lui",
+   "start": 8.0,
+   "end": 8.1,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "est",
+   "start": 8.1,
+   "end": 8.24,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "arrivé.",
+   "start": 8.24,
+   "end": 8.84,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "Voici",
+   "start": 9.14,
+   "end": 9.4,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "l'histoire",
+   "start": 9.4,
+   "end": 9.68,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "de",
+   "start": 9.68,
+   "end": 9.9,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "Pyke,",
+   "start": 9.9,
+   "end": 10.6,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "l'Éventreur",
+   "start": 10.6,
+   "end": 11.1,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "des",
+   "start": 11.1,
+   "end": 11.3,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "abysses.",
+   "start": 11.3,
+   "end": 11.76,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "Bilgewater.",
+   "start": 12.28,
+   "end": 13.16,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "Une",
+   "start": 13.16,
+   "end": 13.64,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "ville",
+   "start": 13.64,
+   "end": 13.8,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "de",
+   "start": 13.8,
+   "end": 13.96,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "pirates,",
+   "start": 13.96,
+   "end": 14.78,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "de",
+   "start": 14.78,
+   "end": 14.92,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "marchands…",
+   "start": 14.92,
+   "end": 15.32,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "et",
+   "start": 15.32,
+   "end": 16.02,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "de",
+   "start": 16.02,
+   "end": 16.2,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "sang.",
+   "start": 16.2,
+   "end": 16.58,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "Le",
+   "start": 17.06,
+   "end": 17.2,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "jeune",
+   "start": 17.2,
+   "end": 17.38,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "Pyke",
+   "start": 17.38,
+   "end": 17.64,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "grandit",
+   "start": 17.64,
+   "end": 18.14,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "sur",
+   "start": 18.14,
+   "end": 18.34,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "les",
+   "start": 18.34,
+   "end": 18.5,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "quais-abattoirs,",
+   "start": 18.5,
+   "end": 19.38,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "là",
+   "start": 19.38,
+   "end": 19.6,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "où",
+   "start": 19.6,
+   "end": 19.7,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "l'on",
+   "start": 19.7,
+   "end": 19.84,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "découpe",
+   "start": 19.84,
+   "end": 20.14,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "les",
+   "start": 20.14,
+   "end": 20.28,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "monstres",
+   "start": 20.28,
+   "end": 20.62,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "marins",
+   "start": 20.62,
+   "end": 20.98,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "ramenés",
+   "start": 20.98,
+   "end": 21.36,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "par",
+   "start": 21.36,
+   "end": 21.5,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "les",
+   "start": 21.5,
+   "end": 21.64,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "navires.",
+   "start": 21.64,
+   "end": 22.0,
+   "v": false
+  },
+  {
+   "seg": 3,
+   "w": "Je",
+   "start": 22.66,
+   "end": 22.88,
+   "v": true
+  },
+  {
+   "seg": 3,
+   "w": "suis",
+   "start": 22.88,
+   "end": 23.14,
+   "v": true
+  },
+  {
+   "seg": 3,
+   "w": "né",
+   "start": 23.14,
+   "end": 23.44,
+   "v": true
+  },
+  {
+   "seg": 3,
+   "w": "là",
+   "start": 23.44,
+   "end": 23.74,
+   "v": true
+  },
+  {
+   "seg": 3,
+   "w": "où",
+   "start": 23.74,
+   "end": 23.96,
+   "v": true
+  },
+  {
+   "seg": 3,
+   "w": "les",
+   "start": 23.96,
+   "end": 24.12,
+   "v": true
+  },
+  {
+   "seg": 3,
+   "w": "monstres",
+   "start": 24.12,
+   "end": 24.64,
+   "v": true
+  },
+  {
+   "seg": 3,
+   "w": "meurent.",
+   "start": 24.64,
+   "end": 25.38,
+   "v": true
+  },
+  {
+   "seg": 4,
+   "w": "Il",
+   "start": 26.14,
+   "end": 26.26,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "devient",
+   "start": 26.26,
+   "end": 26.52,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "le",
+   "start": 26.52,
+   "end": 26.7,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "meilleur",
+   "start": 26.7,
+   "end": 27.1,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "harponneur",
+   "start": 27.1,
+   "end": 27.6,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "du",
+   "start": 27.6,
+   "end": 27.78,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "port.",
+   "start": 27.78,
+   "end": 28.1,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "Et",
+   "start": 28.56,
+   "end": 28.68,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "la",
+   "start": 28.68,
+   "end": 28.78,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "prise",
+   "start": 28.78,
+   "end": 28.94,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "la",
+   "start": 28.94,
+   "end": 29.12,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "plus",
+   "start": 29.12,
+   "end": 29.22,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "précieuse,",
+   "start": 29.22,
+   "end": 29.84,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "c'est",
+   "start": 29.84,
+   "end": 30.16,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "le",
+   "start": 30.16,
+   "end": 30.28,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "poisson",
+   "start": 30.28,
+   "end": 30.6,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "jaull.",
+   "start": 30.6,
+   "end": 31.1,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "Dans",
+   "start": 31.42,
+   "end": 31.54,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "sa",
+   "start": 31.54,
+   "end": 31.74,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "gueule,",
+   "start": 31.74,
+   "end": 32.1,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "il",
+   "start": 32.1,
+   "end": 32.44,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "cache",
+   "start": 32.44,
+   "end": 32.64,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "des",
+   "start": 32.64,
+   "end": 32.84,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "poches",
+   "start": 32.84,
+   "end": 33.06,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "remplies",
+   "start": 33.06,
+   "end": 33.54,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "de",
+   "start": 33.54,
+   "end": 33.68,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "pierres",
+   "start": 33.68,
+   "end": 33.88,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "précieuses",
+   "start": 33.88,
+   "end": 34.34,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "que",
+   "start": 34.34,
+   "end": 34.72,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "les",
+   "start": 34.72,
+   "end": 34.82,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "marchands",
+   "start": 34.82,
+   "end": 35.14,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "paient",
+   "start": 35.14,
+   "end": 35.36,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "une",
+   "start": 35.36,
+   "end": 35.5,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "fortune.",
+   "start": 35.5,
+   "end": 35.86,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "Un",
+   "start": 36.38,
+   "end": 36.48,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "jour,",
+   "start": 36.48,
+   "end": 37.08,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "un",
+   "start": 37.08,
+   "end": 37.2,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "équipage",
+   "start": 37.2,
+   "end": 37.64,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "l'engage",
+   "start": 37.64,
+   "end": 37.96,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "pour",
+   "start": 37.96,
+   "end": 38.22,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "chasser",
+   "start": 38.22,
+   "end": 38.52,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "un",
+   "start": 38.52,
+   "end": 38.72,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "jaull",
+   "start": 38.72,
+   "end": 38.9,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "gigantesque.",
+   "start": 38.9,
+   "end": 39.68,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "La",
+   "start": 39.84,
+   "end": 40.34,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "bête",
+   "start": 40.34,
+   "end": 40.54,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "jaillit",
+   "start": 40.54,
+   "end": 40.94,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "des",
+   "start": 40.94,
+   "end": 41.08,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "flots,",
+   "start": 41.08,
+   "end": 41.52,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "gueule",
+   "start": 41.52,
+   "end": 41.68,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "grande",
+   "start": 41.68,
+   "end": 41.98,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "ouverte.",
+   "start": 41.98,
+   "end": 42.48,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "Pyke",
+   "start": 42.6,
+   "end": 43.04,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "plonge",
+   "start": 43.04,
+   "end": 43.48,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "à",
+   "start": 43.48,
+   "end": 43.6,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "l'intérieur",
+   "start": 43.6,
+   "end": 43.88,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "pour",
+   "start": 43.88,
+   "end": 44.22,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "arracher",
+   "start": 44.22,
+   "end": 44.54,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "les",
+   "start": 44.54,
+   "end": 44.72,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "pierres…",
+   "start": 44.72,
+   "end": 45.1,
+   "v": false
+  },
+  {
+   "seg": 6,
+   "w": "Et",
+   "start": 45.62,
+   "end": 46.2,
+   "v": false
+  },
+  {
+   "seg": 6,
+   "w": "les",
+   "start": 46.2,
+   "end": 46.32,
+   "v": false
+  },
+  {
+   "seg": 6,
+   "w": "mâchoires",
+   "start": 46.32,
+   "end": 46.66,
+   "v": false
+  },
+  {
+   "seg": 6,
+   "w": "se",
+   "start": 46.66,
+   "end": 46.88,
+   "v": false
+  },
+  {
+   "seg": 6,
+   "w": "referment.",
+   "start": 46.88,
+   "end": 47.34,
+   "v": false
+  },
+  {
+   "seg": 6,
+   "w": "Le",
+   "start": 47.42,
+   "end": 47.86,
+   "v": false
+  },
+  {
+   "seg": 6,
+   "w": "monstre",
+   "start": 47.86,
+   "end": 48.2,
+   "v": false
+  },
+  {
+   "seg": 6,
+   "w": "l'avale",
+   "start": 48.2,
+   "end": 48.54,
+   "v": false
+  },
+  {
+   "seg": 6,
+   "w": "tout",
+   "start": 48.54,
+   "end": 48.78,
+   "v": false
+  },
+  {
+   "seg": 6,
+   "w": "entier.",
+   "start": 48.78,
+   "end": 49.28,
+   "v": false
+  },
+  {
+   "seg": 6,
+   "w": "Pyke",
+   "start": 49.6,
+   "end": 49.78,
+   "v": false
+  },
+  {
+   "seg": 6,
+   "w": "est",
+   "start": 49.78,
+   "end": 49.98,
+   "v": false
+  },
+  {
+   "seg": 6,
+   "w": "encore",
+   "start": 49.98,
+   "end": 50.22,
+   "v": false
+  },
+  {
+   "seg": 6,
+   "w": "relié",
+   "start": 50.22,
+   "end": 50.56,
+   "v": false
+  },
+  {
+   "seg": 6,
+   "w": "au",
+   "start": 50.56,
+   "end": 50.66,
+   "v": false
+  },
+  {
+   "seg": 6,
+   "w": "navire",
+   "start": 50.66,
+   "end": 50.94,
+   "v": false
+  },
+  {
+   "seg": 6,
+   "w": "par",
+   "start": 50.94,
+   "end": 51.16,
+   "v": false
+  },
+  {
+   "seg": 6,
+   "w": "sa",
+   "start": 51.16,
+   "end": 51.34,
+   "v": false
+  },
+  {
+   "seg": 6,
+   "w": "corde.",
+   "start": 51.34,
+   "end": 51.62,
+   "v": false
+  },
+  {
+   "seg": 6,
+   "w": "Il",
+   "start": 51.64,
+   "end": 52.06,
+   "v": false
+  },
+  {
+   "seg": 6,
+   "w": "suffirait",
+   "start": 52.06,
+   "end": 52.44,
+   "v": false
+  },
+  {
+   "seg": 6,
+   "w": "de",
+   "start": 52.44,
+   "end": 52.56,
+   "v": false
+  },
+  {
+   "seg": 6,
+   "w": "le",
+   "start": 52.56,
+   "end": 52.64,
+   "v": false
+  },
+  {
+   "seg": 6,
+   "w": "remonter.",
+   "start": 52.64,
+   "end": 53.14,
+   "v": false
+  },
+  {
+   "seg": 6,
+   "w": "Mais",
+   "start": 53.24,
+   "end": 53.72,
+   "v": false
+  },
+  {
+   "seg": 6,
+   "w": "le",
+   "start": 53.72,
+   "end": 53.84,
+   "v": false
+  },
+  {
+   "seg": 6,
+   "w": "capitaine",
+   "start": 53.84,
+   "end": 54.24,
+   "v": false
+  },
+  {
+   "seg": 6,
+   "w": "a",
+   "start": 54.24,
+   "end": 54.4,
+   "v": false
+  },
+  {
+   "seg": 6,
+   "w": "peur…",
+   "start": 54.4,
+   "end": 54.58,
+   "v": false
+  },
+  {
+   "seg": 6,
+   "w": "et",
+   "start": 54.6,
+   "end": 55.28,
+   "v": false
+  },
+  {
+   "seg": 6,
+   "w": "il",
+   "start": 55.28,
+   "end": 55.36,
+   "v": false
+  },
+  {
+   "seg": 6,
+   "w": "coupe",
+   "start": 55.36,
+   "end": 55.54,
+   "v": false
+  },
+  {
+   "seg": 6,
+   "w": "la",
+   "start": 55.54,
+   "end": 55.72,
+   "v": false
+  },
+  {
+   "seg": 6,
+   "w": "corde.",
+   "start": 55.72,
+   "end": 55.99,
+   "v": false
+  },
+  {
+   "seg": 7,
+   "w": "L'équipage",
+   "start": 56.65,
+   "end": 57.35,
+   "v": true
+  },
+  {
+   "seg": 7,
+   "w": "de",
+   "start": 57.35,
+   "end": 57.51,
+   "v": true
+  },
+  {
+   "seg": 7,
+   "w": "la",
+   "start": 57.51,
+   "end": 57.63,
+   "v": true
+  },
+  {
+   "seg": 7,
+   "w": "Terreur",
+   "start": 57.63,
+   "end": 58.27,
+   "v": true
+  },
+  {
+   "seg": 7,
+   "w": "m'a",
+   "start": 58.27,
+   "end": 58.75,
+   "v": true
+  },
+  {
+   "seg": 7,
+   "w": "regardé",
+   "start": 58.75,
+   "end": 59.23,
+   "v": true
+  },
+  {
+   "seg": 7,
+   "w": "me",
+   "start": 59.23,
+   "end": 59.41,
+   "v": true
+  },
+  {
+   "seg": 7,
+   "w": "faire",
+   "start": 59.41,
+   "end": 59.71,
+   "v": true
+  },
+  {
+   "seg": 7,
+   "w": "engloutir",
+   "start": 59.71,
+   "end": 60.51,
+   "v": true
+  },
+  {
+   "seg": 7,
+   "w": "par",
+   "start": 60.51,
+   "end": 60.81,
+   "v": true
+  },
+  {
+   "seg": 7,
+   "w": "un",
+   "start": 60.81,
+   "end": 61.03,
+   "v": true
+  },
+  {
+   "seg": 7,
+   "w": "monstre.",
+   "start": 61.03,
+   "end": 62.07,
+   "v": true
+  },
+  {
+   "seg": 8,
+   "w": "Personne",
+   "start": 62.79,
+   "end": 63.71,
+   "v": false
+  },
+  {
+   "seg": 8,
+   "w": "ne",
+   "start": 63.71,
+   "end": 63.81,
+   "v": false
+  },
+  {
+   "seg": 8,
+   "w": "plonge",
+   "start": 63.81,
+   "end": 64.07,
+   "v": false
+  },
+  {
+   "seg": 8,
+   "w": "pour",
+   "start": 64.07,
+   "end": 64.25,
+   "v": false
+  },
+  {
+   "seg": 8,
+   "w": "le",
+   "start": 64.25,
+   "end": 64.37,
+   "v": false
+  },
+  {
+   "seg": 8,
+   "w": "sauver.",
+   "start": 64.37,
+   "end": 64.63,
+   "v": false
+  },
+  {
+   "seg": 8,
+   "w": "Ils",
+   "start": 64.65,
+   "end": 65.23,
+   "v": false
+  },
+  {
+   "seg": 8,
+   "w": "repartent",
+   "start": 65.23,
+   "end": 65.67,
+   "v": false
+  },
+  {
+   "seg": 8,
+   "w": "avec",
+   "start": 65.67,
+   "end": 65.83,
+   "v": false
+  },
+  {
+   "seg": 8,
+   "w": "leur",
+   "start": 65.83,
+   "end": 66.01,
+   "v": false
+  },
+  {
+   "seg": 8,
+   "w": "butin",
+   "start": 66.01,
+   "end": 66.35,
+   "v": false
+  },
+  {
+   "seg": 8,
+   "w": "et",
+   "start": 66.35,
+   "end": 66.79,
+   "v": false
+  },
+  {
+   "seg": 8,
+   "w": "le",
+   "start": 66.79,
+   "end": 66.91,
+   "v": false
+  },
+  {
+   "seg": 8,
+   "w": "laissent",
+   "start": 66.91,
+   "end": 67.11,
+   "v": false
+  },
+  {
+   "seg": 8,
+   "w": "au",
+   "start": 67.11,
+   "end": 67.27,
+   "v": false
+  },
+  {
+   "seg": 8,
+   "w": "fond",
+   "start": 67.27,
+   "end": 67.41,
+   "v": false
+  },
+  {
+   "seg": 8,
+   "w": "de",
+   "start": 67.41,
+   "end": 67.55,
+   "v": false
+  },
+  {
+   "seg": 8,
+   "w": "l'océan.",
+   "start": 67.55,
+   "end": 67.95,
+   "v": false
+  },
+  {
+   "seg": 9,
+   "w": "Les",
+   "start": 68.61,
+   "end": 68.81,
+   "v": true
+  },
+  {
+   "seg": 9,
+   "w": "capitaines",
+   "start": 68.81,
+   "end": 69.31,
+   "v": true
+  },
+  {
+   "seg": 9,
+   "w": "sauvent",
+   "start": 69.31,
+   "end": 69.73,
+   "v": true
+  },
+  {
+   "seg": 9,
+   "w": "toujours",
+   "start": 69.73,
+   "end": 70.07,
+   "v": true
+  },
+  {
+   "seg": 9,
+   "w": "leurs",
+   "start": 70.07,
+   "end": 70.37,
+   "v": true
+  },
+  {
+   "seg": 9,
+   "w": "magots",
+   "start": 70.37,
+   "end": 70.75,
+   "v": true
+  },
+  {
+   "seg": 9,
+   "w": "avant",
+   "start": 70.75,
+   "end": 71.27,
+   "v": true
+  },
+  {
+   "seg": 9,
+   "w": "de",
+   "start": 71.27,
+   "end": 71.47,
+   "v": true
+  },
+  {
+   "seg": 9,
+   "w": "sauver",
+   "start": 71.47,
+   "end": 71.71,
+   "v": true
+  },
+  {
+   "seg": 9,
+   "w": "leurs",
+   "start": 71.71,
+   "end": 71.93,
+   "v": true
+  },
+  {
+   "seg": 9,
+   "w": "hommes.",
+   "start": 71.93,
+   "end": 72.23,
+   "v": true
+  },
+  {
+   "seg": 10,
+   "w": "Pyke",
+   "start": 72.96,
+   "end": 73.1,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "aurait",
+   "start": 73.1,
+   "end": 73.34,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "dû",
+   "start": 73.34,
+   "end": 73.48,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "mourir",
+   "start": 73.48,
+   "end": 73.9,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "dans",
+   "start": 73.9,
+   "end": 74.04,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "le",
+   "start": 74.04,
+   "end": 74.14,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "ventre",
+   "start": 74.14,
+   "end": 74.38,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "de",
+   "start": 74.38,
+   "end": 74.5,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "la",
+   "start": 74.5,
+   "end": 74.62,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "bête.",
+   "start": 74.62,
+   "end": 75.0,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "Et",
+   "start": 75.34,
+   "end": 75.5,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "pourtant…",
+   "start": 75.5,
+   "end": 76.02,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "il",
+   "start": 76.02,
+   "end": 76.5,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "est",
+   "start": 76.5,
+   "end": 76.6,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "revenu.",
+   "start": 76.6,
+   "end": 76.96,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "Plus",
+   "start": 77.48,
+   "end": 77.64,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "comme",
+   "start": 77.64,
+   "end": 77.82,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "un",
+   "start": 77.82,
+   "end": 77.98,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "homme,",
+   "start": 77.98,
+   "end": 78.26,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "mais",
+   "start": 78.26,
+   "end": 78.62,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "comme",
+   "start": 78.62,
+   "end": 78.8,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "un",
+   "start": 78.8,
+   "end": 78.92,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "spectre",
+   "start": 78.92,
+   "end": 79.34,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "de",
+   "start": 79.34,
+   "end": 79.5,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "vengeance.",
+   "start": 79.5,
+   "end": 80.1,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "Personne",
+   "start": 80.38,
+   "end": 80.82,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "ne",
+   "start": 80.82,
+   "end": 80.96,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "sait",
+   "start": 80.96,
+   "end": 81.08,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "comment.",
+   "start": 81.08,
+   "end": 81.44,
+   "v": false
+  },
+  {
+   "seg": 11,
+   "w": "J'ai",
+   "start": 82.1,
+   "end": 82.36,
+   "v": true
+  },
+  {
+   "seg": 11,
+   "w": "plongé",
+   "start": 82.36,
+   "end": 82.9,
+   "v": true
+  },
+  {
+   "seg": 11,
+   "w": "trop",
+   "start": 82.9,
+   "end": 83.7,
+   "v": true
+  },
+  {
+   "seg": 11,
+   "w": "profondément.",
+   "start": 83.7,
+   "end": 84.38,
+   "v": true
+  },
+  {
+   "seg": 11,
+   "w": "Une",
+   "start": 85.12,
+   "end": 85.32,
+   "v": true
+  },
+  {
+   "seg": 11,
+   "w": "partie",
+   "start": 85.32,
+   "end": 85.56,
+   "v": true
+  },
+  {
+   "seg": 11,
+   "w": "de",
+   "start": 85.56,
+   "end": 85.72,
+   "v": true
+  },
+  {
+   "seg": 11,
+   "w": "moi",
+   "start": 85.72,
+   "end": 85.88,
+   "v": true
+  },
+  {
+   "seg": 11,
+   "w": "flotte",
+   "start": 85.88,
+   "end": 86.22,
+   "v": true
+  },
+  {
+   "seg": 11,
+   "w": "encore",
+   "start": 86.22,
+   "end": 86.74,
+   "v": true
+  },
+  {
+   "seg": 11,
+   "w": "dans",
+   "start": 86.74,
+   "end": 87.5,
+   "v": true
+  },
+  {
+   "seg": 11,
+   "w": "les",
+   "start": 87.5,
+   "end": 87.72,
+   "v": true
+  },
+  {
+   "seg": 11,
+   "w": "abysses.",
+   "start": 87.72,
+   "end": 88.2,
+   "v": true
+  },
+  {
+   "seg": 12,
+   "w": "Depuis,",
+   "start": 88.92,
+   "end": 89.26,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "il",
+   "start": 89.26,
+   "end": 89.78,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "hante",
+   "start": 89.78,
+   "end": 90.0,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "les",
+   "start": 90.0,
+   "end": 90.18,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "ruelles",
+   "start": 90.18,
+   "end": 90.44,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "de",
+   "start": 90.44,
+   "end": 90.58,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "Bilgewater.",
+   "start": 90.58,
+   "end": 91.02,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "Il",
+   "start": 91.56,
+   "end": 91.66,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "commence",
+   "start": 91.66,
+   "end": 91.9,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "par",
+   "start": 91.9,
+   "end": 92.12,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "les",
+   "start": 92.12,
+   "end": 92.22,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "capitaines.",
+   "start": 92.22,
+   "end": 93.06,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "Puis",
+   "start": 93.06,
+   "end": 93.22,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "les",
+   "start": 93.22,
+   "end": 93.38,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "seconds,",
+   "start": 93.38,
+   "end": 94.04,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "les",
+   "start": 94.04,
+   "end": 94.14,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "banquiers,",
+   "start": 94.14,
+   "end": 94.82,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "les",
+   "start": 94.82,
+   "end": 94.94,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "marchands…",
+   "start": 94.94,
+   "end": 95.8,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "tous",
+   "start": 95.8,
+   "end": 96.02,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "ceux",
+   "start": 96.02,
+   "end": 96.22,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "qui",
+   "start": 96.22,
+   "end": 96.38,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "s'enrichissent",
+   "start": 96.38,
+   "end": 96.9,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "sur",
+   "start": 96.9,
+   "end": 97.08,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "le",
+   "start": 97.08,
+   "end": 97.24,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "dos",
+   "start": 97.24,
+   "end": 97.3,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "des",
+   "start": 97.3,
+   "end": 97.48,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "autres.",
+   "start": 97.48,
+   "end": 97.74,
+   "v": false
+  },
+  {
+   "seg": 13,
+   "w": "Les",
+   "start": 98.4,
+   "end": 98.62,
+   "v": true
+  },
+  {
+   "seg": 13,
+   "w": "hommes",
+   "start": 98.62,
+   "end": 98.92,
+   "v": true
+  },
+  {
+   "seg": 13,
+   "w": "riches",
+   "start": 98.92,
+   "end": 99.34,
+   "v": true
+  },
+  {
+   "seg": 13,
+   "w": "sont",
+   "start": 99.34,
+   "end": 99.66,
+   "v": true
+  },
+  {
+   "seg": 13,
+   "w": "des",
+   "start": 99.66,
+   "end": 99.86,
+   "v": true
+  },
+  {
+   "seg": 13,
+   "w": "menteurs.",
+   "start": 99.86,
+   "end": 100.78,
+   "v": true
+  },
+  {
+   "seg": 13,
+   "w": "Et",
+   "start": 101.22,
+   "end": 101.42,
+   "v": true
+  },
+  {
+   "seg": 13,
+   "w": "les",
+   "start": 101.42,
+   "end": 101.56,
+   "v": true
+  },
+  {
+   "seg": 13,
+   "w": "menteurs",
+   "start": 101.56,
+   "end": 102.32,
+   "v": true
+  },
+  {
+   "seg": 13,
+   "w": "méritent",
+   "start": 102.32,
+   "end": 103.42,
+   "v": true
+  },
+  {
+   "seg": 13,
+   "w": "de",
+   "start": 103.42,
+   "end": 103.74,
+   "v": true
+  },
+  {
+   "seg": 13,
+   "w": "mourir.",
+   "start": 103.74,
+   "end": 104.42,
+   "v": true
+  },
+  {
+   "seg": 14,
+   "w": "Chaque",
+   "start": 105.15,
+   "end": 105.39,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "victime",
+   "start": 105.39,
+   "end": 105.77,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "a",
+   "start": 105.77,
+   "end": 105.93,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "son",
+   "start": 105.93,
+   "end": 106.09,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "nom",
+   "start": 106.09,
+   "end": 106.27,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "sur",
+   "start": 106.27,
+   "end": 106.49,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "sa",
+   "start": 106.49,
+   "end": 106.63,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "liste.",
+   "start": 106.63,
+   "end": 106.95,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "Mais",
+   "start": 107.33,
+   "end": 107.49,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "la",
+   "start": 107.49,
+   "end": 107.61,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "liste",
+   "start": 107.61,
+   "end": 107.89,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "ne",
+   "start": 107.89,
+   "end": 108.03,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "finit",
+   "start": 108.03,
+   "end": 108.25,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "jamais.",
+   "start": 108.25,
+   "end": 108.59,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "Son",
+   "start": 109.07,
+   "end": 109.25,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "esprit",
+   "start": 109.25,
+   "end": 109.55,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "est",
+   "start": 109.55,
+   "end": 109.73,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "brisé,",
+   "start": 109.73,
+   "end": 110.01,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "et",
+   "start": 110.01,
+   "end": 110.47,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "il",
+   "start": 110.47,
+   "end": 110.59,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "voit",
+   "start": 110.59,
+   "end": 110.71,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "des",
+   "start": 110.71,
+   "end": 110.89,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "coupables",
+   "start": 110.89,
+   "end": 111.21,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "partout.",
+   "start": 111.21,
+   "end": 111.63,
+   "v": false
+  },
+  {
+   "seg": 15,
+   "w": "Mon",
+   "start": 112.29,
+   "end": 112.93,
+   "v": true
+  },
+  {
+   "seg": 15,
+   "w": "esprit",
+   "start": 112.93,
+   "end": 113.45,
+   "v": true
+  },
+  {
+   "seg": 15,
+   "w": "n'est",
+   "start": 113.45,
+   "end": 114.09,
+   "v": true
+  },
+  {
+   "seg": 15,
+   "w": "plus",
+   "start": 114.09,
+   "end": 114.29,
+   "v": true
+  },
+  {
+   "seg": 15,
+   "w": "seulement",
+   "start": 114.29,
+   "end": 114.63,
+   "v": true
+  },
+  {
+   "seg": 15,
+   "w": "à",
+   "start": 114.63,
+   "end": 114.85,
+   "v": true
+  },
+  {
+   "seg": 15,
+   "w": "moi",
+   "start": 114.85,
+   "end": 115.09,
+   "v": true
+  },
+  {
+   "seg": 15,
+   "w": "désormais.",
+   "start": 115.09,
+   "end": 115.25,
+   "v": true
+  },
+  {
+   "seg": 16,
+   "w": "Le",
+   "start": 115.85,
+   "end": 115.97,
+   "v": false
+  },
+  {
+   "seg": 16,
+   "w": "plus",
+   "start": 115.97,
+   "end": 116.11,
+   "v": false
+  },
+  {
+   "seg": 16,
+   "w": "troublant ?",
+   "start": 116.11,
+   "end": 116.55,
+   "v": false
+  },
+  {
+   "seg": 16,
+   "w": "Aucun",
+   "start": 116.61,
+   "end": 117.33,
+   "v": false
+  },
+  {
+   "seg": 16,
+   "w": "navire",
+   "start": 117.33,
+   "end": 117.69,
+   "v": false
+  },
+  {
+   "seg": 16,
+   "w": "nommé",
+   "start": 117.69,
+   "end": 117.99,
+   "v": false
+  },
+  {
+   "seg": 16,
+   "w": "la",
+   "start": 117.99,
+   "end": 118.15,
+   "v": false
+  },
+  {
+   "seg": 16,
+   "w": "Terreur",
+   "start": 118.15,
+   "end": 118.55,
+   "v": false
+  },
+  {
+   "seg": 16,
+   "w": "n'a",
+   "start": 118.55,
+   "end": 118.73,
+   "v": false
+  },
+  {
+   "seg": 16,
+   "w": "jamais",
+   "start": 118.73,
+   "end": 119.09,
+   "v": false
+  },
+  {
+   "seg": 16,
+   "w": "accosté",
+   "start": 119.09,
+   "end": 119.51,
+   "v": false
+  },
+  {
+   "seg": 16,
+   "w": "à",
+   "start": 119.51,
+   "end": 119.63,
+   "v": false
+  },
+  {
+   "seg": 16,
+   "w": "Bilgewater.",
+   "start": 119.63,
+   "end": 120.15,
+   "v": false
+  },
+  {
+   "seg": 16,
+   "w": "Ce",
+   "start": 120.69,
+   "end": 120.73,
+   "v": false
+  },
+  {
+   "seg": 16,
+   "w": "souvenir",
+   "start": 120.73,
+   "end": 121.01,
+   "v": false
+  },
+  {
+   "seg": 16,
+   "w": "est",
+   "start": 121.01,
+   "end": 121.23,
+   "v": false
+  },
+  {
+   "seg": 16,
+   "w": "peut-être",
+   "start": 121.23,
+   "end": 121.51,
+   "v": false
+  },
+  {
+   "seg": 16,
+   "w": "faux.",
+   "start": 121.51,
+   "end": 122.05,
+   "v": false
+  },
+  {
+   "seg": 16,
+   "w": "Et",
+   "start": 122.33,
+   "end": 122.45,
+   "v": false
+  },
+  {
+   "seg": 16,
+   "w": "pourtant,",
+   "start": 122.45,
+   "end": 123.33,
+   "v": false
+  },
+  {
+   "seg": 16,
+   "w": "Pyke",
+   "start": 123.33,
+   "end": 123.49,
+   "v": false
+  },
+  {
+   "seg": 16,
+   "w": "continue",
+   "start": 123.49,
+   "end": 124.03,
+   "v": false
+  },
+  {
+   "seg": 16,
+   "w": "de",
+   "start": 124.03,
+   "end": 124.19,
+   "v": false
+  },
+  {
+   "seg": 16,
+   "w": "tuer.",
+   "start": 124.19,
+   "end": 124.59,
+   "v": false
+  },
+  {
+   "seg": 17,
+   "w": "Tu",
+   "start": 125.25,
+   "end": 125.43,
+   "v": true
+  },
+  {
+   "seg": 17,
+   "w": "es",
+   "start": 125.43,
+   "end": 125.65,
+   "v": true
+  },
+  {
+   "seg": 17,
+   "w": "sur",
+   "start": 125.65,
+   "end": 125.91,
+   "v": true
+  },
+  {
+   "seg": 17,
+   "w": "ma",
+   "start": 125.91,
+   "end": 126.07,
+   "v": true
+  },
+  {
+   "seg": 17,
+   "w": "liste.",
+   "start": 126.07,
+   "end": 126.63,
+   "v": true
+  },
+  {
+   "seg": 17,
+   "w": "Mais",
+   "start": 127.49,
+   "end": 127.73,
+   "v": true
+  },
+  {
+   "seg": 17,
+   "w": "ton",
+   "start": 127.73,
+   "end": 128.15,
+   "v": true
+  },
+  {
+   "seg": 17,
+   "w": "nom",
+   "start": 128.15,
+   "end": 128.51,
+   "v": true
+  },
+  {
+   "seg": 17,
+   "w": "est",
+   "start": 128.51,
+   "end": 129.05,
+   "v": true
+  },
+  {
+   "seg": 17,
+   "w": "tout",
+   "start": 129.05,
+   "end": 129.31,
+   "v": true
+  },
+  {
+   "seg": 17,
+   "w": "à",
+   "start": 129.31,
+   "end": 129.43,
+   "v": true
+  },
+  {
+   "seg": 17,
+   "w": "la",
+   "start": 129.43,
+   "end": 129.61,
+   "v": true
+  },
+  {
+   "seg": 17,
+   "w": "fin.",
+   "start": 129.61,
+   "end": 129.79,
+   "v": true
+  },
+  {
+   "seg": 18,
+   "w": "Abonne-toi…",
+   "start": 130.51,
+   "end": 130.99,
+   "v": false
+  },
+  {
+   "seg": 18,
+   "w": "avant",
+   "start": 130.99,
+   "end": 131.77,
+   "v": false
+  },
+  {
+   "seg": 18,
+   "w": "que",
+   "start": 131.77,
+   "end": 131.97,
+   "v": false
+  },
+  {
+   "seg": 18,
+   "w": "ton",
+   "start": 131.97,
+   "end": 132.15,
+   "v": false
+  },
+  {
+   "seg": 18,
+   "w": "nom",
+   "start": 132.15,
+   "end": 132.33,
+   "v": false
+  },
+  {
+   "seg": 18,
+   "w": "soit",
+   "start": 132.33,
+   "end": 132.55,
+   "v": false
+  },
+  {
+   "seg": 18,
+   "w": "sur",
+   "start": 132.55,
+   "end": 132.71,
+   "v": false
+  },
+  {
+   "seg": 18,
+   "w": "la",
+   "start": 132.71,
+   "end": 132.87,
+   "v": false
+  },
+  {
+   "seg": 18,
+   "w": "liste.",
+   "start": 132.87,
+   "end": 133.27,
+   "v": false
+  }
+ ]
+}

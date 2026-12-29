@@ -1,0 +1,24 @@
+# Word timings for Pyke lore ep.2 (vidIQ transcription of eleven/pyke_lore_v4.mp3, names corrected:
+# Pike -> Pyke, jôle/geôle -> jaull; and of the user's Pyke voiceline file).
+from lore_words import parse
+NARR = """0.04 Pourquoi 0.32 Pyke 0.58 dit 0.82 ça ? 1.20 Parce 1.62 que 1.74 c'est 1.90 exactement 2.46 ce 2.80 qui 2.94 lui 3.04 est 3.18-3.78 arrivé. 4.08 Voici 4.34 l'histoire 4.62 de 4.84 Pyke, 5.54 l'Éventreur 6.04 des 6.24-6.70 abysses.
+7.30 Bilgewater. 8.18 Une 8.66 ville 8.82 de 8.98 pirates, 9.80 de 9.94 marchands… 10.34 et 11.04 de 11.22-11.60 sang. 12.08 Le 12.22 jeune 12.40 Pyke 12.66 grandit 13.16 sur 13.36 les 13.52 quais-abattoirs, 14.40 là 14.62 où 14.72 l'on 14.86 découpe 15.16 les 15.30 monstres 15.64 marins 16.00 ramenés 16.38 par 16.52 les 16.66-17.02 navires.
+17.60 Il 17.72 devient 17.98 le 18.16 meilleur 18.56 harponneur 19.06 du 19.24-19.56 port. 20.02 Et 20.14 la 20.24 prise 20.40 la 20.58 plus 20.68 précieuse, 21.30 c'est 21.62 le 21.74 poisson 22.06-22.56 jaull. 22.88 Dans 23.00 sa 23.20 gueule, 23.56 il 23.90 cache 24.10 des 24.30 poches 24.52 remplies 25.00 de 25.14 pierres 25.34 précieuses 25.80 que 26.18 les 26.28 marchands 26.60 paient 26.82 une 26.96-27.32 fortune.
+28.00 Un 28.10 jour, 28.70 un 28.82 équipage 29.26 l'engage 29.58 pour 29.84 chasser 30.14 un 30.34 jaull 30.52-31.30 gigantesque. 31.46 La 31.96 bête 32.16 jaillit 32.56 des 32.70 flots, 33.14 gueule 33.30 grande 33.60-34.10 ouverte. 34.22 Pyke 34.66 plonge 35.10 à 35.22 l'intérieur 35.50 pour 35.84 arracher 36.16 les 36.34-36.72 pierres…
+36.78 Et 37.36 les 37.48 mâchoires 37.82 se 38.04-38.50 referment. 38.58 Le 39.02 monstre 39.36 l'avale 39.70 tout 39.94-40.44 entier. 40.76 Pyke 40.94 est 41.14 encore 41.38 relié 41.72 au 41.82 navire 42.10 par 42.32 sa 42.50-42.78 corde. 42.80 Il 43.22 suffirait 43.60 de 43.72 le 43.80-44.30 remonter. 44.40 Mais 44.88 le 45.00 capitaine 45.40 a 45.56-45.74 peur… 45.76 et 46.44 il 46.52 coupe 46.70 la 46.88-47.15 corde.
+47.20 Personne 48.12 ne 48.22 plonge 48.48 pour 48.66 le 48.78-49.04 sauver. 49.06 Ils 49.64 repartent 50.08 avec 50.24 leur 50.42 butin 50.76 et 51.20 le 51.32 laissent 51.52 au 51.68 fond 51.82 de 51.96-52.36 l'océan.
+52.70 Pyke 52.84 aurait 53.08 dû 53.22 mourir 53.64 dans 53.78 le 53.88 ventre 54.12 de 54.24 la 54.36-54.74 bête. 55.08 Et 55.24 pourtant… 55.76 il 56.24 est 56.34-56.70 revenu. 57.22 Plus 57.38 comme 57.56 un 57.72 homme, 58.00 mais 58.36 comme 58.54 un 58.66 spectre 59.08 de 59.24-59.84 vengeance. 60.12 Personne 60.56 ne 60.70 sait 60.82-61.18 comment.
+61.58 Depuis, 61.92 il 62.44 hante 62.66 les 62.84 ruelles 63.10 de 63.24-63.68 Bilgewater. 64.22 Il 64.32 commence 64.56 par 64.78 les 64.88 capitaines. 65.72 Puis 65.88 les 66.04 seconds, 66.70 les 66.80 banquiers, 67.48 les 67.60 marchands… 68.46 tous 68.68 ceux 68.88 qui 69.04 s'enrichissent 69.56 sur 69.74 le 69.90 dos 69.96 des 70.14-70.40 autres.
+70.92 Chaque 71.16 victime 71.54 a 71.70 son 71.86 nom 72.04 sur 72.26 sa 72.40-72.72 liste. 73.10 Mais 73.26 la 73.38 liste 73.66 ne 73.80 finit 74.02-74.36 jamais. 74.84 Son 75.02 esprit 75.32 est 75.50 brisé, 75.78 et 76.24 il 76.36 voit 76.48 des 76.66 coupables 76.98-77.40 partout.
+78.00 Le 78.12 plus 78.26-78.70 troublant ? 78.76 Aucun 79.48 navire 79.84 nommé 80.14 la 80.30 Terreur 80.70 n'a 80.88 jamais 81.24 accosté 81.66 à 81.78-82.30 Bilgewater. 82.84 Ce 82.88 souvenir 83.16 est 83.38 peut-être 83.66-84.20 faux. 84.48 Et 84.60 pourtant, 85.48 Pyke 85.64 continue 86.18 de 86.34-86.74 tuer.
+87.14 Abonne-toi… 87.62 avant 88.40 que 88.60 ton 88.78 nom 88.96 soit 89.18 sur 89.34 la 89.50-89.90 liste."""
+VL = {
+ 'p1': (309.28, "309.40 Le 309.60 monde 310.10 m'a 310.60 regardé 311.12 me 311.32 noyer 311.70 et 312.68 n'a 312.84 rien 313.08-313.40 fait."),
+ 'p2': (24.20, "24.32 Je 24.54 suis 24.80 né 25.10 là 25.40 où 25.62 les 25.78 monstres 26.30-27.04 meurent."),
+ 'p3': (145.04, "145.16 L'équipage 145.86 de 146.02 la 146.14 Terreur 146.78 m'a 147.26 regardé 147.74 me 147.92 faire 148.22 engloutir 149.02 par 149.32 un 149.54-150.58 monstre."),
+ 'p4': (121.98, "122.10 Les 122.30 capitaines 122.80 sauvent 123.22 toujours 123.56 leurs 123.86 magots 124.24 avant 124.76 de 124.96 sauver 125.20 leurs 125.42-125.72 hommes."),
+ 'p5': (62.08, "62.20 J'ai 62.46 plongé 63.00 trop 63.80-64.48 profondément. 65.22 Une 65.42 partie 65.66 de 65.82 moi 65.98 flotte 66.32 encore 66.84 dans 67.60 les 67.82-68.30 abysses."),
+ 'p6': (268.58, "268.70 Les 268.92 hommes 269.22 riches 269.64 sont 269.96 des 270.16-271.08 menteurs. 271.52 Et 271.72 les 271.86 menteurs 272.62 méritent 273.72 de 274.04-274.72 mourir."),
+ 'p7': (83.02, "83.14 Mon 83.78 esprit 84.30 n'est 84.94 plus 85.14 seulement 85.48 à 85.70 moi 85.94-86.10 désormais."),
+ 'p8': (180.92, "181.04 Tu 181.22 es 181.44 sur 181.70 ma 181.86-182.42 liste. 183.28 Mais 183.52 ton 183.94 nom 184.30 est 184.84 tout 185.10 à 185.22 la 185.40-185.58 fin."),
+}
