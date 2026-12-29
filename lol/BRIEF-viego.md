@@ -2,7 +2,7 @@
 
 - **Type** : explainer de lore (série League of Legends, TikTok), ici l'OUVERTURE (hook).
 - **Format** : 9:16, 1080x1920, 30 fps. Durée de l'ouverture : ~8-10 s (proposé, à valider).
-- **Style** : « un peu chibi » (demande du 29/12). Planche `out/viego_chibi_BA.jpg` : B BD au marqueur chibi (recommandé) ou A grattage coloré chibi. Ancienne planche réaliste A-D : `out/viego_styles_ABCD.jpg` (abandonnée).
+- **Style** : chibi « comme Superior Iron Man » (29/12), compris comme la couverture « baby » de Skottie Young (Superior Iron Man #1, variante B) : énorme tête ronde ~1/2 du personnage, petit corps, grands yeux brillants, épée surdimensionnée. Planche `out/viego_baby.jpg` : roi vivant (skin de référence) / Roi Déchu, même pose (scène `src/canvas-core/viegoBaby.ts`). Avant : Planche `out/viego_chibi_BA.jpg` : B BD au marqueur chibi (recommandé) ou A grattage coloré chibi. Ancienne planche réaliste A-D : `out/viego_styles_ABCD.jpg` (abandonnée).
 - **Son** : (à valider) score sombre + voix off FR ; aucun son généré sans accord.
 - **Personnage** : Viego, skin de base : couronne de fer noir brisée à épines, lueur verte ; cheveux argentés ;
   peau cendrée, yeux vert émeraude lumineux ; armure camavorane noire, liseré argent, fissures vertes ;

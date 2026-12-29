@@ -1,7 +1,7 @@
 // VIEGO · opening. During the style pick, each beat-long shot is one candidate hand (look sheet):
 // the chibi board after the user's reference (B marker, A scratchboard). Once a hand is chosen, this becomes the film.
 import type { Film } from "./film";
-import { CHIBI_LOOKS } from "./viegoChibiLooks";
+import { BABY_LOOKS as CHIBI_LOOKS } from "./viegoBabyLooks";
 
 const FPS = 30, BPM = 60, BEAT = 30;
 const shots = CHIBI_LOOKS.map((l, i) => ({ id: l.id, start: i * BEAT, end: (i + 1) * BEAT, draw: l.draw }));

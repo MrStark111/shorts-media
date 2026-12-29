@@ -6,3 +6,4 @@ dist/
 voice/*.wav
 __pycache__/
 !out/viego_chibi_BA.jpg
+!out/viego_baby.jpg
