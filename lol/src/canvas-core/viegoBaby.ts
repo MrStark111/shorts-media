@@ -19,12 +19,12 @@ import { rng } from "./core";
 import { type Spec, W, H, TAU, path, lin, rad, flat, sum } from "./scratchKit";
 
 export type Variant = "alive" | "ruined";
-const fillP = (g: Ctx, pts: P[]) => { path(g, pts); g.fill(); };
-const mir = (pts: P[], cx = 520): P[] => pts.map(([x, y]) => [2 * cx - x, y] as P);
+export const fillP = (g: Ctx, pts: P[]) => { path(g, pts); g.fill(); };
+export const mir = (pts: P[], cx = 520): P[] => pts.map(([x, y]) => [2 * cx - x, y] as P);
 export const line = (c: Ctx, pts: P[]) => { c.beginPath(); pts.forEach(([x, y], i) => (i ? c.lineTo(x, y) : c.moveTo(x, y))); c.stroke(); };
-const band = (pts: P[], w0: number, w1: number): P[] => { const L: P[] = [], R: P[] = [], n = pts.length; pts.forEach((p, i) => { const q = pts[Math.min(n - 1, i + 1)], o = pts[Math.max(0, i - 1)], dx = q[0] - o[0], dy = q[1] - o[1], l = Math.hypot(dx, dy) || 1, w = (w0 + (w1 - w0) * (i / (n - 1))) / 2; L.push([p[0] - (dy / l) * w, p[1] + (dx / l) * w]); R.push([p[0] + (dy / l) * w, p[1] - (dx / l) * w]); }); return [...L, ...R.reverse()]; };
-const curve = (a: P, b: P, c2: P, d: P, n = 16): P[] => Array.from({ length: n + 1 }, (_, i) => { const t = i / n, u = 1 - t; return [u * u * u * a[0] + 3 * u * u * t * b[0] + 3 * u * t * t * c2[0] + t * t * t * d[0], u * u * u * a[1] + 3 * u * u * t * b[1] + 3 * u * t * t * c2[1] + t * t * t * d[1]] as P; });
-const ell = (cx: number, cy: number, rx: number, ry: number, n = 48, squash = 0): P[] => Array.from({ length: n }, (_, i) => { const a = (i / n) * TAU, s = Math.sin(a); return [cx + Math.cos(a) * rx * (s > 0 ? 1 - squash * s * s : 1), cy + s * ry] as P; });
+export const band = (pts: P[], w0: number, w1: number): P[] => { const L: P[] = [], R: P[] = [], n = pts.length; pts.forEach((p, i) => { const q = pts[Math.min(n - 1, i + 1)], o = pts[Math.max(0, i - 1)], dx = q[0] - o[0], dy = q[1] - o[1], l = Math.hypot(dx, dy) || 1, w = (w0 + (w1 - w0) * (i / (n - 1))) / 2; L.push([p[0] - (dy / l) * w, p[1] + (dx / l) * w]); R.push([p[0] + (dy / l) * w, p[1] - (dx / l) * w]); }); return [...L, ...R.reverse()]; };
+export const curve = (a: P, b: P, c2: P, d: P, n = 16): P[] => Array.from({ length: n + 1 }, (_, i) => { const t = i / n, u = 1 - t; return [u * u * u * a[0] + 3 * u * u * t * b[0] + 3 * u * t * t * c2[0] + t * t * t * d[0], u * u * u * a[1] + 3 * u * u * t * b[1] + 3 * u * t * t * c2[1] + t * t * t * d[1]] as P; });
+export const ell = (cx: number, cy: number, rx: number, ry: number, n = 48, squash = 0): P[] => Array.from({ length: n }, (_, i) => { const a = (i / n) * TAU, s = Math.sin(a); return [cx + Math.cos(a) * rx * (s > 0 ? 1 - squash * s * s : 1), cy + s * ry] as P; });
 
 // ---------------------------------------------------------------- the head: half the figure
 export const HC: P = [520, 850];
@@ -32,16 +32,16 @@ export const FACE: P[] = ell(520, 860, 218, 196, 64, 0.12); // round, the cheeks
 export const EAR_L: P[] = ell(300, 880, 30, 40, 20), EAR_R: P[] = ell(740, 880, 30, 40, 20);
 export const EYE_L: P = [432, 886], EYE_R: P = [608, 886];
 // hair masses per variant
-const tufts = (cx: number, cy: number, r0: number, r1: number, a0: number, a1: number, n: number, seed: number, sw = 0.06): P[] => { const r = rng(seed), out: P[] = []; for (let i = 0; i <= n; i++) { const a = a0 + (i / n) * (a1 - a0), rr = i % 2 ? r0 + r() * 12 : r1 + r() * 22; out.push([cx + Math.cos(a + (i % 2 ? 0 : sw)) * rr, cy + Math.sin(a + (i % 2 ? 0 : sw)) * rr * 0.94]); } return out; };
-const HAIR_BACK_RUINED: P[] = [[270, 1050], [262, 930], [272, 820], ...tufts(520, 840, 268, 318, Math.PI * 1.06, Math.PI * 1.94, 14, 21), [772, 820], [782, 930], [774, 1050], [752, 1130], [730, 1060], [706, 1140], [682, 1066], [360, 1066], [334, 1140], [310, 1060], [288, 1130]];
-const BANGS_RUINED: P[] = [[296, 860], [300, 740], [360, 660], [520, 624], [680, 660], [744, 740], [748, 860], [712, 820], [684, 742], [640, 830], [604, 752], [556, 846], [520, 760], [474, 836], [438, 752], [394, 830], [356, 752], [326, 840]];
+export const tufts = (cx: number, cy: number, r0: number, r1: number, a0: number, a1: number, n: number, seed: number, sw = 0.06): P[] => { const r = rng(seed), out: P[] = []; for (let i = 0; i <= n; i++) { const a = a0 + (i / n) * (a1 - a0), rr = i % 2 ? r0 + r() * 12 : r1 + r() * 22; out.push([cx + Math.cos(a + (i % 2 ? 0 : sw)) * rr, cy + Math.sin(a + (i % 2 ? 0 : sw)) * rr * 0.94]); } return out; };
+export const HAIR_BACK_RUINED: P[] = [[270, 1050], [262, 930], [272, 820], ...tufts(520, 840, 268, 318, Math.PI * 1.06, Math.PI * 1.94, 14, 21), [772, 820], [782, 930], [774, 1050], [752, 1130], [730, 1060], [706, 1140], [682, 1066], [360, 1066], [334, 1140], [310, 1060], [288, 1130]];
+export const BANGS_RUINED: P[] = [[296, 860], [300, 740], [360, 660], [520, 624], [680, 660], [744, 740], [748, 860], [712, 820], [684, 742], [640, 830], [604, 752], [556, 846], [520, 760], [474, 836], [438, 752], [394, 830], [356, 752], [326, 840]];
 // wavy chestnut hair: soft scallops, curls falling over the ears to the jaw
-const scallop = (pts: P[], depth: number): P[] => { const out: P[] = []; for (let i = 0; i < pts.length - 1; i++) { const a = pts[i], b = pts[i + 1], mx = (a[0] + b[0]) / 2, my = (a[1] + b[1]) / 2, dx = b[0] - a[0], dy = b[1] - a[1], l = Math.hypot(dx, dy) || 1; out.push(a, [mx + (dy / l) * depth, my - (dx / l) * depth]); } out.push(pts[pts.length - 1]); return out; };
-const HAIR_BACK_ALIVE: P[] = scallop([[276, 1040], [262, 930], [270, 800], [320, 690], [420, 616], [520, 596], [620, 616], [720, 690], [770, 800], [778, 930], [764, 1040], [720, 1090], [680, 1030], [360, 1030], [320, 1090], [276, 1040]], 18);
-const BANGS_ALIVE: P[] = scallop([[300, 880], [302, 760], [350, 676], [450, 636], [560, 632], [670, 668], [740, 750], [744, 880], [716, 830], [700, 760], [660, 800], [632, 730], [588, 776], [548, 716], [500, 772], [448, 722], [410, 790], [372, 742], [342, 830], [300, 880]], 12);
+export const scallop = (pts: P[], depth: number): P[] => { const out: P[] = []; for (let i = 0; i < pts.length - 1; i++) { const a = pts[i], b = pts[i + 1], mx = (a[0] + b[0]) / 2, my = (a[1] + b[1]) / 2, dx = b[0] - a[0], dy = b[1] - a[1], l = Math.hypot(dx, dy) || 1; out.push(a, [mx + (dy / l) * depth, my - (dx / l) * depth]); } out.push(pts[pts.length - 1]); return out; };
+export const HAIR_BACK_ALIVE: P[] = scallop([[276, 1040], [262, 930], [270, 800], [320, 690], [420, 616], [520, 596], [620, 616], [720, 690], [770, 800], [778, 930], [764, 1040], [720, 1090], [680, 1030], [360, 1030], [320, 1090], [276, 1040]], 18);
+export const BANGS_ALIVE: P[] = scallop([[300, 880], [302, 760], [350, 676], [450, 636], [560, 632], [670, 668], [740, 750], [744, 880], [716, 830], [700, 760], [660, 800], [632, 730], [588, 776], [548, 716], [500, 772], [448, 722], [410, 790], [372, 742], [342, 830], [300, 880]], 12);
 // crowns
-const PRONGS: P[][] = [[400, 560, 12], [460, 510, 14], [520, 462, 17], [580, 510, 14], [640, 560, 12]].map(([x, y, w]) => { const base: P = [520 + (x - 520) * 0.8, 650 - Math.abs(x - 520) * 0.25], mid: P = [(base[0] + x) / 2 + (x - 520) * 0.08, (base[1] + y) / 2]; return [[base[0] - w, base[1]], [mid[0] - w * 0.5, mid[1]], [x, y], [mid[0] + w * 0.5, mid[1]], [base[0] + w, base[1]]] as P[]; });
-const GOLD_CROWN: P[] = [[388, 664], [400, 600], [424, 640], [452, 566], [482, 630], [520, 520], [558, 630], [588, 566], [616, 640], [640, 600], [652, 664], [600, 652], [520, 646], [440, 652]];
+export const PRONGS: P[][] = [[400, 560, 12], [460, 510, 14], [520, 462, 17], [580, 510, 14], [640, 560, 12]].map(([x, y, w]) => { const base: P = [520 + (x - 520) * 0.8, 650 - Math.abs(x - 520) * 0.25], mid: P = [(base[0] + x) / 2 + (x - 520) * 0.08, (base[1] + y) / 2]; return [[base[0] - w, base[1]], [mid[0] - w * 0.5, mid[1]], [x, y], [mid[0] + w * 0.5, mid[1]], [base[0] + w, base[1]]] as P[]; });
+export const GOLD_CROWN: P[] = [[388, 664], [400, 600], [424, 640], [452, 566], [482, 630], [520, 520], [558, 630], [588, 566], [616, 640], [640, 600], [652, 664], [600, 652], [520, 646], [440, 652]];
 
 // ---------------------------------------------------------------- the stubby body
 export const TORSO: P[] = [[388, 1060], [652, 1060], [690, 1160], [700, 1330], [680, 1470], [360, 1470], [340, 1330], [350, 1160]];
@@ -68,7 +68,7 @@ export const BROOCH: P[] = [[502, 1110], [538, 1110], [552, 1140], [520, 1176], 
 
 // ---------------------------------------------------------------- the Blade, vertical, point down, taller than he is
 export const SX = 816;
-const sym = (half: P[]): P[] => [...half, ...half.slice().reverse().map(([x, y]) => [2 * SX - x, y] as P)];
+export const sym = (half: P[]): P[] => [...half, ...half.slice().reverse().map(([x, y]) => [2 * SX - x, y] as P)];
 export const POMMEL: P[] = sym([[SX, 660], [SX - 30, 668], [SX - 62, 650], [SX - 70, 676], [SX - 40, 700], [SX - 16, 700]]);
 export const GRIP: P[] = [[SX - 15, 698], [SX + 15, 698], [SX + 16, 1000], [SX - 16, 1000]];
 export const GUARD: P[] = sym([[SX, 996], [SX - 40, 1000], [SX - 96, 990], [SX - 140, 968], [SX - 166, 1000], [SX - 150, 1060], [SX - 120, 1100], [SX - 110, 1058], [SX - 70, 1040], [SX - 30, 1046], [SX - 26, 1070]]);
@@ -79,7 +79,7 @@ export const FULLER: P[] = [[SX - 8, 1150], [SX + 8, 1150], [SX + 8, 1640], [SX,
 // ---------------------------------------------------------------- worlds
 export const TENDRILS: P[][] = [band(curve([380, 1320], [260, 1300], [140, 1180], [120, 1010], 20), 44, 2), band(curve([680, 1360], [900, 1380], [980, 1240], [1000, 1080], 20), 40, 2), band(curve([700, 1560], [860, 1600], [950, 1680], [1040, 1620], 20), 36, 2), band(curve([360, 1560], [280, 1640], [220, 1600], [170, 1660], 20), 30, 2)];
 export const THORNS: P[][] = [[140, 1180, -1], [200, 1270, 1], [900, 1380, 1], [975, 1250, -1], [880, 1610, 1], [960, 1660, -1]].map(([x, y, s]) => [[x - 10, y], [x + s * 24, y - 30], [x + 10, y]] as P[]);
-const shard = (cx: number, cy: number, r0: number, seed: number): P[] => { const r = rng(seed), n = 9; return Array.from({ length: n }, (_, i) => { const a = (i / n) * TAU + r() * 0.3, rr = r0 * (i % 2 ? 0.55 + r() * 0.25 : 0.9 + r() * 0.35); return [cx + Math.cos(a) * rr * 1.2, cy + Math.sin(a) * rr * 0.8] as P; }); };
+export const shard = (cx: number, cy: number, r0: number, seed: number): P[] => { const r = rng(seed), n = 9; return Array.from({ length: n }, (_, i) => { const a = (i / n) * TAU + r() * 0.3, rr = r0 * (i % 2 ? 0.55 + r() * 0.25 : 0.9 + r() * 0.35); return [cx + Math.cos(a) * rr * 1.2, cy + Math.sin(a) * rr * 0.8] as P; }); };
 export const ROCKS: P[][] = [shard(110, 520, 80, 1), shard(990, 470, 70, 2), shard(150, 760, 30, 3), shard(1000, 760, 30, 4), shard(90, 1390, 36, 5)];
 export const GROUND: P[] = [[0, 1700], [180, 1684], [360, 1716], [540, 1704], [740, 1716], [900, 1692], [1080, 1704], [1080, 1920], [0, 1920]];
 // the palace: a tall arched window full of evening light behind him, a floor of polished stone

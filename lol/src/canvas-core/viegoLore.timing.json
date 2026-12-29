@@ -1,0 +1,2534 @@
+{
+ "duration": 136.63,
+ "segs": [
+  {
+   "i": 0,
+   "kind": "v",
+   "ref": "v1",
+   "scene": "hook",
+   "start": 0.3,
+   "end": 4.75,
+   "text": "Les morts ne connaîtront pas la paix tant que je n'aurai pas retrouvé ma moitié."
+  },
+  {
+   "i": 1,
+   "kind": "n",
+   "ref": 0,
+   "scene": "title",
+   "start": 5.17,
+   "end": 14.65,
+   "text": "Ça, c'est le roi déchu, le monstre qui a créé la brume noire, et pourtant, il parle de sa femme. Pourquoi ? Voici l'histoire de Viego."
+  },
+  {
+   "i": 2,
+   "kind": "n",
+   "ref": 1,
+   "scene": "camavor",
+   "start": 14.97,
+   "end": 20.41,
+   "text": "Il y a plus de mille ans, Viego n'est que le deuxième fils du roi de Camavor. Il n'était pas censé régner."
+  },
+  {
+   "i": 3,
+   "kind": "n",
+   "ref": 2,
+   "scene": "crown",
+   "start": 20.73,
+   "end": 24.71,
+   "text": "Mais son père, puis son frère, meurent… et la couronne lui tombe dessus."
+  },
+  {
+   "i": 4,
+   "kind": "v",
+   "ref": "v2",
+   "scene": "crown",
+   "start": 25.13,
+   "end": 27.23,
+   "text": "Une couronne perdue depuis longtemps."
+  },
+  {
+   "i": 5,
+   "kind": "n",
+   "ref": 3,
+   "scene": "isolde",
+   "start": 27.65,
+   "end": 36.71,
+   "text": "Jeune roi capricieux, il se moque de son royaume. Jusqu'au jour où il rencontre Isolde, une simple couturière. Il l'épouse, contre l'avis de toute la cour."
+  },
+  {
+   "i": 6,
+   "kind": "v",
+   "ref": "v3",
+   "scene": "isolde",
+   "start": 37.13,
+   "end": 41.48,
+   "text": "Ses yeux reflétaient un monde sans ma cruauté."
+  },
+  {
+   "i": 7,
+   "kind": "n",
+   "ref": 4,
+   "scene": "poison",
+   "start": 41.9,
+   "end": 49.34,
+   "text": "Mais un jour, un assassin frappe. Kalista, sa nièce, dévie la lame… qui effleure Isolde. La lame était empoisonnée."
+  },
+  {
+   "i": 8,
+   "kind": "n",
+   "ref": 5,
+   "scene": "bed",
+   "start": 49.66,
+   "end": 55.3,
+   "text": "Viego devient obsédé. Il vide le trésor, fait venir tous les guérisseurs… et abandonne son peuple."
+  },
+  {
+   "i": 9,
+   "kind": "v",
+   "ref": "v4",
+   "scene": "bed",
+   "start": 55.72,
+   "end": 67.42,
+   "text": "Aucun prix n'est trop lourd, aucune atrocité impossible. Pour elle, je ferai n'importe quoi."
+  },
+  {
+   "i": 10,
+   "kind": "n",
+   "ref": 6,
+   "scene": "kalista",
+   "start": 67.84,
+   "end": 73.32,
+   "text": "Kalista part chercher les Îles Bénies et leurs Eaux de Vie. Trop tard. Isolde meurt."
+  },
+  {
+   "i": 11,
+   "kind": "n",
+   "ref": 7,
+   "scene": "invade",
+   "start": 73.64,
+   "end": 80.42,
+   "text": "Fou de douleur, Viego refuse de l'enterrer. Il envahit les Îles avec son armée… et plonge le corps d'Isolde dans les Eaux."
+  },
+  {
+   "i": 12,
+   "kind": "n",
+   "ref": 8,
+   "scene": "stab",
+   "start": 80.74,
+   "end": 87.12,
+   "text": "Isolde revient à la vie. Mais en voyant ce qu'il est devenu, elle prend l'épée de Viego… et la lui plante dans le cœur."
+  },
+  {
+   "i": 13,
+   "kind": "v",
+   "ref": "v5",
+   "scene": "stab",
+   "start": 87.54,
+   "end": 90.34,
+   "text": "Isolde ! Pourquoi ?"
+  },
+  {
+   "i": 14,
+   "kind": "n",
+   "ref": 9,
+   "scene": "ruin",
+   "start": 90.76,
+   "end": 99.04,
+   "text": "La magie explose. C'est la Ruine. La Brume Noire engloutit les Îles, qui deviennent les Îles Obscures. Et Viego devient le Roi Déchu."
+  },
+  {
+   "i": 15,
+   "kind": "v",
+   "ref": "v6",
+   "scene": "ruin",
+   "start": 99.46,
+   "end": 105.01,
+   "text": "La brume va tout avaler. Ma victoire n'est qu'une question de temps !"
+  },
+  {
+   "i": 16,
+   "kind": "n",
+   "ref": 10,
+   "scene": "thresh",
+   "start": 105.43,
+   "end": 112.41,
+   "text": "Mille ans plus tard, Thresh le réveille. Viego lâche la Brume sur Runeterra, avec un seul but : retrouver l'âme d'Isolde."
+  },
+  {
+   "i": 17,
+   "kind": "v",
+   "ref": "v7",
+   "scene": "thresh",
+   "start": 112.83,
+   "end": 117.03,
+   "text": "Non, elle est toujours dans ce monde. Je le sens."
+  },
+  {
+   "i": 18,
+   "kind": "n",
+   "ref": 11,
+   "scene": "soul",
+   "start": 117.45,
+   "end": 123.85,
+   "text": "Les Sentinelles de la Lumière finissent par l'arrêter. L'âme d'Isolde est enfin libérée… et elle s'en va, sans lui."
+  },
+  {
+   "i": 19,
+   "kind": "v",
+   "ref": "v8",
+   "scene": "alone",
+   "start": 124.27,
+   "end": 132.67,
+   "text": "Isolde était toute ma vie. Viego est mort en même temps qu'elle. Et depuis, le Roi Déchu le remplace."
+  },
+  {
+   "i": 20,
+   "kind": "n",
+   "ref": 12,
+   "scene": "end",
+   "start": 133.09,
+   "end": 134.71,
+   "text": "Abonne-toi pour le prochain lore !"
+  }
+ ],
+ "words": [
+  {
+   "seg": 0,
+   "w": "Les",
+   "start": 0.54,
+   "end": 0.82,
+   "v": true
+  },
+  {
+   "seg": 0,
+   "w": "morts",
+   "start": 0.82,
+   "end": 1.06,
+   "v": true
+  },
+  {
+   "seg": 0,
+   "w": "ne",
+   "start": 1.06,
+   "end": 1.2,
+   "v": true
+  },
+  {
+   "seg": 0,
+   "w": "connaîtront",
+   "start": 1.2,
+   "end": 1.62,
+   "v": true
+  },
+  {
+   "seg": 0,
+   "w": "pas",
+   "start": 1.62,
+   "end": 1.8,
+   "v": true
+  },
+  {
+   "seg": 0,
+   "w": "la",
+   "start": 1.8,
+   "end": 1.96,
+   "v": true
+  },
+  {
+   "seg": 0,
+   "w": "paix",
+   "start": 1.96,
+   "end": 2.2,
+   "v": true
+  },
+  {
+   "seg": 0,
+   "w": "tant",
+   "start": 2.2,
+   "end": 2.38,
+   "v": true
+  },
+  {
+   "seg": 0,
+   "w": "que",
+   "start": 2.38,
+   "end": 2.54,
+   "v": true
+  },
+  {
+   "seg": 0,
+   "w": "je",
+   "start": 2.54,
+   "end": 2.62,
+   "v": true
+  },
+  {
+   "seg": 0,
+   "w": "n'aurai",
+   "start": 2.62,
+   "end": 2.84,
+   "v": true
+  },
+  {
+   "seg": 0,
+   "w": "pas",
+   "start": 2.84,
+   "end": 3.0,
+   "v": true
+  },
+  {
+   "seg": 0,
+   "w": "retrouvé",
+   "start": 3.0,
+   "end": 3.5,
+   "v": true
+  },
+  {
+   "seg": 0,
+   "w": "ma",
+   "start": 3.5,
+   "end": 3.68,
+   "v": true
+  },
+  {
+   "seg": 0,
+   "w": "moitié.",
+   "start": 3.68,
+   "end": 4.42,
+   "v": true
+  },
+  {
+   "seg": 1,
+   "w": "Ça,",
+   "start": 5.25,
+   "end": 5.69,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "c'est",
+   "start": 5.69,
+   "end": 6.03,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "le",
+   "start": 6.03,
+   "end": 6.19,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "roi",
+   "start": 6.19,
+   "end": 6.41,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "déchu,",
+   "start": 6.41,
+   "end": 7.25,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "le",
+   "start": 7.25,
+   "end": 7.57,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "monstre",
+   "start": 7.57,
+   "end": 7.93,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "qui",
+   "start": 7.93,
+   "end": 8.11,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "a",
+   "start": 8.11,
+   "end": 8.21,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "créé",
+   "start": 8.21,
+   "end": 8.45,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "la",
+   "start": 8.45,
+   "end": 8.63,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "brume",
+   "start": 8.63,
+   "end": 8.85,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "noire,",
+   "start": 8.85,
+   "end": 9.29,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "et",
+   "start": 9.29,
+   "end": 9.65,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "pourtant,",
+   "start": 9.65,
+   "end": 10.01,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "il",
+   "start": 10.01,
+   "end": 10.55,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "parle",
+   "start": 10.55,
+   "end": 10.81,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "de",
+   "start": 10.81,
+   "end": 10.95,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "sa",
+   "start": 10.95,
+   "end": 11.11,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "femme.",
+   "start": 11.11,
+   "end": 11.73,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "Pourquoi ?",
+   "start": 11.73,
+   "end": 12.55,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "Voici",
+   "start": 12.95,
+   "end": 13.33,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "l'histoire",
+   "start": 13.33,
+   "end": 13.71,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "de",
+   "start": 13.71,
+   "end": 13.95,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "Viego.",
+   "start": 13.95,
+   "end": 14.53,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "Il",
+   "start": 15.05,
+   "end": 15.21,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "y",
+   "start": 15.21,
+   "end": 15.31,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "a",
+   "start": 15.31,
+   "end": 15.35,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "plus",
+   "start": 15.35,
+   "end": 15.53,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "de",
+   "start": 15.53,
+   "end": 15.69,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "mille",
+   "start": 15.69,
+   "end": 16.01,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "ans,",
+   "start": 16.01,
+   "end": 16.35,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "Viego",
+   "start": 16.35,
+   "end": 16.69,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "n'est",
+   "start": 16.69,
+   "end": 16.87,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "que",
+   "start": 16.87,
+   "end": 16.97,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "le",
+   "start": 16.97,
+   "end": 17.13,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "deuxième",
+   "start": 17.13,
+   "end": 17.41,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "fils",
+   "start": 17.41,
+   "end": 17.71,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "du",
+   "start": 17.71,
+   "end": 17.91,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "roi",
+   "start": 17.91,
+   "end": 18.05,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "de",
+   "start": 18.05,
+   "end": 18.21,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "Camavor.",
+   "start": 18.21,
+   "end": 18.85,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "Il",
+   "start": 18.85,
+   "end": 19.23,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "n'était",
+   "start": 19.23,
+   "end": 19.45,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "pas",
+   "start": 19.45,
+   "end": 19.63,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "censé",
+   "start": 19.63,
+   "end": 19.91,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "régner.",
+   "start": 19.91,
+   "end": 20.29,
+   "v": false
+  },
+  {
+   "seg": 3,
+   "w": "Mais",
+   "start": 20.81,
+   "end": 20.95,
+   "v": false
+  },
+  {
+   "seg": 3,
+   "w": "son",
+   "start": 20.95,
+   "end": 21.11,
+   "v": false
+  },
+  {
+   "seg": 3,
+   "w": "père,",
+   "start": 21.11,
+   "end": 21.71,
+   "v": false
+  },
+  {
+   "seg": 3,
+   "w": "puis",
+   "start": 21.71,
+   "end": 21.85,
+   "v": false
+  },
+  {
+   "seg": 3,
+   "w": "son",
+   "start": 21.85,
+   "end": 22.03,
+   "v": false
+  },
+  {
+   "seg": 3,
+   "w": "frère,",
+   "start": 22.03,
+   "end": 22.71,
+   "v": false
+  },
+  {
+   "seg": 3,
+   "w": "meurent…",
+   "start": 22.71,
+   "end": 23.13,
+   "v": false
+  },
+  {
+   "seg": 3,
+   "w": "et",
+   "start": 23.13,
+   "end": 23.55,
+   "v": false
+  },
+  {
+   "seg": 3,
+   "w": "la",
+   "start": 23.55,
+   "end": 23.67,
+   "v": false
+  },
+  {
+   "seg": 3,
+   "w": "couronne",
+   "start": 23.67,
+   "end": 23.97,
+   "v": false
+  },
+  {
+   "seg": 3,
+   "w": "lui",
+   "start": 23.97,
+   "end": 24.13,
+   "v": false
+  },
+  {
+   "seg": 3,
+   "w": "tombe",
+   "start": 24.13,
+   "end": 24.31,
+   "v": false
+  },
+  {
+   "seg": 3,
+   "w": "dessus.",
+   "start": 24.31,
+   "end": 24.59,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "Une",
+   "start": 25.29,
+   "end": 25.47,
+   "v": true
+  },
+  {
+   "seg": 4,
+   "w": "couronne",
+   "start": 25.47,
+   "end": 25.93,
+   "v": true
+  },
+  {
+   "seg": 4,
+   "w": "perdue",
+   "start": 25.93,
+   "end": 26.31,
+   "v": true
+  },
+  {
+   "seg": 4,
+   "w": "depuis",
+   "start": 26.31,
+   "end": 26.57,
+   "v": true
+  },
+  {
+   "seg": 4,
+   "w": "longtemps.",
+   "start": 26.57,
+   "end": 26.95,
+   "v": true
+  },
+  {
+   "seg": 5,
+   "w": "Jeune",
+   "start": 27.73,
+   "end": 27.97,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "roi",
+   "start": 27.97,
+   "end": 28.13,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "capricieux,",
+   "start": 28.13,
+   "end": 29.03,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "il",
+   "start": 29.03,
+   "end": 29.17,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "se",
+   "start": 29.17,
+   "end": 29.35,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "moque",
+   "start": 29.35,
+   "end": 29.57,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "de",
+   "start": 29.57,
+   "end": 29.73,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "son",
+   "start": 29.73,
+   "end": 29.85,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "royaume.",
+   "start": 29.85,
+   "end": 30.27,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "Jusqu'au",
+   "start": 30.27,
+   "end": 31.13,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "jour",
+   "start": 31.13,
+   "end": 31.27,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "où",
+   "start": 31.27,
+   "end": 31.45,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "il",
+   "start": 31.45,
+   "end": 31.53,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "rencontre",
+   "start": 31.53,
+   "end": 31.95,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "Isolde,",
+   "start": 31.95,
+   "end": 32.57,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "une",
+   "start": 32.57,
+   "end": 32.81,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "simple",
+   "start": 32.81,
+   "end": 33.15,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "couturière.",
+   "start": 33.15,
+   "end": 33.77,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "Il",
+   "start": 34.23,
+   "end": 34.37,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "l'épouse,",
+   "start": 34.37,
+   "end": 34.81,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "contre",
+   "start": 34.81,
+   "end": 35.21,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "l'avis",
+   "start": 35.21,
+   "end": 35.47,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "de",
+   "start": 35.47,
+   "end": 35.59,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "toute",
+   "start": 35.59,
+   "end": 35.97,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "la",
+   "start": 35.97,
+   "end": 36.13,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "cour.",
+   "start": 36.13,
+   "end": 36.59,
+   "v": false
+  },
+  {
+   "seg": 6,
+   "w": "Ses",
+   "start": 37.34,
+   "end": 37.76,
+   "v": true
+  },
+  {
+   "seg": 6,
+   "w": "yeux",
+   "start": 37.76,
+   "end": 38.1,
+   "v": true
+  },
+  {
+   "seg": 6,
+   "w": "reflétaient",
+   "start": 38.1,
+   "end": 38.58,
+   "v": true
+  },
+  {
+   "seg": 6,
+   "w": "un",
+   "start": 38.58,
+   "end": 38.8,
+   "v": true
+  },
+  {
+   "seg": 6,
+   "w": "monde",
+   "start": 38.8,
+   "end": 39.14,
+   "v": true
+  },
+  {
+   "seg": 6,
+   "w": "sans",
+   "start": 39.14,
+   "end": 40.2,
+   "v": true
+  },
+  {
+   "seg": 6,
+   "w": "ma",
+   "start": 40.2,
+   "end": 40.46,
+   "v": true
+  },
+  {
+   "seg": 6,
+   "w": "cruauté.",
+   "start": 40.46,
+   "end": 41.12,
+   "v": true
+  },
+  {
+   "seg": 7,
+   "w": "Mais",
+   "start": 41.98,
+   "end": 42.14,
+   "v": false
+  },
+  {
+   "seg": 7,
+   "w": "un",
+   "start": 42.14,
+   "end": 42.26,
+   "v": false
+  },
+  {
+   "seg": 7,
+   "w": "jour,",
+   "start": 42.26,
+   "end": 42.64,
+   "v": false
+  },
+  {
+   "seg": 7,
+   "w": "un",
+   "start": 42.64,
+   "end": 42.92,
+   "v": false
+  },
+  {
+   "seg": 7,
+   "w": "assassin",
+   "start": 42.92,
+   "end": 43.18,
+   "v": false
+  },
+  {
+   "seg": 7,
+   "w": "frappe.",
+   "start": 43.18,
+   "end": 43.94,
+   "v": false
+  },
+  {
+   "seg": 7,
+   "w": "Kalista,",
+   "start": 44.24,
+   "end": 44.86,
+   "v": false
+  },
+  {
+   "seg": 7,
+   "w": "sa",
+   "start": 44.86,
+   "end": 45.1,
+   "v": false
+  },
+  {
+   "seg": 7,
+   "w": "nièce,",
+   "start": 45.1,
+   "end": 45.56,
+   "v": false
+  },
+  {
+   "seg": 7,
+   "w": "dévie",
+   "start": 45.56,
+   "end": 45.72,
+   "v": false
+  },
+  {
+   "seg": 7,
+   "w": "la",
+   "start": 45.72,
+   "end": 45.9,
+   "v": false
+  },
+  {
+   "seg": 7,
+   "w": "lame…",
+   "start": 45.9,
+   "end": 46.1,
+   "v": false
+  },
+  {
+   "seg": 7,
+   "w": "qui",
+   "start": 46.1,
+   "end": 46.66,
+   "v": false
+  },
+  {
+   "seg": 7,
+   "w": "effleure",
+   "start": 46.66,
+   "end": 47.08,
+   "v": false
+  },
+  {
+   "seg": 7,
+   "w": "Isolde.",
+   "start": 47.08,
+   "end": 47.6,
+   "v": false
+  },
+  {
+   "seg": 7,
+   "w": "La",
+   "start": 47.96,
+   "end": 48.14,
+   "v": false
+  },
+  {
+   "seg": 7,
+   "w": "lame",
+   "start": 48.14,
+   "end": 48.34,
+   "v": false
+  },
+  {
+   "seg": 7,
+   "w": "était",
+   "start": 48.34,
+   "end": 48.56,
+   "v": false
+  },
+  {
+   "seg": 7,
+   "w": "empoisonnée.",
+   "start": 48.56,
+   "end": 49.22,
+   "v": false
+  },
+  {
+   "seg": 8,
+   "w": "Viego",
+   "start": 49.74,
+   "end": 50.02,
+   "v": false
+  },
+  {
+   "seg": 8,
+   "w": "devient",
+   "start": 50.02,
+   "end": 50.42,
+   "v": false
+  },
+  {
+   "seg": 8,
+   "w": "obsédé.",
+   "start": 50.42,
+   "end": 51.04,
+   "v": false
+  },
+  {
+   "seg": 8,
+   "w": "Il",
+   "start": 51.42,
+   "end": 51.6,
+   "v": false
+  },
+  {
+   "seg": 8,
+   "w": "vide",
+   "start": 51.6,
+   "end": 51.78,
+   "v": false
+  },
+  {
+   "seg": 8,
+   "w": "le",
+   "start": 51.78,
+   "end": 51.96,
+   "v": false
+  },
+  {
+   "seg": 8,
+   "w": "trésor,",
+   "start": 51.96,
+   "end": 52.5,
+   "v": false
+  },
+  {
+   "seg": 8,
+   "w": "fait",
+   "start": 52.5,
+   "end": 52.58,
+   "v": false
+  },
+  {
+   "seg": 8,
+   "w": "venir",
+   "start": 52.58,
+   "end": 52.82,
+   "v": false
+  },
+  {
+   "seg": 8,
+   "w": "tous",
+   "start": 52.82,
+   "end": 53.1,
+   "v": false
+  },
+  {
+   "seg": 8,
+   "w": "les",
+   "start": 53.1,
+   "end": 53.24,
+   "v": false
+  },
+  {
+   "seg": 8,
+   "w": "guérisseurs…",
+   "start": 53.24,
+   "end": 53.76,
+   "v": false
+  },
+  {
+   "seg": 8,
+   "w": "et",
+   "start": 53.76,
+   "end": 54.28,
+   "v": false
+  },
+  {
+   "seg": 8,
+   "w": "abandonne",
+   "start": 54.28,
+   "end": 54.68,
+   "v": false
+  },
+  {
+   "seg": 8,
+   "w": "son",
+   "start": 54.68,
+   "end": 54.9,
+   "v": false
+  },
+  {
+   "seg": 8,
+   "w": "peuple.",
+   "start": 54.9,
+   "end": 55.18,
+   "v": false
+  },
+  {
+   "seg": 9,
+   "w": "Aucun",
+   "start": 56.17,
+   "end": 57.37,
+   "v": true
+  },
+  {
+   "seg": 9,
+   "w": "prix",
+   "start": 59.07,
+   "end": 59.37,
+   "v": true
+  },
+  {
+   "seg": 9,
+   "w": "n'est",
+   "start": 59.37,
+   "end": 59.55,
+   "v": true
+  },
+  {
+   "seg": 9,
+   "w": "trop",
+   "start": 59.55,
+   "end": 59.77,
+   "v": true
+  },
+  {
+   "seg": 9,
+   "w": "lourd,",
+   "start": 59.77,
+   "end": 60.49,
+   "v": true
+  },
+  {
+   "seg": 9,
+   "w": "aucune",
+   "start": 60.49,
+   "end": 61.07,
+   "v": true
+  },
+  {
+   "seg": 9,
+   "w": "atrocité",
+   "start": 61.07,
+   "end": 61.79,
+   "v": true
+  },
+  {
+   "seg": 9,
+   "w": "impossible.",
+   "start": 61.79,
+   "end": 62.95,
+   "v": true
+  },
+  {
+   "seg": 9,
+   "w": "Pour",
+   "start": 63.19,
+   "end": 63.71,
+   "v": true
+  },
+  {
+   "seg": 9,
+   "w": "elle,",
+   "start": 63.71,
+   "end": 64.25,
+   "v": true
+  },
+  {
+   "seg": 9,
+   "w": "je",
+   "start": 64.25,
+   "end": 64.93,
+   "v": true
+  },
+  {
+   "seg": 9,
+   "w": "ferai",
+   "start": 64.93,
+   "end": 65.19,
+   "v": true
+  },
+  {
+   "seg": 9,
+   "w": "n'importe",
+   "start": 65.19,
+   "end": 65.59,
+   "v": true
+  },
+  {
+   "seg": 9,
+   "w": "quoi.",
+   "start": 65.59,
+   "end": 66.79,
+   "v": true
+  },
+  {
+   "seg": 10,
+   "w": "Kalista",
+   "start": 67.92,
+   "end": 68.36,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "part",
+   "start": 68.36,
+   "end": 68.58,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "chercher",
+   "start": 68.58,
+   "end": 68.86,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "les",
+   "start": 68.86,
+   "end": 69.12,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "Îles",
+   "start": 69.12,
+   "end": 69.26,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "Bénies",
+   "start": 69.26,
+   "end": 69.56,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "et",
+   "start": 69.56,
+   "end": 69.92,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "leurs",
+   "start": 69.92,
+   "end": 70.12,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "Eaux",
+   "start": 70.12,
+   "end": 70.24,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "de",
+   "start": 70.24,
+   "end": 70.42,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "Vie.",
+   "start": 70.42,
+   "end": 70.72,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "Trop",
+   "start": 71.14,
+   "end": 71.34,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "tard.",
+   "start": 71.34,
+   "end": 72.22,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "Isolde",
+   "start": 72.22,
+   "end": 72.58,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "meurt.",
+   "start": 72.58,
+   "end": 73.2,
+   "v": false
+  },
+  {
+   "seg": 11,
+   "w": "Fou",
+   "start": 73.72,
+   "end": 73.88,
+   "v": false
+  },
+  {
+   "seg": 11,
+   "w": "de",
+   "start": 73.88,
+   "end": 74.06,
+   "v": false
+  },
+  {
+   "seg": 11,
+   "w": "douleur,",
+   "start": 74.06,
+   "end": 74.68,
+   "v": false
+  },
+  {
+   "seg": 11,
+   "w": "Viego",
+   "start": 74.68,
+   "end": 75.0,
+   "v": false
+  },
+  {
+   "seg": 11,
+   "w": "refuse",
+   "start": 75.0,
+   "end": 75.44,
+   "v": false
+  },
+  {
+   "seg": 11,
+   "w": "de",
+   "start": 75.44,
+   "end": 75.6,
+   "v": false
+  },
+  {
+   "seg": 11,
+   "w": "l'enterrer.",
+   "start": 75.6,
+   "end": 76.04,
+   "v": false
+  },
+  {
+   "seg": 11,
+   "w": "Il",
+   "start": 76.46,
+   "end": 76.62,
+   "v": false
+  },
+  {
+   "seg": 11,
+   "w": "envahit",
+   "start": 76.62,
+   "end": 76.94,
+   "v": false
+  },
+  {
+   "seg": 11,
+   "w": "les",
+   "start": 76.94,
+   "end": 77.16,
+   "v": false
+  },
+  {
+   "seg": 11,
+   "w": "Îles",
+   "start": 77.16,
+   "end": 77.28,
+   "v": false
+  },
+  {
+   "seg": 11,
+   "w": "avec",
+   "start": 77.28,
+   "end": 77.5,
+   "v": false
+  },
+  {
+   "seg": 11,
+   "w": "son",
+   "start": 77.5,
+   "end": 77.68,
+   "v": false
+  },
+  {
+   "seg": 11,
+   "w": "armée…",
+   "start": 77.68,
+   "end": 77.98,
+   "v": false
+  },
+  {
+   "seg": 11,
+   "w": "et",
+   "start": 77.98,
+   "end": 78.5,
+   "v": false
+  },
+  {
+   "seg": 11,
+   "w": "plonge",
+   "start": 78.5,
+   "end": 78.82,
+   "v": false
+  },
+  {
+   "seg": 11,
+   "w": "le",
+   "start": 78.82,
+   "end": 78.98,
+   "v": false
+  },
+  {
+   "seg": 11,
+   "w": "corps",
+   "start": 78.98,
+   "end": 79.16,
+   "v": false
+  },
+  {
+   "seg": 11,
+   "w": "d'Isolde",
+   "start": 79.16,
+   "end": 79.58,
+   "v": false
+  },
+  {
+   "seg": 11,
+   "w": "dans",
+   "start": 79.58,
+   "end": 79.78,
+   "v": false
+  },
+  {
+   "seg": 11,
+   "w": "les",
+   "start": 79.78,
+   "end": 79.98,
+   "v": false
+  },
+  {
+   "seg": 11,
+   "w": "Eaux.",
+   "start": 79.98,
+   "end": 80.3,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "Isolde",
+   "start": 80.82,
+   "end": 81.18,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "revient",
+   "start": 81.18,
+   "end": 81.6,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "à",
+   "start": 81.6,
+   "end": 81.7,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "la",
+   "start": 81.7,
+   "end": 81.82,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "vie.",
+   "start": 81.82,
+   "end": 82.12,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "Mais",
+   "start": 82.12,
+   "end": 82.54,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "en",
+   "start": 82.54,
+   "end": 82.64,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "voyant",
+   "start": 82.64,
+   "end": 82.86,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "ce",
+   "start": 82.86,
+   "end": 83.02,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "qu'il",
+   "start": 83.02,
+   "end": 83.18,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "est",
+   "start": 83.18,
+   "end": 83.28,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "devenu,",
+   "start": 83.28,
+   "end": 84.0,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "elle",
+   "start": 84.0,
+   "end": 84.06,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "prend",
+   "start": 84.06,
+   "end": 84.3,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "l'épée",
+   "start": 84.3,
+   "end": 84.58,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "de",
+   "start": 84.58,
+   "end": 84.74,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "Viego…",
+   "start": 84.74,
+   "end": 84.98,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "et",
+   "start": 84.98,
+   "end": 85.46,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "la",
+   "start": 85.46,
+   "end": 85.64,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "lui",
+   "start": 85.64,
+   "end": 85.76,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "plante",
+   "start": 85.76,
+   "end": 86.06,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "dans",
+   "start": 86.06,
+   "end": 86.24,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "le",
+   "start": 86.24,
+   "end": 86.4,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "cœur.",
+   "start": 86.4,
+   "end": 87.0,
+   "v": false
+  },
+  {
+   "seg": 13,
+   "w": "Isolde !",
+   "start": 87.72,
+   "end": 88.66,
+   "v": true
+  },
+  {
+   "seg": 13,
+   "w": "Pourquoi ?",
+   "start": 88.66,
+   "end": 89.86,
+   "v": true
+  },
+  {
+   "seg": 14,
+   "w": "La",
+   "start": 90.84,
+   "end": 91.0,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "magie",
+   "start": 91.0,
+   "end": 91.32,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "explose.",
+   "start": 91.32,
+   "end": 92.24,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "C'est",
+   "start": 92.24,
+   "end": 92.42,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "la",
+   "start": 92.42,
+   "end": 92.54,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "Ruine.",
+   "start": 92.54,
+   "end": 93.08,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "La",
+   "start": 93.08,
+   "end": 93.42,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "Brume",
+   "start": 93.42,
+   "end": 93.66,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "Noire",
+   "start": 93.66,
+   "end": 93.88,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "engloutit",
+   "start": 93.88,
+   "end": 94.4,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "les",
+   "start": 94.4,
+   "end": 94.64,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "Îles,",
+   "start": 94.64,
+   "end": 94.8,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "qui",
+   "start": 94.8,
+   "end": 95.08,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "deviennent",
+   "start": 95.08,
+   "end": 95.44,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "les",
+   "start": 95.44,
+   "end": 95.62,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "Îles",
+   "start": 95.62,
+   "end": 95.82,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "Obscures.",
+   "start": 95.82,
+   "end": 96.38,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "Et",
+   "start": 96.38,
+   "end": 96.9,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "Viego",
+   "start": 96.9,
+   "end": 97.26,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "devient",
+   "start": 97.26,
+   "end": 97.94,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "le",
+   "start": 97.94,
+   "end": 98.1,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "Roi",
+   "start": 98.1,
+   "end": 98.34,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "Déchu.",
+   "start": 98.34,
+   "end": 98.92,
+   "v": false
+  },
+  {
+   "seg": 15,
+   "w": "La",
+   "start": 99.63,
+   "end": 99.83,
+   "v": true
+  },
+  {
+   "seg": 15,
+   "w": "brume",
+   "start": 99.83,
+   "end": 100.21,
+   "v": true
+  },
+  {
+   "seg": 15,
+   "w": "va",
+   "start": 100.21,
+   "end": 100.43,
+   "v": true
+  },
+  {
+   "seg": 15,
+   "w": "tout",
+   "start": 100.43,
+   "end": 100.67,
+   "v": true
+  },
+  {
+   "seg": 15,
+   "w": "avaler.",
+   "start": 100.67,
+   "end": 101.87,
+   "v": true
+  },
+  {
+   "seg": 15,
+   "w": "Ma",
+   "start": 101.87,
+   "end": 102.01,
+   "v": true
+  },
+  {
+   "seg": 15,
+   "w": "victoire",
+   "start": 102.01,
+   "end": 102.63,
+   "v": true
+  },
+  {
+   "seg": 15,
+   "w": "n'est",
+   "start": 102.63,
+   "end": 102.97,
+   "v": true
+  },
+  {
+   "seg": 15,
+   "w": "qu'une",
+   "start": 102.97,
+   "end": 103.17,
+   "v": true
+  },
+  {
+   "seg": 15,
+   "w": "question",
+   "start": 103.17,
+   "end": 103.63,
+   "v": true
+  },
+  {
+   "seg": 15,
+   "w": "de",
+   "start": 103.63,
+   "end": 103.95,
+   "v": true
+  },
+  {
+   "seg": 15,
+   "w": "temps !",
+   "start": 103.95,
+   "end": 104.65,
+   "v": true
+  },
+  {
+   "seg": 16,
+   "w": "Mille",
+   "start": 105.51,
+   "end": 105.71,
+   "v": false
+  },
+  {
+   "seg": 16,
+   "w": "ans",
+   "start": 105.71,
+   "end": 105.83,
+   "v": false
+  },
+  {
+   "seg": 16,
+   "w": "plus",
+   "start": 105.83,
+   "end": 106.01,
+   "v": false
+  },
+  {
+   "seg": 16,
+   "w": "tard,",
+   "start": 106.01,
+   "end": 106.61,
+   "v": false
+  },
+  {
+   "seg": 16,
+   "w": "Thresh",
+   "start": 106.61,
+   "end": 106.75,
+   "v": false
+  },
+  {
+   "seg": 16,
+   "w": "le",
+   "start": 106.75,
+   "end": 106.95,
+   "v": false
+  },
+  {
+   "seg": 16,
+   "w": "réveille.",
+   "start": 106.95,
+   "end": 107.47,
+   "v": false
+  },
+  {
+   "seg": 16,
+   "w": "Viego",
+   "start": 107.47,
+   "end": 108.11,
+   "v": false
+  },
+  {
+   "seg": 16,
+   "w": "lâche",
+   "start": 108.11,
+   "end": 108.43,
+   "v": false
+  },
+  {
+   "seg": 16,
+   "w": "la",
+   "start": 108.43,
+   "end": 108.57,
+   "v": false
+  },
+  {
+   "seg": 16,
+   "w": "Brume",
+   "start": 108.57,
+   "end": 108.79,
+   "v": false
+  },
+  {
+   "seg": 16,
+   "w": "sur",
+   "start": 108.79,
+   "end": 109.01,
+   "v": false
+  },
+  {
+   "seg": 16,
+   "w": "Runeterra,",
+   "start": 109.01,
+   "end": 109.45,
+   "v": false
+  },
+  {
+   "seg": 16,
+   "w": "avec",
+   "start": 109.45,
+   "end": 109.85,
+   "v": false
+  },
+  {
+   "seg": 16,
+   "w": "un",
+   "start": 109.85,
+   "end": 110.11,
+   "v": false
+  },
+  {
+   "seg": 16,
+   "w": "seul",
+   "start": 110.11,
+   "end": 110.35,
+   "v": false
+  },
+  {
+   "seg": 16,
+   "w": "but :",
+   "start": 110.35,
+   "end": 110.71,
+   "v": false
+  },
+  {
+   "seg": 16,
+   "w": "retrouver",
+   "start": 110.71,
+   "end": 111.43,
+   "v": false
+  },
+  {
+   "seg": 16,
+   "w": "l'âme",
+   "start": 111.43,
+   "end": 111.77,
+   "v": false
+  },
+  {
+   "seg": 16,
+   "w": "d'Isolde.",
+   "start": 111.77,
+   "end": 112.29,
+   "v": false
+  },
+  {
+   "seg": 17,
+   "w": "Non,",
+   "start": 113.01,
+   "end": 113.99,
+   "v": true
+  },
+  {
+   "seg": 17,
+   "w": "elle",
+   "start": 113.99,
+   "end": 114.23,
+   "v": true
+  },
+  {
+   "seg": 17,
+   "w": "est",
+   "start": 114.23,
+   "end": 114.33,
+   "v": true
+  },
+  {
+   "seg": 17,
+   "w": "toujours",
+   "start": 114.33,
+   "end": 114.65,
+   "v": true
+  },
+  {
+   "seg": 17,
+   "w": "dans",
+   "start": 114.65,
+   "end": 114.91,
+   "v": true
+  },
+  {
+   "seg": 17,
+   "w": "ce",
+   "start": 114.91,
+   "end": 115.09,
+   "v": true
+  },
+  {
+   "seg": 17,
+   "w": "monde.",
+   "start": 115.09,
+   "end": 115.65,
+   "v": true
+  },
+  {
+   "seg": 17,
+   "w": "Je",
+   "start": 115.65,
+   "end": 116.25,
+   "v": true
+  },
+  {
+   "seg": 17,
+   "w": "le",
+   "start": 116.25,
+   "end": 116.41,
+   "v": true
+  },
+  {
+   "seg": 17,
+   "w": "sens.",
+   "start": 116.41,
+   "end": 116.75,
+   "v": true
+  },
+  {
+   "seg": 18,
+   "w": "Les",
+   "start": 117.53,
+   "end": 117.69,
+   "v": false
+  },
+  {
+   "seg": 18,
+   "w": "Sentinelles",
+   "start": 117.69,
+   "end": 118.11,
+   "v": false
+  },
+  {
+   "seg": 18,
+   "w": "de",
+   "start": 118.11,
+   "end": 118.25,
+   "v": false
+  },
+  {
+   "seg": 18,
+   "w": "la",
+   "start": 118.25,
+   "end": 118.37,
+   "v": false
+  },
+  {
+   "seg": 18,
+   "w": "Lumière",
+   "start": 118.37,
+   "end": 118.59,
+   "v": false
+  },
+  {
+   "seg": 18,
+   "w": "finissent",
+   "start": 118.59,
+   "end": 119.01,
+   "v": false
+  },
+  {
+   "seg": 18,
+   "w": "par",
+   "start": 119.01,
+   "end": 119.17,
+   "v": false
+  },
+  {
+   "seg": 18,
+   "w": "l'arrêter.",
+   "start": 119.17,
+   "end": 120.03,
+   "v": false
+  },
+  {
+   "seg": 18,
+   "w": "L'âme",
+   "start": 120.03,
+   "end": 120.25,
+   "v": false
+  },
+  {
+   "seg": 18,
+   "w": "d'Isolde",
+   "start": 120.25,
+   "end": 120.73,
+   "v": false
+  },
+  {
+   "seg": 18,
+   "w": "est",
+   "start": 120.73,
+   "end": 120.99,
+   "v": false
+  },
+  {
+   "seg": 18,
+   "w": "enfin",
+   "start": 120.99,
+   "end": 121.25,
+   "v": false
+  },
+  {
+   "seg": 18,
+   "w": "libérée…",
+   "start": 121.25,
+   "end": 121.91,
+   "v": false
+  },
+  {
+   "seg": 18,
+   "w": "et",
+   "start": 121.91,
+   "end": 122.45,
+   "v": false
+  },
+  {
+   "seg": 18,
+   "w": "elle",
+   "start": 122.45,
+   "end": 122.53,
+   "v": false
+  },
+  {
+   "seg": 18,
+   "w": "s'en",
+   "start": 122.53,
+   "end": 122.75,
+   "v": false
+  },
+  {
+   "seg": 18,
+   "w": "va,",
+   "start": 122.75,
+   "end": 122.91,
+   "v": false
+  },
+  {
+   "seg": 18,
+   "w": "sans",
+   "start": 122.91,
+   "end": 123.49,
+   "v": false
+  },
+  {
+   "seg": 18,
+   "w": "lui.",
+   "start": 123.49,
+   "end": 123.73,
+   "v": false
+  },
+  {
+   "seg": 19,
+   "w": "Isolde",
+   "start": 124.47,
+   "end": 124.99,
+   "v": true
+  },
+  {
+   "seg": 19,
+   "w": "était",
+   "start": 124.99,
+   "end": 125.17,
+   "v": true
+  },
+  {
+   "seg": 19,
+   "w": "toute",
+   "start": 125.17,
+   "end": 125.37,
+   "v": true
+  },
+  {
+   "seg": 19,
+   "w": "ma",
+   "start": 125.37,
+   "end": 125.57,
+   "v": true
+  },
+  {
+   "seg": 19,
+   "w": "vie.",
+   "start": 125.57,
+   "end": 126.05,
+   "v": true
+  },
+  {
+   "seg": 19,
+   "w": "Viego",
+   "start": 127.03,
+   "end": 127.37,
+   "v": true
+  },
+  {
+   "seg": 19,
+   "w": "est",
+   "start": 127.37,
+   "end": 127.63,
+   "v": true
+  },
+  {
+   "seg": 19,
+   "w": "mort",
+   "start": 127.63,
+   "end": 127.65,
+   "v": true
+  },
+  {
+   "seg": 19,
+   "w": "en",
+   "start": 127.65,
+   "end": 127.87,
+   "v": true
+  },
+  {
+   "seg": 19,
+   "w": "même",
+   "start": 127.87,
+   "end": 127.99,
+   "v": true
+  },
+  {
+   "seg": 19,
+   "w": "temps",
+   "start": 127.99,
+   "end": 128.15,
+   "v": true
+  },
+  {
+   "seg": 19,
+   "w": "qu'elle.",
+   "start": 128.15,
+   "end": 128.73,
+   "v": true
+  },
+  {
+   "seg": 19,
+   "w": "Et",
+   "start": 129.49,
+   "end": 129.71,
+   "v": true
+  },
+  {
+   "seg": 19,
+   "w": "depuis,",
+   "start": 129.71,
+   "end": 130.29,
+   "v": true
+  },
+  {
+   "seg": 19,
+   "w": "le",
+   "start": 130.29,
+   "end": 130.99,
+   "v": true
+  },
+  {
+   "seg": 19,
+   "w": "Roi",
+   "start": 130.99,
+   "end": 131.21,
+   "v": true
+  },
+  {
+   "seg": 19,
+   "w": "Déchu",
+   "start": 131.21,
+   "end": 131.59,
+   "v": true
+  },
+  {
+   "seg": 19,
+   "w": "le",
+   "start": 131.59,
+   "end": 131.83,
+   "v": true
+  },
+  {
+   "seg": 19,
+   "w": "remplace.",
+   "start": 131.83,
+   "end": 132.35,
+   "v": true
+  },
+  {
+   "seg": 20,
+   "w": "Abonne-toi",
+   "start": 133.17,
+   "end": 133.53,
+   "v": false
+  },
+  {
+   "seg": 20,
+   "w": "pour",
+   "start": 133.53,
+   "end": 133.85,
+   "v": false
+  },
+  {
+   "seg": 20,
+   "w": "le",
+   "start": 133.85,
+   "end": 133.95,
+   "v": false
+  },
+  {
+   "seg": 20,
+   "w": "prochain",
+   "start": 133.95,
+   "end": 134.23,
+   "v": false
+  },
+  {
+   "seg": 20,
+   "w": "lore !",
+   "start": 134.23,
+   "end": 134.59,
+   "v": false
+  }
+ ]
+}
