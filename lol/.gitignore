@@ -13,3 +13,8 @@ voice/pyke/*.wav
 voice/pyke/*.mp4
 voice/pyke/src16.mp3
 !voice/pyke/lines/*.wav
+
+# Sett ep.3 build intermediates (rebuilt by voice/make_*_sett.py)
+voice/sett/*.wav
+voice/sett/*.mp4
+!voice/sett/lines/*.wav
