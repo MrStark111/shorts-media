@@ -18,3 +18,8 @@ voice/pyke/src16.mp3
 voice/sett/*.wav
 voice/sett/*.mp4
 !voice/sett/lines/*.wav
+
+# Aatrox ep.4 build intermediates (rebuilt by voice/make_*_aatrox.py)
+voice/aatrox/*.wav
+voice/aatrox/*.mp4
+!voice/aatrox/lines/*.wav

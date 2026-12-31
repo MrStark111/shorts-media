@@ -3,7 +3,7 @@ import type { Ctx, Env } from "./core";
 import type { Film } from "./film";
 import { sceneLayer, type Scene } from "./coverKit";
 import * as S from "./aatroxScenes";
-const LIST: [string, () => Scene][] = [["hero", S.hero], ["ascended", S.ascended]];
+const LIST: [string, () => Scene][] = [["hero", S.hero], ["ascended", S.ascended], ["void", S.voidWar], ["fall", S.fall], ["war", S.war], ["targon", S.targon], ["sealed", S.sealed], ["host", S.host], ["husks", S.husks], ["pantheon", S.pantheon], ["oblivion", S.oblivion], ["roam", S.roam]];
 const memo: Record<string, Scene> = {};
 export const aatroxSheet: Film = {
   meta: { title: "Aatrox lore · boards", W: 1080, H: 1920, fps: 30, bpm: 120, durationFrames: LIST.length * 30, raster: "cpu" },

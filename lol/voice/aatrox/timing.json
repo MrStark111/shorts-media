@@ -1,0 +1,3507 @@
+{
+ "duration": 193.39,
+ "segs": [
+  {
+   "i": 0,
+   "kind": "v",
+   "ref": "a1",
+   "scene": "hook",
+   "start": 0.3,
+   "end": 8.14,
+   "text": "Je ne suis pas un roi. Je ne suis pas un dieu. Je suis… bien pire que ça."
+  },
+  {
+   "i": 1,
+   "kind": "n",
+   "ref": 0,
+   "scene": "title",
+   "start": 8.56,
+   "end": 14.36,
+   "text": "Pourquoi Aatrox dit-il qu'il est pire qu'un dieu ? Voici l'histoire d'Aatrox, l'Épée des Darkin."
+  },
+  {
+   "i": 2,
+   "kind": "n",
+   "ref": 1,
+   "scene": "ascend",
+   "start": 14.68,
+   "end": 22.06,
+   "text": "Il y a des millénaires, dans l'Empire de Shurima, un guerrier fut choisi pour l'Ascension. Sous le Disque solaire, il devint un dieu."
+  },
+  {
+   "i": 3,
+   "kind": "v",
+   "ref": "a4",
+   "scene": "stars",
+   "start": 22.48,
+   "end": 29.34,
+   "text": "J'ai touché les étoiles et contemplé la majestueuse lumière d'un millier de soleils."
+  },
+  {
+   "i": 4,
+   "kind": "n",
+   "ref": 2,
+   "scene": "void",
+   "start": 29.76,
+   "end": 38.64,
+   "text": "Quand la rébellion d'Icathia ouvrit la porte au Néant, la reine Setaka appela à l'aide. Aatrox répondit sans hésiter. Il combattit le Néant en première ligne."
+  },
+  {
+   "i": 5,
+   "kind": "v",
+   "ref": "a2",
+   "scene": "light",
+   "start": 39.06,
+   "end": 41.24,
+   "text": "J'étais la lumière qui tranchait les ténèbres."
+  },
+  {
+   "i": 6,
+   "kind": "n",
+   "ref": 3,
+   "scene": "fall",
+   "start": 41.66,
+   "end": 47.2,
+   "text": "Ils gagnèrent la guerre, mais elle laissa des cicatrices. Puis l'Empire de Shurima s'effondra."
+  },
+  {
+   "i": 7,
+   "kind": "v",
+   "ref": "a6",
+   "scene": "shurima",
+   "start": 47.62,
+   "end": 49.58,
+   "text": "Shurima a été condamnée à tomber."
+  },
+  {
+   "i": 8,
+   "kind": "n",
+   "ref": 4,
+   "scene": "war",
+   "start": 50.0,
+   "end": 59.84,
+   "text": "Sans empire à protéger, les Ascendants se retournèrent les uns contre les autres. Et les mortels, terrifiés, leur donnèrent un nouveau nom : les Darkin. Les déchus."
+  },
+  {
+   "i": 9,
+   "kind": "v",
+   "ref": "a5",
+   "scene": "name",
+   "start": 60.26,
+   "end": 65.72,
+   "text": "Nous avions un autre nom autrefois. Aujourd'hui, nous sommes Darkin."
+  },
+  {
+   "i": 10,
+   "kind": "n",
+   "ref": 5,
+   "scene": "targon",
+   "start": 66.14,
+   "end": 75.78,
+   "text": "Pour arrêter ces dieux, Targon offrit aux mortels un secret. On raconte que c'est Zoé, l'Aspect du Crépuscule, qui leur apprit à enfermer un Darkin dans sa propre arme."
+  },
+  {
+   "i": 11,
+   "kind": "v",
+   "ref": "a8",
+   "scene": "zoe",
+   "start": 76.2,
+   "end": 83.28,
+   "text": "Je sais que tu es coupable, maudite farceuse. Tu leur as donné les moyens de m'emprisonner."
+  },
+  {
+   "i": 12,
+   "kind": "n",
+   "ref": 6,
+   "scene": "sealed",
+   "start": 83.7,
+   "end": 89.84,
+   "text": "Aatrox fut le premier à être scellé dans son épée. Conscient. Seul dans le noir. Pendant des siècles."
+  },
+  {
+   "i": 13,
+   "kind": "v",
+   "ref": "a13",
+   "scene": "patience",
+   "start": 90.26,
+   "end": 95.13,
+   "text": "Patience, Aatrox, patience. Ta liberté viendra."
+  },
+  {
+   "i": 14,
+   "kind": "n",
+   "ref": 7,
+   "scene": "host",
+   "start": 95.55,
+   "end": 107.99,
+   "text": "Puis un jour, un soldat désespéré ramassa l'épée pour sauver sa vie. Aatrox s'empara de lui. Avec la magie du sang, il tordit sa chair pour retrouver son ancienne forme. Mais aucun corps mortel ne pouvait le contenir."
+  },
+  {
+   "i": 15,
+   "kind": "v",
+   "ref": "a9",
+   "scene": "flesh",
+   "start": 108.41,
+   "end": 114.95,
+   "text": "Je hais cette forme maudite et sa chair si fragile."
+  },
+  {
+   "i": 16,
+   "kind": "n",
+   "ref": 8,
+   "scene": "rage",
+   "start": 115.37,
+   "end": 121.21,
+   "text": "Hôte après hôte, les corps se consumèrent. Et le héros qui avait sauvé le monde n'était plus que colère."
+  },
+  {
+   "i": 17,
+   "kind": "v",
+   "ref": "a7",
+   "scene": "kindness",
+   "start": 121.63,
+   "end": 127.31,
+   "text": "Il n'y a plus une once de bonté en moi. On me l'a arrachée… volée."
+  },
+  {
+   "i": 18,
+   "kind": "n",
+   "ref": 9,
+   "scene": "pantheon",
+   "start": 127.73,
+   "end": 136.39,
+   "text": "Sur la route de Targon, il défia l'Aspect de la Guerre, Panthéon. Sa lame lui transperça la poitrine… et la constellation de la guerre s'éteignit dans le ciel."
+  },
+  {
+   "i": 19,
+   "kind": "v",
+   "ref": "a11",
+   "scene": "worm",
+   "start": 136.81,
+   "end": 142.79,
+   "text": "Panthéon, tu rampes comme un ver qui sera de nouveau écrasé."
+  },
+  {
+   "i": 20,
+   "kind": "n",
+   "ref": 10,
+   "scene": "today",
+   "start": 143.21,
+   "end": 150.53,
+   "text": "Aujourd'hui, Aatrox ne veut plus sauver le monde. S'il ne peut ni briser l'épée, ni se libérer… il ne lui reste qu'une chose."
+  },
+  {
+   "i": 21,
+   "kind": "v",
+   "ref": "a12",
+   "scene": "oblivion",
+   "start": 150.95,
+   "end": 155.91,
+   "text": "Aujourd'hui, je sers un nouveau maître : l'oubli."
+  },
+  {
+   "i": 22,
+   "kind": "n",
+   "ref": 11,
+   "scene": "stood",
+   "start": 156.33,
+   "end": 158.35,
+   "text": "Lui qui se dressait contre le Néant…"
+  },
+  {
+   "i": 23,
+   "kind": "v",
+   "ref": "a3",
+   "scene": "embrace",
+   "start": 158.77,
+   "end": 165.23,
+   "text": "Je m'étais dressé contre le Néant, à l'époque. À présent, je lui ouvrirai les bras."
+  },
+  {
+   "i": 24,
+   "kind": "n",
+   "ref": 12,
+   "scene": "roam",
+   "start": 165.65,
+   "end": 170.21,
+   "text": "Il sème la guerre partout où il passe, à la recherche d'une fin qui ne vient jamais."
+  },
+  {
+   "i": 25,
+   "kind": "v",
+   "ref": "a10",
+   "scene": "death",
+   "start": 170.63,
+   "end": 177.67,
+   "text": "Ma route est pavée de cadavres… mais, malheureusement, je ne trouve jamais la mort."
+  },
+  {
+   "i": 26,
+   "kind": "n",
+   "ref": 13,
+   "scene": "end",
+   "start": 178.09,
+   "end": 185.41,
+   "text": "Voilà pourquoi Aatrox n'est ni un roi, ni un dieu. C'est un héros… qui a tout perdu. Abonne-toi pour la suite du lore !"
+  },
+  {
+   "i": 27,
+   "kind": "v",
+   "ref": "a14",
+   "scene": "sting",
+   "start": 185.83,
+   "end": 191.37,
+   "text": "Je ne suis pas ton ennemi. Je suis l'ennemi de tous."
+  }
+ ],
+ "words": [
+  {
+   "seg": 0,
+   "w": "Je",
+   "start": 0.38,
+   "end": 1.04,
+   "v": true
+  },
+  {
+   "seg": 0,
+   "w": "ne",
+   "start": 1.04,
+   "end": 1.34,
+   "v": true
+  },
+  {
+   "seg": 0,
+   "w": "suis",
+   "start": 1.34,
+   "end": 1.58,
+   "v": true
+  },
+  {
+   "seg": 0,
+   "w": "pas",
+   "start": 1.58,
+   "end": 1.84,
+   "v": true
+  },
+  {
+   "seg": 0,
+   "w": "un",
+   "start": 1.84,
+   "end": 2.04,
+   "v": true
+  },
+  {
+   "seg": 0,
+   "w": "roi.",
+   "start": 2.04,
+   "end": 2.86,
+   "v": true
+  },
+  {
+   "seg": 0,
+   "w": "Je",
+   "start": 2.86,
+   "end": 2.87,
+   "v": true
+  },
+  {
+   "seg": 0,
+   "w": "ne",
+   "start": 2.87,
+   "end": 3.1,
+   "v": true
+  },
+  {
+   "seg": 0,
+   "w": "suis",
+   "start": 3.1,
+   "end": 3.11,
+   "v": true
+  },
+  {
+   "seg": 0,
+   "w": "pas",
+   "start": 3.11,
+   "end": 3.3,
+   "v": true
+  },
+  {
+   "seg": 0,
+   "w": "un",
+   "start": 3.3,
+   "end": 3.64,
+   "v": true
+  },
+  {
+   "seg": 0,
+   "w": "dieu.",
+   "start": 3.64,
+   "end": 4.16,
+   "v": true
+  },
+  {
+   "seg": 0,
+   "w": "Je",
+   "start": 4.16,
+   "end": 4.32,
+   "v": true
+  },
+  {
+   "seg": 0,
+   "w": "suis…",
+   "start": 4.32,
+   "end": 4.65,
+   "v": true
+  },
+  {
+   "seg": 0,
+   "w": "bien",
+   "start": 5.96,
+   "end": 6.52,
+   "v": true
+  },
+  {
+   "seg": 0,
+   "w": "pire",
+   "start": 6.52,
+   "end": 6.82,
+   "v": true
+  },
+  {
+   "seg": 0,
+   "w": "que",
+   "start": 6.82,
+   "end": 7.18,
+   "v": true
+  },
+  {
+   "seg": 0,
+   "w": "ça.",
+   "start": 7.18,
+   "end": 7.98,
+   "v": true
+  },
+  {
+   "seg": 1,
+   "w": "Pourquoi",
+   "start": 8.6,
+   "end": 8.9,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "Aatrox",
+   "start": 8.9,
+   "end": 9.48,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "dit-il",
+   "start": 9.48,
+   "end": 9.88,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "qu'il",
+   "start": 9.88,
+   "end": 10.1,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "est",
+   "start": 10.1,
+   "end": 10.24,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "pire",
+   "start": 10.24,
+   "end": 10.46,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "qu'un",
+   "start": 10.46,
+   "end": 10.7,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "dieu ?",
+   "start": 10.7,
+   "end": 11.22,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "Voici",
+   "start": 11.46,
+   "end": 11.78,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "l'histoire",
+   "start": 11.78,
+   "end": 12.16,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "d'Aatrox,",
+   "start": 12.16,
+   "end": 13.16,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "l'Épée",
+   "start": 13.16,
+   "end": 13.44,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "des",
+   "start": 13.44,
+   "end": 13.66,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "Darkin.",
+   "start": 13.66,
+   "end": 14.24,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "Il",
+   "start": 14.76,
+   "end": 14.88,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "y",
+   "start": 14.88,
+   "end": 14.98,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "a",
+   "start": 14.98,
+   "end": 15.02,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "des",
+   "start": 15.02,
+   "end": 15.14,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "millénaires,",
+   "start": 15.14,
+   "end": 15.86,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "dans",
+   "start": 15.86,
+   "end": 15.96,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "l'Empire",
+   "start": 15.96,
+   "end": 16.3,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "de",
+   "start": 16.3,
+   "end": 16.48,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "Shurima,",
+   "start": 16.48,
+   "end": 17.1,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "un",
+   "start": 17.1,
+   "end": 17.42,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "guerrier",
+   "start": 17.42,
+   "end": 17.74,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "fut",
+   "start": 17.74,
+   "end": 17.96,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "choisi",
+   "start": 17.96,
+   "end": 18.26,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "pour",
+   "start": 18.26,
+   "end": 18.48,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "l'Ascension.",
+   "start": 18.48,
+   "end": 19.12,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "Sous",
+   "start": 19.54,
+   "end": 19.7,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "le",
+   "start": 19.7,
+   "end": 19.86,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "Disque",
+   "start": 19.86,
+   "end": 20.16,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "solaire,",
+   "start": 20.16,
+   "end": 21.04,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "il",
+   "start": 21.04,
+   "end": 21.14,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "devint",
+   "start": 21.14,
+   "end": 21.44,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "un",
+   "start": 21.44,
+   "end": 21.66,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "dieu.",
+   "start": 21.66,
+   "end": 21.94,
+   "v": false
+  },
+  {
+   "seg": 3,
+   "w": "J'ai",
+   "start": 22.56,
+   "end": 22.76,
+   "v": true
+  },
+  {
+   "seg": 3,
+   "w": "touché",
+   "start": 22.76,
+   "end": 23.16,
+   "v": true
+  },
+  {
+   "seg": 3,
+   "w": "les",
+   "start": 23.16,
+   "end": 23.44,
+   "v": true
+  },
+  {
+   "seg": 3,
+   "w": "étoiles",
+   "start": 23.44,
+   "end": 24.02,
+   "v": true
+  },
+  {
+   "seg": 3,
+   "w": "et",
+   "start": 24.78,
+   "end": 25.06,
+   "v": true
+  },
+  {
+   "seg": 3,
+   "w": "contemplé",
+   "start": 25.06,
+   "end": 25.68,
+   "v": true
+  },
+  {
+   "seg": 3,
+   "w": "la",
+   "start": 25.68,
+   "end": 26.04,
+   "v": true
+  },
+  {
+   "seg": 3,
+   "w": "majestueuse",
+   "start": 26.04,
+   "end": 26.82,
+   "v": true
+  },
+  {
+   "seg": 3,
+   "w": "lumière",
+   "start": 26.82,
+   "end": 27.36,
+   "v": true
+  },
+  {
+   "seg": 3,
+   "w": "d'un",
+   "start": 27.36,
+   "end": 27.75,
+   "v": true
+  },
+  {
+   "seg": 3,
+   "w": "millier",
+   "start": 27.75,
+   "end": 28.18,
+   "v": true
+  },
+  {
+   "seg": 3,
+   "w": "de",
+   "start": 28.18,
+   "end": 28.92,
+   "v": true
+  },
+  {
+   "seg": 3,
+   "w": "soleils.",
+   "start": 28.92,
+   "end": 29.04,
+   "v": true
+  },
+  {
+   "seg": 4,
+   "w": "Quand",
+   "start": 29.84,
+   "end": 30.0,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "la",
+   "start": 30.0,
+   "end": 30.12,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "rébellion",
+   "start": 30.12,
+   "end": 30.52,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "d'Icathia",
+   "start": 30.52,
+   "end": 31.02,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "ouvrit",
+   "start": 31.02,
+   "end": 31.32,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "la",
+   "start": 31.32,
+   "end": 31.48,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "porte",
+   "start": 31.48,
+   "end": 31.7,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "au",
+   "start": 31.7,
+   "end": 31.88,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "Néant,",
+   "start": 31.88,
+   "end": 32.28,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "la",
+   "start": 32.28,
+   "end": 32.6,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "reine",
+   "start": 32.6,
+   "end": 32.78,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "Setaka",
+   "start": 32.78,
+   "end": 33.24,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "appela",
+   "start": 33.24,
+   "end": 33.66,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "à",
+   "start": 33.66,
+   "end": 33.8,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "l'aide.",
+   "start": 33.8,
+   "end": 34.24,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "Aatrox",
+   "start": 34.58,
+   "end": 35.0,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "répondit",
+   "start": 35.0,
+   "end": 35.48,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "sans",
+   "start": 35.48,
+   "end": 35.74,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "hésiter.",
+   "start": 35.74,
+   "end": 36.2,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "Il",
+   "start": 36.74,
+   "end": 36.88,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "combattit",
+   "start": 36.88,
+   "end": 37.26,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "le",
+   "start": 37.26,
+   "end": 37.42,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "Néant",
+   "start": 37.42,
+   "end": 37.66,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "en",
+   "start": 37.66,
+   "end": 37.86,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "première",
+   "start": 37.86,
+   "end": 38.2,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "ligne.",
+   "start": 38.2,
+   "end": 38.52,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "J'étais",
+   "start": 39.14,
+   "end": 39.34,
+   "v": true
+  },
+  {
+   "seg": 5,
+   "w": "la",
+   "start": 39.34,
+   "end": 39.68,
+   "v": true
+  },
+  {
+   "seg": 5,
+   "w": "lumière",
+   "start": 39.68,
+   "end": 40.0,
+   "v": true
+  },
+  {
+   "seg": 5,
+   "w": "qui",
+   "start": 40.0,
+   "end": 40.34,
+   "v": true
+  },
+  {
+   "seg": 5,
+   "w": "tranchait",
+   "start": 40.34,
+   "end": 40.74,
+   "v": true
+  },
+  {
+   "seg": 5,
+   "w": "les",
+   "start": 40.74,
+   "end": 41.0,
+   "v": true
+  },
+  {
+   "seg": 5,
+   "w": "ténèbres.",
+   "start": 41.0,
+   "end": 41.22,
+   "v": true
+  },
+  {
+   "seg": 6,
+   "w": "Ils",
+   "start": 41.74,
+   "end": 41.9,
+   "v": false
+  },
+  {
+   "seg": 6,
+   "w": "gagnèrent",
+   "start": 41.9,
+   "end": 42.18,
+   "v": false
+  },
+  {
+   "seg": 6,
+   "w": "la",
+   "start": 42.18,
+   "end": 42.34,
+   "v": false
+  },
+  {
+   "seg": 6,
+   "w": "guerre,",
+   "start": 42.34,
+   "end": 42.84,
+   "v": false
+  },
+  {
+   "seg": 6,
+   "w": "mais",
+   "start": 42.84,
+   "end": 43.56,
+   "v": false
+  },
+  {
+   "seg": 6,
+   "w": "elle",
+   "start": 43.56,
+   "end": 43.74,
+   "v": false
+  },
+  {
+   "seg": 6,
+   "w": "laissa",
+   "start": 43.74,
+   "end": 43.94,
+   "v": false
+  },
+  {
+   "seg": 6,
+   "w": "des",
+   "start": 43.94,
+   "end": 44.16,
+   "v": false
+  },
+  {
+   "seg": 6,
+   "w": "cicatrices.",
+   "start": 44.16,
+   "end": 44.84,
+   "v": false
+  },
+  {
+   "seg": 6,
+   "w": "Puis",
+   "start": 45.26,
+   "end": 45.44,
+   "v": false
+  },
+  {
+   "seg": 6,
+   "w": "l'Empire",
+   "start": 45.44,
+   "end": 45.8,
+   "v": false
+  },
+  {
+   "seg": 6,
+   "w": "de",
+   "start": 45.8,
+   "end": 45.94,
+   "v": false
+  },
+  {
+   "seg": 6,
+   "w": "Shurima",
+   "start": 45.94,
+   "end": 46.32,
+   "v": false
+  },
+  {
+   "seg": 6,
+   "w": "s'effondra.",
+   "start": 46.32,
+   "end": 47.08,
+   "v": false
+  },
+  {
+   "seg": 7,
+   "w": "Shurima",
+   "start": 47.7,
+   "end": 48.06,
+   "v": true
+  },
+  {
+   "seg": 7,
+   "w": "a",
+   "start": 48.06,
+   "end": 48.38,
+   "v": true
+  },
+  {
+   "seg": 7,
+   "w": "été",
+   "start": 48.38,
+   "end": 48.46,
+   "v": true
+  },
+  {
+   "seg": 7,
+   "w": "condamnée",
+   "start": 48.46,
+   "end": 48.88,
+   "v": true
+  },
+  {
+   "seg": 7,
+   "w": "à",
+   "start": 48.88,
+   "end": 49.48,
+   "v": true
+  },
+  {
+   "seg": 7,
+   "w": "tomber.",
+   "start": 49.48,
+   "end": 49.49,
+   "v": true
+  },
+  {
+   "seg": 8,
+   "w": "Sans",
+   "start": 50.08,
+   "end": 50.28,
+   "v": false
+  },
+  {
+   "seg": 8,
+   "w": "empire",
+   "start": 50.28,
+   "end": 50.58,
+   "v": false
+  },
+  {
+   "seg": 8,
+   "w": "à",
+   "start": 50.58,
+   "end": 50.76,
+   "v": false
+  },
+  {
+   "seg": 8,
+   "w": "protéger,",
+   "start": 50.76,
+   "end": 51.6,
+   "v": false
+  },
+  {
+   "seg": 8,
+   "w": "les",
+   "start": 51.6,
+   "end": 51.72,
+   "v": false
+  },
+  {
+   "seg": 8,
+   "w": "Ascendants",
+   "start": 51.72,
+   "end": 52.14,
+   "v": false
+  },
+  {
+   "seg": 8,
+   "w": "se",
+   "start": 52.14,
+   "end": 52.32,
+   "v": false
+  },
+  {
+   "seg": 8,
+   "w": "retournèrent",
+   "start": 52.32,
+   "end": 52.8,
+   "v": false
+  },
+  {
+   "seg": 8,
+   "w": "les",
+   "start": 52.8,
+   "end": 53.02,
+   "v": false
+  },
+  {
+   "seg": 8,
+   "w": "uns",
+   "start": 53.02,
+   "end": 53.12,
+   "v": false
+  },
+  {
+   "seg": 8,
+   "w": "contre",
+   "start": 53.12,
+   "end": 53.44,
+   "v": false
+  },
+  {
+   "seg": 8,
+   "w": "les",
+   "start": 53.44,
+   "end": 53.62,
+   "v": false
+  },
+  {
+   "seg": 8,
+   "w": "autres.",
+   "start": 53.62,
+   "end": 53.98,
+   "v": false
+  },
+  {
+   "seg": 8,
+   "w": "Et",
+   "start": 54.36,
+   "end": 54.5,
+   "v": false
+  },
+  {
+   "seg": 8,
+   "w": "les",
+   "start": 54.5,
+   "end": 54.6,
+   "v": false
+  },
+  {
+   "seg": 8,
+   "w": "mortels,",
+   "start": 54.6,
+   "end": 55.12,
+   "v": false
+  },
+  {
+   "seg": 8,
+   "w": "terrifiés,",
+   "start": 55.12,
+   "end": 56.28,
+   "v": false
+  },
+  {
+   "seg": 8,
+   "w": "leur",
+   "start": 56.28,
+   "end": 56.42,
+   "v": false
+  },
+  {
+   "seg": 8,
+   "w": "donnèrent",
+   "start": 56.42,
+   "end": 56.68,
+   "v": false
+  },
+  {
+   "seg": 8,
+   "w": "un",
+   "start": 56.68,
+   "end": 56.88,
+   "v": false
+  },
+  {
+   "seg": 8,
+   "w": "nouveau",
+   "start": 56.88,
+   "end": 57.1,
+   "v": false
+  },
+  {
+   "seg": 8,
+   "w": "nom :",
+   "start": 57.1,
+   "end": 57.34,
+   "v": false
+  },
+  {
+   "seg": 8,
+   "w": "les",
+   "start": 57.8,
+   "end": 57.96,
+   "v": false
+  },
+  {
+   "seg": 8,
+   "w": "Darkin.",
+   "start": 57.96,
+   "end": 58.76,
+   "v": false
+  },
+  {
+   "seg": 8,
+   "w": "Les",
+   "start": 58.76,
+   "end": 59.18,
+   "v": false
+  },
+  {
+   "seg": 8,
+   "w": "déchus.",
+   "start": 59.18,
+   "end": 59.72,
+   "v": false
+  },
+  {
+   "seg": 9,
+   "w": "Nous",
+   "start": 60.34,
+   "end": 60.52,
+   "v": true
+  },
+  {
+   "seg": 9,
+   "w": "avions",
+   "start": 60.52,
+   "end": 60.92,
+   "v": true
+  },
+  {
+   "seg": 9,
+   "w": "un",
+   "start": 60.92,
+   "end": 61.14,
+   "v": true
+  },
+  {
+   "seg": 9,
+   "w": "autre",
+   "start": 61.14,
+   "end": 61.58,
+   "v": true
+  },
+  {
+   "seg": 9,
+   "w": "nom",
+   "start": 61.58,
+   "end": 61.78,
+   "v": true
+  },
+  {
+   "seg": 9,
+   "w": "autrefois.",
+   "start": 61.78,
+   "end": 62.58,
+   "v": true
+  },
+  {
+   "seg": 9,
+   "w": "Aujourd'hui,",
+   "start": 63.46,
+   "end": 64.22,
+   "v": true
+  },
+  {
+   "seg": 9,
+   "w": "nous",
+   "start": 64.22,
+   "end": 64.23,
+   "v": true
+  },
+  {
+   "seg": 9,
+   "w": "sommes",
+   "start": 64.23,
+   "end": 64.54,
+   "v": true
+  },
+  {
+   "seg": 9,
+   "w": "Darkin.",
+   "start": 64.54,
+   "end": 65.46,
+   "v": true
+  },
+  {
+   "seg": 10,
+   "w": "Pour",
+   "start": 66.22,
+   "end": 66.4,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "arrêter",
+   "start": 66.4,
+   "end": 66.76,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "ces",
+   "start": 66.76,
+   "end": 67.0,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "dieux,",
+   "start": 67.0,
+   "end": 67.56,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "Targon",
+   "start": 67.56,
+   "end": 67.9,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "offrit",
+   "start": 67.9,
+   "end": 68.26,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "aux",
+   "start": 68.26,
+   "end": 68.4,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "mortels",
+   "start": 68.4,
+   "end": 68.74,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "un",
+   "start": 68.74,
+   "end": 68.88,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "secret.",
+   "start": 68.88,
+   "end": 69.18,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "On",
+   "start": 69.8,
+   "end": 69.92,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "raconte",
+   "start": 69.92,
+   "end": 70.28,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "que",
+   "start": 70.28,
+   "end": 70.48,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "c'est",
+   "start": 70.48,
+   "end": 70.62,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "Zoé,",
+   "start": 70.62,
+   "end": 71.14,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "l'Aspect",
+   "start": 71.14,
+   "end": 71.56,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "du",
+   "start": 71.56,
+   "end": 71.74,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "Crépuscule,",
+   "start": 71.74,
+   "end": 72.4,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "qui",
+   "start": 72.4,
+   "end": 72.72,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "leur",
+   "start": 72.72,
+   "end": 72.88,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "apprit",
+   "start": 72.88,
+   "end": 73.16,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "à",
+   "start": 73.16,
+   "end": 73.28,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "enfermer",
+   "start": 73.28,
+   "end": 73.72,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "un",
+   "start": 73.72,
+   "end": 73.86,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "Darkin",
+   "start": 73.86,
+   "end": 74.32,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "dans",
+   "start": 74.32,
+   "end": 74.78,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "sa",
+   "start": 74.78,
+   "end": 74.96,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "propre",
+   "start": 74.96,
+   "end": 75.32,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "arme.",
+   "start": 75.32,
+   "end": 75.66,
+   "v": false
+  },
+  {
+   "seg": 11,
+   "w": "Je",
+   "start": 76.28,
+   "end": 76.72,
+   "v": true
+  },
+  {
+   "seg": 11,
+   "w": "sais",
+   "start": 76.72,
+   "end": 76.9,
+   "v": true
+  },
+  {
+   "seg": 11,
+   "w": "que",
+   "start": 76.9,
+   "end": 77.22,
+   "v": true
+  },
+  {
+   "seg": 11,
+   "w": "tu",
+   "start": 77.22,
+   "end": 77.34,
+   "v": true
+  },
+  {
+   "seg": 11,
+   "w": "es",
+   "start": 77.34,
+   "end": 77.5,
+   "v": true
+  },
+  {
+   "seg": 11,
+   "w": "coupable,",
+   "start": 77.5,
+   "end": 78.26,
+   "v": true
+  },
+  {
+   "seg": 11,
+   "w": "maudite",
+   "start": 78.7,
+   "end": 78.96,
+   "v": true
+  },
+  {
+   "seg": 11,
+   "w": "farceuse.",
+   "start": 78.96,
+   "end": 80.08,
+   "v": true
+  },
+  {
+   "seg": 11,
+   "w": "Tu",
+   "start": 80.8,
+   "end": 81.0,
+   "v": true
+  },
+  {
+   "seg": 11,
+   "w": "leur",
+   "start": 81.0,
+   "end": 81.22,
+   "v": true
+  },
+  {
+   "seg": 11,
+   "w": "as",
+   "start": 81.22,
+   "end": 81.4,
+   "v": true
+  },
+  {
+   "seg": 11,
+   "w": "donné",
+   "start": 81.4,
+   "end": 81.68,
+   "v": true
+  },
+  {
+   "seg": 11,
+   "w": "les",
+   "start": 81.68,
+   "end": 82.02,
+   "v": true
+  },
+  {
+   "seg": 11,
+   "w": "moyens",
+   "start": 82.02,
+   "end": 82.4,
+   "v": true
+  },
+  {
+   "seg": 11,
+   "w": "de",
+   "start": 82.4,
+   "end": 82.7,
+   "v": true
+  },
+  {
+   "seg": 11,
+   "w": "m'emprisonner.",
+   "start": 82.7,
+   "end": 83.18,
+   "v": true
+  },
+  {
+   "seg": 12,
+   "w": "Aatrox",
+   "start": 83.78,
+   "end": 84.16,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "fut",
+   "start": 84.16,
+   "end": 84.32,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "le",
+   "start": 84.32,
+   "end": 84.46,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "premier",
+   "start": 84.46,
+   "end": 84.76,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "à",
+   "start": 84.76,
+   "end": 84.96,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "être",
+   "start": 84.96,
+   "end": 85.14,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "scellé",
+   "start": 85.14,
+   "end": 85.48,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "dans",
+   "start": 85.48,
+   "end": 85.64,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "son",
+   "start": 85.64,
+   "end": 85.82,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "épée.",
+   "start": 85.82,
+   "end": 86.28,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "Conscient.",
+   "start": 86.54,
+   "end": 87.58,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "Seul",
+   "start": 87.58,
+   "end": 87.74,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "dans",
+   "start": 87.74,
+   "end": 87.96,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "le",
+   "start": 87.96,
+   "end": 88.06,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "noir.",
+   "start": 88.06,
+   "end": 88.3,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "Pendant",
+   "start": 88.3,
+   "end": 89.02,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "des",
+   "start": 89.02,
+   "end": 89.22,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "siècles.",
+   "start": 89.22,
+   "end": 89.72,
+   "v": false
+  },
+  {
+   "seg": 13,
+   "w": "Patience,",
+   "start": 90.34,
+   "end": 91.06,
+   "v": true
+  },
+  {
+   "seg": 13,
+   "w": "Aatrox,",
+   "start": 91.66,
+   "end": 91.72,
+   "v": true
+  },
+  {
+   "seg": 13,
+   "w": "patience.",
+   "start": 93.0,
+   "end": 93.02,
+   "v": true
+  },
+  {
+   "seg": 13,
+   "w": "Ta",
+   "start": 93.46,
+   "end": 93.68,
+   "v": true
+  },
+  {
+   "seg": 13,
+   "w": "liberté",
+   "start": 93.68,
+   "end": 94.16,
+   "v": true
+  },
+  {
+   "seg": 13,
+   "w": "viendra.",
+   "start": 94.16,
+   "end": 94.92,
+   "v": true
+  },
+  {
+   "seg": 14,
+   "w": "Puis",
+   "start": 95.63,
+   "end": 95.79,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "un",
+   "start": 95.79,
+   "end": 95.99,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "jour,",
+   "start": 95.99,
+   "end": 96.45,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "un",
+   "start": 96.45,
+   "end": 96.69,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "soldat",
+   "start": 96.69,
+   "end": 97.01,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "désespéré",
+   "start": 97.01,
+   "end": 97.67,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "ramassa",
+   "start": 97.67,
+   "end": 98.13,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "l'épée",
+   "start": 98.13,
+   "end": 98.41,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "pour",
+   "start": 98.41,
+   "end": 98.63,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "sauver",
+   "start": 98.63,
+   "end": 98.91,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "sa",
+   "start": 98.91,
+   "end": 99.11,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "vie.",
+   "start": 99.11,
+   "end": 99.43,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "Aatrox",
+   "start": 99.81,
+   "end": 100.17,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "s'empara",
+   "start": 100.17,
+   "end": 100.65,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "de",
+   "start": 100.65,
+   "end": 100.81,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "lui.",
+   "start": 100.81,
+   "end": 101.15,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "Avec",
+   "start": 101.49,
+   "end": 101.65,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "la",
+   "start": 101.65,
+   "end": 101.85,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "magie",
+   "start": 101.85,
+   "end": 102.07,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "du",
+   "start": 102.07,
+   "end": 102.27,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "sang,",
+   "start": 102.27,
+   "end": 102.83,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "il",
+   "start": 102.83,
+   "end": 102.93,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "tordit",
+   "start": 102.93,
+   "end": 103.31,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "sa",
+   "start": 103.31,
+   "end": 103.57,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "chair",
+   "start": 103.57,
+   "end": 103.71,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "pour",
+   "start": 103.71,
+   "end": 103.97,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "retrouver",
+   "start": 103.97,
+   "end": 104.31,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "son",
+   "start": 104.31,
+   "end": 104.57,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "ancienne",
+   "start": 104.57,
+   "end": 104.89,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "forme.",
+   "start": 104.89,
+   "end": 105.23,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "Mais",
+   "start": 105.77,
+   "end": 105.89,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "aucun",
+   "start": 105.89,
+   "end": 106.25,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "corps",
+   "start": 106.25,
+   "end": 106.51,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "mortel",
+   "start": 106.51,
+   "end": 106.91,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "ne",
+   "start": 106.91,
+   "end": 107.07,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "pouvait",
+   "start": 107.07,
+   "end": 107.27,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "le",
+   "start": 107.27,
+   "end": 107.41,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "contenir.",
+   "start": 107.41,
+   "end": 107.87,
+   "v": false
+  },
+  {
+   "seg": 15,
+   "w": "Je",
+   "start": 108.49,
+   "end": 109.09,
+   "v": true
+  },
+  {
+   "seg": 15,
+   "w": "hais",
+   "start": 109.09,
+   "end": 109.31,
+   "v": true
+  },
+  {
+   "seg": 15,
+   "w": "cette",
+   "start": 109.31,
+   "end": 110.11,
+   "v": true
+  },
+  {
+   "seg": 15,
+   "w": "forme",
+   "start": 110.11,
+   "end": 110.55,
+   "v": true
+  },
+  {
+   "seg": 15,
+   "w": "maudite",
+   "start": 110.55,
+   "end": 111.47,
+   "v": true
+  },
+  {
+   "seg": 15,
+   "w": "et",
+   "start": 111.47,
+   "end": 112.21,
+   "v": true
+  },
+  {
+   "seg": 15,
+   "w": "sa",
+   "start": 112.21,
+   "end": 112.71,
+   "v": true
+  },
+  {
+   "seg": 15,
+   "w": "chair",
+   "start": 112.71,
+   "end": 113.17,
+   "v": true
+  },
+  {
+   "seg": 15,
+   "w": "si",
+   "start": 113.17,
+   "end": 114.37,
+   "v": true
+  },
+  {
+   "seg": 15,
+   "w": "fragile.",
+   "start": 114.55,
+   "end": 114.75,
+   "v": true
+  },
+  {
+   "seg": 16,
+   "w": "Hôte",
+   "start": 115.45,
+   "end": 115.59,
+   "v": false
+  },
+  {
+   "seg": 16,
+   "w": "après",
+   "start": 115.59,
+   "end": 115.89,
+   "v": false
+  },
+  {
+   "seg": 16,
+   "w": "hôte,",
+   "start": 115.89,
+   "end": 116.49,
+   "v": false
+  },
+  {
+   "seg": 16,
+   "w": "les",
+   "start": 116.49,
+   "end": 116.65,
+   "v": false
+  },
+  {
+   "seg": 16,
+   "w": "corps",
+   "start": 116.65,
+   "end": 116.89,
+   "v": false
+  },
+  {
+   "seg": 16,
+   "w": "se",
+   "start": 116.89,
+   "end": 117.09,
+   "v": false
+  },
+  {
+   "seg": 16,
+   "w": "consumèrent.",
+   "start": 117.09,
+   "end": 117.77,
+   "v": false
+  },
+  {
+   "seg": 16,
+   "w": "Et",
+   "start": 118.07,
+   "end": 118.23,
+   "v": false
+  },
+  {
+   "seg": 16,
+   "w": "le",
+   "start": 118.23,
+   "end": 118.33,
+   "v": false
+  },
+  {
+   "seg": 16,
+   "w": "héros",
+   "start": 118.33,
+   "end": 118.59,
+   "v": false
+  },
+  {
+   "seg": 16,
+   "w": "qui",
+   "start": 118.59,
+   "end": 118.77,
+   "v": false
+  },
+  {
+   "seg": 16,
+   "w": "avait",
+   "start": 118.77,
+   "end": 118.95,
+   "v": false
+  },
+  {
+   "seg": 16,
+   "w": "sauvé",
+   "start": 118.95,
+   "end": 119.25,
+   "v": false
+  },
+  {
+   "seg": 16,
+   "w": "le",
+   "start": 119.25,
+   "end": 119.41,
+   "v": false
+  },
+  {
+   "seg": 16,
+   "w": "monde",
+   "start": 119.41,
+   "end": 119.61,
+   "v": false
+  },
+  {
+   "seg": 16,
+   "w": "n'était",
+   "start": 119.61,
+   "end": 120.17,
+   "v": false
+  },
+  {
+   "seg": 16,
+   "w": "plus",
+   "start": 120.17,
+   "end": 120.35,
+   "v": false
+  },
+  {
+   "seg": 16,
+   "w": "que",
+   "start": 120.35,
+   "end": 120.51,
+   "v": false
+  },
+  {
+   "seg": 16,
+   "w": "colère.",
+   "start": 120.51,
+   "end": 121.09,
+   "v": false
+  },
+  {
+   "seg": 17,
+   "w": "Il",
+   "start": 121.71,
+   "end": 121.83,
+   "v": true
+  },
+  {
+   "seg": 17,
+   "w": "n'y",
+   "start": 121.83,
+   "end": 121.92,
+   "v": true
+  },
+  {
+   "seg": 17,
+   "w": "a",
+   "start": 121.92,
+   "end": 122.11,
+   "v": true
+  },
+  {
+   "seg": 17,
+   "w": "plus",
+   "start": 122.11,
+   "end": 122.27,
+   "v": true
+  },
+  {
+   "seg": 17,
+   "w": "une",
+   "start": 122.27,
+   "end": 122.73,
+   "v": true
+  },
+  {
+   "seg": 17,
+   "w": "once",
+   "start": 122.73,
+   "end": 122.74,
+   "v": true
+  },
+  {
+   "seg": 17,
+   "w": "de",
+   "start": 122.74,
+   "end": 123.27,
+   "v": true
+  },
+  {
+   "seg": 17,
+   "w": "bonté",
+   "start": 123.27,
+   "end": 123.29,
+   "v": true
+  },
+  {
+   "seg": 17,
+   "w": "en",
+   "start": 123.29,
+   "end": 123.59,
+   "v": true
+  },
+  {
+   "seg": 17,
+   "w": "moi.",
+   "start": 123.59,
+   "end": 123.83,
+   "v": true
+  },
+  {
+   "seg": 17,
+   "w": "On",
+   "start": 124.65,
+   "end": 124.83,
+   "v": true
+  },
+  {
+   "seg": 17,
+   "w": "me",
+   "start": 124.83,
+   "end": 124.93,
+   "v": true
+  },
+  {
+   "seg": 17,
+   "w": "l'a",
+   "start": 124.93,
+   "end": 125.2,
+   "v": true
+  },
+  {
+   "seg": 17,
+   "w": "arrachée…",
+   "start": 125.2,
+   "end": 125.77,
+   "v": true
+  },
+  {
+   "seg": 17,
+   "w": "volée.",
+   "start": 126.83,
+   "end": 127.07,
+   "v": true
+  },
+  {
+   "seg": 18,
+   "w": "Sur",
+   "start": 127.81,
+   "end": 127.99,
+   "v": false
+  },
+  {
+   "seg": 18,
+   "w": "la",
+   "start": 127.99,
+   "end": 128.13,
+   "v": false
+  },
+  {
+   "seg": 18,
+   "w": "route",
+   "start": 128.13,
+   "end": 128.27,
+   "v": false
+  },
+  {
+   "seg": 18,
+   "w": "de",
+   "start": 128.27,
+   "end": 128.41,
+   "v": false
+  },
+  {
+   "seg": 18,
+   "w": "Targon,",
+   "start": 128.41,
+   "end": 129.13,
+   "v": false
+  },
+  {
+   "seg": 18,
+   "w": "il",
+   "start": 129.13,
+   "end": 129.25,
+   "v": false
+  },
+  {
+   "seg": 18,
+   "w": "défia",
+   "start": 129.25,
+   "end": 129.57,
+   "v": false
+  },
+  {
+   "seg": 18,
+   "w": "l'Aspect",
+   "start": 129.57,
+   "end": 129.93,
+   "v": false
+  },
+  {
+   "seg": 18,
+   "w": "de",
+   "start": 129.93,
+   "end": 130.07,
+   "v": false
+  },
+  {
+   "seg": 18,
+   "w": "la",
+   "start": 130.07,
+   "end": 130.21,
+   "v": false
+  },
+  {
+   "seg": 18,
+   "w": "Guerre,",
+   "start": 130.21,
+   "end": 130.73,
+   "v": false
+  },
+  {
+   "seg": 18,
+   "w": "Panthéon.",
+   "start": 130.73,
+   "end": 131.47,
+   "v": false
+  },
+  {
+   "seg": 18,
+   "w": "Sa",
+   "start": 131.67,
+   "end": 131.87,
+   "v": false
+  },
+  {
+   "seg": 18,
+   "w": "lame",
+   "start": 131.87,
+   "end": 132.01,
+   "v": false
+  },
+  {
+   "seg": 18,
+   "w": "lui",
+   "start": 132.01,
+   "end": 132.21,
+   "v": false
+  },
+  {
+   "seg": 18,
+   "w": "transperça",
+   "start": 132.21,
+   "end": 132.75,
+   "v": false
+  },
+  {
+   "seg": 18,
+   "w": "la",
+   "start": 132.75,
+   "end": 132.91,
+   "v": false
+  },
+  {
+   "seg": 18,
+   "w": "poitrine…",
+   "start": 132.91,
+   "end": 133.49,
+   "v": false
+  },
+  {
+   "seg": 18,
+   "w": "et",
+   "start": 133.49,
+   "end": 133.89,
+   "v": false
+  },
+  {
+   "seg": 18,
+   "w": "la",
+   "start": 133.89,
+   "end": 134.03,
+   "v": false
+  },
+  {
+   "seg": 18,
+   "w": "constellation",
+   "start": 134.03,
+   "end": 134.35,
+   "v": false
+  },
+  {
+   "seg": 18,
+   "w": "de",
+   "start": 134.35,
+   "end": 134.77,
+   "v": false
+  },
+  {
+   "seg": 18,
+   "w": "la",
+   "start": 134.77,
+   "end": 134.91,
+   "v": false
+  },
+  {
+   "seg": 18,
+   "w": "guerre",
+   "start": 134.91,
+   "end": 135.07,
+   "v": false
+  },
+  {
+   "seg": 18,
+   "w": "s'éteignit",
+   "start": 135.07,
+   "end": 135.59,
+   "v": false
+  },
+  {
+   "seg": 18,
+   "w": "dans",
+   "start": 135.59,
+   "end": 135.77,
+   "v": false
+  },
+  {
+   "seg": 18,
+   "w": "le",
+   "start": 135.77,
+   "end": 135.87,
+   "v": false
+  },
+  {
+   "seg": 18,
+   "w": "ciel.",
+   "start": 135.87,
+   "end": 136.27,
+   "v": false
+  },
+  {
+   "seg": 19,
+   "w": "Panthéon,",
+   "start": 136.89,
+   "end": 137.63,
+   "v": true
+  },
+  {
+   "seg": 19,
+   "w": "tu",
+   "start": 138.51,
+   "end": 138.61,
+   "v": true
+  },
+  {
+   "seg": 19,
+   "w": "rampes",
+   "start": 138.61,
+   "end": 138.99,
+   "v": true
+  },
+  {
+   "seg": 19,
+   "w": "comme",
+   "start": 138.99,
+   "end": 139.27,
+   "v": true
+  },
+  {
+   "seg": 19,
+   "w": "un",
+   "start": 139.27,
+   "end": 139.61,
+   "v": true
+  },
+  {
+   "seg": 19,
+   "w": "ver",
+   "start": 139.61,
+   "end": 140.15,
+   "v": true
+  },
+  {
+   "seg": 19,
+   "w": "qui",
+   "start": 140.61,
+   "end": 140.79,
+   "v": true
+  },
+  {
+   "seg": 19,
+   "w": "sera",
+   "start": 140.79,
+   "end": 141.03,
+   "v": true
+  },
+  {
+   "seg": 19,
+   "w": "de",
+   "start": 141.03,
+   "end": 141.25,
+   "v": true
+  },
+  {
+   "seg": 19,
+   "w": "nouveau",
+   "start": 141.25,
+   "end": 141.57,
+   "v": true
+  },
+  {
+   "seg": 19,
+   "w": "écrasé.",
+   "start": 141.57,
+   "end": 142.59,
+   "v": true
+  },
+  {
+   "seg": 20,
+   "w": "Aujourd'hui,",
+   "start": 143.29,
+   "end": 144.27,
+   "v": false
+  },
+  {
+   "seg": 20,
+   "w": "Aatrox",
+   "start": 144.27,
+   "end": 144.57,
+   "v": false
+  },
+  {
+   "seg": 20,
+   "w": "ne",
+   "start": 144.57,
+   "end": 144.75,
+   "v": false
+  },
+  {
+   "seg": 20,
+   "w": "veut",
+   "start": 144.75,
+   "end": 144.85,
+   "v": false
+  },
+  {
+   "seg": 20,
+   "w": "plus",
+   "start": 144.85,
+   "end": 145.07,
+   "v": false
+  },
+  {
+   "seg": 20,
+   "w": "sauver",
+   "start": 145.07,
+   "end": 145.37,
+   "v": false
+  },
+  {
+   "seg": 20,
+   "w": "le",
+   "start": 145.37,
+   "end": 145.49,
+   "v": false
+  },
+  {
+   "seg": 20,
+   "w": "monde.",
+   "start": 145.49,
+   "end": 145.85,
+   "v": false
+  },
+  {
+   "seg": 20,
+   "w": "S'il",
+   "start": 146.17,
+   "end": 146.37,
+   "v": false
+  },
+  {
+   "seg": 20,
+   "w": "ne",
+   "start": 146.37,
+   "end": 146.55,
+   "v": false
+  },
+  {
+   "seg": 20,
+   "w": "peut",
+   "start": 146.55,
+   "end": 146.67,
+   "v": false
+  },
+  {
+   "seg": 20,
+   "w": "ni",
+   "start": 146.67,
+   "end": 146.87,
+   "v": false
+  },
+  {
+   "seg": 20,
+   "w": "briser",
+   "start": 146.87,
+   "end": 147.17,
+   "v": false
+  },
+  {
+   "seg": 20,
+   "w": "l'épée,",
+   "start": 147.17,
+   "end": 147.65,
+   "v": false
+  },
+  {
+   "seg": 20,
+   "w": "ni",
+   "start": 147.65,
+   "end": 147.93,
+   "v": false
+  },
+  {
+   "seg": 20,
+   "w": "se",
+   "start": 147.93,
+   "end": 148.13,
+   "v": false
+  },
+  {
+   "seg": 20,
+   "w": "libérer…",
+   "start": 148.13,
+   "end": 148.91,
+   "v": false
+  },
+  {
+   "seg": 20,
+   "w": "il",
+   "start": 148.91,
+   "end": 149.23,
+   "v": false
+  },
+  {
+   "seg": 20,
+   "w": "ne",
+   "start": 149.23,
+   "end": 149.39,
+   "v": false
+  },
+  {
+   "seg": 20,
+   "w": "lui",
+   "start": 149.39,
+   "end": 149.51,
+   "v": false
+  },
+  {
+   "seg": 20,
+   "w": "reste",
+   "start": 149.51,
+   "end": 149.73,
+   "v": false
+  },
+  {
+   "seg": 20,
+   "w": "qu'une",
+   "start": 149.73,
+   "end": 149.99,
+   "v": false
+  },
+  {
+   "seg": 20,
+   "w": "chose.",
+   "start": 149.99,
+   "end": 150.41,
+   "v": false
+  },
+  {
+   "seg": 21,
+   "w": "Aujourd'hui,",
+   "start": 150.95,
+   "end": 152.15,
+   "v": true
+  },
+  {
+   "seg": 21,
+   "w": "je",
+   "start": 152.51,
+   "end": 152.85,
+   "v": true
+  },
+  {
+   "seg": 21,
+   "w": "sers",
+   "start": 152.85,
+   "end": 153.35,
+   "v": true
+  },
+  {
+   "seg": 21,
+   "w": "un",
+   "start": 153.35,
+   "end": 153.61,
+   "v": true
+  },
+  {
+   "seg": 21,
+   "w": "nouveau",
+   "start": 153.61,
+   "end": 153.83,
+   "v": true
+  },
+  {
+   "seg": 21,
+   "w": "maître :",
+   "start": 153.83,
+   "end": 154.31,
+   "v": true
+  },
+  {
+   "seg": 21,
+   "w": "l'oubli.",
+   "start": 155.13,
+   "end": 155.71,
+   "v": true
+  },
+  {
+   "seg": 22,
+   "w": "Lui",
+   "start": 156.41,
+   "end": 156.65,
+   "v": false
+  },
+  {
+   "seg": 22,
+   "w": "qui",
+   "start": 156.65,
+   "end": 156.81,
+   "v": false
+  },
+  {
+   "seg": 22,
+   "w": "se",
+   "start": 156.81,
+   "end": 156.97,
+   "v": false
+  },
+  {
+   "seg": 22,
+   "w": "dressait",
+   "start": 156.97,
+   "end": 157.39,
+   "v": false
+  },
+  {
+   "seg": 22,
+   "w": "contre",
+   "start": 157.39,
+   "end": 157.61,
+   "v": false
+  },
+  {
+   "seg": 22,
+   "w": "le",
+   "start": 157.61,
+   "end": 157.83,
+   "v": false
+  },
+  {
+   "seg": 22,
+   "w": "Néant…",
+   "start": 157.83,
+   "end": 158.23,
+   "v": false
+  },
+  {
+   "seg": 23,
+   "w": "Je",
+   "start": 158.85,
+   "end": 159.07,
+   "v": true
+  },
+  {
+   "seg": 23,
+   "w": "m'étais",
+   "start": 159.07,
+   "end": 159.35,
+   "v": true
+  },
+  {
+   "seg": 23,
+   "w": "dressé",
+   "start": 159.35,
+   "end": 160.01,
+   "v": true
+  },
+  {
+   "seg": 23,
+   "w": "contre",
+   "start": 160.01,
+   "end": 160.29,
+   "v": true
+  },
+  {
+   "seg": 23,
+   "w": "le",
+   "start": 160.29,
+   "end": 160.59,
+   "v": true
+  },
+  {
+   "seg": 23,
+   "w": "Néant,",
+   "start": 160.59,
+   "end": 160.91,
+   "v": true
+  },
+  {
+   "seg": 23,
+   "w": "à",
+   "start": 160.91,
+   "end": 161.11,
+   "v": true
+  },
+  {
+   "seg": 23,
+   "w": "l'époque.",
+   "start": 161.11,
+   "end": 162.31,
+   "v": true
+  },
+  {
+   "seg": 23,
+   "w": "À",
+   "start": 162.51,
+   "end": 162.67,
+   "v": true
+  },
+  {
+   "seg": 23,
+   "w": "présent,",
+   "start": 162.67,
+   "end": 163.17,
+   "v": true
+  },
+  {
+   "seg": 23,
+   "w": "je",
+   "start": 163.17,
+   "end": 163.59,
+   "v": true
+  },
+  {
+   "seg": 23,
+   "w": "lui",
+   "start": 163.59,
+   "end": 163.77,
+   "v": true
+  },
+  {
+   "seg": 23,
+   "w": "ouvrirai",
+   "start": 163.77,
+   "end": 164.27,
+   "v": true
+  },
+  {
+   "seg": 23,
+   "w": "les",
+   "start": 164.27,
+   "end": 164.95,
+   "v": true
+  },
+  {
+   "seg": 23,
+   "w": "bras.",
+   "start": 164.95,
+   "end": 164.96,
+   "v": true
+  },
+  {
+   "seg": 24,
+   "w": "Il",
+   "start": 165.73,
+   "end": 166.15,
+   "v": false
+  },
+  {
+   "seg": 24,
+   "w": "sème",
+   "start": 166.15,
+   "end": 166.45,
+   "v": false
+  },
+  {
+   "seg": 24,
+   "w": "la",
+   "start": 166.45,
+   "end": 166.61,
+   "v": false
+  },
+  {
+   "seg": 24,
+   "w": "guerre",
+   "start": 166.61,
+   "end": 166.79,
+   "v": false
+  },
+  {
+   "seg": 24,
+   "w": "partout",
+   "start": 166.79,
+   "end": 167.23,
+   "v": false
+  },
+  {
+   "seg": 24,
+   "w": "où",
+   "start": 167.23,
+   "end": 167.45,
+   "v": false
+  },
+  {
+   "seg": 24,
+   "w": "il",
+   "start": 167.45,
+   "end": 167.57,
+   "v": false
+  },
+  {
+   "seg": 24,
+   "w": "passe,",
+   "start": 167.57,
+   "end": 168.03,
+   "v": false
+  },
+  {
+   "seg": 24,
+   "w": "à",
+   "start": 168.03,
+   "end": 168.27,
+   "v": false
+  },
+  {
+   "seg": 24,
+   "w": "la",
+   "start": 168.27,
+   "end": 168.39,
+   "v": false
+  },
+  {
+   "seg": 24,
+   "w": "recherche",
+   "start": 168.39,
+   "end": 168.69,
+   "v": false
+  },
+  {
+   "seg": 24,
+   "w": "d'une",
+   "start": 168.69,
+   "end": 168.99,
+   "v": false
+  },
+  {
+   "seg": 24,
+   "w": "fin",
+   "start": 168.99,
+   "end": 169.21,
+   "v": false
+  },
+  {
+   "seg": 24,
+   "w": "qui",
+   "start": 169.21,
+   "end": 169.37,
+   "v": false
+  },
+  {
+   "seg": 24,
+   "w": "ne",
+   "start": 169.37,
+   "end": 169.51,
+   "v": false
+  },
+  {
+   "seg": 24,
+   "w": "vient",
+   "start": 169.51,
+   "end": 169.69,
+   "v": false
+  },
+  {
+   "seg": 24,
+   "w": "jamais.",
+   "start": 169.69,
+   "end": 170.09,
+   "v": false
+  },
+  {
+   "seg": 25,
+   "w": "Ma",
+   "start": 170.71,
+   "end": 171.01,
+   "v": true
+  },
+  {
+   "seg": 25,
+   "w": "route",
+   "start": 171.01,
+   "end": 171.25,
+   "v": true
+  },
+  {
+   "seg": 25,
+   "w": "est",
+   "start": 171.25,
+   "end": 171.51,
+   "v": true
+  },
+  {
+   "seg": 25,
+   "w": "pavée",
+   "start": 171.51,
+   "end": 171.69,
+   "v": true
+  },
+  {
+   "seg": 25,
+   "w": "de",
+   "start": 171.69,
+   "end": 171.99,
+   "v": true
+  },
+  {
+   "seg": 25,
+   "w": "cadavres…",
+   "start": 171.99,
+   "end": 172.53,
+   "v": true
+  },
+  {
+   "seg": 25,
+   "w": "mais,",
+   "start": 173.33,
+   "end": 173.63,
+   "v": true
+  },
+  {
+   "seg": 25,
+   "w": "malheureusement,",
+   "start": 173.63,
+   "end": 174.47,
+   "v": true
+  },
+  {
+   "seg": 25,
+   "w": "je",
+   "start": 175.53,
+   "end": 175.69,
+   "v": true
+  },
+  {
+   "seg": 25,
+   "w": "ne",
+   "start": 175.69,
+   "end": 176.15,
+   "v": true
+  },
+  {
+   "seg": 25,
+   "w": "trouve",
+   "start": 176.15,
+   "end": 176.17,
+   "v": true
+  },
+  {
+   "seg": 25,
+   "w": "jamais",
+   "start": 176.17,
+   "end": 176.51,
+   "v": true
+  },
+  {
+   "seg": 25,
+   "w": "la",
+   "start": 176.51,
+   "end": 177.29,
+   "v": true
+  },
+  {
+   "seg": 25,
+   "w": "mort.",
+   "start": 177.29,
+   "end": 177.43,
+   "v": true
+  },
+  {
+   "seg": 26,
+   "w": "Voilà",
+   "start": 178.17,
+   "end": 178.37,
+   "v": false
+  },
+  {
+   "seg": 26,
+   "w": "pourquoi",
+   "start": 178.37,
+   "end": 178.75,
+   "v": false
+  },
+  {
+   "seg": 26,
+   "w": "Aatrox",
+   "start": 178.75,
+   "end": 179.31,
+   "v": false
+  },
+  {
+   "seg": 26,
+   "w": "n'est",
+   "start": 179.31,
+   "end": 179.49,
+   "v": false
+  },
+  {
+   "seg": 26,
+   "w": "ni",
+   "start": 179.49,
+   "end": 179.65,
+   "v": false
+  },
+  {
+   "seg": 26,
+   "w": "un",
+   "start": 179.65,
+   "end": 179.87,
+   "v": false
+  },
+  {
+   "seg": 26,
+   "w": "roi,",
+   "start": 179.87,
+   "end": 180.11,
+   "v": false
+  },
+  {
+   "seg": 26,
+   "w": "ni",
+   "start": 180.11,
+   "end": 180.55,
+   "v": false
+  },
+  {
+   "seg": 26,
+   "w": "un",
+   "start": 180.55,
+   "end": 180.73,
+   "v": false
+  },
+  {
+   "seg": 26,
+   "w": "dieu.",
+   "start": 180.73,
+   "end": 180.97,
+   "v": false
+  },
+  {
+   "seg": 26,
+   "w": "C'est",
+   "start": 181.45,
+   "end": 181.67,
+   "v": false
+  },
+  {
+   "seg": 26,
+   "w": "un",
+   "start": 181.67,
+   "end": 181.79,
+   "v": false
+  },
+  {
+   "seg": 26,
+   "w": "héros…",
+   "start": 181.79,
+   "end": 182.07,
+   "v": false
+  },
+  {
+   "seg": 26,
+   "w": "qui",
+   "start": 182.07,
+   "end": 182.71,
+   "v": false
+  },
+  {
+   "seg": 26,
+   "w": "a",
+   "start": 182.71,
+   "end": 182.83,
+   "v": false
+  },
+  {
+   "seg": 26,
+   "w": "tout",
+   "start": 182.83,
+   "end": 182.97,
+   "v": false
+  },
+  {
+   "seg": 26,
+   "w": "perdu.",
+   "start": 182.97,
+   "end": 183.33,
+   "v": false
+  },
+  {
+   "seg": 26,
+   "w": "Abonne-toi",
+   "start": 183.89,
+   "end": 184.27,
+   "v": false
+  },
+  {
+   "seg": 26,
+   "w": "pour",
+   "start": 184.27,
+   "end": 184.49,
+   "v": false
+  },
+  {
+   "seg": 26,
+   "w": "la",
+   "start": 184.49,
+   "end": 184.61,
+   "v": false
+  },
+  {
+   "seg": 26,
+   "w": "suite",
+   "start": 184.61,
+   "end": 184.81,
+   "v": false
+  },
+  {
+   "seg": 26,
+   "w": "du",
+   "start": 184.81,
+   "end": 184.99,
+   "v": false
+  },
+  {
+   "seg": 26,
+   "w": "lore !",
+   "start": 184.99,
+   "end": 185.29,
+   "v": false
+  },
+  {
+   "seg": 27,
+   "w": "Je",
+   "start": 185.91,
+   "end": 186.11,
+   "v": true
+  },
+  {
+   "seg": 27,
+   "w": "ne",
+   "start": 186.11,
+   "end": 186.57,
+   "v": true
+  },
+  {
+   "seg": 27,
+   "w": "suis",
+   "start": 186.57,
+   "end": 186.59,
+   "v": true
+  },
+  {
+   "seg": 27,
+   "w": "pas",
+   "start": 186.59,
+   "end": 187.17,
+   "v": true
+  },
+  {
+   "seg": 27,
+   "w": "ton",
+   "start": 187.17,
+   "end": 187.47,
+   "v": true
+  },
+  {
+   "seg": 27,
+   "w": "ennemi.",
+   "start": 187.47,
+   "end": 187.83,
+   "v": true
+  },
+  {
+   "seg": 27,
+   "w": "Je",
+   "start": 188.75,
+   "end": 188.97,
+   "v": true
+  },
+  {
+   "seg": 27,
+   "w": "suis",
+   "start": 188.97,
+   "end": 189.41,
+   "v": true
+  },
+  {
+   "seg": 27,
+   "w": "l'ennemi",
+   "start": 189.41,
+   "end": 190.02,
+   "v": true
+  },
+  {
+   "seg": 27,
+   "w": "de",
+   "start": 190.02,
+   "end": 190.43,
+   "v": true
+  },
+  {
+   "seg": 27,
+   "w": "tous.",
+   "start": 190.43,
+   "end": 191.15,
+   "v": true
+  }
+ ]
+}
