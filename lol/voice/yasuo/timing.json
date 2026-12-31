@@ -1,0 +1,3379 @@
+{
+ "duration": 168.34,
+ "segs": [
+  {
+   "i": 0,
+   "kind": "v",
+   "ref": "y1",
+   "scene": "hook",
+   "start": 0.3,
+   "end": 2.9,
+   "text": "Mourir est le plus facile."
+  },
+  {
+   "i": 1,
+   "kind": "n",
+   "ref": 0,
+   "scene": "title",
+   "start": 3.32,
+   "end": 8.96,
+   "text": "Pourquoi Yasuo dit-il que mourir est le plus facile ? Voici l'histoire de Yasuo, le Disgracié."
+  },
+  {
+   "i": 2,
+   "kind": "n",
+   "ref": 1,
+   "scene": "brothers",
+   "start": 9.28,
+   "end": 22.76,
+   "text": "En Ionie, Yasuo était un jeune épéiste au talent immense et à l'orgueil encore plus grand. Son grand frère, Yone, patient et discipliné, veillait sur lui. Un jour, il lui offrit une graine d'érable pour lui apprendre l'humilité."
+  },
+  {
+   "i": 3,
+   "kind": "v",
+   "ref": "y15",
+   "scene": "pride",
+   "start": 23.18,
+   "end": 26.04,
+   "text": "Je suis seul à décider de mon destin."
+  },
+  {
+   "i": 4,
+   "kind": "n",
+   "ref": 2,
+   "scene": "souma",
+   "start": 26.46,
+   "end": 34.42,
+   "text": "Yasuo devint l'élève de l'Ancien Souma, le maître de la technique du vent. Il fut presque le seul à la maîtriser, et il devint aussi son garde du corps."
+  },
+  {
+   "i": 5,
+   "kind": "n",
+   "ref": 3,
+   "scene": "drums",
+   "start": 34.74,
+   "end": 44.3,
+   "text": "Puis Noxus envahit l'Ionie. Yasuo devait protéger l'Ancien, mais il entendit les tambours de guerre, et il quitta son poste, persuadé qu'il pouvait changer le cours de la bataille."
+  },
+  {
+   "i": 6,
+   "kind": "v",
+   "ref": "y3",
+   "scene": "mistake",
+   "start": 44.72,
+   "end": 47.82,
+   "text": "Il y a des erreurs qu'on ne peut faire deux fois."
+  },
+  {
+   "i": 7,
+   "kind": "n",
+   "ref": 4,
+   "scene": "dead",
+   "start": 48.24,
+   "end": 53.74,
+   "text": "Quand il revint, l'Ancien Souma était mort, et il avait été tué par une technique du vent."
+  },
+  {
+   "i": 8,
+   "kind": "v",
+   "ref": "y4",
+   "scene": "technique",
+   "start": 54.16,
+   "end": 60.21,
+   "text": "Cette technique… Encore une lame du vent. Qui t'a appris ça ?"
+  },
+  {
+   "i": 9,
+   "kind": "n",
+   "ref": 5,
+   "scene": "accused",
+   "start": 60.63,
+   "end": 65.73,
+   "text": "Tout le monde accusa Yasuo d'abandon de poste et de meurtre. Alors il s'enfuit."
+  },
+  {
+   "i": 10,
+   "kind": "v",
+   "ref": "y5",
+   "scene": "honour",
+   "start": 66.15,
+   "end": 69.15,
+   "text": "Mon honneur m'a quitté il y a bien longtemps."
+  },
+  {
+   "i": 11,
+   "kind": "n",
+   "ref": 6,
+   "scene": "hunted",
+   "start": 69.57,
+   "end": 74.09,
+   "text": "Ses anciens compagnons le traquèrent. Un par un, il dut tuer ceux qui venaient pour lui."
+  },
+  {
+   "i": 12,
+   "kind": "v",
+   "ref": "y7",
+   "scene": "death",
+   "start": 74.51,
+   "end": 79.51,
+   "text": "Il n'y a que la mort. La mienne ou la tienne."
+  },
+  {
+   "i": 13,
+   "kind": "n",
+   "ref": 7,
+   "scene": "duel",
+   "start": 79.93,
+   "end": 91.43,
+   "text": "Puis vint celui qu'il redoutait le plus, son frère, Yone. Persuadé que Yasuo avait tué leur maître, il le retrouva. Les deux frères croisèrent le fer, et Yone tomba sous la lame de Yasuo."
+  },
+  {
+   "i": 14,
+   "kind": "v",
+   "ref": "y8",
+   "scene": "heavy",
+   "start": 91.85,
+   "end": 95.2,
+   "text": "Cette lame paraît toujours si lourde."
+  },
+  {
+   "i": 15,
+   "kind": "n",
+   "ref": 8,
+   "scene": "truth",
+   "start": 95.62,
+   "end": 105.2,
+   "text": "Plus tard, la vérité éclata. L'Ancien n'avait pas été tué par Yasuo, mais par accident, par une exilée noxienne, Riven. Sa lame brisée dégageait une magie du vent."
+  },
+  {
+   "i": 16,
+   "kind": "v",
+   "ref": "y9",
+   "scene": "weighs",
+   "start": 105.62,
+   "end": 110.07,
+   "text": "Qu'est-ce qui pèse le plus, Riven ? Ta lame ou ton passé ?"
+  },
+  {
+   "i": 17,
+   "kind": "n",
+   "ref": 9,
+   "scene": "innocent",
+   "start": 110.49,
+   "end": 116.75,
+   "text": "Yasuo était innocent, mais il avait abandonné son maître et tué son propre frère. Il ne se l'est jamais pardonné."
+  },
+  {
+   "i": 18,
+   "kind": "v",
+   "ref": "y10",
+   "scene": "flee",
+   "start": 117.17,
+   "end": 120.97,
+   "text": "Tu ne peux te fuir toi-même, Riven. J'ai essayé."
+  },
+  {
+   "i": 19,
+   "kind": "n",
+   "ref": 10,
+   "scene": "wander",
+   "start": 121.39,
+   "end": 132.41,
+   "text": "Depuis, il erre, avec le vent pour seul guide. Dans la neige, il a rencontré une jeune mage de Shurima, Taliyah. Il lui a transmis l'enseignement de Souma et il lui a donné la graine d'érable de Yone."
+  },
+  {
+   "i": 20,
+   "kind": "v",
+   "ref": "y13",
+   "scene": "wind",
+   "start": 132.83,
+   "end": 136.88,
+   "text": "Suis le vent, mais surveille tes arrières."
+  },
+  {
+   "i": 21,
+   "kind": "n",
+   "ref": 11,
+   "scene": "yone",
+   "start": 137.3,
+   "end": 143.5,
+   "text": "Mais le vent a ramené quelqu'un. Yone est revenu du royaume des esprits avec le masque d'un démon collé au visage."
+  },
+  {
+   "i": 22,
+   "kind": "v",
+   "ref": "y14",
+   "scene": "notover",
+   "start": 143.92,
+   "end": 146.37,
+   "text": "Cette histoire n'est pas encore terminée."
+  },
+  {
+   "i": 23,
+   "kind": "n",
+   "ref": 12,
+   "scene": "home",
+   "start": 146.79,
+   "end": 150.81,
+   "text": "Yasuo ne cherche plus la gloire. Il cherche seulement à rentrer chez lui."
+  },
+  {
+   "i": 24,
+   "kind": "v",
+   "ref": "y11",
+   "scene": "homeline",
+   "start": 151.23,
+   "end": 153.58,
+   "text": "Je cherche seulement à rentrer chez moi."
+  },
+  {
+   "i": 25,
+   "kind": "n",
+   "ref": 13,
+   "scene": "end",
+   "start": 154.0,
+   "end": 162.0,
+   "text": "Voilà pourquoi, pour Yasuo, mourir est le plus facile. Le plus dur, c'est de vivre avec ce qu'il a fait. Abonne-toi pour la suite du lore."
+  },
+  {
+   "i": 26,
+   "kind": "v",
+   "ref": "y12",
+   "scene": "sting",
+   "start": 162.42,
+   "end": 166.32,
+   "text": "La feuille n'a-t-elle d'autre vocation que de tomber ?"
+  }
+ ],
+ "words": [
+  {
+   "seg": 0,
+   "w": "Mourir",
+   "start": 0.94,
+   "end": 1.38,
+   "v": true
+  },
+  {
+   "seg": 0,
+   "w": "est",
+   "start": 1.38,
+   "end": 1.56,
+   "v": true
+  },
+  {
+   "seg": 0,
+   "w": "le",
+   "start": 1.56,
+   "end": 1.7,
+   "v": true
+  },
+  {
+   "seg": 0,
+   "w": "plus",
+   "start": 1.7,
+   "end": 1.9,
+   "v": true
+  },
+  {
+   "seg": 0,
+   "w": "facile.",
+   "start": 1.9,
+   "end": 2.84,
+   "v": true
+  },
+  {
+   "seg": 1,
+   "w": "Pourquoi",
+   "start": 3.32,
+   "end": 3.6,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "Yasuo",
+   "start": 3.6,
+   "end": 4.0,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "dit-il",
+   "start": 4.0,
+   "end": 4.44,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "que",
+   "start": 4.44,
+   "end": 4.62,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "mourir",
+   "start": 4.62,
+   "end": 5.02,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "est",
+   "start": 5.02,
+   "end": 5.12,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "le",
+   "start": 5.12,
+   "end": 5.24,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "plus",
+   "start": 5.24,
+   "end": 5.34,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "facile ?",
+   "start": 5.34,
+   "end": 5.9,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "Voici",
+   "start": 6.38,
+   "end": 6.68,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "l'histoire",
+   "start": 6.68,
+   "end": 7.0,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "de",
+   "start": 7.0,
+   "end": 7.24,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "Yasuo,",
+   "start": 7.24,
+   "end": 7.98,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "le",
+   "start": 7.98,
+   "end": 8.08,
+   "v": false
+  },
+  {
+   "seg": 1,
+   "w": "Disgracié.",
+   "start": 8.08,
+   "end": 8.84,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "En",
+   "start": 9.36,
+   "end": 9.5,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "Ionie,",
+   "start": 9.5,
+   "end": 10.0,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "Yasuo",
+   "start": 10.0,
+   "end": 10.6,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "était",
+   "start": 10.6,
+   "end": 10.8,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "un",
+   "start": 10.8,
+   "end": 11.0,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "jeune",
+   "start": 11.0,
+   "end": 11.22,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "épéiste",
+   "start": 11.22,
+   "end": 11.6,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "au",
+   "start": 11.6,
+   "end": 11.82,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "talent",
+   "start": 11.82,
+   "end": 12.0,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "immense",
+   "start": 12.0,
+   "end": 12.54,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "et",
+   "start": 12.54,
+   "end": 13.2,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "à",
+   "start": 13.2,
+   "end": 13.34,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "l'orgueil",
+   "start": 13.34,
+   "end": 13.66,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "encore",
+   "start": 13.66,
+   "end": 13.86,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "plus",
+   "start": 13.86,
+   "end": 14.12,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "grand.",
+   "start": 14.12,
+   "end": 14.46,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "Son",
+   "start": 14.82,
+   "end": 15.02,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "grand",
+   "start": 15.02,
+   "end": 15.2,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "frère,",
+   "start": 15.2,
+   "end": 15.68,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "Yone,",
+   "start": 15.68,
+   "end": 16.24,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "patient",
+   "start": 16.24,
+   "end": 16.74,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "et",
+   "start": 16.74,
+   "end": 16.98,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "discipliné,",
+   "start": 16.98,
+   "end": 17.92,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "veillait",
+   "start": 17.92,
+   "end": 18.12,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "sur",
+   "start": 18.12,
+   "end": 18.36,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "lui.",
+   "start": 18.36,
+   "end": 18.58,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "Un",
+   "start": 18.94,
+   "end": 19.08,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "jour,",
+   "start": 19.08,
+   "end": 19.8,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "il",
+   "start": 19.8,
+   "end": 19.92,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "lui",
+   "start": 19.92,
+   "end": 20.02,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "offrit",
+   "start": 20.02,
+   "end": 20.3,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "une",
+   "start": 20.3,
+   "end": 20.44,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "graine",
+   "start": 20.44,
+   "end": 20.66,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "d'érable",
+   "start": 20.66,
+   "end": 21.08,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "pour",
+   "start": 21.08,
+   "end": 21.44,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "lui",
+   "start": 21.44,
+   "end": 21.56,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "apprendre",
+   "start": 21.56,
+   "end": 21.82,
+   "v": false
+  },
+  {
+   "seg": 2,
+   "w": "l'humilité.",
+   "start": 21.82,
+   "end": 22.64,
+   "v": false
+  },
+  {
+   "seg": 3,
+   "w": "Je",
+   "start": 23.19,
+   "end": 23.35,
+   "v": true
+  },
+  {
+   "seg": 3,
+   "w": "suis",
+   "start": 23.35,
+   "end": 23.59,
+   "v": true
+  },
+  {
+   "seg": 3,
+   "w": "seul",
+   "start": 23.59,
+   "end": 24.09,
+   "v": true
+  },
+  {
+   "seg": 3,
+   "w": "à",
+   "start": 24.09,
+   "end": 24.55,
+   "v": true
+  },
+  {
+   "seg": 3,
+   "w": "décider",
+   "start": 24.55,
+   "end": 24.97,
+   "v": true
+  },
+  {
+   "seg": 3,
+   "w": "de",
+   "start": 24.97,
+   "end": 25.17,
+   "v": true
+  },
+  {
+   "seg": 3,
+   "w": "mon",
+   "start": 25.17,
+   "end": 25.31,
+   "v": true
+  },
+  {
+   "seg": 3,
+   "w": "destin.",
+   "start": 25.31,
+   "end": 25.99,
+   "v": true
+  },
+  {
+   "seg": 4,
+   "w": "Yasuo",
+   "start": 26.54,
+   "end": 26.9,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "devint",
+   "start": 26.9,
+   "end": 27.18,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "l'élève",
+   "start": 27.18,
+   "end": 27.54,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "de",
+   "start": 27.54,
+   "end": 27.7,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "l'Ancien",
+   "start": 27.7,
+   "end": 28.06,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "Souma,",
+   "start": 28.06,
+   "end": 28.76,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "le",
+   "start": 28.76,
+   "end": 28.88,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "maître",
+   "start": 28.88,
+   "end": 29.16,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "de",
+   "start": 29.16,
+   "end": 29.34,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "la",
+   "start": 29.34,
+   "end": 29.46,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "technique",
+   "start": 29.46,
+   "end": 29.74,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "du",
+   "start": 29.74,
+   "end": 29.96,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "vent.",
+   "start": 29.96,
+   "end": 30.16,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "Il",
+   "start": 30.44,
+   "end": 30.58,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "fut",
+   "start": 30.58,
+   "end": 30.7,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "presque",
+   "start": 30.7,
+   "end": 31.04,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "le",
+   "start": 31.04,
+   "end": 31.26,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "seul",
+   "start": 31.26,
+   "end": 31.52,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "à",
+   "start": 31.52,
+   "end": 31.68,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "la",
+   "start": 31.68,
+   "end": 31.74,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "maîtriser,",
+   "start": 31.74,
+   "end": 32.32,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "et",
+   "start": 32.32,
+   "end": 32.7,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "il",
+   "start": 32.7,
+   "end": 32.82,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "devint",
+   "start": 32.82,
+   "end": 33.04,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "aussi",
+   "start": 33.04,
+   "end": 33.32,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "son",
+   "start": 33.32,
+   "end": 33.52,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "garde",
+   "start": 33.52,
+   "end": 33.72,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "du",
+   "start": 33.72,
+   "end": 33.98,
+   "v": false
+  },
+  {
+   "seg": 4,
+   "w": "corps.",
+   "start": 33.98,
+   "end": 34.3,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "Puis",
+   "start": 34.82,
+   "end": 35.0,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "Noxus",
+   "start": 35.0,
+   "end": 35.36,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "envahit",
+   "start": 35.36,
+   "end": 35.84,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "l'Ionie.",
+   "start": 35.84,
+   "end": 36.32,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "Yasuo",
+   "start": 36.64,
+   "end": 36.96,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "devait",
+   "start": 36.96,
+   "end": 37.26,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "protéger",
+   "start": 37.26,
+   "end": 37.68,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "l'Ancien,",
+   "start": 37.68,
+   "end": 38.2,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "mais",
+   "start": 38.2,
+   "end": 38.66,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "il",
+   "start": 38.66,
+   "end": 38.84,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "entendit",
+   "start": 38.84,
+   "end": 39.18,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "les",
+   "start": 39.18,
+   "end": 39.34,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "tambours",
+   "start": 39.34,
+   "end": 39.6,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "de",
+   "start": 39.6,
+   "end": 39.78,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "guerre,",
+   "start": 39.78,
+   "end": 40.28,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "et",
+   "start": 40.28,
+   "end": 40.66,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "il",
+   "start": 40.66,
+   "end": 40.8,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "quitta",
+   "start": 40.8,
+   "end": 41.04,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "son",
+   "start": 41.04,
+   "end": 41.22,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "poste,",
+   "start": 41.22,
+   "end": 41.72,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "persuadé",
+   "start": 41.72,
+   "end": 42.44,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "qu'il",
+   "start": 42.44,
+   "end": 42.62,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "pouvait",
+   "start": 42.62,
+   "end": 42.84,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "changer",
+   "start": 42.84,
+   "end": 43.14,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "le",
+   "start": 43.14,
+   "end": 43.38,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "cours",
+   "start": 43.38,
+   "end": 43.52,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "de",
+   "start": 43.52,
+   "end": 43.64,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "la",
+   "start": 43.64,
+   "end": 43.74,
+   "v": false
+  },
+  {
+   "seg": 5,
+   "w": "bataille.",
+   "start": 43.74,
+   "end": 44.18,
+   "v": false
+  },
+  {
+   "seg": 6,
+   "w": "Il",
+   "start": 44.74,
+   "end": 44.96,
+   "v": true
+  },
+  {
+   "seg": 6,
+   "w": "y",
+   "start": 44.96,
+   "end": 45.1,
+   "v": true
+  },
+  {
+   "seg": 6,
+   "w": "a",
+   "start": 45.1,
+   "end": 45.18,
+   "v": true
+  },
+  {
+   "seg": 6,
+   "w": "des",
+   "start": 45.18,
+   "end": 45.4,
+   "v": true
+  },
+  {
+   "seg": 6,
+   "w": "erreurs",
+   "start": 45.4,
+   "end": 45.86,
+   "v": true
+  },
+  {
+   "seg": 6,
+   "w": "qu'on",
+   "start": 45.86,
+   "end": 46.16,
+   "v": true
+  },
+  {
+   "seg": 6,
+   "w": "ne",
+   "start": 46.16,
+   "end": 46.32,
+   "v": true
+  },
+  {
+   "seg": 6,
+   "w": "peut",
+   "start": 46.32,
+   "end": 46.42,
+   "v": true
+  },
+  {
+   "seg": 6,
+   "w": "faire",
+   "start": 46.42,
+   "end": 46.8,
+   "v": true
+  },
+  {
+   "seg": 6,
+   "w": "deux",
+   "start": 46.8,
+   "end": 47.14,
+   "v": true
+  },
+  {
+   "seg": 6,
+   "w": "fois.",
+   "start": 47.14,
+   "end": 47.56,
+   "v": true
+  },
+  {
+   "seg": 7,
+   "w": "Quand",
+   "start": 48.32,
+   "end": 48.5,
+   "v": false
+  },
+  {
+   "seg": 7,
+   "w": "il",
+   "start": 48.5,
+   "end": 48.68,
+   "v": false
+  },
+  {
+   "seg": 7,
+   "w": "revint,",
+   "start": 48.68,
+   "end": 49.54,
+   "v": false
+  },
+  {
+   "seg": 7,
+   "w": "l'Ancien",
+   "start": 49.54,
+   "end": 49.78,
+   "v": false
+  },
+  {
+   "seg": 7,
+   "w": "Souma",
+   "start": 49.78,
+   "end": 50.14,
+   "v": false
+  },
+  {
+   "seg": 7,
+   "w": "était",
+   "start": 50.14,
+   "end": 50.36,
+   "v": false
+  },
+  {
+   "seg": 7,
+   "w": "mort,",
+   "start": 50.36,
+   "end": 50.78,
+   "v": false
+  },
+  {
+   "seg": 7,
+   "w": "et",
+   "start": 50.78,
+   "end": 51.22,
+   "v": false
+  },
+  {
+   "seg": 7,
+   "w": "il",
+   "start": 51.22,
+   "end": 51.36,
+   "v": false
+  },
+  {
+   "seg": 7,
+   "w": "avait",
+   "start": 51.36,
+   "end": 51.48,
+   "v": false
+  },
+  {
+   "seg": 7,
+   "w": "été",
+   "start": 51.48,
+   "end": 51.72,
+   "v": false
+  },
+  {
+   "seg": 7,
+   "w": "tué",
+   "start": 51.72,
+   "end": 52.06,
+   "v": false
+  },
+  {
+   "seg": 7,
+   "w": "par",
+   "start": 52.06,
+   "end": 52.76,
+   "v": false
+  },
+  {
+   "seg": 7,
+   "w": "une",
+   "start": 52.76,
+   "end": 52.9,
+   "v": false
+  },
+  {
+   "seg": 7,
+   "w": "technique",
+   "start": 52.9,
+   "end": 53.22,
+   "v": false
+  },
+  {
+   "seg": 7,
+   "w": "du",
+   "start": 53.22,
+   "end": 53.46,
+   "v": false
+  },
+  {
+   "seg": 7,
+   "w": "vent.",
+   "start": 53.46,
+   "end": 53.62,
+   "v": false
+  },
+  {
+   "seg": 8,
+   "w": "Cette",
+   "start": 54.26,
+   "end": 54.71,
+   "v": true
+  },
+  {
+   "seg": 8,
+   "w": "technique…",
+   "start": 54.71,
+   "end": 55.91,
+   "v": true
+  },
+  {
+   "seg": 8,
+   "w": "Encore",
+   "start": 56.26,
+   "end": 57.46,
+   "v": true
+  },
+  {
+   "seg": 8,
+   "w": "une",
+   "start": 57.73,
+   "end": 57.95,
+   "v": true
+  },
+  {
+   "seg": 8,
+   "w": "lame",
+   "start": 57.95,
+   "end": 58.19,
+   "v": true
+  },
+  {
+   "seg": 8,
+   "w": "du",
+   "start": 58.19,
+   "end": 58.45,
+   "v": true
+  },
+  {
+   "seg": 8,
+   "w": "vent.",
+   "start": 58.45,
+   "end": 58.87,
+   "v": true
+  },
+  {
+   "seg": 8,
+   "w": "Qui",
+   "start": 59.21,
+   "end": 59.37,
+   "v": true
+  },
+  {
+   "seg": 8,
+   "w": "t'a",
+   "start": 59.37,
+   "end": 59.53,
+   "v": true
+  },
+  {
+   "seg": 8,
+   "w": "appris",
+   "start": 59.53,
+   "end": 59.75,
+   "v": true
+  },
+  {
+   "seg": 8,
+   "w": "ça ?",
+   "start": 59.75,
+   "end": 60.11,
+   "v": true
+  },
+  {
+   "seg": 9,
+   "w": "Tout",
+   "start": 60.71,
+   "end": 60.89,
+   "v": false
+  },
+  {
+   "seg": 9,
+   "w": "le",
+   "start": 60.89,
+   "end": 61.03,
+   "v": false
+  },
+  {
+   "seg": 9,
+   "w": "monde",
+   "start": 61.03,
+   "end": 61.17,
+   "v": false
+  },
+  {
+   "seg": 9,
+   "w": "accusa",
+   "start": 61.17,
+   "end": 61.55,
+   "v": false
+  },
+  {
+   "seg": 9,
+   "w": "Yasuo",
+   "start": 61.55,
+   "end": 61.97,
+   "v": false
+  },
+  {
+   "seg": 9,
+   "w": "d'abandon",
+   "start": 61.97,
+   "end": 62.73,
+   "v": false
+  },
+  {
+   "seg": 9,
+   "w": "de",
+   "start": 62.73,
+   "end": 62.87,
+   "v": false
+  },
+  {
+   "seg": 9,
+   "w": "poste",
+   "start": 62.87,
+   "end": 63.25,
+   "v": false
+  },
+  {
+   "seg": 9,
+   "w": "et",
+   "start": 63.25,
+   "end": 63.77,
+   "v": false
+  },
+  {
+   "seg": 9,
+   "w": "de",
+   "start": 63.77,
+   "end": 63.91,
+   "v": false
+  },
+  {
+   "seg": 9,
+   "w": "meurtre.",
+   "start": 63.91,
+   "end": 64.31,
+   "v": false
+  },
+  {
+   "seg": 9,
+   "w": "Alors",
+   "start": 64.71,
+   "end": 64.89,
+   "v": false
+  },
+  {
+   "seg": 9,
+   "w": "il",
+   "start": 64.89,
+   "end": 65.05,
+   "v": false
+  },
+  {
+   "seg": 9,
+   "w": "s'enfuit.",
+   "start": 65.05,
+   "end": 65.61,
+   "v": false
+  },
+  {
+   "seg": 10,
+   "w": "Mon",
+   "start": 66.16,
+   "end": 66.38,
+   "v": true
+  },
+  {
+   "seg": 10,
+   "w": "honneur",
+   "start": 66.38,
+   "end": 66.84,
+   "v": true
+  },
+  {
+   "seg": 10,
+   "w": "m'a",
+   "start": 66.84,
+   "end": 67.1,
+   "v": true
+  },
+  {
+   "seg": 10,
+   "w": "quitté",
+   "start": 67.1,
+   "end": 67.52,
+   "v": true
+  },
+  {
+   "seg": 10,
+   "w": "il",
+   "start": 67.52,
+   "end": 67.78,
+   "v": true
+  },
+  {
+   "seg": 10,
+   "w": "y",
+   "start": 67.78,
+   "end": 67.88,
+   "v": true
+  },
+  {
+   "seg": 10,
+   "w": "a",
+   "start": 67.88,
+   "end": 68.0,
+   "v": true
+  },
+  {
+   "seg": 10,
+   "w": "bien",
+   "start": 68.0,
+   "end": 68.24,
+   "v": true
+  },
+  {
+   "seg": 10,
+   "w": "longtemps.",
+   "start": 68.24,
+   "end": 68.74,
+   "v": true
+  },
+  {
+   "seg": 11,
+   "w": "Ses",
+   "start": 69.65,
+   "end": 69.81,
+   "v": false
+  },
+  {
+   "seg": 11,
+   "w": "anciens",
+   "start": 69.81,
+   "end": 70.09,
+   "v": false
+  },
+  {
+   "seg": 11,
+   "w": "compagnons",
+   "start": 70.09,
+   "end": 70.51,
+   "v": false
+  },
+  {
+   "seg": 11,
+   "w": "le",
+   "start": 70.51,
+   "end": 70.67,
+   "v": false
+  },
+  {
+   "seg": 11,
+   "w": "traquèrent.",
+   "start": 70.67,
+   "end": 71.11,
+   "v": false
+  },
+  {
+   "seg": 11,
+   "w": "Un",
+   "start": 71.45,
+   "end": 71.63,
+   "v": false
+  },
+  {
+   "seg": 11,
+   "w": "par",
+   "start": 71.63,
+   "end": 71.87,
+   "v": false
+  },
+  {
+   "seg": 11,
+   "w": "un,",
+   "start": 71.87,
+   "end": 72.27,
+   "v": false
+  },
+  {
+   "seg": 11,
+   "w": "il",
+   "start": 72.27,
+   "end": 72.41,
+   "v": false
+  },
+  {
+   "seg": 11,
+   "w": "dut",
+   "start": 72.41,
+   "end": 72.49,
+   "v": false
+  },
+  {
+   "seg": 11,
+   "w": "tuer",
+   "start": 72.49,
+   "end": 72.87,
+   "v": false
+  },
+  {
+   "seg": 11,
+   "w": "ceux",
+   "start": 72.87,
+   "end": 73.05,
+   "v": false
+  },
+  {
+   "seg": 11,
+   "w": "qui",
+   "start": 73.05,
+   "end": 73.17,
+   "v": false
+  },
+  {
+   "seg": 11,
+   "w": "venaient",
+   "start": 73.17,
+   "end": 73.39,
+   "v": false
+  },
+  {
+   "seg": 11,
+   "w": "pour",
+   "start": 73.39,
+   "end": 73.57,
+   "v": false
+  },
+  {
+   "seg": 11,
+   "w": "lui.",
+   "start": 73.57,
+   "end": 73.97,
+   "v": false
+  },
+  {
+   "seg": 12,
+   "w": "Il",
+   "start": 74.6,
+   "end": 75.8,
+   "v": true
+  },
+  {
+   "seg": 12,
+   "w": "n'y",
+   "start": 75.8,
+   "end": 76.06,
+   "v": true
+  },
+  {
+   "seg": 12,
+   "w": "a",
+   "start": 76.06,
+   "end": 76.16,
+   "v": true
+  },
+  {
+   "seg": 12,
+   "w": "que",
+   "start": 76.16,
+   "end": 76.34,
+   "v": true
+  },
+  {
+   "seg": 12,
+   "w": "la",
+   "start": 76.34,
+   "end": 76.52,
+   "v": true
+  },
+  {
+   "seg": 12,
+   "w": "mort.",
+   "start": 76.52,
+   "end": 77.0,
+   "v": true
+  },
+  {
+   "seg": 12,
+   "w": "La",
+   "start": 77.6,
+   "end": 77.74,
+   "v": true
+  },
+  {
+   "seg": 12,
+   "w": "mienne",
+   "start": 77.74,
+   "end": 78.18,
+   "v": true
+  },
+  {
+   "seg": 12,
+   "w": "ou",
+   "start": 78.18,
+   "end": 78.74,
+   "v": true
+  },
+  {
+   "seg": 12,
+   "w": "la",
+   "start": 78.74,
+   "end": 78.92,
+   "v": true
+  },
+  {
+   "seg": 12,
+   "w": "tienne.",
+   "start": 78.92,
+   "end": 79.5,
+   "v": true
+  },
+  {
+   "seg": 13,
+   "w": "Puis",
+   "start": 80.01,
+   "end": 80.51,
+   "v": false
+  },
+  {
+   "seg": 13,
+   "w": "vint",
+   "start": 80.51,
+   "end": 80.69,
+   "v": false
+  },
+  {
+   "seg": 13,
+   "w": "celui",
+   "start": 80.69,
+   "end": 80.99,
+   "v": false
+  },
+  {
+   "seg": 13,
+   "w": "qu'il",
+   "start": 80.99,
+   "end": 81.21,
+   "v": false
+  },
+  {
+   "seg": 13,
+   "w": "redoutait",
+   "start": 81.21,
+   "end": 81.59,
+   "v": false
+  },
+  {
+   "seg": 13,
+   "w": "le",
+   "start": 81.59,
+   "end": 81.71,
+   "v": false
+  },
+  {
+   "seg": 13,
+   "w": "plus,",
+   "start": 81.71,
+   "end": 82.51,
+   "v": false
+  },
+  {
+   "seg": 13,
+   "w": "son",
+   "start": 82.51,
+   "end": 82.71,
+   "v": false
+  },
+  {
+   "seg": 13,
+   "w": "frère,",
+   "start": 82.71,
+   "end": 83.23,
+   "v": false
+  },
+  {
+   "seg": 13,
+   "w": "Yone.",
+   "start": 83.23,
+   "end": 83.87,
+   "v": false
+  },
+  {
+   "seg": 13,
+   "w": "Persuadé",
+   "start": 84.15,
+   "end": 84.61,
+   "v": false
+  },
+  {
+   "seg": 13,
+   "w": "que",
+   "start": 84.61,
+   "end": 84.79,
+   "v": false
+  },
+  {
+   "seg": 13,
+   "w": "Yasuo",
+   "start": 84.79,
+   "end": 85.11,
+   "v": false
+  },
+  {
+   "seg": 13,
+   "w": "avait",
+   "start": 85.11,
+   "end": 85.33,
+   "v": false
+  },
+  {
+   "seg": 13,
+   "w": "tué",
+   "start": 85.33,
+   "end": 85.61,
+   "v": false
+  },
+  {
+   "seg": 13,
+   "w": "leur",
+   "start": 85.61,
+   "end": 85.77,
+   "v": false
+  },
+  {
+   "seg": 13,
+   "w": "maître,",
+   "start": 85.77,
+   "end": 86.39,
+   "v": false
+  },
+  {
+   "seg": 13,
+   "w": "il",
+   "start": 86.39,
+   "end": 86.47,
+   "v": false
+  },
+  {
+   "seg": 13,
+   "w": "le",
+   "start": 86.47,
+   "end": 86.61,
+   "v": false
+  },
+  {
+   "seg": 13,
+   "w": "retrouva.",
+   "start": 86.61,
+   "end": 87.15,
+   "v": false
+  },
+  {
+   "seg": 13,
+   "w": "Les",
+   "start": 87.39,
+   "end": 87.53,
+   "v": false
+  },
+  {
+   "seg": 13,
+   "w": "deux",
+   "start": 87.53,
+   "end": 87.67,
+   "v": false
+  },
+  {
+   "seg": 13,
+   "w": "frères",
+   "start": 87.67,
+   "end": 87.93,
+   "v": false
+  },
+  {
+   "seg": 13,
+   "w": "croisèrent",
+   "start": 87.93,
+   "end": 88.31,
+   "v": false
+  },
+  {
+   "seg": 13,
+   "w": "le",
+   "start": 88.31,
+   "end": 88.49,
+   "v": false
+  },
+  {
+   "seg": 13,
+   "w": "fer,",
+   "start": 88.49,
+   "end": 88.91,
+   "v": false
+  },
+  {
+   "seg": 13,
+   "w": "et",
+   "start": 88.91,
+   "end": 89.37,
+   "v": false
+  },
+  {
+   "seg": 13,
+   "w": "Yone",
+   "start": 89.37,
+   "end": 89.57,
+   "v": false
+  },
+  {
+   "seg": 13,
+   "w": "tomba",
+   "start": 89.57,
+   "end": 89.99,
+   "v": false
+  },
+  {
+   "seg": 13,
+   "w": "sous",
+   "start": 89.99,
+   "end": 90.43,
+   "v": false
+  },
+  {
+   "seg": 13,
+   "w": "la",
+   "start": 90.43,
+   "end": 90.59,
+   "v": false
+  },
+  {
+   "seg": 13,
+   "w": "lame",
+   "start": 90.59,
+   "end": 90.73,
+   "v": false
+  },
+  {
+   "seg": 13,
+   "w": "de",
+   "start": 90.73,
+   "end": 90.91,
+   "v": false
+  },
+  {
+   "seg": 13,
+   "w": "Yasuo.",
+   "start": 90.91,
+   "end": 91.31,
+   "v": false
+  },
+  {
+   "seg": 14,
+   "w": "Cette",
+   "start": 92.13,
+   "end": 92.97,
+   "v": true
+  },
+  {
+   "seg": 14,
+   "w": "lame",
+   "start": 92.97,
+   "end": 93.41,
+   "v": true
+  },
+  {
+   "seg": 14,
+   "w": "paraît",
+   "start": 93.41,
+   "end": 93.95,
+   "v": true
+  },
+  {
+   "seg": 14,
+   "w": "toujours",
+   "start": 93.95,
+   "end": 94.29,
+   "v": true
+  },
+  {
+   "seg": 14,
+   "w": "si",
+   "start": 94.29,
+   "end": 94.59,
+   "v": true
+  },
+  {
+   "seg": 14,
+   "w": "lourde.",
+   "start": 94.59,
+   "end": 95.1,
+   "v": true
+  },
+  {
+   "seg": 15,
+   "w": "Plus",
+   "start": 95.7,
+   "end": 95.92,
+   "v": false
+  },
+  {
+   "seg": 15,
+   "w": "tard,",
+   "start": 95.92,
+   "end": 96.32,
+   "v": false
+  },
+  {
+   "seg": 15,
+   "w": "la",
+   "start": 96.32,
+   "end": 96.6,
+   "v": false
+  },
+  {
+   "seg": 15,
+   "w": "vérité",
+   "start": 96.6,
+   "end": 96.98,
+   "v": false
+  },
+  {
+   "seg": 15,
+   "w": "éclata.",
+   "start": 96.98,
+   "end": 97.48,
+   "v": false
+  },
+  {
+   "seg": 15,
+   "w": "L'Ancien",
+   "start": 97.74,
+   "end": 98.0,
+   "v": false
+  },
+  {
+   "seg": 15,
+   "w": "n'avait",
+   "start": 98.0,
+   "end": 98.3,
+   "v": false
+  },
+  {
+   "seg": 15,
+   "w": "pas",
+   "start": 98.3,
+   "end": 98.42,
+   "v": false
+  },
+  {
+   "seg": 15,
+   "w": "été",
+   "start": 98.42,
+   "end": 98.66,
+   "v": false
+  },
+  {
+   "seg": 15,
+   "w": "tué",
+   "start": 98.66,
+   "end": 98.88,
+   "v": false
+  },
+  {
+   "seg": 15,
+   "w": "par",
+   "start": 98.88,
+   "end": 99.08,
+   "v": false
+  },
+  {
+   "seg": 15,
+   "w": "Yasuo,",
+   "start": 99.08,
+   "end": 99.7,
+   "v": false
+  },
+  {
+   "seg": 15,
+   "w": "mais",
+   "start": 99.7,
+   "end": 99.9,
+   "v": false
+  },
+  {
+   "seg": 15,
+   "w": "par",
+   "start": 99.9,
+   "end": 100.06,
+   "v": false
+  },
+  {
+   "seg": 15,
+   "w": "accident,",
+   "start": 100.06,
+   "end": 100.44,
+   "v": false
+  },
+  {
+   "seg": 15,
+   "w": "par",
+   "start": 100.44,
+   "end": 100.92,
+   "v": false
+  },
+  {
+   "seg": 15,
+   "w": "une",
+   "start": 100.92,
+   "end": 101.08,
+   "v": false
+  },
+  {
+   "seg": 15,
+   "w": "exilée",
+   "start": 101.08,
+   "end": 101.48,
+   "v": false
+  },
+  {
+   "seg": 15,
+   "w": "noxienne,",
+   "start": 101.48,
+   "end": 102.3,
+   "v": false
+  },
+  {
+   "seg": 15,
+   "w": "Riven.",
+   "start": 102.3,
+   "end": 102.8,
+   "v": false
+  },
+  {
+   "seg": 15,
+   "w": "Sa",
+   "start": 103.12,
+   "end": 103.28,
+   "v": false
+  },
+  {
+   "seg": 15,
+   "w": "lame",
+   "start": 103.28,
+   "end": 103.44,
+   "v": false
+  },
+  {
+   "seg": 15,
+   "w": "brisée",
+   "start": 103.44,
+   "end": 103.8,
+   "v": false
+  },
+  {
+   "seg": 15,
+   "w": "dégageait",
+   "start": 103.8,
+   "end": 104.28,
+   "v": false
+  },
+  {
+   "seg": 15,
+   "w": "une",
+   "start": 104.28,
+   "end": 104.4,
+   "v": false
+  },
+  {
+   "seg": 15,
+   "w": "magie",
+   "start": 104.4,
+   "end": 104.64,
+   "v": false
+  },
+  {
+   "seg": 15,
+   "w": "du",
+   "start": 104.64,
+   "end": 104.82,
+   "v": false
+  },
+  {
+   "seg": 15,
+   "w": "vent.",
+   "start": 104.82,
+   "end": 105.08,
+   "v": false
+  },
+  {
+   "seg": 16,
+   "w": "Qu'est-ce",
+   "start": 105.97,
+   "end": 106.25,
+   "v": true
+  },
+  {
+   "seg": 16,
+   "w": "qui",
+   "start": 106.25,
+   "end": 106.39,
+   "v": true
+  },
+  {
+   "seg": 16,
+   "w": "pèse",
+   "start": 106.39,
+   "end": 106.69,
+   "v": true
+  },
+  {
+   "seg": 16,
+   "w": "le",
+   "start": 106.69,
+   "end": 106.83,
+   "v": true
+  },
+  {
+   "seg": 16,
+   "w": "plus,",
+   "start": 106.83,
+   "end": 107.37,
+   "v": true
+  },
+  {
+   "seg": 16,
+   "w": "Riven ?",
+   "start": 107.37,
+   "end": 107.97,
+   "v": true
+  },
+  {
+   "seg": 16,
+   "w": "Ta",
+   "start": 107.97,
+   "end": 108.37,
+   "v": true
+  },
+  {
+   "seg": 16,
+   "w": "lame",
+   "start": 108.37,
+   "end": 108.77,
+   "v": true
+  },
+  {
+   "seg": 16,
+   "w": "ou",
+   "start": 108.77,
+   "end": 109.21,
+   "v": true
+  },
+  {
+   "seg": 16,
+   "w": "ton",
+   "start": 109.21,
+   "end": 109.45,
+   "v": true
+  },
+  {
+   "seg": 16,
+   "w": "passé ?",
+   "start": 109.45,
+   "end": 110.02,
+   "v": true
+  },
+  {
+   "seg": 17,
+   "w": "Yasuo",
+   "start": 110.57,
+   "end": 110.95,
+   "v": false
+  },
+  {
+   "seg": 17,
+   "w": "était",
+   "start": 110.95,
+   "end": 111.21,
+   "v": false
+  },
+  {
+   "seg": 17,
+   "w": "innocent,",
+   "start": 111.21,
+   "end": 111.93,
+   "v": false
+  },
+  {
+   "seg": 17,
+   "w": "mais",
+   "start": 111.93,
+   "end": 112.09,
+   "v": false
+  },
+  {
+   "seg": 17,
+   "w": "il",
+   "start": 112.09,
+   "end": 112.29,
+   "v": false
+  },
+  {
+   "seg": 17,
+   "w": "avait",
+   "start": 112.29,
+   "end": 112.45,
+   "v": false
+  },
+  {
+   "seg": 17,
+   "w": "abandonné",
+   "start": 112.45,
+   "end": 112.89,
+   "v": false
+  },
+  {
+   "seg": 17,
+   "w": "son",
+   "start": 112.89,
+   "end": 113.07,
+   "v": false
+  },
+  {
+   "seg": 17,
+   "w": "maître",
+   "start": 113.07,
+   "end": 113.33,
+   "v": false
+  },
+  {
+   "seg": 17,
+   "w": "et",
+   "start": 113.33,
+   "end": 113.89,
+   "v": false
+  },
+  {
+   "seg": 17,
+   "w": "tué",
+   "start": 113.89,
+   "end": 114.19,
+   "v": false
+  },
+  {
+   "seg": 17,
+   "w": "son",
+   "start": 114.19,
+   "end": 114.33,
+   "v": false
+  },
+  {
+   "seg": 17,
+   "w": "propre",
+   "start": 114.33,
+   "end": 114.65,
+   "v": false
+  },
+  {
+   "seg": 17,
+   "w": "frère.",
+   "start": 114.65,
+   "end": 115.03,
+   "v": false
+  },
+  {
+   "seg": 17,
+   "w": "Il",
+   "start": 115.39,
+   "end": 115.51,
+   "v": false
+  },
+  {
+   "seg": 17,
+   "w": "ne",
+   "start": 115.51,
+   "end": 115.65,
+   "v": false
+  },
+  {
+   "seg": 17,
+   "w": "se",
+   "start": 115.65,
+   "end": 115.77,
+   "v": false
+  },
+  {
+   "seg": 17,
+   "w": "l'est",
+   "start": 115.77,
+   "end": 115.87,
+   "v": false
+  },
+  {
+   "seg": 17,
+   "w": "jamais",
+   "start": 115.87,
+   "end": 116.17,
+   "v": false
+  },
+  {
+   "seg": 17,
+   "w": "pardonné.",
+   "start": 116.17,
+   "end": 116.63,
+   "v": false
+  },
+  {
+   "seg": 18,
+   "w": "Tu",
+   "start": 117.19,
+   "end": 117.33,
+   "v": true
+  },
+  {
+   "seg": 18,
+   "w": "ne",
+   "start": 117.33,
+   "end": 117.47,
+   "v": true
+  },
+  {
+   "seg": 18,
+   "w": "peux",
+   "start": 117.47,
+   "end": 117.61,
+   "v": true
+  },
+  {
+   "seg": 18,
+   "w": "te",
+   "start": 117.61,
+   "end": 117.89,
+   "v": true
+  },
+  {
+   "seg": 18,
+   "w": "fuir",
+   "start": 117.89,
+   "end": 118.09,
+   "v": true
+  },
+  {
+   "seg": 18,
+   "w": "toi-même,",
+   "start": 118.09,
+   "end": 118.77,
+   "v": true
+  },
+  {
+   "seg": 18,
+   "w": "Riven.",
+   "start": 118.77,
+   "end": 119.97,
+   "v": true
+  },
+  {
+   "seg": 18,
+   "w": "J'ai",
+   "start": 120.01,
+   "end": 120.19,
+   "v": true
+  },
+  {
+   "seg": 18,
+   "w": "essayé.",
+   "start": 120.19,
+   "end": 120.87,
+   "v": true
+  },
+  {
+   "seg": 19,
+   "w": "Depuis,",
+   "start": 121.47,
+   "end": 122.23,
+   "v": false
+  },
+  {
+   "seg": 19,
+   "w": "il",
+   "start": 122.23,
+   "end": 122.45,
+   "v": false
+  },
+  {
+   "seg": 19,
+   "w": "erre,",
+   "start": 122.45,
+   "end": 122.85,
+   "v": false
+  },
+  {
+   "seg": 19,
+   "w": "avec",
+   "start": 122.85,
+   "end": 123.27,
+   "v": false
+  },
+  {
+   "seg": 19,
+   "w": "le",
+   "start": 123.27,
+   "end": 123.45,
+   "v": false
+  },
+  {
+   "seg": 19,
+   "w": "vent",
+   "start": 123.45,
+   "end": 123.59,
+   "v": false
+  },
+  {
+   "seg": 19,
+   "w": "pour",
+   "start": 123.59,
+   "end": 123.81,
+   "v": false
+  },
+  {
+   "seg": 19,
+   "w": "seul",
+   "start": 123.81,
+   "end": 124.03,
+   "v": false
+  },
+  {
+   "seg": 19,
+   "w": "guide.",
+   "start": 124.03,
+   "end": 124.41,
+   "v": false
+  },
+  {
+   "seg": 19,
+   "w": "Dans",
+   "start": 124.41,
+   "end": 124.75,
+   "v": false
+  },
+  {
+   "seg": 19,
+   "w": "la",
+   "start": 124.75,
+   "end": 124.89,
+   "v": false
+  },
+  {
+   "seg": 19,
+   "w": "neige,",
+   "start": 124.89,
+   "end": 125.27,
+   "v": false
+  },
+  {
+   "seg": 19,
+   "w": "il",
+   "start": 125.27,
+   "end": 125.63,
+   "v": false
+  },
+  {
+   "seg": 19,
+   "w": "a",
+   "start": 125.63,
+   "end": 125.69,
+   "v": false
+  },
+  {
+   "seg": 19,
+   "w": "rencontré",
+   "start": 125.69,
+   "end": 126.09,
+   "v": false
+  },
+  {
+   "seg": 19,
+   "w": "une",
+   "start": 126.09,
+   "end": 126.25,
+   "v": false
+  },
+  {
+   "seg": 19,
+   "w": "jeune",
+   "start": 126.25,
+   "end": 126.47,
+   "v": false
+  },
+  {
+   "seg": 19,
+   "w": "mage",
+   "start": 126.47,
+   "end": 126.67,
+   "v": false
+  },
+  {
+   "seg": 19,
+   "w": "de",
+   "start": 126.67,
+   "end": 126.83,
+   "v": false
+  },
+  {
+   "seg": 19,
+   "w": "Shurima,",
+   "start": 126.83,
+   "end": 127.47,
+   "v": false
+  },
+  {
+   "seg": 19,
+   "w": "Taliyah.",
+   "start": 127.51,
+   "end": 127.93,
+   "v": false
+  },
+  {
+   "seg": 19,
+   "w": "Il",
+   "start": 127.93,
+   "end": 128.35,
+   "v": false
+  },
+  {
+   "seg": 19,
+   "w": "lui",
+   "start": 128.35,
+   "end": 128.47,
+   "v": false
+  },
+  {
+   "seg": 19,
+   "w": "a",
+   "start": 128.47,
+   "end": 128.57,
+   "v": false
+  },
+  {
+   "seg": 19,
+   "w": "transmis",
+   "start": 128.57,
+   "end": 128.91,
+   "v": false
+  },
+  {
+   "seg": 19,
+   "w": "l'enseignement",
+   "start": 128.91,
+   "end": 129.47,
+   "v": false
+  },
+  {
+   "seg": 19,
+   "w": "de",
+   "start": 129.47,
+   "end": 129.61,
+   "v": false
+  },
+  {
+   "seg": 19,
+   "w": "Souma",
+   "start": 129.61,
+   "end": 129.89,
+   "v": false
+  },
+  {
+   "seg": 19,
+   "w": "et",
+   "start": 129.89,
+   "end": 130.47,
+   "v": false
+  },
+  {
+   "seg": 19,
+   "w": "il",
+   "start": 130.47,
+   "end": 130.55,
+   "v": false
+  },
+  {
+   "seg": 19,
+   "w": "lui",
+   "start": 130.55,
+   "end": 130.65,
+   "v": false
+  },
+  {
+   "seg": 19,
+   "w": "a",
+   "start": 130.65,
+   "end": 130.75,
+   "v": false
+  },
+  {
+   "seg": 19,
+   "w": "donné",
+   "start": 130.75,
+   "end": 130.91,
+   "v": false
+  },
+  {
+   "seg": 19,
+   "w": "la",
+   "start": 130.91,
+   "end": 131.07,
+   "v": false
+  },
+  {
+   "seg": 19,
+   "w": "graine",
+   "start": 131.07,
+   "end": 131.31,
+   "v": false
+  },
+  {
+   "seg": 19,
+   "w": "d'érable",
+   "start": 131.31,
+   "end": 131.69,
+   "v": false
+  },
+  {
+   "seg": 19,
+   "w": "de",
+   "start": 131.69,
+   "end": 131.89,
+   "v": false
+  },
+  {
+   "seg": 19,
+   "w": "Yone.",
+   "start": 131.89,
+   "end": 132.29,
+   "v": false
+  },
+  {
+   "seg": 20,
+   "w": "Suis",
+   "start": 133.03,
+   "end": 133.85,
+   "v": true
+  },
+  {
+   "seg": 20,
+   "w": "le",
+   "start": 133.85,
+   "end": 134.05,
+   "v": true
+  },
+  {
+   "seg": 20,
+   "w": "vent,",
+   "start": 134.05,
+   "end": 134.65,
+   "v": true
+  },
+  {
+   "seg": 20,
+   "w": "mais",
+   "start": 134.65,
+   "end": 135.33,
+   "v": true
+  },
+  {
+   "seg": 20,
+   "w": "surveille",
+   "start": 135.33,
+   "end": 135.89,
+   "v": true
+  },
+  {
+   "seg": 20,
+   "w": "tes",
+   "start": 135.89,
+   "end": 136.11,
+   "v": true
+  },
+  {
+   "seg": 20,
+   "w": "arrières.",
+   "start": 136.11,
+   "end": 136.83,
+   "v": true
+  },
+  {
+   "seg": 21,
+   "w": "Mais",
+   "start": 137.38,
+   "end": 137.78,
+   "v": false
+  },
+  {
+   "seg": 21,
+   "w": "le",
+   "start": 137.78,
+   "end": 137.94,
+   "v": false
+  },
+  {
+   "seg": 21,
+   "w": "vent",
+   "start": 137.94,
+   "end": 138.08,
+   "v": false
+  },
+  {
+   "seg": 21,
+   "w": "a",
+   "start": 138.08,
+   "end": 138.22,
+   "v": false
+  },
+  {
+   "seg": 21,
+   "w": "ramené",
+   "start": 138.22,
+   "end": 138.5,
+   "v": false
+  },
+  {
+   "seg": 21,
+   "w": "quelqu'un.",
+   "start": 138.5,
+   "end": 139.16,
+   "v": false
+  },
+  {
+   "seg": 21,
+   "w": "Yone",
+   "start": 139.16,
+   "end": 139.62,
+   "v": false
+  },
+  {
+   "seg": 21,
+   "w": "est",
+   "start": 139.62,
+   "end": 139.74,
+   "v": false
+  },
+  {
+   "seg": 21,
+   "w": "revenu",
+   "start": 139.74,
+   "end": 140.06,
+   "v": false
+  },
+  {
+   "seg": 21,
+   "w": "du",
+   "start": 140.06,
+   "end": 140.24,
+   "v": false
+  },
+  {
+   "seg": 21,
+   "w": "royaume",
+   "start": 140.24,
+   "end": 140.54,
+   "v": false
+  },
+  {
+   "seg": 21,
+   "w": "des",
+   "start": 140.54,
+   "end": 140.72,
+   "v": false
+  },
+  {
+   "seg": 21,
+   "w": "esprits",
+   "start": 140.72,
+   "end": 141.06,
+   "v": false
+  },
+  {
+   "seg": 21,
+   "w": "avec",
+   "start": 141.06,
+   "end": 141.58,
+   "v": false
+  },
+  {
+   "seg": 21,
+   "w": "le",
+   "start": 141.58,
+   "end": 141.76,
+   "v": false
+  },
+  {
+   "seg": 21,
+   "w": "masque",
+   "start": 141.76,
+   "end": 142.1,
+   "v": false
+  },
+  {
+   "seg": 21,
+   "w": "d'un",
+   "start": 142.1,
+   "end": 142.3,
+   "v": false
+  },
+  {
+   "seg": 21,
+   "w": "démon",
+   "start": 142.3,
+   "end": 142.62,
+   "v": false
+  },
+  {
+   "seg": 21,
+   "w": "collé",
+   "start": 142.62,
+   "end": 142.88,
+   "v": false
+  },
+  {
+   "seg": 21,
+   "w": "au",
+   "start": 142.88,
+   "end": 142.98,
+   "v": false
+  },
+  {
+   "seg": 21,
+   "w": "visage.",
+   "start": 142.98,
+   "end": 143.38,
+   "v": false
+  },
+  {
+   "seg": 22,
+   "w": "Cette",
+   "start": 144.0,
+   "end": 144.24,
+   "v": true
+  },
+  {
+   "seg": 22,
+   "w": "histoire",
+   "start": 144.24,
+   "end": 144.6,
+   "v": true
+  },
+  {
+   "seg": 22,
+   "w": "n'est",
+   "start": 144.6,
+   "end": 144.84,
+   "v": true
+  },
+  {
+   "seg": 22,
+   "w": "pas",
+   "start": 144.84,
+   "end": 145.02,
+   "v": true
+  },
+  {
+   "seg": 22,
+   "w": "encore",
+   "start": 145.02,
+   "end": 145.46,
+   "v": true
+  },
+  {
+   "seg": 22,
+   "w": "terminée.",
+   "start": 145.46,
+   "end": 146.2,
+   "v": true
+  },
+  {
+   "seg": 23,
+   "w": "Yasuo",
+   "start": 146.87,
+   "end": 147.35,
+   "v": false
+  },
+  {
+   "seg": 23,
+   "w": "ne",
+   "start": 147.35,
+   "end": 147.53,
+   "v": false
+  },
+  {
+   "seg": 23,
+   "w": "cherche",
+   "start": 147.53,
+   "end": 147.79,
+   "v": false
+  },
+  {
+   "seg": 23,
+   "w": "plus",
+   "start": 147.79,
+   "end": 148.01,
+   "v": false
+  },
+  {
+   "seg": 23,
+   "w": "la",
+   "start": 148.01,
+   "end": 148.21,
+   "v": false
+  },
+  {
+   "seg": 23,
+   "w": "gloire.",
+   "start": 148.21,
+   "end": 148.63,
+   "v": false
+  },
+  {
+   "seg": 23,
+   "w": "Il",
+   "start": 148.63,
+   "end": 148.97,
+   "v": false
+  },
+  {
+   "seg": 23,
+   "w": "cherche",
+   "start": 148.97,
+   "end": 149.23,
+   "v": false
+  },
+  {
+   "seg": 23,
+   "w": "seulement",
+   "start": 149.23,
+   "end": 149.65,
+   "v": false
+  },
+  {
+   "seg": 23,
+   "w": "à",
+   "start": 149.65,
+   "end": 149.87,
+   "v": false
+  },
+  {
+   "seg": 23,
+   "w": "rentrer",
+   "start": 149.87,
+   "end": 150.13,
+   "v": false
+  },
+  {
+   "seg": 23,
+   "w": "chez",
+   "start": 150.13,
+   "end": 150.29,
+   "v": false
+  },
+  {
+   "seg": 23,
+   "w": "lui.",
+   "start": 150.29,
+   "end": 150.69,
+   "v": false
+  },
+  {
+   "seg": 24,
+   "w": "Je",
+   "start": 151.28,
+   "end": 151.38,
+   "v": true
+  },
+  {
+   "seg": 24,
+   "w": "cherche",
+   "start": 151.38,
+   "end": 151.76,
+   "v": true
+  },
+  {
+   "seg": 24,
+   "w": "seulement",
+   "start": 151.76,
+   "end": 152.32,
+   "v": true
+  },
+  {
+   "seg": 24,
+   "w": "à",
+   "start": 152.32,
+   "end": 152.56,
+   "v": true
+  },
+  {
+   "seg": 24,
+   "w": "rentrer",
+   "start": 152.56,
+   "end": 152.94,
+   "v": true
+  },
+  {
+   "seg": 24,
+   "w": "chez",
+   "start": 152.94,
+   "end": 153.12,
+   "v": true
+  },
+  {
+   "seg": 24,
+   "w": "moi.",
+   "start": 153.12,
+   "end": 153.48,
+   "v": true
+  },
+  {
+   "seg": 25,
+   "w": "Voilà",
+   "start": 154.08,
+   "end": 154.54,
+   "v": false
+  },
+  {
+   "seg": 25,
+   "w": "pourquoi,",
+   "start": 154.54,
+   "end": 155.26,
+   "v": false
+  },
+  {
+   "seg": 25,
+   "w": "pour",
+   "start": 155.26,
+   "end": 155.36,
+   "v": false
+  },
+  {
+   "seg": 25,
+   "w": "Yasuo,",
+   "start": 155.36,
+   "end": 156.22,
+   "v": false
+  },
+  {
+   "seg": 25,
+   "w": "mourir",
+   "start": 156.22,
+   "end": 156.6,
+   "v": false
+  },
+  {
+   "seg": 25,
+   "w": "est",
+   "start": 156.6,
+   "end": 156.7,
+   "v": false
+  },
+  {
+   "seg": 25,
+   "w": "le",
+   "start": 156.7,
+   "end": 156.82,
+   "v": false
+  },
+  {
+   "seg": 25,
+   "w": "plus",
+   "start": 156.82,
+   "end": 156.9,
+   "v": false
+  },
+  {
+   "seg": 25,
+   "w": "facile.",
+   "start": 156.9,
+   "end": 157.24,
+   "v": false
+  },
+  {
+   "seg": 25,
+   "w": "Le",
+   "start": 157.24,
+   "end": 157.84,
+   "v": false
+  },
+  {
+   "seg": 25,
+   "w": "plus",
+   "start": 157.84,
+   "end": 158.04,
+   "v": false
+  },
+  {
+   "seg": 25,
+   "w": "dur,",
+   "start": 158.04,
+   "end": 158.32,
+   "v": false
+  },
+  {
+   "seg": 25,
+   "w": "c'est",
+   "start": 158.32,
+   "end": 158.88,
+   "v": false
+  },
+  {
+   "seg": 25,
+   "w": "de",
+   "start": 158.88,
+   "end": 159.06,
+   "v": false
+  },
+  {
+   "seg": 25,
+   "w": "vivre",
+   "start": 159.06,
+   "end": 159.26,
+   "v": false
+  },
+  {
+   "seg": 25,
+   "w": "avec",
+   "start": 159.26,
+   "end": 159.52,
+   "v": false
+  },
+  {
+   "seg": 25,
+   "w": "ce",
+   "start": 159.52,
+   "end": 159.64,
+   "v": false
+  },
+  {
+   "seg": 25,
+   "w": "qu'il",
+   "start": 159.64,
+   "end": 159.84,
+   "v": false
+  },
+  {
+   "seg": 25,
+   "w": "a",
+   "start": 159.84,
+   "end": 159.92,
+   "v": false
+  },
+  {
+   "seg": 25,
+   "w": "fait.",
+   "start": 159.92,
+   "end": 160.24,
+   "v": false
+  },
+  {
+   "seg": 25,
+   "w": "Abonne-toi",
+   "start": 160.24,
+   "end": 160.88,
+   "v": false
+  },
+  {
+   "seg": 25,
+   "w": "pour",
+   "start": 160.88,
+   "end": 161.12,
+   "v": false
+  },
+  {
+   "seg": 25,
+   "w": "la",
+   "start": 161.12,
+   "end": 161.22,
+   "v": false
+  },
+  {
+   "seg": 25,
+   "w": "suite",
+   "start": 161.22,
+   "end": 161.4,
+   "v": false
+  },
+  {
+   "seg": 25,
+   "w": "du",
+   "start": 161.4,
+   "end": 161.58,
+   "v": false
+  },
+  {
+   "seg": 25,
+   "w": "lore.",
+   "start": 161.58,
+   "end": 161.88,
+   "v": false
+  },
+  {
+   "seg": 26,
+   "w": "La",
+   "start": 162.47,
+   "end": 162.65,
+   "v": true
+  },
+  {
+   "seg": 26,
+   "w": "feuille",
+   "start": 162.65,
+   "end": 163.07,
+   "v": true
+  },
+  {
+   "seg": 26,
+   "w": "n'a-t-elle",
+   "start": 163.07,
+   "end": 163.45,
+   "v": true
+  },
+  {
+   "seg": 26,
+   "w": "d'autre",
+   "start": 163.45,
+   "end": 163.83,
+   "v": true
+  },
+  {
+   "seg": 26,
+   "w": "vocation",
+   "start": 163.83,
+   "end": 164.51,
+   "v": true
+  },
+  {
+   "seg": 26,
+   "w": "que",
+   "start": 164.51,
+   "end": 164.77,
+   "v": true
+  },
+  {
+   "seg": 26,
+   "w": "de",
+   "start": 164.77,
+   "end": 164.93,
+   "v": true
+  },
+  {
+   "seg": 26,
+   "w": "tomber ?",
+   "start": 164.93,
+   "end": 165.47,
+   "v": true
+  }
+ ]
+}

@@ -23,3 +23,7 @@ voice/sett/*.mp4
 voice/aatrox/*.wav
 voice/aatrox/*.mp4
 !voice/aatrox/lines/*.wav
+# Yasuo ep.5 build intermediates (rebuilt by voice/make_*_yasuo.py)
+voice/yasuo/*.wav
+voice/yasuo/*.mp4
+!voice/yasuo/lines/*.wav
